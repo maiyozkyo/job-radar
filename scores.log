@@ -3638,3 +3638,7 @@
 2026-11-28T17:07Z run poll quiet fresh=3 kept=1 night=0 held=0 boards=0 scored=1 unscored=0 alerts=0 sent=0 dropped: client=2 by source: freelancer[client=2]
 2026-11-28T17:07Z drop freelancer:40840376 client: no deposit, new account | English online content writing task Beginners level task.
 2026-11-28T17:07Z drop freelancer:40840372 client: no deposit, new account | English online content writing task Beginners level task.
+2026-11-28T17:10Z run poll quiet fresh=23 kept=0 night=0 held=0 boards=0 scored=0 unscored=0 alerts=0 sent=0 dropped: location=10, block keyword=6, no stack keyword=5, too many bids=2 by source: freelancer[too many bids=2, block keyword=1] himalayas[location=10, no stack keyword=5, block keyword=5]
+2026-11-28T17:10Z drop freelancer:40840381 too many bids | Extract Zilch AI Bot Weights
+2026-11-28T17:10Z drop freelancer:40838941 too many bids | Capacitor Facebook Login Fix
+2026-11-28T17:10Z drop freelancer:40840369 block keyword: video editing | Recreate Social Media Reels
