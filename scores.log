@@ -3661,3 +3661,5 @@
 2026-11-28T17:40Z drop freelancer:40840403 block keyword: sales | Commercial Renovation Ads Across Platforms
 2026-11-28T17:40Z drop freelancer:40840415 block keyword: commission | Part-Time Field Sales Representative (Commission-Only) – PopKards
 2026-11-28T17:40Z drop freelancer:40840410 budget below floor | Seamless Website Migration Needed
+2026-11-28T17:43Z score 2 1h freelancer:40840419 | New Amazon Rug Listing | https://www.freelancer.com/projects/amazon/New-Amazon-Rug-Listing
+2026-11-28T17:43Z run poll quiet fresh=26 kept=1 night=0 held=0 boards=0 scored=1 unscored=0 alerts=0 sent=0 dropped: location=18, block keyword=7 by source: jobicy[location=18, block keyword=7]
