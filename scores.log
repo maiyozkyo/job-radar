@@ -3606,3 +3606,7 @@
 2026-11-28T16:24Z run poll fresh=2 kept=0 night=0 held=0 boards=0 scored=0 unscored=0 alerts=0 sent=0 dropped: too many bids=1, no stack keyword=1 by source: freelancer[too many bids=1, no stack keyword=1]
 2026-11-28T16:24Z drop freelancer:40840340 too many bids | Premium Four-Product Shopify Store
 2026-11-28T16:24Z drop freelancer:40840321 no stack keyword | Transcribe Cursive Notebook Photos - 28/11/2026 11:11 EST
+2026-11-28T16:28Z run poll fresh=3 kept=0 night=0 held=0 boards=0 scored=0 unscored=0 alerts=0 sent=0 dropped: no stack keyword=1, too many bids=1, block keyword=1 by source: freelancer[no stack keyword=1, too many bids=1, block keyword=1]
+2026-11-28T16:28Z drop freelancer:40840343 no stack keyword | Audio Enhancement & AI Transcription
+2026-11-28T16:28Z drop freelancer:40840344 too many bids | Auto-Updating Member Directory Plugin
+2026-11-28T16:28Z drop freelancer:40840341 block keyword: lead generation | Lead-Gen Meta Ads Setup
