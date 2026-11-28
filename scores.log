@@ -3715,3 +3715,8 @@
 2026-11-28T18:38Z drop freelancer:40840465 too many bids | Professional Results Presentation Design
 2026-11-28T18:40Z run poll quiet fresh=0 kept=0 night=0 held=1 boards=0 scored=0 unscored=0 alerts=0 sent=0
 2026-11-28T18:40Z run poll quiet fresh=0 kept=0 night=0 held=1 boards=0 scored=0 unscored=0 alerts=0 sent=0
+2026-11-28T18:48Z score 4 8h freelancer:40840473 | WordPress ACF 50-Page Update | https://www.freelancer.com/projects/content-writing/WordPress-ACF-Page-Update
+2026-11-28T18:48Z run poll quiet fresh=19 kept=1 night=0 held=1 boards=0 scored=1 unscored=0 alerts=0 sent=0 dropped: location=12, no stack keyword=3, block keyword=2, risk=1 by source: freelancer[no stack keyword=2, block keyword=1] jobicy[location=12, no stack keyword=1, risk=1, block keyword=1]
+2026-11-28T18:48Z drop freelancer:40840472 no stack keyword | Android App Feature Validation
+2026-11-28T18:48Z drop freelancer:37938336 block keyword: sales | Product Launch & SEO Sales Specialist
+2026-11-28T18:48Z drop freelancer:40840471 no stack keyword | Skincare product, for women 18-40, minimalist and elegant product
