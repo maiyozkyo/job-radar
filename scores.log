@@ -3803,3 +3803,5 @@
 2026-11-28T20:48Z drop freelancer:40840580 too many bids | Full-Stack Energy Planner App Development
 2026-11-28T20:48Z drop freelancer:40840588 too many bids | B2B SaaS Partner Referral System
 2026-11-28T20:50Z run poll quiet fresh=0 kept=0 night=0 held=2 boards=0 scored=0 unscored=0 alerts=0 sent=0
+2026-11-28T21:00Z run poll quiet fresh=4 kept=0 night=0 held=2 boards=0 scored=0 unscored=0 alerts=0 sent=0 errors=wwr: The operation was aborted due to timeout dropped: block keyword=3, location=1 by source: freelancer[block keyword=1] jobicy[block keyword=2, location=1]
+2026-11-28T21:00Z drop freelancer:40840575 block keyword: lead generation | Jasa Kirim Promosi WhatsApp Bisnis
