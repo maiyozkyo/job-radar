@@ -3520,3 +3520,7 @@
 2026-11-28T14:44Z run poll fresh=3 kept=1 night=0 held=0 boards=0 scored=1 unscored=0 alerts=0 sent=0 dropped: too many bids=1, client=1 by source: freelancer[too many bids=1, client=1]
 2026-11-28T14:44Z drop freelancer:40840211 too many bids | Build Clean PDF Template Generator
 2026-11-28T14:44Z drop freelancer:40840210 client: no deposit, new account | Entry-Level Blogger for Education
+2026-11-28T14:50Z run poll fresh=3 kept=0 night=0 held=0 boards=0 scored=0 unscored=0 alerts=0 sent=0 dropped: no stack keyword=2, too many bids=1 by source: freelancer[no stack keyword=2, too many bids=1]
+2026-11-28T14:50Z drop freelancer:40840217 no stack keyword | Travel Linkbuilding & Parasite SEO
+2026-11-28T14:50Z drop freelancer:40840218 too many bids | E-Commerce Website for Physical Goods
+2026-11-28T14:50Z drop freelancer:40840219 no stack keyword | Video Editor Needed for Early-Stage Media Startup (Beginner / Intermediate Frien
