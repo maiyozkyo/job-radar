@@ -3540,3 +3540,6 @@
 2026-11-28T15:16Z run poll fresh=3 kept=1 night=0 held=0 boards=0 scored=1 unscored=0 alerts=0 sent=0 dropped: client=2 by source: freelancer[client=2]
 2026-11-28T15:16Z drop freelancer:40840246 client: no deposit, new account | Busy Professionals’ Self-Care Guide
 2026-11-28T15:16Z drop freelancer:40840250 client: no deposit, new account | Responsive Web & App Build -- 2
+2026-11-28T15:20Z run poll fresh=2 kept=0 night=0 held=0 boards=0 scored=0 unscored=0 alerts=0 sent=0 dropped: hourly below floor=1, no stack keyword=1 by source: freelancer[hourly below floor=1, no stack keyword=1]
+2026-11-28T15:20Z drop freelancer:40840252 hourly below floor | Spreadsheet Data Cleanup Support
+2026-11-28T15:20Z drop freelancer:40840249 no stack keyword | Simple Beginner Blender Animation Needed
