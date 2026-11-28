@@ -3892,3 +3892,6 @@
 2026-11-28T23:56Z run poll quiet fresh=2 kept=0 night=0 held=2 boards=0 scored=0 unscored=0 alerts=0 sent=0 dropped: block keyword=1, client=1 by source: freelancer[block keyword=1, client=1]
 2026-11-28T23:56Z drop freelancer:40840704 block keyword: lead generation | Build MedAspire EdTech Growth Platform
 2026-11-28T23:56Z drop freelancer:40840703 client: no deposit, new account | Medical Article Writing & Editing
+2026-11-28T23:57Z run poll quiet fresh=2 kept=0 night=0 held=2 boards=0 scored=0 unscored=0 alerts=0 sent=0 dropped: too many bids=1, no stack keyword=1 by source: freelancer[too many bids=1, no stack keyword=1]
+2026-11-28T23:57Z drop freelancer:40840707 too many bids | Indeed–Zoho Recruit Integration
+2026-11-28T23:57Z drop freelancer:40840705 no stack keyword | Convert Image to Engraving SVG
