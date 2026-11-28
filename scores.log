@@ -3822,3 +3822,6 @@
 2026-11-28T21:41Z score 3 - freelancer:40840613 | Computer Expert Q&A Partnership | https://www.freelancer.com/projects/computer-help/Computer-Expert-Partnership
 2026-11-28T21:41Z run poll quiet fresh=2 kept=1 night=0 held=2 boards=0 scored=1 unscored=0 alerts=0 sent=0 dropped: no stack keyword=1 by source: freelancer[no stack keyword=1]
 2026-11-28T21:41Z drop freelancer:40840614 no stack keyword | London-based GTA-style Game Development
+2026-11-28T21:50Z run poll quiet fresh=2 kept=0 night=0 held=2 boards=0 scored=0 unscored=0 alerts=0 sent=0 dropped: unknown budget=1, no stack keyword=1 by source: freelancer[unknown budget=1, no stack keyword=1]
+2026-11-28T21:50Z drop freelancer:40840608 unknown budget | Local Service Booking App Development - 28/11/2026 16:31 EST
+2026-11-28T21:50Z drop freelancer:40840620 no stack keyword | Crowdfunding Campaign Promotion Specialist (Chuffed)
