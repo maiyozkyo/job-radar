@@ -3543,3 +3543,10 @@
 2026-11-28T15:20Z run poll fresh=2 kept=0 night=0 held=0 boards=0 scored=0 unscored=0 alerts=0 sent=0 dropped: hourly below floor=1, no stack keyword=1 by source: freelancer[hourly below floor=1, no stack keyword=1]
 2026-11-28T15:20Z drop freelancer:40840252 hourly below floor | Spreadsheet Data Cleanup Support
 2026-11-28T15:20Z drop freelancer:40840249 no stack keyword | Simple Beginner Blender Animation Needed
+2026-11-28T15:30Z run poll fresh=6 kept=0 night=0 held=0 boards=0 scored=0 unscored=0 alerts=0 sent=0 dropped: no stack keyword=2, risk=1, hourly below floor=1, client=1, block keyword=1 by source: freelancer[no stack keyword=2, risk=1, hourly below floor=1, client=1, block keyword=1]
+2026-11-28T15:30Z drop freelancer:40840258 risk: Đòi seed phrase, private key, mật khẩu hoặc mã xác minh | WordPress AI Chat Assistant Setup
+2026-11-28T15:30Z drop freelancer:40840261 hourly below floor | Multi-Product E-Commerce Site Build
+2026-11-28T15:30Z drop freelancer:40840262 client: no deposit, new account | Amplify GoFundMe Fundraiser Donations -- 2
+2026-11-28T15:30Z drop freelancer:40840260 no stack keyword | Motorized Pet Product in a Furniture-Grade Cabinet
+2026-11-28T15:30Z drop freelancer:40840257 no stack keyword | LinkedIn Job Outreach and Networking Help
+2026-11-28T15:30Z drop freelancer:40840255 block keyword: sales | Strategi Cepat Tambah Penghasilan
