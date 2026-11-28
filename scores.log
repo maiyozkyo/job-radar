@@ -3811,3 +3811,6 @@
 2026-11-28T21:10Z drop freelancer:40840593 block keyword: video editing | virtual assistant Daily Personal Care Confirmation Assistant -- 6
 2026-11-28T21:20Z run poll quiet fresh=1 kept=0 night=0 held=2 boards=0 scored=0 unscored=0 alerts=0 sent=0 dropped: block keyword=1 by source: freelancer[block keyword=1]
 2026-11-28T21:20Z drop freelancer:40840601 block keyword: sales | Health Insurance Lead-Gen Telecalling
+2026-11-28T21:26Z run poll quiet fresh=2 kept=0 night=0 held=2 boards=0 scored=0 unscored=0 alerts=0 sent=0 dropped: too many bids=1, no stack keyword=1 by source: freelancer[too many bids=1, no stack keyword=1]
+2026-11-28T21:26Z drop freelancer:40840605 too many bids | Secure iOS Fintech Incident Command App -- 2
+2026-11-28T21:26Z drop freelancer:40840604 no stack keyword | Bali Fitness Retreat Partnership
