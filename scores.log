@@ -3502,3 +3502,7 @@
 2026-11-28T14:22Z run poll fresh=3 kept=1 night=0 held=0 boards=0 scored=1 unscored=0 alerts=0 sent=0 dropped: no stack keyword=1, block keyword=1 by source: freelancer[no stack keyword=1, block keyword=1]
 2026-11-28T14:22Z drop freelancer:40840189 no stack keyword | Reka Bentuk Pos Media Sosial
 2026-11-28T14:22Z drop freelancer:40840190 block keyword: sales | Kolkata International Appointment Setter Needed
+2026-11-28T14:30Z run poll fresh=3 kept=0 night=0 held=0 boards=0 scored=0 unscored=0 alerts=0 sent=0 dropped: no stack keyword=2, unknown budget=1 by source: freelancer[no stack keyword=2, unknown budget=1]
+2026-11-28T14:30Z drop freelancer:40840197 no stack keyword | GCSE History & Science Tutor
+2026-11-28T14:30Z drop freelancer:40840128 unknown budget | Cybersecurity Experts for AI Training Data Review - US Remote Contract
+2026-11-28T14:30Z drop freelancer:40840200 no stack keyword | Producción de Cuatro Mixes para Orquesta -- 4
