@@ -4459,3 +4459,8 @@
 2026-11-29T13:53Z run poll fresh=3 kept=1 night=0 held=0 boards=0 scored=1 unscored=0 alerts=0 sent=0 dropped: client=2 by source: freelancer[client=2]
 2026-11-29T13:53Z drop freelancer:40841504 client: no deposit, new account | Lecture Notes to Narrative
 2026-11-29T13:53Z drop freelancer:40841514 client: no deposit, new account | Website Pemesanan Produk UMKM
+2026-11-29T14:00Z run poll fresh=4 kept=0 night=0 held=0 boards=0 scored=0 unscored=0 alerts=0 sent=0 dropped: client=2, block keyword=1, no stack keyword=1 by source: freelancer[client=2, block keyword=1, no stack keyword=1]
+2026-11-29T14:00Z drop freelancer:40841520 client: payment not verified | Engaging Instagram Content Copywriter
+2026-11-29T14:00Z drop freelancer:40841436 block keyword: typing | Malay Audio Typing Trainer
+2026-11-29T14:00Z drop freelancer:40841518 no stack keyword | Marine Industrial Waterfront Development – Pier Layout, Dredging & Civil CAD Dra
+2026-11-29T14:00Z drop freelancer:40841524 client: no deposit, new account | Beginner Copywriter Needed for a Long-Term Opportunity.
