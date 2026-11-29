@@ -4751,3 +4751,7 @@
 2026-11-29T21:10Z run poll quiet fresh=22 kept=0 night=0 held=0 boards=0 scored=0 unscored=0 alerts=0 sent=0 dropped: location=18, block keyword=3, risk=1 by source: freelancer[block keyword=2] himalayas[location=18, block keyword=1, risk=1]
 2026-11-29T21:10Z drop freelancer:40841969 block keyword: lead generation | Call-Agent (m/w/d) für B2B-Telefonie – weltweit im Homeoffice
 2026-11-29T21:10Z drop freelancer:40841966 block keyword: sales | Liquor store - Local marketing and Sales Growth
+2026-11-29T21:20Z run poll quiet fresh=3 kept=0 night=0 held=0 boards=0 scored=0 unscored=0 alerts=0 sent=0 dropped: block keyword=2, client=1 by source: freelancer[block keyword=2, client=1]
+2026-11-29T21:20Z drop freelancer:40841975 block keyword: lead generation | Secure First 20 Agency Clients
+2026-11-29T21:20Z drop freelancer:40841979 client: no reviews | Saudi Consumer Phone List Needed
+2026-11-29T21:20Z drop freelancer:40841977 block keyword: video editing | Tamil YouTube Content Creators Needed – Research, Shooting & Editing (Long-Term 
