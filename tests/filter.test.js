@@ -46,9 +46,16 @@ test('short keywords match whole tokens only', () => {
   assert.equal(keep(fl({ title: 'Salesforce expert' })), false); // no stack match
 });
 
-test('bid count above 45 is dropped', () => {
-  assert.equal(keep(fl({ bidCount: 46 })), false);
-  assert.equal(keep(fl({ bidCount: 45 })), true);
+test('Freelancer jobs with 25 or more bids are dropped, boards are not counted', () => {
+  assert.equal(keep(fl({ bidCount: 25 })), false);
+  assert.equal(keep(fl({ bidCount: 24 })), true);
+  assert.equal(keep(board('remoteok', { bidCount: 60 })), true);
+});
+
+test('PDF re-typing and conversion jobs are blocked in the title', () => {
+  for (const title of ['Re-typing PDF pages into Word', 'Retype scanned document', 'PDF to Excel conversion', 'Copy typing job', 'Typing work from images', 'Convert PDF to Word'])
+    assert.equal(keep(fl({ title })), false, title);
+  assert.equal(keep(fl({ title: 'Fix my C# API', description: 'we also use pdf to excel exports' })), true);
 });
 
 test('remote boards need an open or Asia location', () => {
@@ -99,7 +106,7 @@ test('Remotive and Jobicy follow the remote-board rules', () => {
 });
 
 test('work Claude can do beyond code passes the keyword filter', () => {
-  for (const title of ['Translate app from English to Vietnamese', 'Google Sheets automation', 'Clean and merge CSV data', 'Web scraping product prices', 'Write API documentation', 'Extract tables from PDF to Excel']) {
+  for (const title of ['Translate app from English to Vietnamese', 'Google Sheets automation', 'Clean and merge CSV data', 'Web scraping product prices', 'Write API documentation', 'Scrape tables from websites to CSV']) {
     assert.equal(keep(fl({ title })), true, title);
   }
 });
@@ -123,12 +130,15 @@ test('junk clients are dropped with the reason; unverified payment and a new cli
   const NOW = 1795000000;
   const ok = { paymentVerified: true, depositMade: true, registeredAt: NOW - 400 * 86400, reviews: 5, rating: 4.8, completed: 5 };
   const why = (c) => filterJob(fl({ client: { ...ok, ...c } }), config, NOW).reason;
-  assert.equal(filterJob(fl({ client: { ...ok, paymentVerified: false } }), config, NOW).keep, true, 'unverified payment stays (scored one lower)');
+  assert.equal(why({ paymentVerified: false }), 'client: payment not verified');
+  assert.equal(why({ reviews: 0, rating: null }), 'client: no reviews');
+  assert.equal(filterJob(fl({ client: { ...ok } }), config, NOW).keep, true, 'verified with reviews stays');
   assert.equal(why({ paymentVerified: false, depositMade: false, registeredAt: NOW - 2 * 86400 }), 'client: no deposit, new account');
   assert.equal(why({ depositMade: false, registeredAt: NOW - 2 * 86400 }), 'client: no deposit, new account');
   assert.equal(why({ rating: 3.5, reviews: 4 }), 'client: rated below 4');
   assert.equal(filterJob(fl({ client: { ...ok, depositMade: false } }), config, NOW).keep, true, 'no deposit on an old account stays');
-  assert.equal(filterJob(fl({ client: { ...ok, reviews: 0, completed: 0, rating: 0, registeredAt: NOW - 86400 } }), config, NOW).keep, true, 'new verified client stays');
+  assert.equal(filterJob(fl({ client: null }), config, NOW).keep, true, 'no client record is kept');
+  assert.equal(filterJob(fl({ client: { ...ok, reviews: 0, completed: 0, rating: 0, registeredAt: NOW - 86400 } }), config, NOW).keep, false, 'new verified client without reviews is dropped');
   assert.equal(keep(fl()), true, 'no record, no drop');
 });
 

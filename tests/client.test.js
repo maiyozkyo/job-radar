@@ -34,3 +34,12 @@ test('clientDropReport sums reasons in Vietnamese, null when nothing was dropped
     '🧹 Ngày 2026-11-20: bot loại 6 job Freelancer vì khách (chưa xác minh thanh toán: 5, bị chấm dưới 4★: 1).');
   assert.equal(clientDropReport({ day: '2026-11-20', reasons: {} }), null);
 });
+
+test('clientQualityDrop needs verified payment and at least one review', async () => {
+  const { clientQualityDrop } = await import('../src/client.js');
+  assert.equal(clientQualityDrop({ ...solid }), null);
+  assert.equal(clientQualityDrop({ ...solid, paymentVerified: false }), 'payment not verified');
+  assert.equal(clientQualityDrop({ ...solid, paymentVerified: null }), 'payment not verified');
+  assert.equal(clientQualityDrop({ ...solid, reviews: 0 }), 'no reviews');
+  assert.equal(clientQualityDrop(null), null);
+});

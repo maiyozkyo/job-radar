@@ -296,6 +296,22 @@ test('morning batch keeps held jobs that filled up with bids, since they were wi
   assert.match(sent[1].text, new RegExp(`👥 ${config.maxBidCount + 20} bid`));
 });
 
+test('morning batch drops held Freelancer jobs whose client turns out unverified or unreviewed', async () => {
+  const { deps, sent } = setup({ jobs: [urgent(1), urgent(2)], scores: { 'freelancer:1': 8, 'freelancer:2': 8 } });
+  deps.now = NIGHT;
+  await run('poll', deps);
+  deps.now = MORNING;
+  deps.fetchAll = async () => ({ jobs: [], errors: [], okSources: ['freelancer'] });
+  const c = { depositMade: true, registeredAt: NOW - 400 * 86400, rating: 4.9, completed: 3 };
+  deps.freelancerStatus = async () => new Map([
+    ['1', { open: true, bidCount: 3, client: { ...c, paymentVerified: false, reviews: 3 } }],
+    ['2', { open: true, bidCount: 3, client: { ...c, paymentVerified: true, reviews: 3 } }],
+  ]);
+  await run('poll', deps);
+  const alerts = sent.filter((m) => m.text);
+  assert.equal(alerts.filter((m) => m.text.includes("https://f/1")).length, 0);
+  assert.equal(alerts.filter((m) => m.text.includes("https://f/2")).length, 1);
+});
 test('morning batch sends at most 10 held jobs, best first', async () => {
   const jobs = Array.from({ length: 14 }, (_, i) => urgent(i + 1));
   const { deps, sent } = setup({ jobs, scores: { 'freelancer:14': 9 } });
@@ -382,16 +398,16 @@ test('Vietnamese boards alert from vnAlertScore (6); other sources still need al
   assert.match(sent[0].text, /vlance\.vn/);
 });
 
-test('a client with unverified payment keeps its score and alerts from 7, with the 🚩 line', async () => {
-  const client = { paymentVerified: false, depositMade: true, registeredAt: NOW - 400 * 86400, reviews: 3, rating: 4.9, completed: 3 };
-  const unverified = (id) => ({ ...urgent(id), client });
-  const { deps, sent } = setup({ jobs: [unverified(1), unverified(2)], scores: { 'freelancer:1': 8, 'freelancer:2': 7 } });
+test('Freelancer clients without verified payment or without reviews are dropped; verified and reviewed ones alert with the bid button', async () => {
+  const base = { depositMade: true, registeredAt: NOW - 400 * 86400, rating: 4.9, completed: 3 };
+  const withClient = (id, client) => ({ ...urgent(id), client: { ...base, ...client } });
+  const { deps, sent } = setup({
+    jobs: [withClient(1, { paymentVerified: false, reviews: 3 }), withClient(2, { paymentVerified: true, reviews: 0 }), withClient(3, { paymentVerified: true, reviews: 3 })],
+    scores: { 'freelancer:1': 8, 'freelancer:2': 8, 'freelancer:3': 8 },
+  });
   await run('poll', deps);
-  assert.equal(sent.length, 2);
-  assert.match(sent[0].text, /8\/10/);
-  assert.match(sent[1].text, /https:\/\/f\/2/);
-  assert.match(sent[1].text, /7\/10/);
-  assert.match(sent[1].text, /🚩 Chưa xác minh thanh toán/);
+  assert.equal(sent.length, 1);
+  assert.match(sent[0].text, /https:\/\/f\/3/);
 });
 
 test('dropBySource groups drop reasons per source, most common first', () => {

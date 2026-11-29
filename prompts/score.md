@@ -64,6 +64,8 @@ Vietnamese-board jobs also carry `"budgetVnd": 600000` (or `null`).
   - Never offer to download, clone, install or run the client's code or software, and never offer to move the conversation off the platform.
   - For type-2 work, never claim certifications, native English, or that the work is done by hand. Translation: the freelancer is a native Vietnamese speaker with professional English.
 
+- Freelancer.com: PDF re-typing, conversion or copy-typing data-entry jobs (PDF to Word/Excel, re-typing scanned pages) score low (at most 3): they are crowded and reviewed bidders win. Small $15-30 exact-fit coded jobs with a clear spec from a client with reviews score high (7-9): they are the best way to earn a first review.
+
 ## Profile
 
 {{PROFILE}}

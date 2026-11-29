@@ -54,6 +54,20 @@ export function clientDrop(c, now = Date.now() / 1000) {
 }
 
 /**
+ * Freelancer's quality bar (since 29/11): bid only for a client with verified
+ * payment and at least one review. 0 wins in 27 bids went to unreviewed or
+ * unverified clients' crowded jobs. A project with no client record at all
+ * (null) cannot be judged and is kept.
+ * @param {Client|null|undefined} c
+ */
+export function clientQualityDrop(c) {
+  if (!c) return null;
+  if (c.paymentVerified !== true) return 'payment not verified';
+  if (!(c.reviews >= 1)) return 'no reviews';
+  return null;
+}
+
+/**
  * Points taken off a job whose client has not verified payment. 0 since 27/11:
  * about 2/3 of Freelancer clients are unverified (they often verify only when
  * they award) and they posted most of the jobs worth a bid, so one point off
@@ -69,6 +83,7 @@ export function clientAdjustedScore(score, c) {
 const DROP_VI = {
   'payment not verified': 'chưa xác minh thanh toán',
   'no deposit, new account': 'chưa nạp tiền, tài khoản mới',
+  'no reviews': 'chưa có đánh giá nào',
   'rated below 4': 'bị chấm dưới 4★',
 };
 
