@@ -4355,3 +4355,6 @@
 2026-11-29T11:46Z score 1 - freelancer:40841376 | Joom Product Sourcing for Israel | https://www.freelancer.com/projects/sourcing/Joom-Product-Sourcing-for-Israel
 2026-11-29T11:46Z run poll fresh=2 kept=1 night=0 held=0 boards=0 scored=1 unscored=0 alerts=0 sent=0 dropped: block keyword=1 by source: freelancer[block keyword=1]
 2026-11-29T11:46Z drop freelancer:40841372 block keyword: sales | Telemarketing a Freddo Appuntamenti
+2026-11-29T11:50Z run poll fresh=2 kept=0 night=0 held=0 boards=0 scored=0 unscored=0 alerts=0 sent=0 dropped: client=1, block keyword=1 by source: freelancer[client=1, block keyword=1]
+2026-11-29T11:50Z drop freelancer:40841375 client: no deposit, new account | Content writer needed for English Writing Beginners level task 
+2026-11-29T11:50Z drop freelancer:40841378 block keyword: unreal | Senior 3D Artist for Unreal Engine 5 MMORPG
