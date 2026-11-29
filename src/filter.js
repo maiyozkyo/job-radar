@@ -43,6 +43,10 @@ export function filterJob(job, config, now = Date.now() / 1000) {
   if (!stack) return drop('no stack keyword');
 
   if (job.source === 'freelancer') {
+    // PDF re-typing/conversion: crowded on Freelancer and won by reviewed
+    // bidders, so blocked there only; Upwork, Contra and boards keep them.
+    const flBlocked = firstMatch(title, config.freelancerTitleBlockKeywords ?? []);
+    if (flBlocked) return drop(`block keyword: ${flBlocked}`);
     if (job.budgetMaxUsd == null) return drop('unknown budget');
     if (job.budgetType === 'hourly' && job.budgetMaxUsd < config.minHourlyUsd) return drop('hourly below floor');
     if (job.budgetType !== 'hourly' && job.budgetMaxUsd < config.minFixedUsd) return drop('budget below floor');

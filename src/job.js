@@ -31,6 +31,7 @@ import { readFileSync } from 'node:fs';
  * @property {number} [vnAlertScore]    alert threshold on the Vietnamese boards (default alertScore)
  * @property {string[]} blockKeywords      matched in title and tags
  * @property {string[]} [titleBlockKeywords] matched in the title only
+ * @property {string[]} [freelancerTitleBlockKeywords] matched in the title, Freelancer jobs only
  * @property {number} minFixedUsd
  * @property {number} minHourlyUsd
  * @property {number} maxBidCount

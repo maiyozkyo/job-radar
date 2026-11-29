@@ -52,9 +52,11 @@ test('Freelancer jobs with 25 or more bids are dropped, boards are not counted',
   assert.equal(keep(board('remoteok', { bidCount: 60 })), true);
 });
 
-test('PDF re-typing and conversion jobs are blocked in the title', () => {
+test('PDF re-typing and conversion jobs are blocked in the title, on Freelancer only', () => {
   for (const title of ['Re-typing PDF pages into Word', 'Retype scanned document', 'PDF to Excel conversion', 'Copy typing job', 'Typing work from images', 'Convert PDF to Word'])
     assert.equal(keep(fl({ title })), false, title);
+  assert.equal(keep(board('remoteok', { title: 'Angular: retype scanned document' })), true);
+  assert.equal(keep(makeJob({ source: 'upwork', id: 3, title: 'Angular PDF to Excel conversion', description: '' })), true);
   assert.equal(keep(fl({ title: 'Fix my C# API', description: 'we also use pdf to excel exports' })), true);
 });
 
