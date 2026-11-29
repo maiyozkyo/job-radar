@@ -211,3 +211,14 @@ test('web game scope: Three.js/Phaser kept; gambling and engines blocked', () =>
   assert.equal(keep(fl({ title: 'Unity game developer', description: 'angular' })), false);
   assert.equal(keep(fl({ title: 'Unreal Engine level', description: 'webgl' })), false);
 });
+
+test('INR projects with a budget maximum below minBudgetInr are dropped; others are untouched', () => {
+  assert.equal(config.minBudgetInr, 1500);
+  const inr = (max, code = 'INR') => fl({ currency: { code, sign: code, usdRate: 0.012, min: 100, max } });
+  assert.equal(filterJob(inr(1499), config).keep, false, 'below');
+  assert.match(filterJob(inr(1499), config).reason, /INR/);
+  assert.equal(filterJob(inr(1500), config).reason?.includes('INR'), false, 'equal is not dropped by the INR floor');
+  assert.equal(filterJob(inr(5000), config).reason?.includes('INR'), false, 'above');
+  assert.equal(filterJob(inr(100, 'EUR'), config).reason?.includes('INR'), false, 'other currency unaffected');
+  assert.equal(filterJob(fl({ currency: null }), config).reason?.includes('INR'), false, 'USD unaffected');
+});

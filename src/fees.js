@@ -17,9 +17,10 @@ export function netUsd(job) {
  * work at `hoursPerDay` plus one day of slack. `underpaid` means the work is
  * worth more than the client's maximum. `discount` (e.g. 0.75) lowers the bid
  * below the rate to win the first reviews; `wantUsd` stays at the full rate.
- * @param {{ rate: number, hoursPerDay: number, discount?: number }} opts
+ * `floorUsd` is the lowest bid allowed (config `minFixedUsd`).
+ * @param {{ rate: number, hoursPerDay: number, discount?: number, floorUsd?: number }} opts
  */
-export function suggestBid(job, hours, { rate, hoursPerDay, discount = 1 }) {
+export function suggestBid(job, hours, { rate, hoursPerDay, discount = 1, floorUsd = 0 }) {
   if (job.source !== 'freelancer' || job.budgetMaxUsd == null || !(hours > 0)) return null;
   const min = job.budgetMinUsd ?? 0;
   const max = job.budgetMaxUsd;
@@ -28,7 +29,13 @@ export function suggestBid(job, hours, { rate, hoursPerDay, discount = 1 }) {
   const off = discount > 0 && discount < 1 ? discount : 1;
   const clamp = (n) => Math.min(Math.max(n, min), max);
   const atRate = (k) => clamp(hourly ? Math.round(rate * k * 100) / 100 : Math.round((wantUsd * k) / 5) * 5);
-  const amountUsd = atRate(off);
+  let amountUsd = atRate(off);
+  // Fixed price: never above the project's current average bid (same currency; the
+  // USD figure is that average at the project's own rate), but not below the
+  // floor or the client's minimum, and not above the client's maximum.
+  const avg = job.avgBidUsd;
+  const capped = !hourly && avg > 0 && avg < amountUsd;
+  if (capped) amountUsd = Math.min(Math.max(avg, floorUsd, min), max);
   return {
     amountUsd,
     unit: hourly ? '/h' : '',
@@ -37,7 +44,8 @@ export function suggestBid(job, hours, { rate, hoursPerDay, discount = 1 }) {
     netUsd: afterFees(amountUsd, job.budgetType),
     wantUsd,
     underpaid: wantUsd > max,
-    discounted: amountUsd < atRate(1),
+    discounted: !capped && amountUsd < atRate(1),
+    capped,
   };
 }
 

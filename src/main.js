@@ -21,7 +21,7 @@ const MAX_BOARD_SCORING = 15;
 
 const claudeWarning = (err) => `Claude lỗi: ${err.message.slice(0, 120)}, chưa chấm điểm`;
 const newestFirst = (a, b) => b.postedAt - a.postedAt;
-const bidOpts = (config) => ({ rate: config.hourlyRateUsd ?? 20, hoursPerDay: config.hoursPerDay ?? 2, discount: config.firstJobDiscount ?? 1, vnHourlyVnd: config.vnHourlyVnd });
+const bidOpts = (config) => ({ rate: config.hourlyRateUsd ?? 20, hoursPerDay: config.hoursPerDay ?? 2, discount: config.firstJobDiscount ?? 1, floorUsd: config.minFixedUsd ?? 0, vnHourlyVnd: config.vnHourlyVnd });
 // Urgent alerts only: their proposals go out on one tap.
 /** Vietnamese boards alert lower (`vnAlertScore`): cheap jobs, but many are worth taking. */
 const alertMin = (config, job) => (isVnBoard(job) ? config.vnAlertScore ?? config.alertScore : config.alertScore);
@@ -134,7 +134,7 @@ async function openNow(jobs, deps) {
       jobs: jobs.flatMap((j) => {
         if (j.source !== 'freelancer') return [j];
         const st = status.get(String(j.id));
-        return st?.open ? [{ ...j, bidCount: st.bidCount ?? j.bidCount, client: st.client ?? j.client }] : [];
+        return st?.open ? [{ ...j, bidCount: st.bidCount ?? j.bidCount, avgBidUsd: st.avgBidUsd ?? j.avgBidUsd, client: st.client ?? j.client }] : [];
       }),
       note: '',
     };
