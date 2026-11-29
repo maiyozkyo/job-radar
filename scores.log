@@ -4694,3 +4694,6 @@
 2026-11-29T19:20Z drop freelancer:40841882 block keyword: sales | Freelance Satış Danışmanı Aranıyor
 2026-11-29T19:20Z drop freelancer:40841884 risk: Đòi đóng phí hoặc mua bộ kit | PHP Portal Updates & Revenue Sharing
 2026-11-29T19:20Z drop freelancer:40841878 no stack keyword | Meta Partner Application Guidance
+2026-11-29T19:30Z run poll quiet fresh=2 kept=0 night=0 held=0 boards=0 scored=0 unscored=0 alerts=0 sent=0 dropped: client=1, block keyword=1 by source: freelancer[client=1, block keyword=1]
+2026-11-29T19:30Z drop freelancer:40841890 client: payment not verified | Meta WhatsApp Embedded Signup Setup
+2026-11-29T19:30Z drop freelancer:40841887 block keyword: sales | Ebook Layout & Sales Page
