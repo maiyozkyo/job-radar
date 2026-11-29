@@ -4316,3 +4316,12 @@
 2026-11-29T10:51Z run poll fresh=1 kept=1 night=0 held=0 boards=0 scored=1 unscored=0 alerts=0 sent=0
 2026-11-29T10:53Z score 4 - freelancer:40841320 | TradingView XAUUSD 1-Minute Backtest | https://www.freelancer.com/projects/pine-script/TradingView-XAUUSD-Minute-Backtest
 2026-11-29T10:53Z run poll fresh=21 kept=1 night=0 held=0 boards=0 scored=1 unscored=0 alerts=0 sent=0 dropped: location=17, block keyword=2, no stack keyword=1 by source: himalayas[location=17, block keyword=2, no stack keyword=1]
+2026-11-29T11:00Z score 2 - vlance:94956 | shop coffee | https://www.vlance.vn/viec-freelance/shop-coffee
+2026-11-29T11:00Z run poll fresh=8 kept=1 night=0 held=0 boards=0 scored=1 unscored=0 alerts=0 sent=0 errors=wwr: The operation was aborted due to timeout dropped: block keyword=4, risk=1, no stack keyword=1, client=1 by source: freelancer[block keyword=4, risk=1, no stack keyword=1, client=1]
+2026-11-29T11:00Z drop freelancer:40841326 block keyword: sales | Spam Label Removal and Verified Business Caller ID for Ayurvedic Business Calls
+2026-11-29T11:00Z drop freelancer:40841327 block keyword: sales | Urgent Meta Ads Launch for Shopify
+2026-11-29T11:00Z drop freelancer:40841329 risk: Đòi seed phrase, private key, mật khẩu hoặc mã xác minh | Fix Hidden Instagram DM Restriction
+2026-11-29T11:00Z drop freelancer:40841323 no stack keyword | Custom Inspirational Running Batons
+2026-11-29T11:00Z drop freelancer:40841325 client: no deposit, new account | Kidswear Collection Designer Needed
+2026-11-29T11:00Z drop freelancer:40841322 block keyword: lead generation | B2B Marketing Strategy Consultant – Industrial Machinery Trading & Supply
+2026-11-29T11:00Z drop freelancer:40841324 block keyword: video editing | Dynamic Gaming Shorts Editing
