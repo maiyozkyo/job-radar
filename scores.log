@@ -4055,3 +4055,8 @@
 2026-11-29T04:50Z run poll fresh=3 kept=0 night=0 held=0 boards=0 scored=0 unscored=0 alerts=0 sent=0 dropped: block keyword=2, too many bids=1 by source: freelancer[block keyword=1, too many bids=1] remoteok[block keyword=1]
 2026-11-29T04:50Z drop freelancer:40840901 block keyword: sales | High-Converting Sales Email Sequence -- 2
 2026-11-29T04:50Z drop freelancer:40840898 too many bids | Criar Plataforma de Investimentos Segura
+2026-11-29T05:00Z run poll fresh=15 kept=0 night=0 held=0 boards=0 scored=0 unscored=0 alerts=0 sent=0 dropped: no stack keyword=5, location=4, block keyword=3, hourly below floor=1, unknown budget=1, client=1 by source: freelancer[hourly below floor=1, unknown budget=1, client=1, no stack keyword=1] himalayas[location=4, no stack keyword=4, block keyword=3]
+2026-11-29T05:00Z drop freelancer:40840907 hourly below floor | Conversion-Focused Ad Copywriting
+2026-11-29T05:00Z drop freelancer:40840906 unknown budget | Choose Ideal Claude.ai Pro Plan
+2026-11-29T05:00Z drop freelancer:40840905 client: no deposit, new account | Handwritten Notes to Editable Word
+2026-11-29T05:00Z drop freelancer:40840902 no stack keyword | Licensed Civil Stamp for Dairy
