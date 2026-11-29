@@ -335,6 +335,8 @@
   "minHourlyUsd": 15,
   "maxBidCount": 25,
   "minBudgetInr": 1500,
+  "lowballHourlyUsd": 10,
+  "lowballFactorOfAvg": 0.9,
   "alertScore": 7,
   "digestDraftScore": 8,
   "allowedLocations": [

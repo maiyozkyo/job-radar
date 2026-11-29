@@ -61,7 +61,7 @@ function bidLines(job, bid) {
   const days = bid.days > 0 ? ` · giao ${bid.days} ngày` : '';
   return [
     `💵 Gợi ý bid: ${price}${hours}${days} (≈ nhận ${money(bid.netUsd)}${bid.unit})`,
-    bid.capped ? '📉 Giá theo bid trung bình hiện tại của job' : null,
+    bid.capped ? '📉 Giá thấp để lấy review đầu (theo giờ làm và bid trung bình)' : null,
     bid.discounted ? `🎯 Giá lấy review đầu (đủ giá: ${money(bid.wantUsd)}${bid.unit})` : null,
     bid.underpaid ? `⚠️ Việc${hours ? ` ~${bid.hours} giờ` : ''} đáng ~${money(bid.wantUsd)}${bid.unit}, ngân sách khách thấp hơn` : null,
   ].filter(Boolean).join('\n');

@@ -100,19 +100,26 @@ test('config starts with the first-job discount on', () => {
   assert.equal(loadConfig().firstJobDiscount, 0.75);
 });
 
-test('fixed bid is capped at the average bid, never below the floor or minimum, never above the budget', () => {
-  const o = { ...opts, floorUsd: 15 };
-  const j = (avg, min = 30, max = 400) => ({ ...job('fixed', min, max), avgBidUsd: avg });
-  const b = suggestBid(j(80), 8, o); // computed 160
-  assert.equal(b.amountUsd, 80);
-  assert.equal(b.capped, true);
-  assert.equal(b.discounted, false);
-  assert.equal(suggestBid(j(200), 8, o).amountUsd, 160, 'average above the computed bid: unchanged');
-  assert.equal(suggestBid(j(200), 8, o).capped, false);
-  assert.equal(suggestBid(j(10, 5, 400), 8, o).amountUsd, 15, 'floor');
-  assert.equal(suggestBid(j(40, 60, 400), 8, o).amountUsd, 60, 'client minimum');
-  assert.equal(suggestBid(j(500, 30, 100), 8, o).amountUsd, 100, 'budget maximum');
-  assert.equal(suggestBid(j(0), 8, o).amountUsd, 160, '0 average: unchanged');
-  assert.equal(suggestBid(j(null), 8, o).amountUsd, 160, 'missing average: unchanged');
-  assert.equal(suggestBid({ ...job('hourly', 10, 60), avgBidUsd: 12 }, 8, o).amountUsd, 20, 'hourly: unchanged');
+test('low first-review bid: floor, hours, average, budget max, unknown average, hourly', () => {
+  const o = { ...opts, floorUsd: 15, lowballHourlyUsd: 10, lowballFactorOfAvg: 0.9, discount: 0.75 };
+  const j = (min, max, avg = null) => ({ ...job('fixed', min, max), avgBidUsd: avg });
+  assert.equal(suggestBid(j(10, 400), 1, o).amountUsd, 15, 'floor wins over 1 h x 10');
+  assert.equal(suggestBid(j(10, 400), 3, o).amountUsd, 30, 'hours-based price wins (3 x 10)');
+  const a = suggestBid(j(10, 400, 18), 3, o);
+  assert.equal(a.amountUsd, 16, 'average cap wins (0.9 x 18)');
+  assert.equal(a.capped, true);
+  assert.equal(suggestBid(j(10, 25), 8, o).amountUsd, 25, 'budget max');
+  assert.equal(suggestBid(j(10, 400, 250), 12, o).amountUsd, 120, 'large job: 12 x 10');
+  assert.equal(suggestBid(j(10, 400, 5), 3, o).amountUsd, 15, 'tiny average never goes below the floor');
+  assert.equal(suggestBid(j(40, 400, 20), 3, o).amountUsd, 40, 'client minimum');
+  assert.equal(suggestBid(j(10, 400, 0), 3, o).amountUsd, 30, '0 average ignored');
+  assert.equal(suggestBid(j(10, 400), 1, { ...o, lowballHourlyUsd: 0 }).amountUsd, 15, 'off: computed price (1 h x 20 x 0.75 = 15)');
+  assert.equal(suggestBid(j(10, 400), null, o), null, 'unknown hours: no suggested bid at all (existing behaviour)');
+  assert.equal(suggestBid({ ...job('hourly', 10, 60), avgBidUsd: 12 }, 8, o).amountUsd, 15, 'hourly unchanged: 20 x 0.75');
+});
+
+test('non-USD project: the average is compared at the project own rate', () => {
+  const o = { ...opts, floorUsd: 15, lowballHourlyUsd: 10 };
+  // avg 3000 INR at 0.012 USD = 36 USD; 0.9 x 36 = 32; hours part 5 x 10 = 50
+  assert.equal(suggestBid({ ...job('fixed', 10, 400), avgBidUsd: 36 }, 5, o).amountUsd, 32);
 });
