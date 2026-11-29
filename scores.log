@@ -4564,3 +4564,10 @@
 2026-11-29T16:10Z run poll fresh=2 kept=0 night=0 held=0 boards=0 scored=0 unscored=0 alerts=0 sent=0 dropped: no stack keyword=1, block keyword=1 by source: freelancer[no stack keyword=1, block keyword=1]
 2026-11-29T16:10Z drop freelancer:40841686 no stack keyword | Add Person to Photo
 2026-11-29T16:10Z drop freelancer:40841685 block keyword: video editing | Social Media Management and Marketing Specialist
+2026-11-29T16:20Z run poll fresh=6 kept=0 night=0 held=0 boards=0 scored=0 unscored=0 alerts=0 sent=0 dropped: client=3, block keyword=1, no stack keyword=1, too many bids=1 by source: freelancer[client=3, block keyword=1, no stack keyword=1, too many bids=1]
+2026-11-29T16:20Z drop freelancer:40841693 client: payment not verified | Medical SEO for Patient Leads -- 2
+2026-11-29T16:20Z drop freelancer:40841694 block keyword: logo design | Cute Fantasy Flower Logo Design
+2026-11-29T16:20Z drop freelancer:40841690 client: no deposit, new account | Concise TikTok Ad Copy Summaries
+2026-11-29T16:20Z drop freelancer:40841689 client: no deposit, new account | Copy Printed Text by Hand
+2026-11-29T16:20Z drop freelancer:40841696 no stack keyword | Personal Secretary for Travel Errands
+2026-11-29T16:20Z drop freelancer:40841691 too many bids | One-Page Ticketing Site with Checkout
