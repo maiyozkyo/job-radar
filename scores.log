@@ -3920,3 +3920,6 @@
 2026-11-29T00:37Z score 1 - freelancer:40840733 | Set Up UK LTD Company | https://www.freelancer.com/projects/accounting/Set-LTD-Company
 2026-11-29T00:37Z run poll fresh=1 kept=1 night=0 held=0 boards=0 scored=1 unscored=0 alerts=0 sent=0
 2026-11-29T00:40Z run poll fresh=0 kept=0 night=0 held=0 boards=0 scored=0 unscored=0 alerts=0 sent=0
+2026-11-29T00:50Z run poll fresh=3 kept=0 night=0 held=0 boards=0 scored=0 unscored=0 alerts=0 sent=0 dropped: block keyword=2, risk=1 by source: freelancer[block keyword=2] remoteok[risk=1]
+2026-11-29T00:50Z drop freelancer:40840738 block keyword: sales | Fast Meta Ads Buyer Wanted (Facebook & Instagram) — $100/Wk Trial to $600–$800/M
+2026-11-29T00:50Z drop freelancer:40840736 block keyword: video editing | Faceless Fitness Brand Content
