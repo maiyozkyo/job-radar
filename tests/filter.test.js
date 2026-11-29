@@ -222,3 +222,17 @@ test('INR projects with a budget maximum below minBudgetInr are dropped; others 
   assert.equal(filterJob(inr(100, 'EUR'), config).reason?.includes('INR'), false, 'other currency unaffected');
   assert.equal(filterJob(fl({ currency: null }), config).reason?.includes('INR'), false, 'USD unaffected');
 });
+
+test('the INR floor is for fixed-price projects only; hourly INR goes by the hourly USD floor', () => {
+  const inr = (max, over) => fl({ currency: { code: 'INR', sign: '₹', usdRate: 0.012, min: 100, max }, ...over });
+  const h = (max, usd) => inr(max, { budgetType: 'hourly', budgetMaxUsd: usd });
+  const r = filterJob(h(1400, 16.8), config);
+  assert.equal(r.keep, true, 'hourly INR 1400/h passes the INR floor and the hourly USD floor');
+  const low = filterJob(h(1000, 12), config);
+  assert.equal(low.keep, false);
+  assert.equal(low.reason, 'hourly below floor', 'dropped by the hourly rule, not the INR rule');
+  assert.equal(filterJob(h(100, 1.2), config).reason, 'hourly below floor');
+  assert.equal(filterJob(inr(1499, { budgetMaxUsd: 18 }), config).reason, 'INR budget below floor');
+  assert.equal(filterJob(inr(1500, { budgetMaxUsd: 18 }), config).keep, true, 'fixed INR 1500 kept');
+  assert.equal(filterJob(fl({ currency: null, budgetMaxUsd: 20 }), config).keep, true, 'USD unaffected');
+});
