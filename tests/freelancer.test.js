@@ -79,3 +79,14 @@ test('owner_info becomes the client record; every query asks for it', async () =
   await fetchFreelancer({ freelancerQueries: ['angular'] }, async (u) => { url = u; return okResponse(fixture); });
   assert.match(url, /owner_info=true/);
 });
+
+test('the average bid is read in project currency and USD (null when missing)', async () => {
+  const { parseFreelancer } = await import('../src/sources/freelancer.js');
+  const p = (bid_stats) => ({ id: 1, seo_url: 'a/b', title: 't', bid_stats, currency: { code: 'EUR', exchange_rate: 1.1 }, budget: { minimum: 10, maximum: 100 } });
+  const [a] = parseFreelancer({ result: { projects: [p({ bid_count: 3, bid_avg: 50 })] } });
+  assert.equal(a.avgBid, 50);
+  assert.equal(a.avgBidUsd, 55);
+  const [b] = parseFreelancer({ result: { projects: [p({ bid_count: 0 })] } });
+  assert.equal(b.avgBid, null);
+  assert.equal(b.avgBidUsd, null);
+});

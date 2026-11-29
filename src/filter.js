@@ -48,6 +48,8 @@ export function filterJob(job, config, now = Date.now() / 1000) {
     const flBlocked = firstMatch(title, config.freelancerTitleBlockKeywords ?? []);
     if (flBlocked) return drop(`block keyword: ${flBlocked}`);
     if (job.budgetMaxUsd == null) return drop('unknown budget');
+    // Tiny INR projects (budget in rupees, below the config threshold) are not worth a bid.
+    if (config.minBudgetInr != null && job.currency?.code === 'INR' && job.currency.max != null && job.currency.max < config.minBudgetInr) return drop('INR budget below floor');
     if (job.budgetType === 'hourly' && job.budgetMaxUsd < config.minHourlyUsd) return drop('hourly below floor');
     if (job.budgetType !== 'hourly' && job.budgetMaxUsd < config.minFixedUsd) return drop('budget below floor');
     if (job.bidCount != null && job.bidCount >= config.maxBidCount) return drop('too many bids');

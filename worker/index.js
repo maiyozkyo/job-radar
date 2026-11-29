@@ -118,10 +118,13 @@ export async function onTap(cq, env, fetchFn = fetch) {
   // Swap the buttons out first, so a double tap cannot send a second bid.
   await answer('Đang bid…');
   await status('⏳ Đang bid…');
+  // One read of the project for the bid log, taken before the bid so its bid count is the one we met. Never blocks the bid.
+  let project = null;
+  try { project = (await fetchFreelancerStatus([action.projectId], fetchFn, env.FREELANCER_TOKEN)).get(String(action.projectId)) ?? null; } catch { /* log without it */ }
   try {
     const { bidId } = await placeBid({ ...action, description }, env.FREELANCER_TOKEN, fetchFn);
     // Record it for the owner's dashboard (never throws).
-    await logBid(env.RADAR_KV, { bidId, projectId: action.projectId, title: (msg.text ?? '').split('\n').find((l) => l.trim())?.trim(), url, amount: action.amount, period: action.days });
+    await logBid(env.RADAR_KV, { bidId, projectId: action.projectId, title: (msg.text ?? '').split('\n').find((l) => l.trim())?.trim(), url, amount: action.amount, period: action.days, project });
     await status(`✅ Đã bid${bidId ? ` #${bidId}` : ''} · mở job`);
   } catch (err) {
     // 🔄 sends the same bid again, still only on the owner's tap. Freelancer

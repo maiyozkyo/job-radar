@@ -112,3 +112,59 @@ test('bid status mapping', () => {
   assert.equal(bidStatus({ shortlisted: true }, { status: 'active', frontend_project_status: 'open' }), 'sent');
   assert.equal(bidStatus({}, { status: 'active', frontend_project_status: 'work_in_progress' }), 'lost');
 });
+
+test('the bid log records the project context read just before the bid', async () => {
+  const env = { TELEGRAM_CHAT_ID: '42', TELEGRAM_BOT_TOKEN: 'TG', FREELANCER_TOKEN: 'FL', RADAR_KV: kv() };
+  const posted = Math.floor(Date.now() / 1000) - 600;
+  const project = {
+    id: 1, status: 'active', frontend_project_status: 'open', time_submitted: posted,
+    budget: { minimum: 30, maximum: 250 }, currency: { code: 'EUR' }, bid_stats: { bid_count: 7, bid_avg: 88.5 },
+    owner_info: { country: { name: 'Germany' }, status: {}, reputation: { entire_history: { reviews: 12, overall: 4.9, complete: 3 } } },
+  };
+  let bidSent = false;
+  const fetchFn = async (url, opts) => {
+    if (url.startsWith('https://api.telegram.org/')) return { ok: true, status: 200 };
+    if (url.endsWith('/users/0.1/self/')) return { ok: true, status: 200, json: async () => ({ result: { id: 77 } }) };
+    if (opts?.method === 'POST') { bidSent = true; return { ok: true, status: 200, json: async () => ({ status: 'success', result: { id: 321 } }) }; }
+    assert.equal(bidSent, false, 'project is read before the bid');
+    return { ok: true, status: 200, json: async () => ({ result: { projects: [project] } }) };
+  };
+  await onTap(tap('b:1:45:2:100'), env, fetchFn);
+  const rec = JSON.parse(env.RADAR_KV.data['bidlog:321']);
+  assert.equal(rec.bidCountAtBid, 7);
+  assert.ok(Math.abs(rec.secondsSincePosted - 600) < 30);
+  assert.equal(rec.budgetMin, 30);
+  assert.equal(rec.budgetMax, 250);
+  assert.equal(rec.currency, 'EUR');
+  assert.equal(rec.avgBidAtBid, 88.5);
+  assert.equal(rec.clientReviews, 12);
+  assert.equal(rec.clientCountry, 'Germany');
+  assert.equal(rec.amount, 45);
+  assert.ok(!JSON.stringify(rec).includes('FL'));
+});
+
+test('a failed project read still logs the bid, new fields null', async () => {
+  const env = { TELEGRAM_CHAT_ID: '42', TELEGRAM_BOT_TOKEN: 'TG', FREELANCER_TOKEN: 'FL', RADAR_KV: kv() };
+  const fetchFn = async (url, opts) => {
+    if (url.startsWith('https://api.telegram.org/')) return { ok: true, status: 200 };
+    if (url.endsWith('/users/0.1/self/')) return { ok: true, status: 200, json: async () => ({ result: { id: 77 } }) };
+    if (opts?.method === 'POST') return { ok: true, status: 200, json: async () => ({ status: 'success', result: { id: 322 } }) };
+    throw new Error('network');
+  };
+  await onTap(tap('b:1:45:2:100'), env, fetchFn);
+  const rec = JSON.parse(env.RADAR_KV.data['bidlog:322']);
+  assert.equal(rec.bidId, 322);
+  for (const k of ['bidCountAtBid', 'secondsSincePosted', 'budgetMin', 'budgetMax', 'currency', 'avgBidAtBid', 'clientReviews', 'clientCountry']) assert.equal(rec[k], null, k);
+});
+
+test('old rows without the new fields still load through /bids.json', async () => {
+  const old = { bidId: 5, projectId: 50, title: 'T', amount: 20, period: 3, placedAt: '2026-11-20T01:00:00.000Z' };
+  const env = { RADAR_KV: kv({ 'bidlog:5': JSON.stringify(old), 'bidlog:6': JSON.stringify({ ...old, bidId: 6, currency: 'USD', bidCountAtBid: 4 }) }), FREELANCER_TOKEN: 'FL', BIDS_READ_KEY: 'k' };
+  const res = await bidsJson(new Request('https://x/bids.json', { headers: { Authorization: 'Bearer k' } }), env, async () => { throw new Error('down'); });
+  const { bids } = await res.json();
+  assert.equal(bids.length, 2);
+  assert.equal(bids.find((b) => b.bidId === 5).currency, null);
+  assert.equal(bids.find((b) => b.bidId === 5).bidCountAtBid, undefined);
+  assert.equal(bids.find((b) => b.bidId === 6).bidCountAtBid, 4);
+  assert.equal(bids.find((b) => b.bidId === 6).currency, 'USD');
+});

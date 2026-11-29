@@ -42,6 +42,9 @@ export function parseFreelancer(body) {
       budgetMinUsd: toUsd(p.budget?.minimum, rate),
       budgetMaxUsd: toUsd(p.budget?.maximum, rate),
       bidCount: p.bid_stats?.bid_count ?? null,
+      // Current average bid (project currency and USD); null when the API leaves it out.
+      avgBid: p.bid_stats?.bid_avg ?? null,
+      avgBidUsd: toUsd(p.bid_stats?.bid_avg, rate),
       postedAt: p.time_submitted ?? 0,
       tags: (p.jobs ?? []).map((j) => j.name),
       // Bidding on these needs a linked Escrow.com account.
@@ -101,6 +104,13 @@ export async function fetchFreelancerStatus(ids, fetchFn = fetch, token = null) 
       bidCount: p.bid_stats?.bid_count ?? null,
       ownerId: Number.isInteger(p.owner_id) ? p.owner_id : null,
       client: ownerClient(p),
+      // For the bid log: the project as it stands now (all null when the API leaves them out).
+      postedAt: p.time_submitted ?? null,
+      budgetMin: p.budget?.minimum ?? null,
+      budgetMax: p.budget?.maximum ?? null,
+      currencyCode: p.currency?.code ?? null,
+      avgBid: p.bid_stats?.bid_avg ?? null,
+      avgBidUsd: toUsd(p.bid_stats?.bid_avg, p.currency?.exchange_rate ?? null),
     });
   }
   return out;
