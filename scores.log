@@ -3999,3 +3999,7 @@
 2026-11-29T03:30Z drop freelancer:40840824 client: no deposit, new account | Alphabet Learning Storybook
 2026-11-29T03:33Z score 1 - freelancer:40840827 | Modern Maharashtrian Luxury Elevation Design | https://www.freelancer.com/projects/3d-architecture/Modern-Maharashtrian-Luxury-Elevation
 2026-11-29T03:33Z run poll fresh=1 kept=1 night=0 held=0 boards=0 scored=1 unscored=0 alerts=0 sent=0
+2026-11-29T03:40Z score 1 - himalayas:https://himalayas.app/companies/micro1/jobs/endocrinologist | micro1: Endocrinologist | https://himalayas.app/companies/micro1/jobs/endocrinologist?utm_source=api
+2026-11-29T03:40Z run poll fresh=9 kept=1 night=0 held=0 boards=1 scored=1 unscored=0 alerts=0 sent=0 dropped: location=4, no stack keyword=2, block keyword=2 by source: freelancer[no stack keyword=1, block keyword=1] himalayas[location=4, block keyword=1, no stack keyword=1]
+2026-11-29T03:40Z drop freelancer:40840828 no stack keyword | Miniature Pendant Casting Specialist Needed
+2026-11-29T03:40Z drop freelancer:40840833 block keyword: sales | Sales-Driven Perfume Ad Strategy
