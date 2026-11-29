@@ -5,11 +5,34 @@ import { fetchBidRecords } from './mybids.js';
 
 const PREFIX = 'bidlog:';
 
+const num = (v) => (typeof v === 'number' && Number.isFinite(v) ? v : null);
+
+/**
+ * Analysis fields from the project as read just before the bid (all optional,
+ * null when the API did not give them): bids on the project, seconds since it
+ * was posted, client budget, average bid, our bid currency, client reviews and country.
+ */
+export function bidContext(project, now = new Date()) {
+  const p = project ?? {};
+  const posted = num(p.postedAt);
+  const sec = posted ? Math.round(now.getTime() / 1000 - posted) : null;
+  return {
+    bidCountAtBid: num(p.bidCount),
+    secondsSincePosted: sec !== null && sec >= 0 ? sec : null,
+    budgetMin: num(p.budgetMin),
+    budgetMax: num(p.budgetMax),
+    currency: p.currencyCode ? String(p.currencyCode).slice(0, 8) : null,
+    avgBidAtBid: num(p.avgBid),
+    clientReviews: num(p.client?.reviews),
+    clientCountry: p.client?.country ? String(p.client.country).slice(0, 60) : null,
+  };
+}
+
 /** Stores one record for a placed bid. Never throws: a log failure must not hide a bid that went out. */
-export async function logBid(kv, { bidId, projectId, title, url, amount, period }, now = new Date()) {
+export async function logBid(kv, { bidId, projectId, title, url, amount, period, project = null }, now = new Date()) {
   if (!bidId) return false;
   try {
-    const rec = { bidId, projectId, title: String(title ?? '').slice(0, 200), url: url ?? null, amount, period, placedAt: now.toISOString() };
+    const rec = { bidId, projectId, title: String(title ?? '').slice(0, 200), url: url ?? null, amount, period, placedAt: now.toISOString(), ...bidContext(project, now) };
     await kv.put(`${PREFIX}${bidId}`, JSON.stringify(rec));
     return true;
   } catch {
@@ -37,10 +60,10 @@ async function readLog(kv) {
 /** Live API bids (current title and state) plus logged bids the API list no longer shows. Newest first. */
 export function mergeBids(live, logged) {
   const byId = new Map();
-  for (const l of logged) byId.set(String(l.bidId), { ...l, currency: null, status: 'sent' });
+  for (const l of logged) byId.set(String(l.bidId), { ...l, currency: l.currency ?? null, status: 'sent' });
   for (const a of live) {
     const prev = byId.get(String(a.bidId));
-    byId.set(String(a.bidId), { ...prev, ...a, placedAt: a.placedAt ?? prev?.placedAt ?? null });
+    byId.set(String(a.bidId), { ...prev, ...a, placedAt: a.placedAt ?? prev?.placedAt ?? null, currency: a.currency ?? prev?.currency ?? null });
   }
   return [...byId.values()].sort((a, b) => String(b.placedAt ?? '').localeCompare(String(a.placedAt ?? '')));
 }

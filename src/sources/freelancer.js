@@ -101,6 +101,12 @@ export async function fetchFreelancerStatus(ids, fetchFn = fetch, token = null) 
       bidCount: p.bid_stats?.bid_count ?? null,
       ownerId: Number.isInteger(p.owner_id) ? p.owner_id : null,
       client: ownerClient(p),
+      // For the bid log: the project as it stands now (all null when the API leaves them out).
+      postedAt: p.time_submitted ?? null,
+      budgetMin: p.budget?.minimum ?? null,
+      budgetMax: p.budget?.maximum ?? null,
+      currencyCode: p.currency?.code ?? null,
+      avgBid: p.bid_stats?.bid_avg ?? null,
     });
   }
   return out;
