@@ -316,9 +316,24 @@
     "unreal engine",
     "godot"
   ],
+  "freelancerTitleBlockKeywords": [
+    "re-typing",
+    "retyping",
+    "retype",
+    "re-type",
+    "typing",
+    "typist",
+    "copy typing",
+    "pdf to word",
+    "pdf to excel",
+    "pdf to sheets",
+    "pdf to csv",
+    "pdf conversion",
+    "convert pdf"
+  ],
   "minFixedUsd": 15,
   "minHourlyUsd": 15,
-  "maxBidCount": 45,
+  "maxBidCount": 25,
   "alertScore": 7,
   "digestDraftScore": 8,
   "allowedLocations": [

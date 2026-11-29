@@ -7,7 +7,7 @@ import { isVnBoard, scoreJobs } from './claude.js';
 import { formatAlertHtml, formatDigest, formatUnscored, sendMessage } from './telegram.js';
 import { fetchFreelancerStatus } from './sources/freelancer.js';
 import { dayGmt7, isQuiet } from './night.js';
-import { clientAdjustedScore, clientDropReport } from './client.js';
+import { clientAdjustedScore, clientDropReport, clientQualityDrop } from './client.js';
 
 const MAX_DIGEST = 10;
 const MAX_DIGEST_SCORING = 40;
@@ -161,6 +161,7 @@ async function morningBatch(state, deps, log) {
   const open = new Map(checked.jobs.map((j) => [j.key, j]));
   const nightScore = new Map(held.map((h) => [h.job.key, h.score]));
   const heldOpen = held.filter((h) => open.has(h.job.key)).map((h) => open.get(h.job.key))
+    .filter((j) => j.source !== 'freelancer' || !clientQualityDrop(j.client))
     .sort((a, b) => nightScore.get(b.key) - nightScore.get(a.key) || newestFirst(a, b));
   const picks = heldOpen.slice(0, MAX_MORNING);
   const rawOpen = raw.filter((j) => open.has(j.key)).map((j) => open.get(j.key))
