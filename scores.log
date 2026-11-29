@@ -4748,3 +4748,6 @@
 2026-11-29T21:00Z run poll quiet fresh=2 kept=0 night=0 held=0 boards=0 scored=0 unscored=0 alerts=0 sent=0 dropped: no stack keyword=1, too many bids=1 by source: freelancer[no stack keyword=1, too many bids=1]
 2026-11-29T21:00Z drop freelancer:40841961 no stack keyword | Mobile App Developer Needed (Android & iOS)
 2026-11-29T21:00Z drop freelancer:40841960 too many bids | Need Genuine Local SEO Backlinks
+2026-11-29T21:10Z run poll quiet fresh=22 kept=0 night=0 held=0 boards=0 scored=0 unscored=0 alerts=0 sent=0 dropped: location=18, block keyword=3, risk=1 by source: freelancer[block keyword=2] himalayas[location=18, block keyword=1, risk=1]
+2026-11-29T21:10Z drop freelancer:40841969 block keyword: lead generation | Call-Agent (m/w/d) für B2B-Telefonie – weltweit im Homeoffice
+2026-11-29T21:10Z drop freelancer:40841966 block keyword: sales | Liquor store - Local marketing and Sales Growth
