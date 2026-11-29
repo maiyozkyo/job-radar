@@ -3895,3 +3895,9 @@
 2026-11-28T23:57Z run poll quiet fresh=2 kept=0 night=0 held=2 boards=0 scored=0 unscored=0 alerts=0 sent=0 dropped: too many bids=1, no stack keyword=1 by source: freelancer[too many bids=1, no stack keyword=1]
 2026-11-28T23:57Z drop freelancer:40840707 too many bids | Indeed–Zoho Recruit Integration
 2026-11-28T23:57Z drop freelancer:40840705 no stack keyword | Convert Image to Engraving SVG
+2026-11-29T00:00Z score 8 1.5h freelancer:40840563 | PDF Survey Data to CSV | https://www.freelancer.com/projects/data-annotation/PDF-Survey-Data-CSV
+2026-11-29T00:00Z run morning held=2 open=1 night=0 nightOpen=0 alerts=1 sent=1
+2026-11-29T00:00Z score 1 - freelancer:40840702 | Hebrew Interpreter for Moldovan Dental Clinic | https://www.freelancer.com/projects/hebrew-translator/Hebrew-Interpreter-for-Moldovan-Dental
+2026-11-29T00:00Z run poll fresh=3 kept=1 night=0 held=0 boards=0 scored=1 unscored=0 alerts=0 sent=3 dropped: no stack keyword=1, client=1 by source: freelancer[no stack keyword=1, client=1]
+2026-11-29T00:00Z drop freelancer:40840700 no stack keyword | Build Android Mobile App
+2026-11-29T00:00Z drop freelancer:40840706 client: no deposit, new account | Product Image Background Removal
