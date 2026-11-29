@@ -3932,3 +3932,7 @@
 2026-11-29T01:01Z drop freelancer:40840743 block keyword: essay | College Personal Statement Writing
 2026-11-29T01:10Z run poll fresh=0 kept=0 night=0 held=0 boards=0 scored=0 unscored=0 alerts=0 sent=0
 2026-11-29T01:15Z run digest pending=0 sent=0
+2026-11-29T01:17Z run poll fresh=3 kept=0 night=0 held=0 boards=0 scored=0 unscored=0 alerts=0 sent=0 dropped: too many bids=2, block keyword=1 by source: freelancer[too many bids=2, block keyword=1]
+2026-11-29T01:17Z drop freelancer:40840748 too many bids | iOS Racing Challenge Leaderboard App
+2026-11-29T01:17Z drop freelancer:40840750 too many bids | AI-Accelerated Python Dev: Web Scraping, Automation & Web Apps
+2026-11-29T01:17Z drop freelancer:40840746 block keyword: video editing | Reels maker
