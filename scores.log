@@ -5227,3 +5227,9 @@
 2026-11-30T08:53Z run poll fresh=3 kept=1 night=0 held=0 boards=0 scored=1 unscored=0 alerts=0 sent=0 dropped: unknown budget=1, hourly below floor=1 by source: freelancer[unknown budget=1, hourly below floor=1]
 2026-11-30T08:53Z drop freelancer:40842784 unknown budget | Professional IG & FB Draft Generator
 2026-11-30T08:53Z drop freelancer:40842787 hourly below floor | Convert Notes to Word
+2026-11-30T09:00Z run poll fresh=5 kept=0 night=0 held=0 boards=0 scored=0 unscored=0 alerts=0 sent=0 dropped: block keyword=2, client=1, no stack keyword=1, too many bids=1 by source: freelancer[block keyword=2, client=1, no stack keyword=1, too many bids=1]
+2026-11-30T09:00Z drop freelancer:40842797 client: payment not verified | Proposal Bisnis Lengkap Investasi
+2026-11-30T09:00Z drop freelancer:40842796 no stack keyword | Soft Watercolor Floral Fabric Design
+2026-11-30T09:00Z drop freelancer:40842791 too many bids | Content Writing & Editing Support
+2026-11-30T09:00Z drop freelancer:40842794 block keyword: video editing | Wants Remove some skills and add some skills
+2026-11-30T09:00Z drop freelancer:40842801 block keyword: video editing | 印尼电话核实与视频记录
