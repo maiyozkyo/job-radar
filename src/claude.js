@@ -2,6 +2,7 @@ import { spawn } from 'node:child_process';
 import { readFileSync } from 'node:fs';
 import { netUsd, splitMilestones, suggestBid } from './fees.js';
 import { readProfile } from './profile.js';
+import { runGemini } from './gemini.js';
 
 /**
  * `hours` is Claude's effort estimate; `bid` is computed from it (see fees.js).
@@ -183,9 +184,23 @@ export function defaultRunClaude(prompt, { timeoutMs = TIMEOUT_MS, command = 'cl
  * Scores jobs and drafts proposals for those scoring at least `draftMin`.
  * @returns {Promise<(Scored|null)[]>} in the same order as `jobs`; null when Claude skipped a job
  */
-export async function scoreJobs(jobs, { draftMin, rate = 20, hoursPerDay = 2, discount = 1, redraftMin = null, vnHourlyVnd = null, vnDraftMin = null }, runClaude = defaultRunClaude) {
+export async function scoreJobs(jobs, { draftMin, rate = 20, hoursPerDay = 2, discount = 1, redraftMin = null, vnHourlyVnd = null, vnDraftMin = null, provider = 'claude', geminiModel, env = process.env, fetchFn = fetch }, runClaude = defaultRunClaude) {
   if (!jobs.length) return [];
-  const scored = parseScores(await runClaude(buildPrompt(jobs, draftMin, vnDraftMin)), jobs, { rate, hoursPerDay, discount, vnHourlyVnd });
+  const prompt = buildPrompt(jobs, draftMin, vnDraftMin);
+  const bidOpts = { rate, hoursPerDay, discount, vnHourlyVnd };
+  let scored;
+  if (provider === 'gemini') {
+    if (!env.GEMINI_API_KEY) {
+      console.warn('scoring: GEMINI_API_KEY not set, using Claude');
+    } else {
+      try {
+        scored = parseScores(await runGemini(prompt, { apiKey: env.GEMINI_API_KEY, model: geminiModel, fetchFn }), jobs, bidOpts);
+      } catch (err) {
+        console.warn(`scoring: gemini failed (${String(err.message).slice(0, 100)}), falling back to Claude`);
+      }
+    }
+  }
+  scored ??= parseScores(await runClaude(prompt), jobs, bidOpts);
   return redraftMin == null ? scored : redraft(jobs, scored, redraftMin, runClaude);
 }
 

@@ -9,6 +9,7 @@ import { loadConfig } from './job.js';
 import { parseFreelancer } from './sources/freelancer.js';
 import { getJson } from './sources/http.js';
 import { scoreJobs } from './claude.js';
+import { scoringOpts } from './gemini.js';
 import { formatAlertHtml, sendMessage } from './telegram.js';
 import { bidFromHours, fetchPaste, pastedJob } from './paste.js';
 import { chatOrJob } from './chat.js';
@@ -51,7 +52,7 @@ export async function alertOne(input, { config, env = {}, scoreJobs: score, send
     return { chat: true };
   }
   const opts = { rate: config.hourlyRateUsd ?? 20, hoursPerDay: config.hoursPerDay ?? 2 };
-  let [scored] = await score([job], { draftMin: 1, ...opts, discount: config.firstJobDiscount ?? 1, floorUsd: config.minFixedUsd ?? 0, lowballHourlyUsd: config.lowballHourlyUsd ?? 0, lowballFactorOfAvg: config.lowballFactorOfAvg ?? 0.9, redraftMin: config.opusRedraftScore ?? null });
+  let [scored] = await score([job], { draftMin: 1, ...opts, discount: config.firstJobDiscount ?? 1, floorUsd: config.minFixedUsd ?? 0, lowballHourlyUsd: config.lowballHourlyUsd ?? 0, lowballFactorOfAvg: config.lowballFactorOfAvg ?? 0.9, redraftMin: config.opusRedraftScore ?? null, ...scoringOpts(config) });
   // A pasted job has no known budget: price it from Claude's hours at the full rate.
   if (scored && !scored.bid && job.source === 'paste') scored = { ...scored, bid: bidFromHours(scored.hours, opts) };
   await send(formatAlertHtml(job, scored, scored ? null : 'Claude bỏ sót, chưa chấm điểm'));
