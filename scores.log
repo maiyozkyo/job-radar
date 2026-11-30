@@ -4923,3 +4923,6 @@
 2026-11-30T02:30Z run poll fresh=0 kept=0 night=0 held=0 boards=0 scored=0 unscored=0 alerts=0 sent=0
 2026-11-30T02:33Z score 1 - freelancer:40842276 | GDS Flight Reservation Guidance | https://www.freelancer.com/projects/airline/GDS-Flight-Reservation-Guidance
 2026-11-30T02:33Z run poll fresh=1 kept=1 night=0 held=0 boards=0 scored=1 unscored=0 alerts=0 sent=0
+2026-11-30T02:40Z run poll fresh=2 kept=0 night=0 held=0 boards=0 scored=0 unscored=0 alerts=0 sent=0 dropped: too many bids=1, client=1 by source: freelancer[too many bids=1, client=1]
+2026-11-30T02:40Z drop freelancer:40842282 too many bids | Lead OwnerFinancing.ai Website Growth
+2026-11-30T02:40Z drop freelancer:40842281 client: no deposit, new account | Home Evacuation Plan
