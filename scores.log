@@ -5129,3 +5129,13 @@
 2026-11-30T07:10Z run poll fresh=2 kept=0 night=0 held=0 boards=0 scored=0 unscored=0 alerts=0 sent=0 dropped: client=1, budget below floor=1 by source: freelancer[client=1, budget below floor=1]
 2026-11-30T07:10Z drop freelancer:40842639 client: no deposit, new account | Farsi Dari Pashto AI Reviewers
 2026-11-30T07:10Z drop freelancer:40842642 budget below floor | 电话拨打记录与验证任务
+2026-11-30T07:20Z run poll fresh=9 kept=0 night=0 held=0 boards=0 scored=0 unscored=0 alerts=0 sent=0 dropped: block keyword=5, too many bids=3, client=1 by source: freelancer[block keyword=5, too many bids=3, client=1]
+2026-11-30T07:20Z drop freelancer:40842655 too many bids | Shopify Store Build for Hair Oil 
+2026-11-30T07:20Z drop freelancer:40842645 too many bids | Humanize 100 SEO Articles
+2026-11-30T07:20Z drop freelancer:40842643 block keyword: video editing | Educational YouTube Video Editing
+2026-11-30T07:20Z drop freelancer:40842641 block keyword: pdf to word | 100-Page PDF to Word
+2026-11-30T07:20Z drop freelancer:40842649 block keyword: sales | Web Development Sales Partners
+2026-11-30T07:20Z drop freelancer:40842654 block keyword: video editing | Social Media Promo Video Filming
+2026-11-30T07:20Z drop freelancer:40842646 too many bids | Modern Responsive Portfolio Website
+2026-11-30T07:20Z drop freelancer:40842650 client: payment not verified | Beginner Cooking How-To Articles
+2026-11-30T07:20Z drop freelancer:40842644 block keyword: video editing | Dynamic Social Media Video Editing
