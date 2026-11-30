@@ -4980,3 +4980,6 @@
 2026-11-30T04:07Z run poll fresh=2 kept=0 night=0 held=0 boards=0 scored=0 unscored=0 alerts=0 sent=0 dropped: no stack keyword=1, too many bids=1 by source: freelancer[no stack keyword=1, too many bids=1]
 2026-11-30T04:07Z drop freelancer:40842373 no stack keyword | Modern cum Traditional Vaastu-Compliant Home Design
 2026-11-30T04:07Z drop freelancer:40842369 too many bids | Online Store Order Gateway Setup
+2026-11-30T04:09Z score 3 - freelancer:40842379 | AEO GEO Developer | https://www.freelancer.com/projects/generative-engine-optimization/AEO-GEO-Developer
+2026-11-30T04:09Z run poll fresh=2 kept=1 night=0 held=0 boards=0 scored=1 unscored=0 alerts=0 sent=0 dropped: block keyword=1 by source: freelancer[block keyword=1]
+2026-11-30T04:09Z drop freelancer:40842380 block keyword: video editing | AI-Generated YouTube Promo Videos -- 2
