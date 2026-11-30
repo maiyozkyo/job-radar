@@ -4847,3 +4847,7 @@
 2026-11-30T00:00Z drop freelancer:40842132 too many bids | Elegant Shopify Store for Luxury Skincare Brand – Beauty Experience Required
 2026-11-30T00:00Z drop freelancer:40842140 no stack keyword | Video Audio Enhancement Specialist
 2026-11-30T00:00Z drop freelancer:40841947 too many bids | Online Store Modernization
+2026-11-30T00:10Z run poll fresh=3 kept=0 night=0 held=0 boards=0 scored=0 unscored=0 alerts=0 sent=0 dropped: too many bids=1, no stack keyword=1, block keyword=1 by source: freelancer[too many bids=1, no stack keyword=1, block keyword=1]
+2026-11-30T00:10Z drop freelancer:40842148 too many bids | Part-Time AI Automation Specialist
+2026-11-30T00:10Z drop freelancer:40842143 no stack keyword | Reproductive Mental Health Flyer Design
+2026-11-30T00:10Z drop freelancer:40842145 block keyword: video editing | Edición Profesional para Videos de YouTube
