@@ -337,7 +337,7 @@
   "minBudgetInr": 1500,
   "lowballHourlyUsd": 10,
   "lowballFactorOfAvg": 0.9,
-  "scoringProvider": "gemini",
+  "scoringProvider": "claude",
   "geminiModel": "gemini-3.8-flash",
   "alertScore": 7,
   "digestDraftScore": 8,
