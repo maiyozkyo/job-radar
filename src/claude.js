@@ -15,7 +15,7 @@ export class ClaudeOutputError extends Error {}
 const read = (rel) => readFileSync(new URL(`../${rel}`, import.meta.url), 'utf8');
 const MAX_DESCRIPTION = 3000;
 
-function buildPrompt(jobs, draftMin, vnDraftMin = null) {
+function buildPrompt(jobs, draftMin, vnDraftMin = null, draftProposals = true) {
   const data = jobs.map((j) => ({
     key: j.key,
     source: j.source,
@@ -31,8 +31,14 @@ function buildPrompt(jobs, draftMin, vnDraftMin = null) {
     tags: j.tags,
     client: j.client ?? null,
   }));
+  const draftRule = `score >= ${draftMin}${vnDraftMin != null && vnDraftMin !== draftMin ? ` (Vietnamese boards: score >= ${vnDraftMin})` : ''}`;
+  // draftProposals=false (desk scan): proposals are written later, when the owner opens the job.
+  const proposalRule = draftProposals ? `only when ${draftRule}; otherwise \`null\`.` : 'always `null`: do not write a proposal.';
+  const milestonesRule = draftProposals ? 'only with a `proposalEn` for a fixed-price job; otherwise `null`.' : 'always `null`.';
   return read('prompts/score.md')
-    .replaceAll('{{DRAFT_RULE}}', `score >= ${draftMin}${vnDraftMin != null && vnDraftMin !== draftMin ? ` (Vietnamese boards: score >= ${vnDraftMin})` : ''}`)
+    .replaceAll('{{DRAFT_RULE}}', draftRule)
+    .replaceAll('{{PROPOSAL_RULE}}', () => proposalRule)
+    .replaceAll('{{MILESTONES_RULE}}', () => milestonesRule)
     // Function replacers: a `$&` in job text must stay as typed.
     .replace('{{PROFILE}}', readProfile)
     .replace('{{JOBS}}', () => JSON.stringify(data, null, 1));
@@ -182,11 +188,12 @@ export function defaultRunClaude(prompt, { timeoutMs = TIMEOUT_MS, command = 'cl
 
 /**
  * Scores jobs and drafts proposals for those scoring at least `draftMin`.
+ * `draftProposals: false` asks for no proposal or milestones (summary and todo lines stay) and skips the Opus redraft.
  * @returns {Promise<(Scored|null)[]>} in the same order as `jobs`; null when Claude skipped a job
  */
-export async function scoreJobs(jobs, { draftMin, rate = 20, hoursPerDay = 2, discount = 1, redraftMin = null, vnHourlyVnd = null, vnDraftMin = null, provider = 'claude', geminiModel, env = process.env, fetchFn = fetch }, runClaude = defaultRunClaude) {
+export async function scoreJobs(jobs, { draftMin, rate = 20, hoursPerDay = 2, discount = 1, redraftMin = null, vnHourlyVnd = null, vnDraftMin = null, draftProposals = true, provider = 'claude', geminiModel, env = process.env, fetchFn = fetch }, runClaude = defaultRunClaude) {
   if (!jobs.length) return [];
-  const prompt = buildPrompt(jobs, draftMin, vnDraftMin);
+  const prompt = buildPrompt(jobs, draftMin, vnDraftMin, draftProposals);
   const bidOpts = { rate, hoursPerDay, discount, vnHourlyVnd };
   let scored;
   if (provider === 'gemini') {
@@ -201,7 +208,7 @@ export async function scoreJobs(jobs, { draftMin, rate = 20, hoursPerDay = 2, di
     }
   }
   scored ??= parseScores(await runClaude(prompt), jobs, bidOpts);
-  return redraftMin == null ? scored : redraft(jobs, scored, redraftMin, runClaude);
+  return redraftMin == null || !draftProposals ? scored : redraft(jobs, scored, redraftMin, runClaude);
 }
 
 /**

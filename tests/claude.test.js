@@ -212,3 +212,19 @@ test('proposal prompts ban "help" framing', async () => {
   const { readFileSync } = await import('node:fs');
   for (const f of ['prompts/score.md', 'prompts/redraft.md']) assert.match(readFileSync(f, 'utf8'), /Never frame the work as "help"/);
 });
+
+test('draftProposals: false asks for no proposal or milestones and skips the Opus redraft; default prompt is unchanged', async () => {
+  const prompts = [];
+  const calls = [];
+  const run = async (p, opts = {}) => { calls.push(opts.model ?? 'sonnet'); prompts.push(p); return JSON.stringify(good); };
+  await scoreJobs(jobs, { draftMin: 7 }, run);
+  await scoreJobs(jobs, { draftMin: 7, redraftMin: 8, draftProposals: false }, run);
+  assert.match(prompts[0], /- `proposalEn`: only when score >= 7; otherwise `null`\./);
+  assert.match(prompts[0], /- `milestonesEn`: only with a `proposalEn` for a fixed-price job; otherwise `null`\./);
+  assert.match(prompts[0], /- `summaryVi`: only when score >= 7/);
+  assert.match(prompts[1], /- `proposalEn`: always `null`/);
+  assert.match(prompts[1], /- `milestonesEn`: always `null`/);
+  assert.match(prompts[1], /- `summaryVi`: only when score >= 7/, 'summary and todo still follow the draft rule');
+  assert.doesNotMatch(prompts[1], /\{\{/);
+  assert.deepEqual(calls, ['sonnet', 'sonnet'], 'no Opus redraft when draftProposals is false');
+});
