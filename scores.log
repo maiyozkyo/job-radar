@@ -5311,3 +5311,8 @@
 2026-11-30T10:06Z run poll fresh=3 kept=2 night=0 held=0 boards=0 scored=2 unscored=0 alerts=0 sent=0 dropped: client=1 by source: freelancer[client=1]
 2026-11-30T10:06Z drop freelancer:40842916 client: no deposit, new account | Qualitative Research Analysis Assistance
 2026-11-30T10:07Z run poll fresh=0 kept=0 night=0 held=0 boards=0 scored=0 unscored=0 alerts=0 sent=0
+2026-11-30T10:10Z run poll fresh=4 kept=0 night=0 held=0 boards=0 scored=0 unscored=0 alerts=0 sent=0 dropped: client=2, block keyword=1, no stack keyword=1 by source: freelancer[client=2, block keyword=1, no stack keyword=1]
+2026-11-30T10:10Z drop freelancer:40842927 block keyword: lead generation | Build and Manage Digital Marketing Agency
+2026-11-30T10:10Z drop freelancer:40842904 client: no reviews | Trading Fund Performance PPT
+2026-11-30T10:10Z drop freelancer:40842928 client: payment not verified | Design ESP32 Smart PCBs
+2026-11-30T10:10Z drop freelancer:40842922 no stack keyword | Book Structural Editor Needed
