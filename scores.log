@@ -4878,3 +4878,8 @@
 2026-11-30T01:12Z score 2 - freelancer:40842204 | Humanize Entire Academic Manuscript Prose | https://www.freelancer.com/projects/academic-writing/Humanize-Entire-Academic-Manuscript
 2026-11-30T01:12Z run poll fresh=1 kept=1 night=0 held=0 boards=0 scored=1 unscored=0 alerts=0 sent=0
 2026-11-30T01:15Z run digest pending=0 sent=0
+2026-11-30T01:20Z run poll fresh=4 kept=0 night=0 held=0 boards=0 scored=0 unscored=0 alerts=0 sent=0 dropped: no stack keyword=2, too many bids=1, block keyword=1 by source: freelancer[no stack keyword=2, too many bids=1, block keyword=1]
+2026-11-30T01:20Z drop freelancer:40842207 no stack keyword | Experienced NDIS Admin Support (Must have experience) -- 2
+2026-11-30T01:20Z drop freelancer:40842210 too many bids | Homepage Redesign & Interface Upgrade
+2026-11-30T01:20Z drop freelancer:40842209 no stack keyword | Custom Karaoke Track Creation
+2026-11-30T01:20Z drop freelancer:40842213 block keyword: sales | Remote Vertriebs-Setter für Salon-Software
