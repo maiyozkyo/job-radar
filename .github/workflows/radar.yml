@@ -89,7 +89,7 @@ jobs:
           # Passed as data, never pasted into the script. For a message sent
           # to the bot it is only "paste:<key>"; the text is read from the Worker.
           JOB: ${{ inputs.job }}
-          WORKER_URL: https://job-radar.<subdomain>.workers.dev
+          WORKER_URL: ${{ secrets.WORKER_URL }}
           PASTE_TOKEN: ${{ secrets.PASTE_TOKEN }}
 
       - name: Save state
