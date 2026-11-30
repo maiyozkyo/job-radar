@@ -22,6 +22,11 @@ const nowSec = () => Math.floor(Date.now() / 1000);
 
 /** Starts radar.yml in poll mode when a new matching project appears. KV is written only then (free plan: 1,000 writes a day). */
 export async function fastPoll(env, fetchFn = fetch, now = nowSec()) {
+  // At most one run per `workerMinDispatchMin` minutes. Skipped projects are not marked seen here,
+  // and the poll run (cron-job.org every 10 min) dedupes on its own state, so nothing is lost.
+  const gap = (config.workerMinDispatchMin ?? 20) * 60;
+  const last = Number(await env.RADAR_KV.get('lastDispatch')) || 0;
+  if (now - last < gap) return 0;
   const queries = querySlice(config.freelancerQueries, now);
   const jobs = await fetchFreelancer({ ...config, freelancerQueries: queries }, fetchFn, { limit: 10, full: false });
   const seen = JSON.parse((await env.RADAR_KV.get('seen')) ?? '{}');
@@ -29,6 +34,7 @@ export async function fastPoll(env, fetchFn = fetch, now = nowSec()) {
   if (!fresh.length) return 0;
   await dispatch(env, { mode: 'poll' }, fetchFn);
   await env.RADAR_KV.put('seen', JSON.stringify(next));
+  await env.RADAR_KV.put('lastDispatch', String(now));
   return fresh.length;
 }
 

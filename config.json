@@ -357,5 +357,6 @@
     23.5,
     7
   ],
-  "opusRedraftScore": 7
+  "opusRedraftScore": 7,
+  "workerMinDispatchMin": 20
 }

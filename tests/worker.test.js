@@ -392,3 +392,16 @@ test('🔄 reads the client from owner_info without a second call', async () => 
   assert.equal(tg.find((c) => c.method === 'answerCallbackQuery').body.text, '✅ Job còn mở · 2 bid');
   assert.match(tg.find((c) => c.method === 'sendMessage').body.text, /👤 Khách: đã xác minh thanh toán · tài khoản \d+ năm · 5\.0★ \(4\) · xong 4 job · Canada/);
 });
+
+test('fastPoll starts at most one run per 20 minutes and skips without marking projects seen', async () => {
+  const e = env();
+  const { calls, fetchFn } = pollFetch([project(1, 60), project(2, 60)]);
+  assert.equal(await fastPoll(e, fetchFn, NOW), 2);
+  e.RADAR_KV.data.seen = '{}'; // even with a new project, the gap holds
+  const second = pollFetch([project(3, -600)]);
+  assert.equal(await fastPoll(e, second.fetchFn, NOW + 19 * 60), 0);
+  assert.equal(second.calls.length, 0);
+  assert.equal(e.RADAR_KV.data.seen, '{}');
+  assert.equal(await fastPoll(e, second.fetchFn, NOW + 20 * 60), 1);
+  assert.equal(dispatches(calls).length + dispatches(second.calls).length, 2);
+});

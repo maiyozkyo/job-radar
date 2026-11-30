@@ -200,3 +200,15 @@ test('the draft rule names the lower Vietnamese-board threshold when given', asy
   await scoreJobs(jobs, { draftMin: 7 }, async (p) => { prompt = p; return JSON.stringify(good); });
   assert.doesNotMatch(prompt, /Vietnamese boards: score >=/);
 });
+
+test('sanitizeProposal rewrites leftover "help" framing', async () => {
+  const { sanitizeProposal } = await import('../src/claude.js');
+  assert.equal(sanitizeProposal("I'm happy to help with your Angular charts."), "I'm happy to work on your Angular charts.");
+  assert.equal(sanitizeProposal('I can help you build the dashboard.'), 'I can build the dashboard.');
+  assert.equal(sanitizeProposal('I will fix the charts.'), 'I will fix the charts.');
+});
+
+test('proposal prompts ban "help" framing', async () => {
+  const { readFileSync } = await import('node:fs');
+  for (const f of ['prompts/score.md', 'prompts/redraft.md']) assert.match(readFileSync(f, 'utf8'), /Never frame the work as "help"/);
+});
