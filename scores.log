@@ -5299,3 +5299,10 @@
 2026-11-30T09:54Z score 1 - wwr:https://weworkremotely.com/remote-jobs/proarch-data-platform-architect | ProArch: Data Platform Architect | https://weworkremotely.com/remote-jobs/proarch-data-platform-architect
 2026-11-30T09:54Z score 1 - wwr:https://weworkremotely.com/remote-jobs/proarch-business-system-analyst | ProArch: Business System Analyst | https://weworkremotely.com/remote-jobs/proarch-business-system-analyst
 2026-11-30T09:54Z run digest pending=2 alerts=0 sent=0
+2026-11-30T10:00Z run poll fresh=6 kept=0 night=0 held=0 boards=0 scored=0 unscored=0 alerts=0 sent=0 dropped: too many bids=3, client=2, block keyword=1 by source: freelancer[too many bids=3, client=2, block keyword=1]
+2026-11-30T10:00Z drop freelancer:40842896 too many bids | NDIS SEO & Ads Specialist
+2026-11-30T10:00Z drop freelancer:40842911 too many bids | Automotive Services Booking Website
+2026-11-30T10:00Z drop freelancer:40842901 too many bids | Microsoft Copilot Email Sorting Automation
+2026-11-30T10:00Z drop freelancer:40842908 block keyword: video editing | Gestión TikTok Diario España
+2026-11-30T10:00Z drop freelancer:40842897 client: no deposit, new account | SAP MM Implementation Mentorship Needed
+2026-11-30T10:00Z drop freelancer:40842910 client: no deposit, new account | HTML5 Action Adventure Browser Game
