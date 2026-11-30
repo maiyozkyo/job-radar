@@ -4947,3 +4947,6 @@
 2026-11-30T03:11Z drop freelancer:40842318 risk: Đòi seed phrase, private key, mật khẩu hoặc mã xác minh | Seeking Long-Term Business Partner
 2026-11-30T03:17Z run poll fresh=1 kept=0 night=0 held=0 boards=0 scored=0 unscored=0 alerts=0 sent=0 dropped: too many bids=1 by source: freelancer[too many bids=1]
 2026-11-30T03:17Z drop freelancer:40842320 too many bids | Website Visual Redesign & Imagery Upgrade -- 2
+2026-11-30T03:20Z run poll fresh=2 kept=0 night=0 held=0 boards=0 scored=0 unscored=0 alerts=0 sent=0 dropped: block keyword=1, client=1 by source: freelancer[block keyword=1, client=1]
+2026-11-30T03:20Z drop freelancer:40842324 block keyword: video editing | High-Retention CapCut Reel Editing
+2026-11-30T03:20Z drop freelancer:40842323 client: no reviews | Premium Cocktail Bar Investor Projections
