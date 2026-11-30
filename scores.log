@@ -4950,3 +4950,11 @@
 2026-11-30T03:20Z run poll fresh=2 kept=0 night=0 held=0 boards=0 scored=0 unscored=0 alerts=0 sent=0 dropped: block keyword=1, client=1 by source: freelancer[block keyword=1, client=1]
 2026-11-30T03:20Z drop freelancer:40842324 block keyword: video editing | High-Retention CapCut Reel Editing
 2026-11-30T03:20Z drop freelancer:40842323 client: no reviews | Premium Cocktail Bar Investor Projections
+2026-11-30T03:30Z run poll fresh=8 kept=0 night=0 held=0 boards=0 scored=0 unscored=0 alerts=0 sent=0 dropped: hourly below floor=2, no stack keyword=2, block keyword=2, client=1, location=1 by source: freelancer[hourly below floor=2, no stack keyword=2, block keyword=2, client=1] remoteok[location=1]
+2026-11-30T03:30Z drop freelancer:40842326 hourly below floor | Indonesian Survey Call Agent -- 2
+2026-11-30T03:30Z drop freelancer:40842329 no stack keyword | Instagram & Facebook Promo Graphics
+2026-11-30T03:30Z drop freelancer:40842319 hourly below floor | College President Growth & Partnerships
+2026-11-30T03:30Z drop freelancer:40842328 block keyword: video editing | Monthly YouTube Editing & Upload
+2026-11-30T03:30Z drop freelancer:40842327 block keyword: video editing | Clean-Cut Wedding Video Editing
+2026-11-30T03:30Z drop freelancer:40842331 client: payment not verified | Realistic SketchUp Apartment Walkthrough
+2026-11-30T03:30Z drop freelancer:40842330 no stack keyword | Game UI Development
