@@ -4,6 +4,7 @@ import { fetchAll } from './sources/index.js';
 import { filterJob, isUrgent } from './filter.js';
 import { appendLog, loadState, saveState, takeNew, prune } from './state.js';
 import { isVnBoard, scoreJobs } from './claude.js';
+import { scoringOpts } from './gemini.js';
 import { formatAlertHtml, formatDigest, formatUnscored, sendMessage } from './telegram.js';
 import { fetchFreelancerStatus } from './sources/freelancer.js';
 import { dayGmt7, isQuiet } from './night.js';
@@ -93,7 +94,7 @@ async function scoreUrgent(jobs, deps, log, opts = {}) {
   let warning = 'Claude bỏ sót, chưa chấm điểm';
   if (!jobs.length) return { alerts, byKey, unscored, warning };
   try {
-    const scored = (await deps.scoreJobs(jobs, { draftMin: config.alertScore, vnDraftMin: config.vnAlertScore ?? config.alertScore, ...bidOpts(config), ...redraftOpts(config), ...opts }))
+    const scored = (await deps.scoreJobs(jobs, { draftMin: config.alertScore, vnDraftMin: config.vnAlertScore ?? config.alertScore, ...bidOpts(config), ...redraftOpts(config), ...scoringOpts(config), ...opts }))
       .map((s, i) => (s ? { ...s, score: clientAdjustedScore(s.score, jobs[i].client) } : s));
     logScores(jobs, scored, log, now);
     jobs.forEach((job, i) => {
@@ -276,7 +277,7 @@ async function digest(state, deps, log) {
 
   let scored;
   try {
-    scored = await deps.scoreJobs(pending, { draftMin: config.digestDraftScore, ...bidOpts(config) });
+    scored = await deps.scoreJobs(pending, { draftMin: config.digestDraftScore, ...bidOpts(config), ...scoringOpts(config) });
     logScores(pending, scored, log, now);
   } catch (err) {
     // Keep the queue: the next digest retries instead of dropping the jobs.
