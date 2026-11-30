@@ -48,8 +48,8 @@ const EMAIL = /[\w.+-]+@[\w-]+(\.[\w-]+)+/g;
 const PHONE = /\+?\d[\d\s().-]{7,}\d/g;
 
 // Our work is never framed as "help" (the freelancer works as part of the client's team).
-const HELP_VERB = /help(?:ing)? you (?:to )?(build|make|create|fix|set up|get|finish|ship|launch)/gi;
-const HELP_ADJ = /(happy|glad|pleased|delighted|keen|love|excited) to help( you)?( with)?/gi;
+const HELP_VERB = /\bhelp(?:ing)? you (?:to )?(build|make|create|fix|set up|get|finish|ship|launch)\b/gi;
+const HELP_ADJ = /\b(happy|glad|pleased|delighted|keen|love|excited) to help(?: you)?(?: with)?\b/gi;
 
 export function sanitizeProposal(text) {
   return text
