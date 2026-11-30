@@ -5080,3 +5080,11 @@
 2026-11-30T06:20Z drop freelancer:40842556 block keyword: verification | German Employment Certificate Verification
 2026-11-30T06:21Z run poll fresh=1 kept=0 night=0 held=0 boards=0 scored=0 unscored=0 alerts=0 sent=0 dropped: too many bids=1 by source: freelancer[too many bids=1]
 2026-11-30T06:21Z drop freelancer:40842562 too many bids | Boost Local Search Rankings
+2026-11-30T06:26Z score 1 - freelancer:40842572 | Pre-Employment Vetting Project - Coro (Falcon), Venezuela | https://www.freelancer.com/projects/data-collection/Pre-Employment-Vetting-Project-Coro
+2026-11-30T06:26Z run poll fresh=7 kept=1 night=0 held=0 boards=0 scored=1 unscored=0 alerts=0 sent=0 dropped: no stack keyword=3, block keyword=2, client=1 by source: freelancer[no stack keyword=3, block keyword=2, client=1]
+2026-11-30T06:26Z drop freelancer:40842571 no stack keyword | Produce 100-200 Smart Bands
+2026-11-30T06:26Z drop freelancer:40842570 block keyword: sales | B2B SaaS Growth Partner Needed
+2026-11-30T06:26Z drop freelancer:40842563 no stack keyword | Educational Podcast Script Writer
+2026-11-30T06:26Z drop freelancer:40842566 block keyword: assignment | Business Assignment Assistance Needed
+2026-11-30T06:26Z drop freelancer:40842568 client: no deposit, new account | Social Media Video Editor
+2026-11-30T06:26Z drop freelancer:40842560 no stack keyword | Teach Kids English Online Anywhere
