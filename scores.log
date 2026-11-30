@@ -4905,3 +4905,7 @@
 2026-11-30T01:57Z drop freelancer:40842239 block keyword: unity | Unity Mobile Development
 2026-11-30T01:57Z drop freelancer:40842243 block keyword: video editing | Creative Video Editor & Visual Storyteller Wanted | Build an Emerging Fragrance 
 2026-11-30T02:00Z run poll fresh=0 kept=0 night=0 held=0 boards=0 scored=0 unscored=0 alerts=0 sent=0 errors=wwr: The operation was aborted due to timeout
+2026-11-30T02:10Z run poll fresh=4 kept=0 night=0 held=0 boards=0 scored=0 unscored=0 alerts=0 sent=0 dropped: too many bids=1, client=1, block keyword=1, location=1 by source: freelancer[too many bids=1, client=1, block keyword=1] remoteok[location=1]
+2026-11-30T02:10Z drop freelancer:40842253 too many bids | AI Automation for Property & Cloud
+2026-11-30T02:10Z drop freelancer:40842251 client: payment not verified | Conversion-Driven Product Descriptions
+2026-11-30T02:10Z drop freelancer:40842246 block keyword: video editing | Editor Creativo para Documentales Africanos
