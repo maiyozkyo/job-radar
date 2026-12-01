@@ -398,7 +398,7 @@ test('Vietnamese boards alert from vnAlertScore (6); other sources still need al
   assert.match(sent[0].text, /vlance\.vn/);
 });
 
-test('Freelancer clients without verified payment or without reviews are dropped; verified and reviewed ones alert with the bid button', async () => {
+test('Freelancer clients without verified payment are dropped; verified ones alert with the bid button, with or without reviews (RULES 3.18)', async () => {
   const base = { depositMade: true, registeredAt: NOW - 400 * 86400, rating: 4.9, completed: 3 };
   const withClient = (id, client) => ({ ...urgent(id), client: { ...base, ...client } });
   const { deps, sent } = setup({
@@ -406,8 +406,9 @@ test('Freelancer clients without verified payment or without reviews are dropped
     scores: { 'freelancer:1': 8, 'freelancer:2': 8, 'freelancer:3': 8 },
   });
   await run('poll', deps);
-  assert.equal(sent.length, 1);
-  assert.match(sent[0].text, /https:\/\/f\/3/);
+  assert.equal(sent.length, 2);
+  assert.ok(sent.every((m) => !/https:\/\/f\/1/.test(m.text)), 'unverified client dropped');
+  assert.ok(sent.some((m) => /https:\/\/f\/2/.test(m.text)) && sent.some((m) => /https:\/\/f\/3/.test(m.text)));
 });
 
 test('dropBySource groups drop reasons per source, most common first', () => {

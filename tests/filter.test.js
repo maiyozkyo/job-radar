@@ -133,14 +133,14 @@ test('junk clients are dropped with the reason; unverified payment and a new cli
   const ok = { paymentVerified: true, depositMade: true, registeredAt: NOW - 400 * 86400, reviews: 5, rating: 4.8, completed: 5 };
   const why = (c) => filterJob(fl({ client: { ...ok, ...c } }), config, NOW).reason;
   assert.equal(why({ paymentVerified: false }), 'client: payment not verified');
-  assert.equal(why({ reviews: 0, rating: null }), 'client: no reviews');
+  assert.equal(filterJob(fl({ client: { ...ok, reviews: 0, rating: null } }), config, NOW).keep, true, 'verified client without reviews stays');
   assert.equal(filterJob(fl({ client: { ...ok } }), config, NOW).keep, true, 'verified with reviews stays');
   assert.equal(why({ paymentVerified: false, depositMade: false, registeredAt: NOW - 2 * 86400 }), 'client: no deposit, new account');
   assert.equal(why({ depositMade: false, registeredAt: NOW - 2 * 86400 }), 'client: no deposit, new account');
   assert.equal(why({ rating: 3.5, reviews: 4 }), 'client: rated below 4');
   assert.equal(filterJob(fl({ client: { ...ok, depositMade: false } }), config, NOW).keep, true, 'no deposit on an old account stays');
   assert.equal(filterJob(fl({ client: null }), config, NOW).keep, true, 'no client record is kept');
-  assert.equal(filterJob(fl({ client: { ...ok, reviews: 0, completed: 0, rating: 0, registeredAt: NOW - 86400 } }), config, NOW).keep, false, 'new verified client without reviews is dropped');
+  assert.equal(filterJob(fl({ client: { ...ok, reviews: 0, completed: 0, rating: 0, registeredAt: NOW - 86400 } }), config, NOW).keep, true, 'new verified client without reviews stays (RULES 3.18)');
   assert.equal(keep(fl()), true, 'no record, no drop');
 });
 

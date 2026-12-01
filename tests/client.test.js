@@ -35,11 +35,11 @@ test('clientDropReport sums reasons in Vietnamese, null when nothing was dropped
   assert.equal(clientDropReport({ day: '2026-11-20', reasons: {} }), null);
 });
 
-test('clientQualityDrop needs verified payment and at least one review', async () => {
+test('clientQualityDrop needs verified payment; no reviews is fine (RULES 3.18)', async () => {
   const { clientQualityDrop } = await import('../src/client.js');
   assert.equal(clientQualityDrop({ ...solid }), null);
   assert.equal(clientQualityDrop({ ...solid, paymentVerified: false }), 'payment not verified');
   assert.equal(clientQualityDrop({ ...solid, paymentVerified: null }), 'payment not verified');
-  assert.equal(clientQualityDrop({ ...solid, reviews: 0 }), 'no reviews');
+  assert.equal(clientQualityDrop({ ...solid, reviews: 0 }), null);
   assert.equal(clientQualityDrop(null), null);
 });

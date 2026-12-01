@@ -54,16 +54,15 @@ export function clientDrop(c, now = Date.now() / 1000) {
 }
 
 /**
- * Freelancer's quality bar (since 29/11): bid only for a client with verified
- * payment and at least one review. 0 wins in 27 bids went to unreviewed or
- * unverified clients' crowded jobs. A project with no client record at all
+ * Freelancer's quality bar: bid only for a client with verified payment (since
+ * 29/11). A client with no reviews is kept since 1/12 (owner: our first client,
+ * Emilia, was brand new; RULES 3.18). A project with no client record at all
  * (null) cannot be judged and is kept.
  * @param {Client|null|undefined} c
  */
 export function clientQualityDrop(c) {
   if (!c) return null;
   if (c.paymentVerified !== true) return 'payment not verified';
-  if (!(c.reviews >= 1)) return 'no reviews';
   return null;
 }
 
