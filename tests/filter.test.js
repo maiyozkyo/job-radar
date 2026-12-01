@@ -236,3 +236,105 @@ test('the INR floor is for fixed-price projects only; hourly INR goes by the hou
   assert.equal(filterJob(inr(1500, { budgetMaxUsd: 18 }), config).keep, true, 'fixed INR 1500 kept');
   assert.equal(filterJob(fl({ currency: null, budgetMaxUsd: 20 }), config).keep, true, 'USD unaffected');
 });
+
+test('out-of-scope blockKeywords drop BI, academic, ads/sales, AI-rater, 18+, no-code/ERP/CAD/embedded, and VN junk', () => {
+  for (const title of [
+    'Power BI dashboard for finance',
+    'Tableau report developer',
+    'Looker Studio dashboard',
+    'Master thesis in Python',
+    'Facebook ads manager',
+    'Cold email outreach specialist',
+    'AI trainer for LLM',
+    'uTest mobile app tester',
+    'NSFW content moderator',
+    'Bubble.io SaaS MVP',
+    'Odoo ERP customization',
+    'SolidWorks 3D model',
+    'ESP32 firmware in C++',
+  ]) {
+    assert.equal(keep(fl({ title })), false, title);
+  }
+  const vn = (title) => makeJob({ source: 'freelancerviet', id: 9, title, description: '' });
+  for (const title of [
+    'Thiết kế nội thất căn hộ',
+    'Tuyển kế toán tổng hợp',
+    'Dựng video TikTok',
+    'Chạy quảng cáo Facebook',
+    'Môi giới bất động sản',
+    'Thiết kế kiến trúc nhà phố',
+    'Render 3dmax nội thất',
+  ]) {
+    assert.equal(keep(vn(title)), false, title);
+  }
+});
+
+test('titleBlockKeywords drop mobile apps and non-dev support without blocking bare iOS/Android web work', () => {
+  for (const title of [
+    'Build an iOS app in React',
+    'Android app bug fix',
+    'React Native developer needed',
+    'Flutter checkout screen',
+    'Swift developer for API',
+    'Kotlin mobile app',
+    'Mobile application UI',
+    'Sign APK and IPA release',
+    'Virtual assistant for admin',
+    'Chat support agent',
+    'Call center representative',
+    'Social media manager',
+  ]) {
+    assert.equal(keep(fl({ title })), false, title);
+  }
+  assert.equal(keep(fl({ title: 'Fix CSS bug on iOS Safari' })), true);
+  assert.equal(keep(fl({ title: 'Fix responsive CSS on Android Chrome' })), true);
+});
+
+test('tightened stackKeywords drop bare qa/blog/article while keeping specific phrases', () => {
+  assert.equal(keep(fl({ title: 'Customer support Q&A', description: 'Answer QA tickets' })), false);
+  assert.equal(keep(fl({ title: 'Travel blog', description: 'Write a blog' })), false);
+  assert.equal(keep(fl({ title: 'Write an article', description: 'General article' })), false);
+
+  for (const title of [
+    'QA testing for web app',
+    'Quality assurance engineer',
+    'Manual testing of checkout',
+    'Blog writing for SaaS',
+    'Technical blog post',
+    'Article writing on APIs',
+    'Technical article writer',
+  ]) {
+    assert.equal(keep(fl({ title })), true, title);
+  }
+});
+
+test('age filter drops stale Freelancer (>7d) and board (>21d) jobs when postedAt > 0', () => {
+  const NOW = 1795000000;
+  assert.equal(config.maxAgeDaysFreelancer, 7);
+  assert.equal(config.maxAgeDaysBoard, 21);
+
+  assert.equal(filterJob(fl({ postedAt: NOW - 8 * 86400 }), config, NOW).reason, 'too old');
+  assert.equal(filterJob(fl({ postedAt: NOW - 7 * 86400 }), config, NOW).keep, true);
+  assert.equal(filterJob(fl({ postedAt: 0 }), config, NOW).keep, true);
+
+  assert.equal(filterJob(board('remoteok', { postedAt: NOW - 22 * 86400 }), config, NOW).reason, 'too old');
+  assert.equal(filterJob(board('remoteok', { postedAt: NOW - 21 * 86400 }), config, NOW).keep, true);
+  assert.equal(filterJob(board('remoteok', { postedAt: 0 }), config, NOW).keep, true);
+});
+
+test('review fixes: platform/ads words block only in the title, narrow VN phrases, blog/QA phrases pass', () => {
+  for (const tags of [['Shopify', 'Magento'], ['Shopify', 'BigCommerce'], ['Website Design', 'Google Ads', 'PPC'], ['Shopify', 'Salesforce']]) {
+    assert.equal(keep(fl({ title: 'Shopify store fixes', tags })), true, tags.join(','));
+  }
+  assert.equal(keep(fl({ title: 'Magento 2 store migration' })), false);
+  assert.equal(keep(fl({ title: 'Google Ads campaign setup' })), false);
+  const vn = (title) => makeJob({ source: 'freelancerviet', id: 9, title, description: '' });
+  for (const title of ['Làm website bất động sản', 'Tư vấn kiến trúc phần mềm Node.js', 'Làm file Excel kế toán']) {
+    assert.equal(keep(vn(title)), true, title);
+  }
+  assert.equal(keep(fl({ title: 'Excel bubble chart dashboard' })), true);
+  assert.equal(keep(fl({ title: 'Python outlier detection script' })), true);
+  for (const title of ['Blog writer for SaaS', 'Write blogs for our store', 'QA engineer for web app', 'QA automation with Playwright']) {
+    assert.equal(keep(fl({ title, description: '' })), true, title);
+  }
+});

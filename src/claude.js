@@ -13,14 +13,15 @@ import { runGemini } from './gemini.js';
 export class ClaudeOutputError extends Error {}
 
 const read = (rel) => readFileSync(new URL(`../${rel}`, import.meta.url), 'utf8');
-const MAX_DESCRIPTION = 3000;
+const MAX_DESCRIPTION = 2500;
+const trimDescription = (text) => String(text ?? '').replace(/\s+/g, ' ').trim().slice(0, MAX_DESCRIPTION);
 
 function buildPrompt(jobs, draftMin, vnDraftMin = null, draftProposals = true) {
   const data = jobs.map((j) => ({
     key: j.key,
     source: j.source,
     title: j.title,
-    description: j.description.slice(0, MAX_DESCRIPTION),
+    description: trimDescription(j.description),
     budgetType: j.budgetType,
     budgetMinUsd: j.budgetMinUsd,
     budgetMaxUsd: j.budgetMaxUsd,

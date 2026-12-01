@@ -48,8 +48,27 @@ test('prompt holds the profile, every key, the threshold, and trimmed descriptio
   assert.match(prompt, /freelancer:1/);
   assert.match(prompt, /hn:2/);
   assert.match(prompt, /score >= 7/);
-  assert.equal(prompt.includes('x'.repeat(3001)), false);
-  assert.ok(prompt.includes('x'.repeat(3000)));
+  assert.equal(prompt.includes('x'.repeat(2501)), false);
+  assert.ok(prompt.includes('x'.repeat(2500)));
+});
+
+test('job descriptions normalize whitespace and trim to 2500 chars', async () => {
+  let prompt = '';
+  const messy = makeJob({
+    source: 'freelancer',
+    id: 99,
+    title: 'React fix',
+    description: `  Hello\n\n\tworld   ${'a'.repeat(3000)}`,
+    budgetType: 'fixed',
+    budgetMaxUsd: 50,
+  });
+  await scoreJobs([messy], { draftMin: 7 }, async (p) => {
+    prompt = p;
+    return JSON.stringify([{ key: 'freelancer:99', score: 8, reasonVi: 'Hợp', proposalEn: 'Hi' }]);
+  });
+  assert.ok(prompt.includes('Hello world '));
+  assert.equal(prompt.includes('Hello world ' + 'a'.repeat(2500)), false);
+  assert.ok(prompt.includes('Hello world ' + 'a'.repeat(2500 - 'Hello world '.length)));
 });
 
 test('no jobs means no Claude call', async () => {

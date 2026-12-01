@@ -16,6 +16,7 @@ const BOARDS = new Set(['wwr', 'remoteok', 'himalayas', 'remotive', 'jobicy']);
 const VN_BOARDS = new Set(['freelancerviet', 'vlance']);
 const FULL_TIME = /full[\s_-]?time/i; // Remotive writes "full_time"
 const FLEXIBLE = /contract|part[\s-]?time|freelance/i;
+const tooOld = (job, maxDays, now) => maxDays > 0 && job.postedAt > 0 && now - job.postedAt > maxDays * 86400;
 
 /**
  * @param {import('./job.js').Job} job
@@ -43,6 +44,7 @@ export function filterJob(job, config, now = Date.now() / 1000) {
   if (!stack) return drop('no stack keyword');
 
   if (job.source === 'freelancer') {
+    if (tooOld(job, config.maxAgeDaysFreelancer, now)) return drop('too old');
     // PDF re-typing/conversion: crowded on Freelancer and won by reviewed
     // bidders, so blocked there only; Upwork, Contra and boards keep them.
     const flBlocked = firstMatch(title, config.freelancerTitleBlockKeywords ?? []);
@@ -58,6 +60,7 @@ export function filterJob(job, config, now = Date.now() / 1000) {
   }
 
   if (BOARDS.has(job.source)) {
+    if (tooOld(job, config.maxAgeDaysBoard, now)) return drop('too old');
     let loc = (job.location ?? '').toLowerCase().trim();
     if (loc === 'remote') loc = '';
     if (loc && !config.allowedLocations.some((a) => loc.includes(a))) return drop(`location: ${job.location}`);
