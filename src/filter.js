@@ -33,7 +33,7 @@ export function filterJob(job, config, now = Date.now() / 1000) {
   // Entry", and coded web redesigns "Graphic Design", "Illustrator" or "Logo Design".
   const title = job.title.normalize('NFC').toLowerCase();
   const blocked = firstMatch(`${title}\n${job.tags.join(' ').toLowerCase()}`, config.blockKeywords)
-    ?? firstMatch(title, config.titleBlockKeywords ?? []);
+    ?? (firstMatch(title, config.titleBlockExceptions ?? []) ? null : firstMatch(title, config.titleBlockKeywords ?? []));
   if (blocked) return drop(`block keyword: ${blocked}`);
   const scam = riskFlags(job).find((f) => f.level === 'block');
   if (scam) return drop(`risk: ${scam.label}`);

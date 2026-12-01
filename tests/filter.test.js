@@ -338,3 +338,9 @@ test('review fixes: platform/ads words block only in the title, narrow VN phrase
     assert.equal(keep(fl({ title, description: '' })), true, title);
   }
 });
+
+test('titleBlockExceptions let Android/mobile app testing titles through', () => {
+  assert.equal(keep(fl({ title: 'Android app testing on real device', description: 'manual testing, bug report' })), true);
+  assert.equal(keep(fl({ title: 'Mobile app QA tester', description: 'qa testing' })), true);
+  assert.equal(keep(fl({ title: 'Android app bug fix' })), false);
+});

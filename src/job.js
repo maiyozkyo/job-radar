@@ -30,6 +30,7 @@ import { readFileSync } from 'node:fs';
  * @property {number} [vnHourlyVnd]     price per hour on the Vietnamese boards, in VND
  * @property {number} [vnAlertScore]    alert threshold on the Vietnamese boards (default alertScore)
  * @property {string[]} blockKeywords      matched in title and tags
+ * @property {string[]} [titleBlockExceptions] title words (e.g. testing) that cancel a titleBlockKeywords match
  * @property {string[]} [titleBlockKeywords] matched in the title only
  * @property {string[]} [freelancerTitleBlockKeywords] matched in the title, Freelancer jobs only
  * @property {number} minFixedUsd
