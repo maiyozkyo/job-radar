@@ -13,7 +13,7 @@ import { runGemini } from './gemini.js';
 export class ClaudeOutputError extends Error {}
 
 const read = (rel) => readFileSync(new URL(`../${rel}`, import.meta.url), 'utf8');
-const MAX_DESCRIPTION = 1800;
+const MAX_DESCRIPTION = 2500;
 const trimDescription = (text) => String(text ?? '').replace(/\s+/g, ' ').trim().slice(0, MAX_DESCRIPTION);
 
 function buildPrompt(jobs, draftMin, vnDraftMin = null, draftProposals = true) {

@@ -321,3 +321,20 @@ test('age filter drops stale Freelancer (>7d) and board (>21d) jobs when postedA
   assert.equal(filterJob(board('remoteok', { postedAt: NOW - 21 * 86400 }), config, NOW).keep, true);
   assert.equal(filterJob(board('remoteok', { postedAt: 0 }), config, NOW).keep, true);
 });
+
+test('review fixes: platform/ads words block only in the title, narrow VN phrases, blog/QA phrases pass', () => {
+  for (const tags of [['Shopify', 'Magento'], ['Shopify', 'BigCommerce'], ['Website Design', 'Google Ads', 'PPC'], ['Shopify', 'Salesforce']]) {
+    assert.equal(keep(fl({ title: 'Shopify store fixes', tags })), true, tags.join(','));
+  }
+  assert.equal(keep(fl({ title: 'Magento 2 store migration' })), false);
+  assert.equal(keep(fl({ title: 'Google Ads campaign setup' })), false);
+  const vn = (title) => makeJob({ source: 'freelancerviet', id: 9, title, description: '' });
+  for (const title of ['Làm website bất động sản', 'Tư vấn kiến trúc phần mềm Node.js', 'Làm file Excel kế toán']) {
+    assert.equal(keep(vn(title)), true, title);
+  }
+  assert.equal(keep(fl({ title: 'Excel bubble chart dashboard' })), true);
+  assert.equal(keep(fl({ title: 'Python outlier detection script' })), true);
+  for (const title of ['Blog writer for SaaS', 'Write blogs for our store', 'QA engineer for web app', 'QA automation with Playwright']) {
+    assert.equal(keep(fl({ title, description: '' })), true, title);
+  }
+});
