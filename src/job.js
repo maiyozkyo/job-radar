@@ -35,6 +35,8 @@ import { readFileSync } from 'node:fs';
  * @property {number} minFixedUsd
  * @property {number} minHourlyUsd
  * @property {number} maxBidCount
+ * @property {number} [maxAgeDaysFreelancer]
+ * @property {number} [maxAgeDaysBoard]
  * @property {number} [minBudgetInr]   Freelancer INR projects with a budget maximum below this are dropped
  * @property {number} alertScore
  * @property {number} digestDraftScore

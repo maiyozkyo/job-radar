@@ -14,7 +14,7 @@ const KEEP = 2 * 3600;    // forget triggered ids after 2 hours
  * @returns {{ fresh: import('./job.js').Job[], seen: Record<string, number> }}
  */
 export function pickFresh(jobs, seen, now, config) {
-  const fresh = jobs.filter((j) => now - j.postedAt <= WINDOW && !(j.id in seen) && filterJob(j, config).keep);
+  const fresh = jobs.filter((j) => now - j.postedAt <= WINDOW && !(j.id in seen) && filterJob(j, config, now).keep);
   const next = Object.fromEntries(Object.entries(seen).filter(([, at]) => now - at <= KEEP));
   for (const j of fresh) next[j.id] = now;
   return { fresh, seen: next };
