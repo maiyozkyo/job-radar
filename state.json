@@ -19110,30 +19110,7 @@
   "himalayas:https://himalayas.app/companies/community-sports-partners/jobs/customer-service-sales-agent-5773741969": 1796086853,
   "remoteok:1138351": 1796086853
  },
- "pending": [
-  {
-   "url": "https://himalayas.app/companies/rise-data-labs/jobs/c-ai-training-specialist-8418308681?utm_source=api",
-   "title": "Rise Data Labs: C++ AI Training Specialist",
-   "description": "About this opportunity.\nAbout Rise Data Labs\nRise Data Labs is a leading AI training and data annotation company that specializes in creating high-quality training data for artificial intelligence systems. We work with top AI companies and research institutions to improve machine learning models through expert human annotation and validation.\nOur team of domain specialists, subject matter experts, and quality assurance professionals work across various fields including economics, finance, psychology, computer science, business, mathematics, chemistry, physics, and engineering. We pride ourselves on our attention to detail, domain expertise, and commitment to delivering accurate, high-quality training data.\nAt Rise Data Labs, we believe in the power of human expertise to enhance AI capabilities. We offer our team members the opportunity to work on cutting-edge AI projects while contributing their specialized knowledge to advance the field of artificial intelligence. Our flexible, remote-first approach allows experts from around the world to participate in shaping the future of AI.\nJob Overview\nAs a C++ AI Training Specialist at Rise Data Labs, you will play a crucial role in enhancing our AI models through precise data annotation, validation, and domain expertise. Your work will directly impact the accuracy and efficiency of AI-generated content, ensuring that we deliver high-quality machine learning applications.\nKey Responsibilities\nTrain and improve AI models through effective data annotation and labeling.\nReview and validate AI-generated content for accuracy and relevance.\nProvide domain expertise to enhance AI model performance across various projects.\nCollaborate with cross-functional teams to ensure high-quality data standards.\nParticipate in ongoing training and development initiatives to stay current with industry trends.\nRequired Skills and Qualifications\nProficiency in C++ programming and software development.\nStrong understanding of machine learning concepts and data annotation techniques.\nExcellent attention to detail and commitment to quality assurance.\nEffective communication skills and the ability to work collaboratively in a team environment.\nPreferred Qualifications\nExperience with AI training projects in various domains.\nFamiliarity with additional programming languages and AI frameworks.\nBackground in data science or a related field.\nWhat We Offer\nAt Rise Data Labs, we value our team members and offer a dynamic work environment with opportunities for professional growth. We provide competitive hourly rates, flexible working hours, and a chance to work on exciting AI projects that make a difference.\nOriginally posted on Himalayas",
-   "budgetType": "salary",
-   "budgetMinUsd": null,
-   "budgetMaxUsd": null,
-   "bidCount": null,
-   "location": null,
-   "employmentType": "Contractor",
-   "postedAt": 1796039790,
-   "tags": [
-    "AI-Training-Specialist",
-    "Data-Annotator",
-    "Data-Validation-Specialist",
-    "Machine-Learning-Data-Specialist"
-   ],
-   "source": "himalayas",
-   "id": "https://himalayas.app/companies/rise-data-labs/jobs/c-ai-training-specialist-8418308681",
-   "key": "himalayas:https://himalayas.app/companies/rise-data-labs/jobs/c-ai-training-specialist-8418308681",
-   "polled": true
-  }
- ],
+ "pending": [],
  "night": [],
  "nightAlerts": [],
  "clientDrops": {
