@@ -5958,3 +5958,11 @@
 2026-12-01T00:00Z score 1 - himalayas:https://himalayas.app/companies/rise-data-labs/jobs/ai-training-specialist-electrical-engineering-focus | Rise Data Labs: AI Training Specialist - Electrical Engineering Focus | https://himalayas.app/companies/rise-data-labs/jobs/ai-training-specialist-electrical-engineering-focus?utm_source=api
 2026-12-01T00:00Z score 1 - himalayas:https://himalayas.app/companies/loopring/jobs/social-media-marketing-intern-paid | Loopring: Social Media/Marketing Intern (paid) | https://himalayas.app/companies/loopring/jobs/social-media-marketing-intern-paid?utm_source=api
 2026-12-01T00:00Z run poll fresh=0 kept=0 night=0 held=0 boards=10 scored=10 unscored=0 alerts=0 sent=1
+2026-12-01T00:20Z run poll fresh=7 kept=0 night=0 held=0 boards=0 scored=0 unscored=0 alerts=0 sent=0 dropped: block keyword=3, no stack keyword=3, too many bids=1 by source: freelancer[block keyword=3, no stack keyword=3, too many bids=1]
+2026-12-01T00:20Z drop freelancer:40843934 too many bids | Senior Microsoft 365 & Google Workspace Email API Expert – Fixed Price Troublesh
+2026-12-01T00:20Z drop freelancer:40843930 block keyword: video editing | Female UGC TikTok Review Video
+2026-12-01T00:20Z drop freelancer:40843950 no stack keyword | Exact Form Image Edits
+2026-12-01T00:20Z drop freelancer:40842146 block keyword: video editing | Character-Based Lyric Video
+2026-12-01T00:20Z drop freelancer:40843946 no stack keyword | Clean 8x11 Tri-Fold Brochure
+2026-12-01T00:20Z drop freelancer:40843943 block keyword: video editing | Heartfelt Birthday Video Creation
+2026-12-01T00:20Z drop freelancer:40843927 no stack keyword | Desain Rumah Minimalis 2 Lantai
