@@ -189,6 +189,11 @@
     "page speed",
     "core web vitals",
     "broken link",
+    "mobile app testing",
+    "android testing",
+    "app testing",
+    "regression testing",
+    "test cases",
     "test automation",
     "automated testing",
     "cypress",
@@ -365,6 +370,11 @@
     "môi giới bất động sản",
     "sale bất động sản",
     "thiết kế kiến trúc"
+  ],
+  "titleBlockExceptions": [
+    "testing",
+    "tester",
+    "qa"
   ],
   "titleBlockKeywords": [
     "data entry",
