@@ -7222,3 +7222,12 @@
 2026-12-03T00:40Z drop freelancer:40847642 block keyword: sales | Sales Representative For Supplements Campaign.
 2026-12-03T00:40Z drop freelancer:40847635 block keyword: video editing | Volunteer Onboarding Presentation
 2026-12-03T00:40Z drop freelancer:40847661 block keyword: sales | Lead-Generation Marketing Campaign
+2026-12-03T01:00Z run poll fresh=9 kept=0 night=0 held=0 boards=0 scored=0 unscored=0 alerts=0 sent=0 dropped: block keyword=5, no stack keyword=3, risk=1 by source: freelancer[block keyword=5, no stack keyword=3] remoteok[risk=1]
+2026-12-03T01:00Z drop freelancer:40847671 block keyword: google ads | Local Art Shop Google Ads
+2026-12-03T01:00Z drop freelancer:40847666 no stack keyword | Grow Instagram Audience
+2026-12-03T01:00Z drop freelancer:40847664 block keyword: commission | Sales Manager (Full-Time, Base + Commission)
+2026-12-03T01:00Z drop freelancer:40847662 block keyword: youtube | Head of Growth – Paid Ads & Affiliates (Full-Time, $5,000/mo + Bonuses)
+2026-12-03T01:00Z drop freelancer:40847663 block keyword: commission | Head of Content Growth (Organic) (Full-Time, $3,000/mo + Commissions)
+2026-12-03T01:00Z drop freelancer:40847674 block keyword: solidworks | Diamond Jewellery CAD & Renders
+2026-12-03T01:00Z drop freelancer:40847672 no stack keyword | Finalize DSC Alarm Setup
+2026-12-03T01:00Z drop freelancer:40847665 no stack keyword | One-on-One IB Trading Coach
