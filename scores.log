@@ -7317,3 +7317,10 @@
 2026-12-03T03:40Z run poll fresh=2 kept=0 night=0 held=0 boards=0 scored=0 unscored=0 alerts=0 sent=0 dropped: block keyword=2 by source: freelancer[block keyword=2]
 2026-12-03T03:40Z drop freelancer:40847844 block keyword: sales | School ERP & Future-Skills Courses Sales Partner
 2026-12-03T03:40Z drop freelancer:40847843 block keyword: lead generation | Maintenance and Remodeling Meta Ads Leads
+2026-12-03T04:00Z run poll fresh=7 kept=0 night=0 held=0 boards=0 scored=0 unscored=0 alerts=0 sent=0 dropped: hourly below floor=2, block keyword=2, too many bids=1, no stack keyword=1, location=1 by source: freelancer[hourly below floor=2, block keyword=2, too many bids=1, no stack keyword=1] remoteok[location=1]
+2026-12-03T04:00Z drop freelancer:40847849 hourly below floor | Professional Freelancer Bio Creation
+2026-12-03T04:00Z drop freelancer:40847865 block keyword: thesis | Rewrite Thesis Proposal Humanly
+2026-12-03T04:00Z drop freelancer:40847861 hourly below floor | Retail Store Expansion Strategy
+2026-12-03T04:00Z drop freelancer:40847848 block keyword: sales | Real Estate Lead Follow-Up Caller
+2026-12-03T04:00Z drop freelancer:40847860 too many bids | Lead Generating Service Landing Page for SureBath
+2026-12-03T04:00Z drop freelancer:40847854 no stack keyword | 300-Page PDF Word Retype
