@@ -7724,3 +7724,13 @@
 2026-12-03T12:00Z run poll fresh=3 kept=1 night=0 held=0 boards=0 scored=1 unscored=0 alerts=0 sent=0 dropped: block keyword=1, location=1 by source: freelancer[block keyword=1] remoteok[location=1]
 2026-12-03T12:00Z drop freelancer:40848550 block keyword: video editing | Trend-Driven Short-Form Video Creation
 2026-12-03T12:15Z run digest pending=0 sent=0
+2026-12-03T12:20Z run poll fresh=10 kept=0 night=0 held=0 boards=0 scored=0 unscored=0 alerts=0 sent=0 dropped: block keyword=3, no stack keyword=3, client=2, too many bids=1, location=1 by source: freelancer[block keyword=3, no stack keyword=3, client=2, too many bids=1] remoteok[location=1]
+2026-12-03T12:20Z drop freelancer:40848563 too many bids | Integrate Facebook Into SaaS Platform
+2026-12-03T12:20Z drop freelancer:40848543 block keyword: video editing | AI-Animated Vertical Motivation Reels
+2026-12-03T12:20Z drop freelancer:40848568 client: payment not verified | 800 White-Hat Backlinks Needed
+2026-12-03T12:20Z drop freelancer:40848570 block keyword: data annotation | Scanned Document Data Entry
+2026-12-03T12:20Z drop freelancer:40848567 client: payment not verified | White Hat Website Pen Test
+2026-12-03T12:20Z drop freelancer:40848572 no stack keyword | Luxury Trip Itinerary PDF Design (Beutify already made pdf)
+2026-12-03T12:20Z drop freelancer:40848562 block keyword: video editing | YouTube Video Editor for Aesthetic Slow Living Vlogs
+2026-12-03T12:20Z drop freelancer:40848558 no stack keyword | Beauty Product Review Female Models Required
+2026-12-03T12:20Z drop freelancer:40848561 no stack keyword | Luxury Skincare Powder Label Design
