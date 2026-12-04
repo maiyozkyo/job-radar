@@ -8704,3 +8704,8 @@
 2026-12-04T10:10Z agyscore 6 2h freelancer:40850111 wait=2m | Job Portal Updates and UI Fixes -- 2 | https://www.freelancer.com/projects/css/Job-Portal-Updates-Fixes-40850111
 2026-12-04T10:10Z score 6 3h freelancer:40850111 | Job Portal Updates and UI Fixes -- 2 | https://www.freelancer.com/projects/css/Job-Portal-Updates-Fixes-40850111
 2026-12-04T10:10Z run scored scores=1 known=1 unknown=0 candidates=1 open=1 alerts=0 unscored=0 sent=0
+2026-12-04T10:15Z run collect agy=alive queued=0 fallback=0/0 waiting=0 fresh=4 kept=0 night=0 held=0 boards=0 scored=0 unscored=0 alerts=0 sent=0 dropped: no stack keyword=3, too many bids=1 by source: freelancer[no stack keyword=3, too many bids=1]
+2026-12-04T10:15Z drop freelancer:40850123 too many bids | Intelligent Mobility SaaS Platform
+2026-12-04T10:15Z drop freelancer:40850117 no stack keyword | Instagram & Facebook Lead-Gen Ads
+2026-12-04T10:15Z drop freelancer:40850118 no stack keyword | Nursing Study Platform Content Creation
+2026-12-04T10:15Z drop freelancer:40850121 no stack keyword | Native Greek Voice Recording
