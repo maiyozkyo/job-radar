@@ -1,5 +1,56 @@
 {
  "note": "Freelancer jobs waiting for the agy first-pass score. Job data only.",
  "agyAliveAt": 1796371562,
- "jobs": []
+ "jobs": [
+  {
+   "job": {
+    "url": "https://www.freelancer.com/projects/full-stack-development/Hiring-Full-Stack-Developer-Monthly",
+    "title": "Hiring: Full-Stack Developer Monthly Basis Salary",
+    "description": "Experience:3–5+ years  \nJob Type:Full-time  \nLocation: Remote \nWorking hour 6 to 8 hour day . Monday to Friday \n\nRequired Skills:-\n- React.js, Next.js, JavaScript and TypeScript\n- Node.js, NestJS or Python/FastAPI\n- PostgreSQL, MySQL or MongoDB\n- REST APIs and third-party integrations\n- AWS, Docker, Git and CI/CD\n- Authentication and database design\n- SaaS development and scalable architecture\n\nPreferred Skills:AI/LLM integration, RAG, Redis and Stripe.\n\nResponsibilities: Develop, maintain and optimize secure, scalable web applications. Strong problem-solving skills, independent working ability and project ownership are essential.\n\nInterested candidates can share their updated resume, current and expected salary, and notice period.\n\nImmediate joiners preferred.",
+    "budgetType": "fixed",
+    "budgetMinUsd": 215.22,
+    "budgetMaxUsd": 376.64,
+    "bidCount": 11,
+    "location": null,
+    "employmentType": null,
+    "postedAt": 1796371762,
+    "tags": [
+     "JavaScript",
+     "Python",
+     "NoSQL Couch & Mongo",
+     "Node.js",
+     "PostgreSQL",
+     "React.js",
+     "Typescript",
+     "Full Stack Development",
+     "Next.js",
+     "FastAPI"
+    ],
+    "source": "freelancer",
+    "id": "40849959",
+    "avgBid": 24431.18181818182,
+    "avgBidUsd": 262.9,
+    "escrow": false,
+    "currency": {
+     "code": "INR",
+     "sign": "₹",
+     "usdRate": 0.010761,
+     "min": 20000,
+     "max": 35000
+    },
+    "client": {
+     "paymentVerified": true,
+     "depositMade": true,
+     "identityVerified": true,
+     "registeredAt": 1460808000,
+     "reviews": 36,
+     "rating": 4.824263326540942,
+     "completed": 40,
+     "country": "India"
+    },
+    "key": "freelancer:40849959"
+   },
+   "queuedAt": 1796371805
+  }
+ ]
 }
