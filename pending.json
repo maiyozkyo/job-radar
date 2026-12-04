@@ -1,5 +1,46 @@
 {
  "note": "Freelancer jobs waiting for the agy first-pass score. Job data only.",
  "agyAliveAt": 1796411881,
- "jobs": []
+ "jobs": [
+  {
+   "job": {
+    "url": "https://www.freelancer.com/projects/data-cleansing/Excel-Bank-Ledger-Reconciliation-Cleanup",
+    "title": "Excel Bank Ledger Reconciliation and Cleanup",
+    "description": "All of the bank and card activity for the past several months sits in a series of Microsoft Excel workbooks, one sheet per month plus a master roll-up. I need every single line on each bank statement traced to its counterpart in the ledgers, correcting any sorting glitches, misallocated totals, merged-cell clutter, or broken formulas you encounter—without disturbing the existing column order, headings, or styling.\n\n\nTHIS IS FO\n\nAs you work, please keep the master ledger perfectly aligned with the corrected monthly sheets. Any transaction you cannot tie out must be highlighted for my review. In particular, I want to see:\n• transactions that appear on the bank statement but are missing from the ledger\n• ledger entries that do not show up on the bank statement\n• any item whose description or amount looks unclear\n\nDeliverables at hand-off:\n• fullyconciled monthly Excel files and an updated master ledger, all free of formula errors\n• a concise sNummary (or a clearly flagged in-sheet list) of every unmatched or questionable transaction\n\nTHIS IS For reconcile  for  Novembe and December\n\n2Nd part is to review Januay to October for errors and correct themr\n\nPlease post amount for part 1 and part 2\n\nIf you are meticulous with Excel and comfortable drilling into granular bank data, this should be a straightforward but detail-heavy assignment.",
+    "budgetType": "fixed",
+    "budgetMinUsd": 10,
+    "budgetMaxUsd": 30,
+    "bidCount": 13,
+    "location": null,
+    "employmentType": null,
+    "postedAt": 1796412281,
+    "tags": [
+     "Data Processing",
+     "Data Entry",
+     "Accounting",
+     "Excel",
+     "Excel Macros",
+     "Data Cleansing"
+    ],
+    "source": "freelancer",
+    "id": "40850783",
+    "avgBid": 21.53846153846154,
+    "avgBidUsd": 21.54,
+    "escrow": false,
+    "currency": null,
+    "client": {
+     "paymentVerified": true,
+     "depositMade": true,
+     "identityVerified": false,
+     "registeredAt": 1266580800,
+     "reviews": 12,
+     "rating": 4.980601357904947,
+     "completed": 17,
+     "country": "Namibia"
+    },
+    "key": "freelancer:40850783"
+   },
+   "queuedAt": 1796412359
+  }
+ ]
 }
