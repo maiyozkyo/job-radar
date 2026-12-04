@@ -1,5 +1,46 @@
 {
  "note": "Freelancer jobs waiting for the agy first-pass score. Job data only.",
  "agyAliveAt": 1796397721,
- "jobs": []
+ "jobs": [
+  {
+   "job": {
+    "url": "https://www.freelancer.com/projects/documentation/Child-Custody-Evaluation-Rebuttal",
+    "title": "Child Custody Evaluation Rebuttal",
+    "description": "I need a detailed rebuttal for a child custody evaluation. The main goal is to point out factual errors, specifically addressing missing or misunderstood evidence.\n\nKey requirements:\n- Focus on medical, school, or counseling records.\n- Clearly refute any inaccuracies.\n\nIdeal skills and experience:\n- Background in legal writing or child custody cases.\n- Strong attention to detail.\n- Ability to analyze and organize complex information.",
+    "budgetType": "hourly",
+    "budgetMinUsd": 25,
+    "budgetMaxUsd": 50,
+    "bidCount": 14,
+    "location": null,
+    "employmentType": null,
+    "postedAt": 1796398155,
+    "tags": [
+     "Legal",
+     "Research",
+     "Legal Research",
+     "Research Writing",
+     "Documentation",
+     "Legal Consultation"
+    ],
+    "source": "freelancer",
+    "id": "40850516",
+    "avgBid": 32.5,
+    "avgBidUsd": 32.5,
+    "escrow": false,
+    "currency": null,
+    "client": {
+     "paymentVerified": true,
+     "depositMade": true,
+     "identityVerified": false,
+     "registeredAt": 1796385600,
+     "reviews": 0,
+     "rating": 0,
+     "completed": 0,
+     "country": "United States"
+    },
+    "key": "freelancer:40850516"
+   },
+   "queuedAt": 1796398318
+  }
+ ]
 }
