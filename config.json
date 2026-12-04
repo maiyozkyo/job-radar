@@ -471,7 +471,7 @@
   "opusRedraftScore": null,
   "workerMinDispatchMin": 20,
   "agyScoring": {
-    "enabled": false,
+    "enabled": true,
     "shadow": false,
     "graceMin": 8,
     "heartbeatMin": 15,
