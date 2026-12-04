@@ -1,5 +1,54 @@
 {
  "note": "Freelancer jobs waiting for the agy first-pass score. Job data only.",
  "agyAliveAt": 1796389562,
- "jobs": []
+ "jobs": [
+  {
+   "job": {
+    "url": "https://www.freelancer.com/projects/ui-design/Enterprise-Website-Overhaul",
+    "title": "Enterprise Website UI Overhaul",
+    "description": "Our current web application works, but its look and feel no longer measures up to the enterprise-level standard our clients expect. Every touch-point—homepage, global navigation, dashboards, forms, settings, and dense data views—needs a visual rethink that projects polish and trustworthiness while remaining highly usable.\n\nWhat I already have:\n• A logo and defined brand colours.  \n• No comprehensive style guide or component library yet.\n\nWhat I need from you:\n• A cohesive UI/UX concept that elevates the entire site to an enterprise aesthetic.  \n• High-fidelity, responsive mock-ups (Figma, Sketch, or Adobe XD are all fine) covering each key template.  \n• A lightweight design system: typography scale, colour palette usage, button states, form elements, grid, and spacing rules so our development team can implement quickly.  \n• Interactive prototype(s) to demonstrate flows and micro-interactions.\n\nAcceptance criteria:\n1. Visual language aligns with our logo/colours and instantly communicates credibility.  \n2. Components are reusable and documented clearly inside the file.  \n3. All screens are responsive for desktop and tablet; mobile views optional but appreciated.  \n4. Handoff includes exported assets and a short Loom or PDF walkthrough explaining decisions.\n\nIf questions arise about workflows or technical constraints, I’m available for quick feedback so iterations stay on target.",
+    "budgetType": "fixed",
+    "budgetMinUsd": 6.45,
+    "budgetMaxUsd": 16.13,
+    "bidCount": 16,
+    "location": null,
+    "employmentType": null,
+    "postedAt": 1796390011,
+    "tags": [
+     "Website Design",
+     "Graphic Design",
+     "User Interface / IA",
+     "HTML",
+     "UI / User Interface",
+     "Sketch",
+     "Figma",
+     "Adobe XD"
+    ],
+    "source": "freelancer",
+    "id": "40850330",
+    "avgBid": 1194.6875,
+    "avgBidUsd": 12.85,
+    "escrow": false,
+    "currency": {
+     "code": "INR",
+     "sign": "₹",
+     "usdRate": 0.010755,
+     "min": 600,
+     "max": 1500
+    },
+    "client": {
+     "paymentVerified": true,
+     "depositMade": true,
+     "identityVerified": false,
+     "registeredAt": 1789041600,
+     "reviews": 1,
+     "rating": 5,
+     "completed": 1,
+     "country": "United Arab Emirates"
+    },
+    "key": "freelancer:40850330"
+   },
+   "queuedAt": 1796390100
+  }
+ ]
 }
