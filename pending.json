@@ -1,5 +1,56 @@
 {
  "note": "Freelancer jobs waiting for the agy first-pass score. Job data only.",
  "agyAliveAt": 1796375642,
- "jobs": []
+ "jobs": [
+  {
+   "job": {
+    "url": "https://www.freelancer.com/projects/machine-learning/Photo-Culling-Enhancement-App",
+    "title": "AI Photo Culling & Enhancement App",
+    "description": "The goal is to build an end-to-end, AI-powered application that streamlines high-volume photo workflows for photography studios with multiple team members. In the first release the platform must:\n\n• Analyse large RAW/JPEG sets, automatically cull rejects and surface best shots using computer-vision scoring  \n• Group images by face so each client instantly sees a personalised gallery and can search by person or expression  \n• Apply consistent colour enhancement and basic edits on import, delivering ready-to-share JPEGs alongside non-destructive metadata\n\nTeam collaboration is essential: several editors should be able to work on the same collection simultaneously while clients log in, review, favourite and comment without touching the originals.\n\nI need more than just feature coding. The project includes designing a scalable, cost-aware architecture that can ingest thousands of images per shoot, run deep-learning models quickly, and serve processed previews worldwide with minimal latency. Think serverless pipelines or containerised micro-services on AWS/Azure/GCP, smart tiered storage (hot previews vs. cold RAW), and GPU bursts that spin up only when heavy processing is queued.  \n\nFaster upload speed, faster processing for AI culling and face filter is a must.\n\nReference experiences: pixeva.co, xtasveer.com, aftershoot.com, fotowl. The finished MVP should match their core speed and quality while remaining extensible for future modules such as style-transfer presets or sales galleries.\n\nAcceptance criteria for this phase  \n1. Web dashboard (React/Next or similar) where studios create a project and upload at least 5,000 images in one go.  \n2. Automated pipeline that outputs: a) culled “keepers” JSON, b) face-clustered folders, c) colour-enhanced JPEG previews within 30 minutes of upload on a mid-range GPU instance.  \n3. Real-time collaboration: two editor accounts can rate the same image set concurrently; client account can log in to see only their face-filtered gallery.  \n4. Infrastructure as code (Terraform/CDK) plus documentation covering cost estimates and scaling limits.  \n5. Unit/integration tests and a short screen-recorded demo showing the above workflow on real sample images.\n\nWe work with Github/Gitlab project with automated build and test suit execution for all the features. And for each feature, I will need a video along with test suit results before I can review. \n\nIf you already have proven CV/ML pipelines for face recognition, aesthetic scoring,",
+    "budgetType": "fixed",
+    "budgetMinUsd": 806.85,
+    "budgetMaxUsd": 1613.7,
+    "bidCount": 5,
+    "location": null,
+    "employmentType": null,
+    "postedAt": 1796376229,
+    "tags": [
+     "Cloud Computing",
+     "Machine Learning (ML)",
+     "Image Processing",
+     "Web Development",
+     "Data Analysis",
+     "Computer Vision",
+     "Deep Learning",
+     "Microservices",
+     "Next.js",
+     "Terraform"
+    ],
+    "source": "freelancer",
+    "id": "40850059",
+    "avgBid": 116278,
+    "avgBidUsd": 1250.92,
+    "escrow": false,
+    "currency": {
+     "code": "INR",
+     "sign": "₹",
+     "usdRate": 0.010758,
+     "min": 75000,
+     "max": 150000
+    },
+    "client": {
+     "paymentVerified": true,
+     "depositMade": true,
+     "identityVerified": false,
+     "registeredAt": 1293192000,
+     "reviews": 2,
+     "rating": 5,
+     "completed": 2,
+     "country": "India"
+    },
+    "key": "freelancer:40850059"
+   },
+   "queuedAt": 1796376239
+  }
+ ]
 }
