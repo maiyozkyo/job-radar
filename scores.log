@@ -9070,3 +9070,10 @@
 2026-12-04T17:00Z drop freelancer:40850603 client: no deposit, new account | Texas LBA/BCBA Credentialing Consultant
 2026-12-04T17:04Z run scored scores=0 known=0 unknown=0 candidates=0
 2026-12-04T17:14Z run scored scores=0 known=0 unknown=0 candidates=0
+2026-12-04T17:17Z run collect quiet agy=alive queued=0 fallback=0/0 waiting=0 fresh=6 kept=0 night=0 held=0 boards=0 scored=0 unscored=0 alerts=0 sent=0 dropped: too many bids=3, hourly below floor=1, no stack keyword=1, block keyword=1 by source: freelancer[too many bids=3, hourly below floor=1, no stack keyword=1, block keyword=1]
+2026-12-04T17:17Z drop freelancer:40850620 hourly below floor | Scroll-Stopping Social Media Creatives
+2026-12-04T17:17Z drop freelancer:40850616 no stack keyword | Looking for Strategic Marketing & Brand Leadership Partners for Future AI Chip V
+2026-12-04T17:17Z drop freelancer:40850629 block keyword: pcb | PLC Automation for High-Speed Carton Labeller
+2026-12-04T17:17Z drop freelancer:40850628 too many bids | Budget Education Consultancy Website
+2026-12-04T17:17Z drop freelancer:40850623 too many bids | Handwritten Images Re-Typed PDF
+2026-12-04T17:17Z drop freelancer:40850615 too many bids | Facebook & Instagram Ad Content
