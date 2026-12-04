@@ -8281,3 +8281,6 @@
 2026-12-04T02:14Z drop freelancer:40849472 no stack keyword | Professional Photo Editing
 2026-12-04T02:18Z run scored scores=0 known=0 unknown=0 candidates=0
 2026-12-04T02:19Z run collect agy=alive queued=1 fallback=0/0 waiting=1 fresh=1 kept=1 night=0 held=0 boards=0 scored=0 unscored=0 alerts=0 sent=0
+2026-12-04T02:20Z score 1 - himalayas:https://himalayas.app/companies/kyra/jobs/campaign-manager-sports-entertainment-us-est | Kyra: Campaign Manager, Sports & Entertainment (US EST) | https://himalayas.app/companies/kyra/jobs/campaign-manager-sports-entertainment-us-est?utm_source=api
+2026-12-04T02:20Z score 1 - himalayas:https://himalayas.app/companies/propelus/jobs/data-partnerships-manager-remote-us-3397373603 | Propelus: Data Partnerships Manager (Remote - US) | https://himalayas.app/companies/propelus/jobs/data-partnerships-manager-remote-us-3397373603?utm_source=api
+2026-12-04T02:20Z run poll agy=alive queued=0 fallback=0/0 waiting=1 fresh=22 kept=2 night=0 held=0 boards=2 scored=2 unscored=0 alerts=0 sent=0 dropped: location=10, block keyword=5, risk=2, no stack keyword=2, full-time only=1 by source: remoteok[location=1] himalayas[location=9, block keyword=4, risk=2, no stack keyword=2, full-time only=1] vlance[block keyword=1]
