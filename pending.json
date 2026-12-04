@@ -1,5 +1,49 @@
 {
  "note": "Freelancer jobs waiting for the agy first-pass score. Job data only.",
  "agyAliveAt": 1796367241,
- "jobs": []
+ "jobs": [
+  {
+   "job": {
+    "url": "https://www.freelancer.com/projects/french-translator/Translators-Needed-following-languages",
+    "title": "Translators Needed of following languages: hinese, spanish, french, arabic, hindi, bengli, portugues, indonesian, swahili",
+    "description": "https://docs.google.com/spreadsheets/d/1oAys3g_QXefZOWLcHHAXgBoDvOWrkEx2eH5u_Mtjv8I/edit?usp=sharing\n\nWe are putting together a multi-language crossword puzzle project and looking for translators of the following languages–Chinese, Spanish, Hindi, Arabic, Bengali, French, Portuguese, Indonesian, Swahili. \n\nThe attached Google Spreadsheets file contains words and phrases in four columns 193 rows long. (As of now, the crossword puzzle project extends to 1,256 rows and is growing.) \n\nColumn A shows puzzle solutions, all three-letter words, and Columns B, C and D show English words and phrases that are be translated into the different languages listed above.\n\nJob description\n\nTranslate the English clues in Columns B, C and D. Some of the C columns and almost all of those in the D need paraphrasing.\n\nWhen two or three identical English clues appear in a row, translate the first one and paraphrase the second and, if applicable, third ones according to the English proficiency of target users defined as follows:\n\nElementary \n \tthose familiar with common meanings of the 3-letter English solutions implied in the translations of the Column-B clues;\n\n Intermediary\nthose knowledgeable of varying meanings and different parts of speech of the 3-letter solutions implied in the translations or paraphrases of the Column-C clues;\n\nAdvanced \nthose aware of common English idiomatic expressions containing the solutions implied in the  paraphrases of the Column-D clues.\n\nTips on constructing “good” clues\n\nThe succinct the clues are, the better\n\nConstruct clues that are mostly made of daily expressions so that the intended users will quickly realize that the puzzles are an easy and fun way to hone their English knowledge and skills.\n\nHow the English words and phrases are constructed\n\nVerbs and adjectives are predominantly used as they are more versatile in meaning than nouns.\n\nThe character “~” is used in place of “someone” or “something” to make the clues short.\n\nAlso,  articles, “a”, “an” and “the” are omitted when an article starts the clue, as in “Big ask”, “Whale cub”. \n\nPronouns are skipped in normal statements for brevity unless required for clarity’s sake.\n\nEmphatic statements and command phrases are differentiated from normal statements with a “!” at the end. \n\nSame clues are intentionally used in constructing a family of clues to highlight the versatility of their meaning in different languages (I.e. “yes-man”, “get one’s sea leg”, “oil the wheels”).\n\nPlease reply with ",
+    "budgetType": "fixed",
+    "budgetMinUsd": 250,
+    "budgetMaxUsd": 750,
+    "bidCount": 0,
+    "location": null,
+    "employmentType": null,
+    "postedAt": 1796367566,
+    "tags": [
+     "Indonesian Translator",
+     "Spanish Translator",
+     "French Translator",
+     "Portuguese Translator",
+     "Simplified Chinese Translator",
+     "Arabic Translator",
+     "Hindi Translator",
+     "Bengali Translator",
+     "Swahili Translator"
+    ],
+    "source": "freelancer",
+    "id": "40849856",
+    "avgBid": null,
+    "avgBidUsd": null,
+    "escrow": false,
+    "currency": null,
+    "client": {
+     "paymentVerified": true,
+     "depositMade": true,
+     "identityVerified": false,
+     "registeredAt": 1789732800,
+     "reviews": 0,
+     "rating": 0,
+     "completed": 0,
+     "country": "United States"
+    },
+    "key": "freelancer:40849856"
+   },
+   "queuedAt": 1796367613
+  }
+ ]
 }
