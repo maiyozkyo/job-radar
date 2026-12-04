@@ -1,54 +1,5 @@
 {
  "note": "Freelancer jobs waiting for the agy first-pass score. Job data only.",
- "agyAliveAt": 1796378761,
- "jobs": [
-  {
-   "job": {
-    "url": "https://www.freelancer.com/projects/css/Job-Portal-Updates-Fixes-40850111",
-    "title": "Job Portal Updates and UI Fixes -- 2",
-    "description": "Project Title\n\nWebsite Developer Required – Minor Updates & Fixes to Existing Job Portal\n\nProject Description\n\nWe are looking for a web developer to make minor updates and improvements to an existing job portal website.\n\nThe tasks may include:\n\n* Logo replacement and minor branding updates.\n* UI/UX adjustments and design improvements.\n* Text, image and content updates.\n* CSS fixes and alignment corrections.\n* Minor responsive design fixes.\n* Small functionality updates and bug fixes.\n* General website polishing and improvements.\n\nRequired Skills\n\n* Good knowledge of HTML, CSS and JavaScript.\n* React.js / Next.js experience is preferred.\n* Previous experience working on job portals or recruitment platforms would be an advantage.\n* Ability to understand existing code and make quick modifications.\n\nProject Details\n\n* Duration: 2–3 Hours\n* Project Type: Small Fixed-Price Task\n* Availability: Immediate\n\nPlease share your portfolio and examples of websites or job portals you have previously worked on.",
-    "budgetType": "fixed",
-    "budgetMinUsd": 6.45,
-    "budgetMaxUsd": 16.13,
-    "bidCount": 15,
-    "location": null,
-    "employmentType": null,
-    "postedAt": 1796378794,
-    "tags": [
-     "PHP",
-     "JavaScript",
-     "Website Design",
-     "CSS",
-     "HTML",
-     "React.js",
-     "Web Development",
-     "Next.js"
-    ],
-    "source": "freelancer",
-    "id": "40850111",
-    "avgBid": 1124,
-    "avgBidUsd": 12.09,
-    "escrow": false,
-    "currency": {
-     "code": "INR",
-     "sign": "₹",
-     "usdRate": 0.010754,
-     "min": 600,
-     "max": 1500
-    },
-    "client": {
-     "paymentVerified": true,
-     "depositMade": false,
-     "identityVerified": false,
-     "registeredAt": 1792584000,
-     "reviews": 0,
-     "rating": 0,
-     "completed": 0,
-     "country": "India"
-    },
-    "key": "freelancer:40850111"
-   },
-   "queuedAt": 1796378938
-  }
- ]
+ "agyAliveAt": 1796379001,
+ "jobs": []
 }
