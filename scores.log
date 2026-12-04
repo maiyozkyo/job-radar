@@ -8710,3 +8710,8 @@
 2026-12-04T10:15Z drop freelancer:40850118 no stack keyword | Nursing Study Platform Content Creation
 2026-12-04T10:15Z drop freelancer:40850121 no stack keyword | Native Greek Voice Recording
 2026-12-04T10:20Z run scored scores=0 known=0 unknown=0 candidates=0
+2026-12-04T10:20Z score 7 4h vlance:94999 | Cài đặt trọn gói n8n (Docker Compose) bảo mật & sao lưu tự động trên VPS | https://www.vlance.vn/viec-freelance/cai-dat-tron-goi-n8n-docker-compose-bao-mat-sao-luu-tu-dong-tren-vps
+2026-12-04T10:20Z run poll agy=alive queued=2 fallback=0/0 waiting=2 fresh=7 kept=3 night=0 held=0 boards=0 scored=1 unscored=0 alerts=1 sent=1 dropped: block keyword=3, client=1 by source: freelancer[block keyword=2, client=1] remoteok[block keyword=1]
+2026-12-04T10:20Z drop freelancer:40850132 block keyword: video editing | AI-Generated Corporate Video
+2026-12-04T10:20Z drop freelancer:40850129 client: no deposit, new account | Rancang Bisnis Sosial Media
+2026-12-04T10:20Z drop freelancer:40850130 block keyword: autocad | Design Complete Utility Manhole
