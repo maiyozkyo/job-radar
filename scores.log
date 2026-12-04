@@ -9305,3 +9305,14 @@
 2026-12-04T22:00Z run poll quiet agy=alive queued=0 fallback=0/0 waiting=0 fresh=0 kept=0 night=0 held=0 boards=0 scored=0 unscored=0 alerts=0 sent=0
 2026-12-04T22:02Z run scored scores=0 known=0 unknown=0 candidates=0
 2026-12-04T22:14Z run scored scores=0 known=0 unknown=0 candidates=0
+2026-12-04T22:20Z run poll quiet agy=alive queued=0 fallback=0/0 waiting=0 fresh=10 kept=0 night=0 held=0 boards=0 scored=0 unscored=0 alerts=0 sent=0 dropped: block keyword=5, no stack keyword=4, hourly below floor=1 by source: freelancer[block keyword=5, no stack keyword=4, hourly below floor=1]
+2026-12-04T22:20Z drop freelancer:40850927 block keyword: video editing | Realistic AI Spokesperson Shorts
+2026-12-04T22:20Z drop freelancer:40850919 block keyword: video editing | Realistic Comedy Face-Voice Swap
+2026-12-04T22:20Z drop freelancer:40850913 block keyword: webflow | Creación Web Informativa Empresarial
+2026-12-04T22:20Z drop freelancer:40850924 no stack keyword | Tarot Deck Prepress Production Setup
+2026-12-04T22:20Z drop freelancer:40850929 block keyword: sales | US Cold Caller Appointment Setter
+2026-12-04T22:20Z drop freelancer:40850928 hourly below floor | Landing Page Chat WhatsApp
+2026-12-04T22:20Z drop freelancer:40850921 no stack keyword | Metal Shed Foundation
+2026-12-04T22:20Z drop freelancer:40850923 block keyword: solidworks | Long-Term SolidWorks Furniture Modeling
+2026-12-04T22:20Z drop freelancer:40850922 no stack keyword | Cookbook PDF Letter-Size Conversion
+2026-12-04T22:20Z drop freelancer:40850920 no stack keyword | Vintage Garage Mechanic T-Shirt Design
