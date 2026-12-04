@@ -8922,3 +8922,7 @@
 2026-12-04T14:20Z run poll agy=alive queued=0 fallback=0/0 waiting=1 fresh=0 kept=0 night=0 held=0 boards=0 scored=0 unscored=0 alerts=0 sent=0
 2026-12-04T14:21Z agyscore 1 - freelancer:40850415 wait=3m | Temu Order Review and Tracking | https://www.freelancer.com/projects/customer-service/Temu-Order-Review-Tracking
 2026-12-04T14:21Z run scored scores=1 known=1 unknown=0 candidates=0
+2026-12-04T14:24Z run collect agy=alive queued=1 fallback=0/0 waiting=1 fresh=4 kept=1 night=0 held=0 boards=0 scored=0 unscored=0 alerts=0 sent=0 dropped: no stack keyword=1, hourly below floor=1, block keyword=1 by source: freelancer[no stack keyword=1, hourly below floor=1, block keyword=1]
+2026-12-04T14:24Z drop freelancer:40850421 no stack keyword | Badminton Poster
+2026-12-04T14:24Z drop freelancer:40850416 hourly below floor | Custom Public Polling Platform
+2026-12-04T14:24Z drop freelancer:40850419 block keyword: sales | Marketing Contact Discovery Calls
