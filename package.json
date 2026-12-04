@@ -8,6 +8,8 @@
     "test": "node --test",
     "poll": "node src/main.js poll",
     "digest": "node src/main.js digest",
+    "collect": "node src/main.js collect",
+    "scored": "node src/main.js scored",
     "check-repo": "node src/check-repo.js",
     "selftest": "node src/selftest.js",
     "job": "node src/one.js"

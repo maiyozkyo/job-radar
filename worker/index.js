@@ -1,6 +1,7 @@
 // Cloudflare Worker (free plan) with three jobs:
 // 1. Every minute: look for new matching Freelancer projects and, if any,
-//    start the radar workflow at once (it scores and alerts as usual).
+//    start the radar workflow at once (it scores and alerts as usual; with
+//    agyScoring on, in collect mode: the jobs wait for the laptop's agy score).
 // 2. Telegram webhook, taps: when the user taps ✅ on an alert, place that
 //    bid through the official Freelancer API. Nothing is bid without a tap.
 //    ❌ deletes the alert.
@@ -24,7 +25,10 @@ const nowSec = () => Math.floor(Date.now() / 1000);
 export async function fastPoll(env, fetchFn = fetch, now = nowSec()) {
   // At most one run per `workerMinDispatchMin` minutes. Skipped projects are not marked seen here,
   // and the poll run (cron-job.org every 10 min) dedupes on its own state, so nothing is lost.
-  const gap = (config.workerMinDispatchMin ?? 20) * 60;
+  // agy scoring on: a cheap `collect` run (Freelancer only, no Claude unless agy is down) every
+  // collectMinDispatchMin, so jobs reach the laptop's agy scorer while their bid slots are open.
+  const agy = config.agyScoring?.enabled === true;
+  const gap = (agy ? config.agyScoring.collectMinDispatchMin ?? 6 : config.workerMinDispatchMin ?? 20) * 60;
   const last = Number(await env.RADAR_KV.get('lastDispatch')) || 0;
   if (now - last < gap) return 0;
   const queries = querySlice(config.freelancerQueries, now);
@@ -32,7 +36,7 @@ export async function fastPoll(env, fetchFn = fetch, now = nowSec()) {
   const seen = JSON.parse((await env.RADAR_KV.get('seen')) ?? '{}');
   const { fresh, seen: next } = pickFresh(jobs, seen, now, config);
   if (!fresh.length) return 0;
-  await dispatch(env, { mode: 'poll' }, fetchFn);
+  await dispatch(env, { mode: agy ? 'collect' : 'poll' }, fetchFn);
   await env.RADAR_KV.put('seen', JSON.stringify(next));
   await env.RADAR_KV.put('lastDispatch', String(now));
   return fresh.length;

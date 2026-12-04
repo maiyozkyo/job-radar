@@ -8,12 +8,16 @@ on:
   workflow_dispatch:
     inputs:
       mode:
-        description: poll, digest, selftest (checks Claude only), or job (alert for one Freelancer link)
+        description: poll, digest, selftest (checks Claude only), job (alert for one Freelancer link), collect (Freelancer only, jobs wait for agy) or scored (agy scores from the laptop)
         type: choice
-        options: [poll, digest, selftest, job]
+        options: [poll, digest, selftest, job, collect, scored]
         default: poll
       job:
         description: Freelancer project link or id, or paste:<key> for a message sent to the bot (mode job only)
+        type: string
+        required: false
+      payload:
+        description: 'mode scored only: agy first-pass scores, JSON {"aliveAt":unix,"scores":[{"k":"freelancer:123","s":7,"h":4}]} (keys, scores, hours only)'
         type: string
         required: false
 
@@ -89,6 +93,8 @@ jobs:
           # Passed as data, never pasted into the script. For a message sent
           # to the bot it is only "paste:<key>"; the text is read from the Worker.
           JOB: ${{ inputs.job }}
+          # Mode scored: validated in src/agy.js (Freelancer keys, scores, hours; no free text).
+          PAYLOAD: ${{ inputs.payload }}
           WORKER_URL: ${{ secrets.WORKER_URL }}
           PASTE_TOKEN: ${{ secrets.PASTE_TOKEN }}
 
@@ -101,6 +107,7 @@ jobs:
           [ -f state.json ] || exit 0
           git add state.json
           [ -f scores.log ] && git add scores.log
+          [ -f pending.json ] && git add pending.json
           git diff --cached --quiet && exit 0
           git commit -m "state: $MODE $(date -u +%Y-%m-%dT%H:%MZ)"
           remote="https://x-access-token:${TOKEN}@github.com/${GITHUB_REPOSITORY}.git"

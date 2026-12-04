@@ -22,9 +22,10 @@ export const RATE_LIMITS = { remotive: 6 * 3600, jobicy: 62 * 60 };
  * never thrown. Reddit runs only when its API keys are in `env`.
  * `lastFetch` (from state) is updated in place for rate-limited
  * sources, also when the call fails, so a broken API is not hammered.
+ * `only` (names) limits the run to those sources (collect mode: ['freelancer']).
  * @returns {Promise<{ jobs: import('../job.js').Job[], errors: string[], okSources: string[] }>}
  */
-export async function fetchAll(config, fetchFn = fetch, now = Math.floor(Date.now() / 1000), lastFetch = {}, env = process.env) {
+export async function fetchAll(config, fetchFn = fetch, now = Math.floor(Date.now() / 1000), lastFetch = {}, env = process.env, only = null) {
   const sources = {
     freelancer: () => fetchFreelancer(config, fetchFn),
     hn: () => fetchHn(fetchFn, now),
@@ -38,7 +39,7 @@ export async function fetchAll(config, fetchFn = fetch, now = Math.floor(Date.no
   };
   if (hasRedditKeys(env)) sources.reddit = () => fetchReddit(env, fetchFn);
   const due = (name) => !(name in RATE_LIMITS) || now - (lastFetch[name] ?? 0) >= RATE_LIMITS[name];
-  const names = Object.keys(sources).filter(due);
+  const names = Object.keys(sources).filter((n) => !only || only.includes(n)).filter(due);
   for (const name of names) if (name in RATE_LIMITS) lastFetch[name] = now;
   const results = await Promise.allSettled(names.map((n) => sources[n]()));
   const jobs = [];

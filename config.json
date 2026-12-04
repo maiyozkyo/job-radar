@@ -469,5 +469,15 @@
     7
   ],
   "opusRedraftScore": null,
-  "workerMinDispatchMin": 20
+  "workerMinDispatchMin": 20,
+  "agyScoring": {
+    "enabled": false,
+    "shadow": false,
+    "graceMin": 8,
+    "heartbeatMin": 15,
+    "maxClaudeFallback": 10,
+    "agyMinScore": 6,
+    "maxQueueMin": 180,
+    "collectMinDispatchMin": 6
+  }
 }

@@ -9,6 +9,7 @@ import { formatAlertHtml, formatDigest, formatUnscored, sendMessage } from './te
 import { fetchFreelancerStatus } from './sources/freelancer.js';
 import { dayGmt7, isQuiet } from './night.js';
 import { clientAdjustedScore, clientDropReport, clientQualityDrop } from './client.js';
+import { agyAlive, agyOpts, applyScores, loadQueue, parsePayload, queueJobs, saveQueue, takeFallback } from './agy.js';
 
 const MAX_DIGEST = 10;
 const MAX_DIGEST_SCORING = 40;
@@ -225,10 +226,42 @@ function takeBoardBatch(state) {
   return picks;
 }
 
-async function poll(state, deps, log) {
+/**
+ * agy first pass (src/agy.js), when `q` is given: new Freelancer jobs wait in
+ * the queue while the laptop's agy scorer is alive (shadow: a copy waits and
+ * Claude scores as before). Returns the urgent jobs Claude scores in this run:
+ * the others, plus queued jobs past graceMin (or all, agy down), re-checked.
+ */
+async function agyRoute(q, urgent, deps, log) {
+  const { config, now } = deps;
+  const opts = agyOpts(config);
+  const fl = urgent.filter((j) => j.source === 'freelancer');
+  if (!opts.enabled) {
+    queueJobs(q, fl, now, opts);
+    const { expired } = takeFallback(q, now, { ...opts, maxClaudeFallback: 0 }, true);
+    return { jobs: urgent, note: ` agy=shadow queued=${fl.length} waiting=${q.jobs.length}${expired.length ? ` expired=${expired.length}` : ''}` };
+  }
+  const alive = agyAlive(q, now, opts);
+  let rest = urgent;
+  if (alive) {
+    queueJobs(q, fl, now, opts);
+    rest = urgent.filter((j) => j.source !== 'freelancer');
+  }
+  const fb = takeFallback(q, now, opts, alive);
+  for (const j of fb.expired) log.push(`${stamp(now)} agy expired ${j.key} | ${j.title.slice(0, 80)}`);
+  let fallback = fb.jobs;
+  if (fallback.length) {
+    const checked = await openNow(fallback, deps);
+    fallback = checked.jobs.filter((j) => filterJob(j, config, now).keep);
+  }
+  return { jobs: [...rest, ...fallback], note: ` agy=${alive ? 'alive' : 'down'} queued=${alive ? fl.length : 0} fallback=${fallback.length}/${fb.jobs.length} waiting=${q.jobs.length}${fb.expired.length ? ` expired=${fb.expired.length}` : ''}` };
+}
+
+async function poll(state, deps, log, q = null, collect = false) {
   const { config, now } = deps;
   state.lastFetch ??= {};
-  const { jobs, errors, okSources } = await deps.fetchAll(config, undefined, now, state.lastFetch);
+  // collect (Worker-started while agy scoring is on): Freelancer only; the cron poll covers the other sources.
+  const { jobs, errors, okSources } = await deps.fetchAll(config, undefined, now, state.lastFetch, undefined, collect ? ['freelancer'] : undefined);
   const { fresh, firstRun } = takeNew(state, jobs, now, okSources);
   if (firstRun) {
     await deps.sendMessage('✅ Job radar đã chạy lần đầu, bắt đầu theo dõi.');
@@ -237,7 +270,8 @@ async function poll(state, deps, log) {
 
   const results = fresh.map((j) => filterJob(j, config, now));
   const kept = fresh.filter((_, i) => results[i].keep);
-  const urgent = kept.filter(isUrgent);
+  const routed = q ? await agyRoute(q, kept.filter(isUrgent), deps, log) : { jobs: kept.filter(isUrgent), note: '' };
+  const urgent = routed.jobs;
   state.pending = [...state.pending, ...kept.filter((j) => !isUrgent(j))].sort(newestFirst).slice(0, MAX_PENDING);
 
   // Quiet hours: urgent jobs are scored now and the good ones held for the
@@ -247,7 +281,7 @@ async function poll(state, deps, log) {
   const report = countClientDrops(state, results, now, quiet);
   const nightScored = quiet ? await holdNight(state, urgent, deps, log) : 0;
   const morning = !quiet && (state.night.length || state.nightAlerts.length) ? await morningBatch(state, deps, log) : [];
-  const boards = quiet ? [] : takeBoardBatch(state);
+  const boards = quiet || collect ? [] : takeBoardBatch(state);
   // One Claude call for both: board jobs alert at the same score as urgent ones.
   const scoredRun = await scoreUrgent(quiet ? [] : [...urgent, ...boards], deps, log);
   const { alerts, warning: unscoredWarning } = scoredRun;
@@ -264,9 +298,44 @@ async function poll(state, deps, log) {
   ];
   if (messages.length && errors.length) messages[0] += `\n\n⚠️ Nguồn lỗi: ${errors.join('; ')}`;
   for (const text of messages) await deps.sendMessage(text);
-  log.push(`${stamp(now)} run poll${quiet ? ' quiet' : ''} fresh=${fresh.length} kept=${kept.length} night=${state.night.length} held=${state.nightAlerts.length} boards=${boards.length} scored=${quiet ? nightScored : urgent.length + boards.length - scoredRun.unscored.length} unscored=${scoredRun.unscored.length} alerts=${alerts.length} sent=${messages.length}`
+  log.push(`${stamp(now)} run ${collect ? 'collect' : 'poll'}${quiet ? ' quiet' : ''}${routed.note} fresh=${fresh.length} kept=${kept.length} night=${state.night.length} held=${state.nightAlerts.length} boards=${boards.length} scored=${quiet ? nightScored : urgent.length + boards.length - scoredRun.unscored.length} unscored=${scoredRun.unscored.length} alerts=${alerts.length} sent=${messages.length}`
     + `${errors.length ? ` errors=${errors.join('; ')}` : ''}${results.length > kept.length ? ` dropped: ${dropSummary(results)} by source: ${dropBySource(fresh, results)}` : ''}`);
   for (const line of freelancerDropLines(fresh, results)) log.push(`${stamp(now)} ${line}`);
+  return messages.length;
+}
+
+/**
+ * Mode `scored`: agy's first-pass scores from the laptop (deps.payload). Every
+ * scored job leaves the queue and is logged as an `agyscore` line; jobs at or
+ * above agyMinScore that are still open and within the bid limit are scored
+ * again by Claude, who writes the proposal, and alert at alertScore with the
+ * ✅ Bid button as in a poll (quiet hours: held for the morning). Shadow: logged only.
+ */
+async function scoredMode(state, deps, log, q) {
+  const { config, now } = deps;
+  const opts = agyOpts(config);
+  const payload = parsePayload(deps.payload);
+  if (!payload) { log.push(`${stamp(now)} run scored bad payload`); return 0; }
+  if (!opts.enabled && !opts.shadow) { log.push(`${stamp(now)} run scored off (agyScoring disabled) scores=${payload.scores.length}`); return 0; }
+  const { candidates, lines, unknown } = applyScores(q, payload, now, opts);
+  for (const l of lines) { console.log(l); log.push(`${stamp(now)} ${l}`); }
+  const head = `${stamp(now)} run scored${opts.enabled ? '' : ' shadow'} scores=${payload.scores.length} known=${lines.length} unknown=${unknown} candidates=${candidates.length}`;
+  if (!opts.enabled || !candidates.length) { log.push(head); return 0; }
+
+  const checked = await openNow(candidates.map((c) => c.job), deps);
+  const jobs = checked.jobs.filter((j) => filterJob(j, config, now).keep);
+  if (isQuiet(config, now)) {
+    const n = await holdNight(state, jobs, deps, log);
+    log.push(`${head} open=${jobs.length} quiet scored=${n} held=${state.nightAlerts.length}`);
+    return 0;
+  }
+  const { alerts, unscored, warning } = await scoreUrgent(jobs, deps, log);
+  const messages = [
+    ...alerts.map((a) => formatAlertHtml(a.job, a.scored, undefined, now)),
+    ...(unscored.length ? [formatUnscored(unscored, warning)] : []),
+  ];
+  for (const text of messages) await deps.sendMessage(text);
+  log.push(`${head} open=${jobs.length}${checked.note ? ' status=unchecked' : ''} alerts=${alerts.length} unscored=${unscored.length} sent=${messages.length}`);
   return messages.length;
 }
 
@@ -300,20 +369,27 @@ async function digest(state, deps, log) {
 /**
  * State is saved only after every message went out, so a Telegram outage
  * means the next run retries instead of losing jobs.
- * @param {'poll'|'digest'} mode
+ * pending.json (agy queue) is read and written only while agyScoring is on (enabled or shadow).
+ * @param {'poll'|'digest'|'collect'|'scored'} mode
  */
 export async function run(mode, deps) {
   const state = loadState(deps.stateDir);
+  const opts = agyOpts(deps.config);
+  const q = opts.enabled || opts.shadow ? loadQueue(deps.stateDir) : null;
   const log = [];
-  const sent = mode === 'digest' ? await digest(state, deps, log) : await poll(state, deps, log);
+  let sent;
+  if (mode === 'digest') sent = await digest(state, deps, log);
+  else if (mode === 'scored') sent = await scoredMode(state, deps, log, q ?? loadQueue(deps.stateDir));
+  else sent = await poll(state, deps, log, q, mode === 'collect');
   prune(state, deps.now);
   saveState(deps.stateDir, state);
+  if (q) saveQueue(deps.stateDir, q);
   appendLog(deps.stateDir, log);
   return { sent };
 }
 
 if (import.meta.url === pathToFileURL(process.argv[1] ?? '').href) {
-  const mode = process.argv[2] === 'digest' ? 'digest' : 'poll';
+  const mode = ['digest', 'collect', 'scored'].includes(process.argv[2]) ? process.argv[2] : 'poll';
   const env = process.env;
   for (const name of ['TELEGRAM_BOT_TOKEN', 'TELEGRAM_CHAT_ID']) {
     if (!env[name]) { console.error(`missing ${name}`); process.exit(1); }
@@ -323,6 +399,8 @@ if (import.meta.url === pathToFileURL(process.argv[1] ?? '').href) {
     config: loadConfig(),
     env,
     now: Math.floor(Date.now() / 1000),
+    // Mode scored: agy's scores from the laptop, given as workflow input (never pasted into a script).
+    payload: env.PAYLOAD,
     fetchAll,
     scoreJobs,
     freelancerStatus: (ids) => fetchFreelancerStatus(ids),
