@@ -1,5 +1,48 @@
 {
  "note": "Freelancer jobs waiting for the agy first-pass score. Job data only.",
  "agyAliveAt": 1796416441,
- "jobs": []
+ "jobs": [
+  {
+   "job": {
+    "url": "https://www.freelancer.com/projects/full-stack-development/DESARROLLADOR-FULL-STACK-SENIOR-VIETNAM",
+    "title": "DESARROLLADOR FULL-STACK SENIOR – VIETNAM / ASIA",
+    "description": "Buscamos un desarrollador Full-Stack con experiencia para crear una plataforma internacional de comercio electrónico similar a eBay, con un sistema de subastas integrado.\n\nRequisitos del proyecto:\n\n- Marketplace multivendedor con tiendas independientes.\n- Panel para cada negocio donde pueda publicar y administrar sus productos.\n- Sistema de creación de subastas y ofertas en tiempo real.\n- Identificación automática de ganadores y cierre de subastas.\n- Panel de administrador con control total de la plataforma.\n- Registro de compradores y vendedores.\n- Pagos en USDT mediante Binance Pay y billeteras blockchain.\n- Plataforma multidioma: español, inglés, portugués, francés y otros idiomas.\n- Gestión de productos, pedidos, comisiones y transacciones.\n- Diseño adaptable a computadores y dispositivos móviles.\n\nConocimientos requeridos: React, Next.js, Node.js, PostgreSQL, WebSockets, integración de API y Blockchain/USDT.\n\nExperiencia: mínimo 3 años y experiencia demostrable desarrollando marketplaces y sistemas de subastas.\n\nEnviar portafolio, proyectos anteriores, tiempo estimado de desarrollo y cotización total.\n\nModalidad: trabajo freelance remoto. Buscamos un desarrollador profesional o equipo de desarrollo para una colaboración a largo plazo.",
+    "budgetType": "fixed",
+    "budgetMinUsd": 30,
+    "budgetMaxUsd": 250,
+    "bidCount": 6,
+    "location": null,
+    "employmentType": null,
+    "postedAt": 1796416817,
+    "tags": [
+     "JavaScript",
+     "NoSQL Couch & Mongo",
+     "Node.js",
+     "PostgreSQL",
+     "AngularJS",
+     "Full Stack Development",
+     "API Integration",
+     "Next.js"
+    ],
+    "source": "freelancer",
+    "id": "40850849",
+    "avgBid": 101,
+    "avgBidUsd": 101,
+    "escrow": false,
+    "currency": null,
+    "client": {
+     "paymentVerified": true,
+     "depositMade": false,
+     "identityVerified": false,
+     "registeredAt": 1698840000,
+     "reviews": 0,
+     "rating": 0,
+     "completed": 0,
+     "country": "Colombia"
+    },
+    "key": "freelancer:40850849"
+   },
+   "queuedAt": 1796416827
+  }
+ ]
 }
