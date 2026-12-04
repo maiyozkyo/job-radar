@@ -1,5 +1,54 @@
 {
  "note": "Freelancer jobs waiting for the agy first-pass score. Job data only.",
  "agyAliveAt": 1796400121,
- "jobs": []
+ "jobs": [
+  {
+   "job": {
+    "url": "https://www.freelancer.com/projects/ai-development/Developer-Seeks-Partner-the-United",
+    "title": "AI Developer Seeks a Partner in the United States or Canada",
+    "description": "Summary\nTell me about a client project you’ve helped make succesful. I’m interested in how you listen, ask questions and keep work on track. That’s the side of an AI and software business I’d like a partner to lead.\n\nThere’s room for one person based in the United States or Canada. I bring six years of AI experience and would take responsibility for technical planning, development and delivery.\n\nYour part would involve finding relevent opportunities, speaking with clients, preparing proposals and keeping projects moving. Coding knowledge is optional. You’d have an equal voice in choosing our direction and the work we accept.\n\nCustomers would meet both of us and know our roles and locations. Account ownership would stay separate, with project access managed through team tools. We’d put our duties, ownership of the work, privacy and a way to leave the partnership into a written agreement.\n\nSuggest a time to talk in the next few days, and we can exchange work examples. A small first project would give us a chance to try working together before making longer plans.\n\nBegin your application with \"UNDERSTAND\" so I know you’ve read this through.\nAn application without that line will be passed over.\nThank you",
+    "budgetType": "fixed",
+    "budgetMinUsd": 1626.35,
+    "budgetMaxUsd": 3252.71,
+    "bidCount": 14,
+    "location": null,
+    "employmentType": null,
+    "postedAt": 1796400429,
+    "tags": [
+     "Project Management",
+     "AI Consulting",
+     "AI Chatbot Development",
+     "AI Model Development",
+     "AI Development",
+     "AI Integration",
+     "AI Automation",
+     "AI Strategy"
+    ],
+    "source": "freelancer",
+    "id": "40850562",
+    "avgBid": 1826.0714285714287,
+    "avgBidUsd": 1979.89,
+    "escrow": false,
+    "currency": {
+     "code": "EUR",
+     "sign": "€",
+     "usdRate": 1.084236,
+     "min": 1500,
+     "max": 3000
+    },
+    "client": {
+     "paymentVerified": true,
+     "depositMade": true,
+     "identityVerified": false,
+     "registeredAt": 1792497600,
+     "reviews": 0,
+     "rating": 0,
+     "completed": 0,
+     "country": "United States"
+    },
+    "key": "freelancer:40850562"
+   },
+   "queuedAt": 1796400478
+  }
+ ]
 }
