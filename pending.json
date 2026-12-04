@@ -1,5 +1,56 @@
 {
  "note": "Freelancer jobs waiting for the agy first-pass score. Job data only.",
  "agyAliveAt": 1796384881,
- "jobs": []
+ "jobs": [
+  {
+   "job": {
+    "url": "https://www.freelancer.com/projects/english-tutoring/Client-Liaison-for-Dev-Team",
+    "title": "U.S. Client Liaison for Dev Team",
+    "description": "I lead a software-development team in Spain that mainly targets the U.S. market, and I’m looking for a native-level English speaker already based in the United States to act as our on-call liaison during prospect calls.\n\nWhat you’ll actually do  \n• Before each meeting I’ll share a short script and background on the prospect. You’ll review it, polish the wording so it sounds natural, and come prepared to present.  \n• During live video calls with small businesses and startups you’ll introduce the team, walk them through our capabilities, and keep the conversation flowing smoothly. The focus is on explaining services and answering initial questions rather than hard-selling or closing.  \n• Typical topics include custom web & mobile application development, AI-driven automation and system integrations, plus design, product planning, and ongoing support—so you should feel comfortable guiding founders through those areas at a high level.  \n• After each call a quick written recap of next steps would be appreciated.\n\nYou’ll need a reliable computer or laptop with a working camera, a professional setting for video, and the confidence to speak clearly on Zoom, Google Meet or similar platforms.\n\nIf you’re articulate, friendly, and enjoy translating tech talk into plain English, I’d love to hear how you can help us build stronger first impressions with future clients.",
+    "budgetType": "hourly",
+    "budgetMinUsd": 19.45,
+    "budgetMaxUsd": 38.9,
+    "bidCount": 5,
+    "location": null,
+    "employmentType": null,
+    "postedAt": 1796384919,
+    "tags": [
+     "Marketing",
+     "Technical Writing",
+     "Virtual Assistant",
+     "English (US) Translator",
+     "Content Writing",
+     "Customer Service",
+     "Compliance and Safety Procedures Writer",
+     "English Teaching",
+     "English Tutoring",
+     "Voice Acting"
+    ],
+    "source": "freelancer",
+    "id": "40850229",
+    "avgBid": 24.2,
+    "avgBidUsd": 26.15,
+    "escrow": false,
+    "currency": {
+     "code": "EUR",
+     "sign": "€",
+     "usdRate": 1.080672,
+     "min": 18,
+     "max": 36
+    },
+    "client": {
+     "paymentVerified": true,
+     "depositMade": false,
+     "identityVerified": false,
+     "registeredAt": 1789992000,
+     "reviews": 0,
+     "rating": 0,
+     "completed": 0,
+     "country": "Spain"
+    },
+    "key": "freelancer:40850229"
+   },
+   "queuedAt": 1796385299
+  }
+ ]
 }
