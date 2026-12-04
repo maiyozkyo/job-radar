@@ -8213,3 +8213,14 @@
 2026-12-04T00:00Z drop freelancer:40849344 too many bids | High Volume People Data Scraper
 2026-12-04T00:00Z drop freelancer:40849342 no stack keyword | Background Editing for 24 Photos
 2026-12-04T00:00Z drop freelancer:40845419 too many bids | Polish Job Profile Photo & Intro
+2026-12-04T00:20Z score 1 - himalayas:https://himalayas.app/companies/entrepreneur-cooperative/jobs/accounts-payable-accountant-junior-level | Entrepreneur Cooperative: Accounts Payable Accountant – Junior Level | https://himalayas.app/companies/entrepreneur-cooperative/jobs/accounts-payable-accountant-junior-level?utm_source=api
+2026-12-04T00:20Z score 1 - himalayas:https://himalayas.app/companies/centurylink/jobs/senior-director-security-ai-transformation-remote-us | CenturyLink: Senior Director, Security & AI Transformation (Remote, US) | https://himalayas.app/companies/centurylink/jobs/senior-director-security-ai-transformation-remote-us?utm_source=api
+2026-12-04T00:20Z score 1 - remoteok:1138477 | Wordbank: Freelance AV QC Technician | https://remoteOK.com/remote-jobs/remote-freelance-av-qc-technician-wordbank-1138477
+2026-12-04T00:20Z score 1 - remoteok:1138470 | ClickHouse: Engagement Manager - APJ | https://remoteOK.com/remote-jobs/remote-engagement-manager-apj-clickhouse-1138470
+2026-12-04T00:20Z run poll fresh=27 kept=2 night=0 held=0 boards=4 scored=4 unscored=0 alerts=0 sent=0 dropped: full-time only=7, no stack keyword=6, block keyword=5, location=5, hourly below floor=1, risk=1 by source: freelancer[block keyword=3, no stack keyword=2, hourly below floor=1] remoteok[no stack keyword=1] himalayas[full-time only=7, location=5, no stack keyword=3, block keyword=2, risk=1]
+2026-12-04T00:20Z drop freelancer:40847873 hourly below floor | Build SaaS Project Management Platform - 02/12/2026 23:04 EST
+2026-12-04T00:20Z drop freelancer:40849369 block keyword: sales | sales for new site
+2026-12-04T00:20Z drop freelancer:40849362 block keyword: lead generation | Virtual PA for Property Listings
+2026-12-04T00:20Z drop freelancer:40849373 block keyword: video editing | Disney-Style Holiday Greeting Video
+2026-12-04T00:20Z drop freelancer:40849372 no stack keyword | Full-Time Remote Account Support
+2026-12-04T00:20Z drop freelancer:40849361 no stack keyword | Commercial Site Grading Plans
