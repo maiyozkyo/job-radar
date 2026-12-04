@@ -1,5 +1,54 @@
 {
  "note": "Freelancer jobs waiting for the agy first-pass score. Job data only.",
  "agyAliveAt": 1796379721,
- "jobs": []
+ "jobs": [
+  {
+   "job": {
+    "url": "https://www.freelancer.com/projects/shopify-site/Shopify-Store-Modern-Redesign",
+    "title": "Shopify Store Modern Redesign",
+    "description": "I’m ready to overhaul my existing Shopify site so it meets international-level standards and, most importantly, instantly feels modern and trustworthy to visitors. The core theme, page layouts, and visual language all need a fresh, cohesive polish that conveys credibility the moment someone lands on the homepage and carries through every step of the shopping journey.\n\nHere’s what I’m after: you’ll take my current theme and re-work the design—colours, typography, spacing, imagery, and section hierarchy—so it looks clean, up to date, and professional on both desktop and mobile. Every adjustment should respect Shopify best practices, keep load times lean, and ensure the code stays maintainable for future updates.\n\nKey deliverables:  \n• A redesigned theme (or a well-chosen premium theme customised) that reflects an authoritative, trustworthy brand aesthetic.  \n• Fully responsive layouts with intuitive navigation and clear, confidence-building product presentation.  \n• Implementation directly in my Shopify admin—or handed over as a theme file—so I can preview, test, and launch without hiccups.  \n\nIf you bring strong UI/UX expertise, know Liquid, CSS/SCSS, and can finesse details like micro-interactions and checkout styling, let’s talk and get this site looking world-class.",
+    "budgetType": "fixed",
+    "budgetMinUsd": 2688,
+    "budgetMaxUsd": 5376,
+    "bidCount": 20,
+    "location": null,
+    "employmentType": null,
+    "postedAt": 1796379818,
+    "tags": [
+     "Website Design",
+     "CSS",
+     "eCommerce",
+     "HTML",
+     "Shopify Templates",
+     "Shopify",
+     "UX / User Experience",
+     "UI / User Interface"
+    ],
+    "source": "freelancer",
+    "id": "40850136",
+    "avgBid": 437351.65,
+    "avgBidUsd": 4702.4,
+    "escrow": false,
+    "currency": {
+     "code": "INR",
+     "sign": "₹",
+     "usdRate": 0.010752,
+     "min": 250000,
+     "max": 500000
+    },
+    "client": {
+     "paymentVerified": true,
+     "depositMade": true,
+     "identityVerified": false,
+     "registeredAt": 1533470400,
+     "reviews": 0,
+     "rating": 0,
+     "completed": 0,
+     "country": "India"
+    },
+    "key": "freelancer:40850136"
+   },
+   "queuedAt": 1796380021
+  }
+ ]
 }
