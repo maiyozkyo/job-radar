@@ -1,5 +1,48 @@
 {
  "note": "Freelancer jobs waiting for the agy first-pass score. Job data only.",
  "agyAliveAt": 1796351521,
- "jobs": []
+ "jobs": [
+  {
+   "job": {
+    "url": "https://www.freelancer.com/projects/amazon-ads/Optimize-Amazon-Ads-Campaign",
+    "title": "Optimize Amazon Ads Campaign",
+    "description": "My Amazon PPC has drifted off course and I’m ready for a fresh set of expert eyes. I need you to dive into the account, spot what’s draining spend or limiting reach, and implement data-driven fixes that restore healthy performance.\n\nHere’s the flow I have in mind:  \n• Audit every existing campaign, ad group, keyword, and placement to surface inefficiencies.  \n• Rework targeting, bids, and negatives so the budget fuels profitable clicks instead of waste.  \n• Tweak creative elements, A/B-test where it makes sense, and align copies with high-intent search terms.  \n• Supply a concise report outlining what you changed and the results I can expect over the first two weeks.\n\nPlease bring solid experience with Amazon Sponsored Products, Brands, and Display plus familiarity with tools like Brand Analytics, Campaign Manager, and any third-party optimization dashboards you rely on. If you’ve turned around accounts in similar shape, let me know the approach and outcomes.\n\nOnce the revamped structure is live, I’d like a quick knowledge transfer so I can monitor performance confidently between optimizations.",
+    "budgetType": "fixed",
+    "budgetMinUsd": 250,
+    "budgetMaxUsd": 750,
+    "bidCount": 16,
+    "location": null,
+    "employmentType": null,
+    "postedAt": 1796352086,
+    "tags": [
+     "Internet Marketing",
+     "SEO",
+     "Google Adwords",
+     "Marketing",
+     "Keyword Research",
+     "Data Analysis",
+     "A/B Testing",
+     "Amazon Ads"
+    ],
+    "source": "freelancer",
+    "id": "40849497",
+    "avgBid": 327.5,
+    "avgBidUsd": 327.5,
+    "escrow": false,
+    "currency": null,
+    "client": {
+     "paymentVerified": true,
+     "depositMade": true,
+     "identityVerified": false,
+     "registeredAt": 1575979200,
+     "reviews": 0,
+     "rating": 0,
+     "completed": 0,
+     "country": "United States"
+    },
+    "key": "freelancer:40849497"
+   },
+   "queuedAt": 1796352118
+  }
+ ]
 }
