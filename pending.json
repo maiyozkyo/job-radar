@@ -1,5 +1,89 @@
 {
  "note": "Freelancer jobs waiting for the agy first-pass score. Job data only.",
  "agyAliveAt": 1796394361,
- "jobs": []
+ "jobs": [
+  {
+   "job": {
+    "url": "https://www.freelancer.com/projects/google-sheets/India-Based-Commerce-Research-Assistant",
+    "title": "India-Based E-Commerce Research Assistant",
+    "description": "# India-Based Research Assistant - Long-Term Remote Project\n\nI'm looking for a reliable freelancer based in India to assist me with ongoing market research and digital projects.\n\nThe initial project involves researching Indian e-commerce platforms, comparing product prices, reviewing website information, and organizing the findings into a Google Sheet. I'll provide a template and detailed instructions before we begin.\n\nI'm looking for someone who:\n\n- Is currently based in India and familiar with the local market.\n- Has good written and spoken English.\n- Is comfortable using Google Sheets and online research tools.\n- Is organized, responsive, and reliable.\n- Is interested in a longer-term working relationship.\n\nThe working hours are flexible, and no advanced technical experience is required.\n\nWe'll begin with a small paid assignment, with the possibility of regular weekly projects if we're a good fit.\n\nI prefer working directly with individual freelancers rather than agencies.\n\nIn your proposal, please include your location in India, a brief introduction, your current availability, and your expected hourly rate.\n\nLooking forward to working with the right person.",
+    "budgetType": "fixed",
+    "budgetMinUsd": 250,
+    "budgetMaxUsd": 750,
+    "bidCount": 19,
+    "location": null,
+    "employmentType": null,
+    "postedAt": 1796394404,
+    "tags": [
+     "Data Entry",
+     "Research",
+     "Web Search",
+     "Market Research",
+     "Time Management",
+     "Internet Research",
+     "Digital Marketing",
+     "Data Analysis",
+     "Google Sheets"
+    ],
+    "source": "freelancer",
+    "id": "40850422",
+    "avgBid": 341.57894736842104,
+    "avgBidUsd": 341.58,
+    "escrow": false,
+    "currency": null,
+    "client": {
+     "paymentVerified": true,
+     "depositMade": true,
+     "identityVerified": false,
+     "registeredAt": 1795780800,
+     "reviews": 0,
+     "rating": 0,
+     "completed": 0,
+     "country": "United Arab Emirates"
+    },
+    "key": "freelancer:40850422"
+   },
+   "queuedAt": 1796394655
+  },
+  {
+   "job": {
+    "url": "https://www.freelancer.com/projects/blockchain/LATAM-Blockchain-Smart-Contract-Devs",
+    "title": "LATAM Blockchain Smart-Contract Devs Web3, Blockchain",
+    "description": "I’m putting together a Latin-American team for a new crypto venture and our very first milestone is the smart-contract layer. The contract must handle payments, deposits and reward distribution; React and Node.js knowledge will be a plus for future work on the dApp, but right now the spotlight is squarely on writing, testing and deploying the contract itself.\n\nBecause the target network has not been selected yet, I’m counting on you to recommend the best chain (Ethereum, Polygon, Solana or any EVM-compatible you feel is a fit) and to explain the trade-offs in terms of fees, tooling and community support.\n\nDeliverables I need from this initial engagement:\n• Production-ready smart contract that manages payments, deposits and rewards  \n• Comprehensive unit tests and hard-coded edge-case coverage  \n• Deployment scripts and clear README so any dev on the team can reproduce the setup  \n• Brief technical report outlining design choices and upgrade paths\n\nIf you’re based in Latin America, have hands-on Web3 experience and enjoy collaborating in a fast-moving startup environment, send over a short note with links to your past blockchain work and your preferred stack. Once we talk, I’ll give you the project repo and credentials so you can jump right in.",
+    "budgetType": "hourly",
+    "budgetMinUsd": 70,
+    "budgetMaxUsd": 150,
+    "bidCount": 0,
+    "location": null,
+    "employmentType": null,
+    "postedAt": 1796394661,
+    "tags": [
+     "Agile Development",
+     "Node.js",
+     "Software Development",
+     "Blockchain",
+     "Solidity",
+     "Cryptocurrency"
+    ],
+    "source": "freelancer",
+    "id": "40850430",
+    "avgBid": null,
+    "avgBidUsd": null,
+    "escrow": false,
+    "currency": null,
+    "client": {
+     "paymentVerified": true,
+     "depositMade": true,
+     "identityVerified": false,
+     "registeredAt": 1782734400,
+     "reviews": 0,
+     "rating": 0,
+     "completed": 0,
+     "country": "Uruguay"
+    },
+    "key": "freelancer:40850430"
+   },
+   "queuedAt": 1796394655
+  }
+ ]
 }
