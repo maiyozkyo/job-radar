@@ -1,47 +1,5 @@
 {
  "note": "Freelancer jobs waiting for the agy first-pass score. Job data only.",
- "agyAliveAt": 1796423881,
- "jobs": [
-  {
-   "job": {
-    "url": "https://www.freelancer.com/projects/business-development/Cross-Border-Terms-for-Blueprint",
-    "title": "Cross-Border Terms for Blueprint Marketplace",
-    "description": "I need help with the legal clauses that chat gpt helped create for my business, and add any other clauses pertinent with the services we will be providing. I need a lawyer savvy on massachusetts laws and another one for Dominican Republic laws (If there is one that can do both, even better).\n\nThe business is about selling blueprints online, but then it becomes more complex by the target market: people in the United States and Europe that would like to invest into Dominican republic (of course anyone that lives inside the Dominican Republic can also purchase the blueprints to build there).\n\nThe way that the system works for the business is also complex because I as an architect Do have my own blueprint available to sell. The blueprint of other architects sold would have to give the platform a commission of 30%. Other services that are included such as modification and professional calculation plan will give commission to the platform.\n\nThe business also works as a \"middleman\" for the people that buy the blueprints. We connect them with builders (if they don’t have a builder)and that connection generate a commission for the platform as well. \n\nEventually, the platform will connect people to empty lots that also will generate a commission for the platform. The platform will also connect people with surveyors for another source of commission if the client have a Lot without measurements. All these services even the construction part will be handle through the platform payments. And all these professionals are located in Dominican Republic Except an architect that lives In Canada.\n\nAnother source of income is the fact that the platform will be having advertisers. This advertisers can be from the US and others from the Dominican Republic. And just like advertisers, we are planning to include partners that will pay us to advertise them in our platform.\n\nThe business is bilingual so any of both language would be good.\n\nThe Platform is https://e-planos.com\nAnd The terms and conditions page is this one: https://e-planos.com/terminos",
-    "budgetType": "fixed",
-    "budgetMinUsd": 250,
-    "budgetMaxUsd": 750,
-    "bidCount": 8,
-    "location": null,
-    "employmentType": null,
-    "postedAt": 1796423834,
-    "tags": [
-     "Legal Research",
-     "Tax Law",
-     "Compliance",
-     "Legal Writing",
-     "Business Development",
-     "Intellectual Property Law",
-     "Marketplace Development"
-    ],
-    "source": "freelancer",
-    "id": "40850943",
-    "avgBid": 373.75,
-    "avgBidUsd": 373.75,
-    "escrow": false,
-    "currency": null,
-    "client": {
-     "paymentVerified": true,
-     "depositMade": true,
-     "identityVerified": true,
-     "registeredAt": 1579348800,
-     "reviews": 7,
-     "rating": 5,
-     "completed": 7,
-     "country": "United States"
-    },
-    "key": "freelancer:40850943"
-   },
-   "queuedAt": 1796424028
-  }
- ]
+ "agyAliveAt": 1796424121,
+ "jobs": []
 }
