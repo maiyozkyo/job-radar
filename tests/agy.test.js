@@ -66,7 +66,7 @@ test('takeFallback: agy alive takes only jobs past graceMin; agy down takes all;
 
 test('applyScores removes every scored job (no second scoring), returns >= agyMinScore, ignores unknown keys, clamps the heartbeat', () => {
   const q = { agyAliveAt: 0, jobs: [{ job: fl(1), queuedAt: NOW - 120 }, { job: fl(2), queuedAt: NOW - 120 }, { job: fl(3), queuedAt: NOW - 120 }] };
-  const r = applyScores(q, { aliveAt: NOW + 9999, scores: [{ key: 'freelancer:1', score: 6, hours: 3 }, { key: 'freelancer:2', score: 5, hours: null }, { key: 'freelancer:9', score: 9, hours: 1 }] }, NOW, opts);
+  const r = applyScores(q, { aliveAt: NOW + 9999, scores: [{ key: 'freelancer:1', score: 6, hours: 3 }, { key: 'freelancer:2', score: 4, hours: null }, { key: 'freelancer:9', score: 9, hours: 1 }] }, NOW, opts);
   assert.deepEqual(r.candidates.map((c) => [c.job.key, c.agyScore]), [['freelancer:1', 6]]);
   assert.equal(r.unknown, 1);
   assert.deepEqual(q.jobs.map((e) => e.job.key), ['freelancer:3']);

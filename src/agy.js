@@ -18,7 +18,7 @@ import { join } from 'node:path';
  * @typedef {{ agyAliveAt: number, jobs: { job: import('./job.js').Job, queuedAt: number }[] }} AgyQueue
  */
 
-export const AGY_DEFAULTS = { enabled: false, graceMin: 8, heartbeatMin: 15, maxClaudeFallback: 10, agyMinScore: 6, maxQueueMin: 180, maxQueue: 300, collectMinDispatchMin: 5 };
+export const AGY_DEFAULTS = { enabled: false, graceMin: 8, heartbeatMin: 15, maxClaudeFallback: 10, agyMinScore: 5, maxQueueMin: 180, maxQueue: 300, collectMinDispatchMin: 5 };
 const MAX_DESCRIPTION = 2500; // the scoring prompt's own cut
 const MAX_SCORES = 60;
 const KEY = /^freelancer:\d{1,15}$/;

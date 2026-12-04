@@ -476,7 +476,7 @@
     "graceMin": 8,
     "heartbeatMin": 15,
     "maxClaudeFallback": 10,
-    "agyMinScore": 6,
+    "agyMinScore": 5,
     "maxQueueMin": 180,
     "collectMinDispatchMin": 6
   }
