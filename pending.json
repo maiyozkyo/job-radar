@@ -1,5 +1,56 @@
 {
  "note": "Freelancer jobs waiting for the agy first-pass score. Job data only.",
  "agyAliveAt": 1796350681,
- "jobs": []
+ "jobs": [
+  {
+   "job": {
+    "url": "https://www.freelancer.com/projects/content-writing/SEO-Google-Search-GEO-Content",
+    "title": "SEO, Google Search & GEO Content Writing Expert",
+    "description": "We are looking for an experienced SEO Content Writer and SEO Specialist to develop 20–25 high-quality, city-specific SEO landing pages for our website:\n\nhttps://kamakhyaastrologer.com/\n\nThe candidate must have practical expertise in:\n\n- Advanced Keyword Research using SEMrush and Ahrefs.\n- Local SEO and Location-Based Keyword Strategy.\n- Google Search Optimization and GEO (Generative Engine Optimization).\n- Competitor Analysis and Keyword Mapping.\n- Search Intent and Keyword Cannibalization Analysis.\n- High-quality, original, SEO-optimized English content writing.\n- On-Page SEO, Content Structure, and Internal Linking.\n\nThe project will begin with a paid or mutually agreed demo landing page for Lucknow (approximately 1,500–2,000 words), along with a detailed keyword research and SEO strategy report.\n\nCandidates must have proven practical experience, strong research capabilities, and the ability to develop unique content strategies for individual cities rather than simply modifying existing templates.\n\nPlease submit your proposal with relevant experience, previous work samples, SEO tool expertise, estimated demo delivery time, and pricing in INR per word.\n\nLong-term collaboration is possible for the successful candidate.",
+    "budgetType": "fixed",
+    "budgetMinUsd": 6.45,
+    "budgetMaxUsd": 16.13,
+    "bidCount": 3,
+    "location": null,
+    "employmentType": null,
+    "postedAt": 1796350694,
+    "tags": [
+     "Internet Marketing",
+     "SEO",
+     "Link Building",
+     "Content Writing",
+     "Search Engine Marketing",
+     "Content Strategy",
+     "Keyword Research",
+     "Competitor Analysis",
+     "SEMrush",
+     "Google Search"
+    ],
+    "source": "freelancer",
+    "id": "40849476",
+    "avgBid": 7883.333333333333,
+    "avgBidUsd": 84.79,
+    "escrow": false,
+    "currency": {
+     "code": "INR",
+     "sign": "₹",
+     "usdRate": 0.010756,
+     "min": 600,
+     "max": 1500
+    },
+    "client": {
+     "paymentVerified": true,
+     "depositMade": true,
+     "identityVerified": false,
+     "registeredAt": 1604232000,
+     "reviews": 2,
+     "rating": 5,
+     "completed": 3,
+     "country": "India"
+    },
+    "key": "freelancer:40849476"
+   },
+   "queuedAt": 1796350794
+  }
+ ]
 }
