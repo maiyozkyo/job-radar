@@ -1,5 +1,50 @@
 {
  "note": "Freelancer jobs waiting for the agy first-pass score. Job data only.",
  "agyAliveAt": 1796405042,
- "jobs": []
+ "jobs": [
+  {
+   "job": {
+    "url": "https://www.freelancer.com/projects/digitalocean/Recover-Backend-Neon-Database-order",
+    "title": "Recover Backend & Neon Database and order flow",
+    "description": "I accidentally destroyed the original Ubuntu droplet on DigitalOcean and spun up a new App Platform instance, but the login endpoint now fails because the database connection details were lost. I no longer have access to the email or the Neon dashboard that held the PostgreSQL database, so I cannot retrieve credentials or data from there myself. The only thing still in my control is the domain/hosting account that points to the live front-end.\n\nHere is what I need:\n\n• Bring the backend online on DigitalOcean App Platform, correctly wired to a working Neon database.  \n• Recover or recreate the database so all previous data is available; if you can pull it from Neon backups or snapshots, great—otherwise advise on alternative recovery paths.  \n• Reconfigure environment variables and any secrets so authentication and every API route works again.  \n• Confirm through functional testing that user registration, login, and any other core features behave exactly as before.\n\nPlease be comfortable working with DigitalOcean consoles, Neon PostgreSQL, environment variables, and typical Node/Express (or comparable) back-end stacks. Once complete, hand over the new credentials and a brief outline of what was done so I can manage things going forward.",
+    "budgetType": "fixed",
+    "budgetMinUsd": 10,
+    "budgetMaxUsd": 30,
+    "bidCount": 10,
+    "location": null,
+    "employmentType": null,
+    "postedAt": 1796405073,
+    "tags": [
+     "System Admin",
+     "Linux",
+     "MySQL",
+     "Node.js",
+     "PostgreSQL",
+     "Ubuntu",
+     "Web Development",
+     "Backend Development",
+     "API Development",
+     "DigitalOcean"
+    ],
+    "source": "freelancer",
+    "id": "40850640",
+    "avgBid": 25.2,
+    "avgBidUsd": 25.2,
+    "escrow": false,
+    "currency": null,
+    "client": {
+     "paymentVerified": true,
+     "depositMade": true,
+     "identityVerified": false,
+     "registeredAt": 1787054400,
+     "reviews": 2,
+     "rating": 5,
+     "completed": 2,
+     "country": "Nigeria"
+    },
+    "key": "freelancer:40850640"
+   },
+   "queuedAt": 1796405095
+  }
+ ]
 }
