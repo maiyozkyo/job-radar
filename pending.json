@@ -1,5 +1,92 @@
 {
  "note": "Freelancer jobs waiting for the agy first-pass score. Job data only.",
  "agyAliveAt": 1796364001,
- "jobs": []
+ "jobs": [
+  {
+   "job": {
+    "url": "https://www.freelancer.com/projects/photography/ARTAWI-ROAD-NORTH-RUMAILA-BASRA",
+    "title": "ARTAWI ROAD, NORTH RUMAILA, BASRA, IRAQ local needed for location photography",
+    "description": "I need a local photographer to document Artawi Road and the surrounding North Rumaila area in Basra, Iraq. The assignment covers three focal zones: business site with any identifiable landmarks,, and the nearby buildings, services, and general surroundings.  \n\nDeliverables  \n• High-resolution JPEGs (original and lightly colour-corrected)\n• Basic captions noting location and compass direction for each sequence  \n• Turnaround within 2 days of contract award  \n\nPrice: $30\n\nIf you’re based in Basra, familiar with the area, and can move quickly, I’d like to hear how soon you can be on-site and start shooting.",
+    "budgetType": "fixed",
+    "budgetMinUsd": 10,
+    "budgetMaxUsd": 30,
+    "bidCount": 0,
+    "location": null,
+    "employmentType": null,
+    "postedAt": 1796363869,
+    "tags": [
+     "Translation",
+     "Photography",
+     "Virtual Assistant",
+     "Arabic Translator"
+    ],
+    "source": "freelancer",
+    "id": "40849755",
+    "avgBid": null,
+    "avgBidUsd": null,
+    "escrow": false,
+    "currency": null,
+    "client": {
+     "paymentVerified": true,
+     "depositMade": true,
+     "identityVerified": false,
+     "registeredAt": 1409400000,
+     "reviews": 2,
+     "rating": 5,
+     "completed": 2,
+     "country": "Pakistan"
+    },
+    "key": "freelancer:40849755"
+   },
+   "queuedAt": 1796364038
+  },
+  {
+   "job": {
+    "url": "https://www.freelancer.com/projects/shopify-development/Premium-Shopify-Fashion-Store",
+    "title": "Premium Shopify Fashion Store Development",
+    "description": "Shopify E-commerce Website Development for a Fashion Clothing Brand\n\nProject Description\n\nWe are looking for an experienced Shopify Developer to design and develop a professional, modern, and premium-looking e-commerce website for our clothing brand.\n\nThe website should have an attractive UI/UX, easy navigation, mobile-responsive design, and a smooth shopping experience. The overall look and feel should be elegant, stylish, and visually appealing.\n\nKey Features & Requirements\n\nWebsite Design\n\nModern, premium, and elegant fashion store design.\n\nSoft pastel or aesthetic color palette.\n\nMobile, tablet, and desktop responsive layout.\n\nAttractive homepage with banners and promotional sections.\n\nProduct Management\n\nProduct categories and collections.\n\nProduct images, descriptions, and pricing.\n\nSize and color selection options.\n\nProduct filters and search functionality.\n\nProduct reviews and ratings.\n\nShopping Features\n\nAdd to Cart and Buy Now functionality.\n\nWishlist functionality.\n\nSecure checkout process.\n\nDiscount codes and promotional offers.\n\nMultiple payment gateway integration.\n\nCustomer Account\n\nCustomer registration and login.\n\nOrder tracking.\n\nOrder history.\n\nCustomer profile management.\n\nAdditional Features\n\nShipping and delivery integration.\n\nReturn and refund policy pages.\n\nContact Us and About Us pages.\n\nWhatsApp chat integration.\n\nSocial media integration.\n\nBasic SEO setup and Google Analytics integration.\n\nTechnical Requirements\n\nShopify platform development.\n\nPremium-quality and user-friendly design.\n\nFast-loading and optimized website.\n\nEasy-to-manage Shopify admin panel.\n\nBasic testing before final delivery.\n\nRequired Skills\n\nShopify Website Development\n\nShopify Theme Customization\n\nE-commerce Development\n\nUI/UX Design\n\nHTML, CSS, JavaScript\n\nPayment Gateway Integration\n\nPlease Include in Your Proposal\n\nYour Shopify portfolio or previous projects.\n\nEstimated project completion time.\n\nYour total project cost.\n\nTheme and app recommendations, if any.\n\nWe are looking for someone who can deliver a high-quality, professional, and conversion-focused online clothing store.",
+    "budgetType": "fixed",
+    "budgetMinUsd": 134.49,
+    "budgetMaxUsd": 403.46,
+    "bidCount": 0,
+    "location": null,
+    "employmentType": null,
+    "postedAt": 1796364045,
+    "tags": [
+     "JavaScript",
+     "Website Design",
+     "Graphic Design",
+     "CSS",
+     "eCommerce",
+     "HTML",
+     "Payment Gateway Integration",
+     "Shopify Development"
+    ],
+    "source": "freelancer",
+    "id": "40849762",
+    "avgBid": null,
+    "avgBidUsd": null,
+    "escrow": false,
+    "currency": {
+     "code": "INR",
+     "sign": "₹",
+     "usdRate": 0.010759,
+     "min": 12500,
+     "max": 37500
+    },
+    "client": {
+     "paymentVerified": true,
+     "depositMade": true,
+     "identityVerified": false,
+     "registeredAt": 1744718400,
+     "reviews": 0,
+     "rating": 0,
+     "completed": 0,
+     "country": "India"
+    },
+    "key": "freelancer:40849762"
+   },
+   "queuedAt": 1796364038
+  }
+ ]
 }

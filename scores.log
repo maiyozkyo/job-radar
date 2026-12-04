@@ -8432,3 +8432,15 @@
 2026-12-04T05:50Z agyscore 3 4h freelancer:40849740 wait=1m | Migrate data from Tally 4.7 to Zoho books | https://www.freelancer.com/projects/zoho/Migrate-data-from-Tally-Zoho
 2026-12-04T05:50Z run scored scores=1 known=1 unknown=0 candidates=0
 2026-12-04T06:00Z run scored scores=0 known=0 unknown=0 candidates=0
+2026-12-04T06:00Z run poll agy=alive queued=2 fallback=0/0 waiting=2 fresh=14 kept=2 night=0 held=0 boards=0 scored=0 unscored=0 alerts=0 sent=0 dropped: block keyword=5, no stack keyword=3, too many bids=1, client=1, hourly below floor=1, location=1 by source: freelancer[block keyword=5, no stack keyword=3, too many bids=1, client=1, hourly below floor=1] remoteok[location=1]
+2026-12-04T06:00Z drop freelancer:40849759 block keyword: video editing | Romantic Cinematic Wedding Reel
+2026-12-04T06:00Z drop freelancer:40849758 no stack keyword | Interactive Brokers One-on-One Training
+2026-12-04T06:00Z drop freelancer:40849751 block keyword: lead generation | Regional Trade Lead Generation
+2026-12-04T06:00Z drop freelancer:40849754 block keyword: sales | Product Descriptions & Sales Copy
+2026-12-04T06:00Z drop freelancer:40849741 too many bids | Article Editing & Writing Support
+2026-12-04T06:00Z drop freelancer:40849757 client: no deposit, new account | Versatile Freelance Support Needed
+2026-12-04T06:00Z drop freelancer:40849756 block keyword: video editing | Short Gaming Shorts Creator
+2026-12-04T06:00Z drop freelancer:40849752 hourly below floor | Email Customer Support Answers
+2026-12-04T06:00Z drop freelancer:40849746 no stack keyword | School Biology Exam Prep Tutor
+2026-12-04T06:00Z drop freelancer:40849761 block keyword: video editing | Engaging Talking-Head Reels Editing and YouTube videos editing
+2026-12-04T06:00Z drop freelancer:40849748 no stack keyword | Exact 300-Page PDF Word Replica
