@@ -1,5 +1,54 @@
 {
  "note": "Freelancer jobs waiting for the agy first-pass score. Job data only.",
  "agyAliveAt": 1796366641,
- "jobs": []
+ "jobs": [
+  {
+   "job": {
+    "url": "https://www.freelancer.com/projects/tax/Backdated-GST-ITR-Filings",
+    "title": "Backdated GST & ITR Filings",
+    "description": "My company’s GST registration is presently suspended, and the clock is ticking on statutory deadlines. I need a qualified tax professional who can:\n\n• Reactivate the suspended GST registration through the GST portal and departmental communication.  \n• Prepare and file every pending GST return (GSTR-1, GSTR-3B—and the annual GSTR-9 if it applies) for the last financial year.  \n• Prepare and e-file the company’s income-tax return for that same year, complete with all schedules and tax computations.  \n• Prepare and e-file my personal income-tax return for the same period, ensuring figures reconcile with the company filings.  \n• Provide acknowledgment receipts (ARNs on the GST portal, ITR-V/acknowledgment numbers on the income-tax portal) as proof of successful submission.\n\nAcceptance criteria: GST registration must show “Active” status on the portal, all GST returns should display “Filed,” and both ITR acknowledgments should be downloadable. I will supply the ledger, bank statements, and invoices you request; you handle data validation, reconciliation, and final submission.\n\nProficiency with the GST portal, income-tax e-filing utility, and Excel/Tally (or equivalent bookkeeping software) is expected. Please outline your approach and estimated timeline for completing the entire set of filings.",
+    "budgetType": "fixed",
+    "budgetMinUsd": 6.45,
+    "budgetMaxUsd": 16.12,
+    "bidCount": 1,
+    "location": null,
+    "employmentType": null,
+    "postedAt": 1796366979,
+    "tags": [
+     "Accounting",
+     "Excel",
+     "Finance",
+     "Intuit QuickBooks",
+     "Tax",
+     "Financial Analysis",
+     "Tax Compliance",
+     "Tax Preparation"
+    ],
+    "source": "freelancer",
+    "id": "40849836",
+    "avgBid": 1080,
+    "avgBidUsd": 11.61,
+    "escrow": false,
+    "currency": {
+     "code": "INR",
+     "sign": "₹",
+     "usdRate": 0.010748,
+     "min": 600,
+     "max": 1500
+    },
+    "client": {
+     "paymentVerified": true,
+     "depositMade": true,
+     "identityVerified": false,
+     "registeredAt": 1588593600,
+     "reviews": 1,
+     "rating": 5.000000000000001,
+     "completed": 1,
+     "country": "India"
+    },
+    "key": "freelancer:40849836"
+   },
+   "queuedAt": 1796367116
+  }
+ ]
 }
