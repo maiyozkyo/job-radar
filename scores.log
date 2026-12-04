@@ -8879,3 +8879,13 @@
 2026-12-04T13:28Z run scored scores=0 known=0 unknown=0 candidates=0
 2026-12-04T13:33Z run digest pending=0 sent=0
 2026-12-04T13:40Z run scored scores=0 known=0 unknown=0 candidates=0
+2026-12-04T13:41Z run poll agy=alive queued=0 fallback=0/0 waiting=0 fresh=38 kept=0 night=0 held=0 boards=0 scored=0 unscored=0 alerts=0 sent=0 dropped: block keyword=14, location=13, no stack keyword=5, too many bids=4, full-time only=2 by source: freelancer[too many bids=4, no stack keyword=3, block keyword=2] jobicy[location=13, block keyword=12, no stack keyword=2, full-time only=2]
+2026-12-04T13:41Z drop freelancer:40850360 too many bids | Run Uber Fleet Zoom Onboarding
+2026-12-04T13:41Z drop freelancer:40850353 no stack keyword | SEO Authority Growth Partner
+2026-12-04T13:41Z drop freelancer:40850350 too many bids | Smartphone AI Retinopathy Screening System
+2026-12-04T13:41Z drop freelancer:40850366 block keyword: commission | Commission-Based Music Sales
+2026-12-04T13:41Z drop freelancer:40850341 no stack keyword | AI E-Book Affiliate Campaign
+2026-12-04T13:41Z drop freelancer:40850363 too many bids | Sitewide Google AdSense Integration
+2026-12-04T13:41Z drop freelancer:40850364 too many bids | QR-Based Restaurant Guest Webapp
+2026-12-04T13:41Z drop freelancer:40850368 no stack keyword | Sculpture Photogrammetry Shoot
+2026-12-04T13:41Z drop freelancer:40850365 block keyword: pdf to word | Exact 300-Page PDF to Word
