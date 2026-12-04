@@ -1,48 +1,5 @@
 {
  "note": "Freelancer jobs waiting for the agy first-pass score. Job data only.",
- "agyAliveAt": 1796427361,
- "jobs": [
-  {
-   "job": {
-    "url": "https://www.freelancer.com/projects/solidity/EVM-Smart-Contract-Deployment-Fix",
-    "title": "EVM Smart Contract Deployment Fix",
-    "description": "My Solidity contract compiles cleanly on some machines but refuses to compile or deploy in our CI pipeline and on test networks. I need a fresh pair of eyes to track down whatever is blocking deployment on Ethereum-compatible chains, correct the code, and prove that the fix works.\n\nYou will receive the full repository, including the current Hardhat configuration, migrations script, and unit tests. Your task is to isolate the root cause, adjust the contract or the configuration as needed, and return a version that:\n\n• compiles without warnings  \n• deploys successfully to a public testnet (Goerli, Sepolia, or similar)  \n• passes the existing tests or updated ones that you add to cover the bug\n\nPlease document the change set and the reasoning behind each fix so I can follow the solution in future audits. Reach out if you need additional access or chain settings.",
-    "budgetType": "fixed",
-    "budgetMinUsd": 250,
-    "budgetMaxUsd": 750,
-    "bidCount": 22,
-    "location": null,
-    "employmentType": null,
-    "postedAt": 1796427606,
-    "tags": [
-     "JavaScript",
-     "Typescript",
-     "Blockchain",
-     "Ethereum",
-     "Solidity",
-     "Smart Contracts",
-     "CI/CD",
-     "Hardhat"
-    ],
-    "source": "freelancer",
-    "id": "40849155",
-    "avgBid": 392.95454545454544,
-    "avgBidUsd": 392.95,
-    "escrow": false,
-    "currency": null,
-    "client": {
-     "paymentVerified": true,
-     "depositMade": false,
-     "identityVerified": false,
-     "registeredAt": 1774526400,
-     "reviews": 0,
-     "rating": 0,
-     "completed": 0,
-     "country": "United States"
-    },
-    "key": "freelancer:40849155"
-   },
-   "queuedAt": 1796427634
-  }
- ]
+ "agyAliveAt": 1796427721,
+ "jobs": []
 }
