@@ -1,54 +1,5 @@
 {
  "note": "Freelancer jobs waiting for the agy first-pass score. Job data only.",
- "agyAliveAt": 1796374682,
- "jobs": [
-  {
-   "job": {
-    "url": "https://www.freelancer.com/projects/ui-design/Mobile-Commerce-App-Design-Android",
-    "title": "Mobile E-Commerce App UI/UX Design (Android + iOS)",
-    "description": "Hi, I run a small online fashion and lifestyle store and we're building our first mobile app. I need a designer to do the UI/UX in Figma.\n\nRight now people add things to cart and then leave. Search is clumsy, filters are hard to find, and product pages don't answer basic questions like \"when will it arrive?\" I want the app to fix that. Checkout should take 3 steps max.\n\nMost of our customers are 18-35, in India, on Android.\n\nScreens I need:\nSplash/onboarding, login, home (search, categories, sale banner), product listing with filters, product page (sizes, reviews, delivery date), wishlist, cart, checkout and payment, order tracking, profile.\n\nAlso need a small design system (colors, fonts, buttons) and a clickable prototype so I can test the flow on my phone. Dark mode is a bonus.\n\nWhat I'll get at the end: the editable Figma file, exported screens, and the prototype link. Please keep layers named and tidy, my developer will use it.\n\nI'd like a first draft in about 4 days and final in 5 to 7. \n\nWhen you reply, please send 2-3 mobile app designs you've done (Figma links are best) and tell me your price and timeline. I'd rather see real work than a long cover letter.",
-    "budgetType": "fixed",
-    "budgetMinUsd": 8.6,
-    "budgetMaxUsd": 37.63,
-    "bidCount": 8,
-    "location": null,
-    "employmentType": null,
-    "postedAt": 1796374737,
-    "tags": [
-     "Graphic Design",
-     "Mobile App Development",
-     "iPhone",
-     "Android",
-     "UX / User Experience",
-     "UI / User Interface",
-     "Figma",
-     "iOS"
-    ],
-    "source": "freelancer",
-    "id": "40850023",
-    "avgBid": 3244.875,
-    "avgBidUsd": 34.89,
-    "escrow": false,
-    "currency": {
-     "code": "INR",
-     "sign": "₹",
-     "usdRate": 0.010751,
-     "min": 800,
-     "max": 3500
-    },
-    "client": {
-     "paymentVerified": true,
-     "depositMade": true,
-     "identityVerified": true,
-     "registeredAt": 1764676800,
-     "reviews": 0,
-     "rating": 0,
-     "completed": 0,
-     "country": "India"
-    },
-    "key": "freelancer:40850023"
-   },
-   "queuedAt": 1796374796
-  }
- ]
+ "agyAliveAt": 1796374922,
+ "jobs": []
 }
