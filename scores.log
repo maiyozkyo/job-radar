@@ -9139,3 +9139,7 @@
 2026-12-04T18:21Z run scored scores=1 known=1 unknown=0 candidates=0
 2026-12-04T18:22Z agyscore 8 14h freelancer:40850714 wait=2m | Calculator Admin Controls Upgrade | https://www.freelancer.com/projects/azure/Calculator-Admin-Controls-Upgrade
 2026-12-04T18:22Z run scored scores=1 known=1 unknown=0 candidates=1 open=0 quiet scored=0 held=0
+2026-12-04T18:30Z run collect quiet agy=alive queued=1 fallback=0/0 waiting=1 fresh=4 kept=1 night=0 held=0 boards=0 scored=0 unscored=0 alerts=0 sent=0 dropped: block keyword=2, client=1 by source: freelancer[block keyword=2, client=1]
+2026-12-04T18:30Z drop freelancer:40850718 block keyword: video editing | 15-Minute AI Business Animations
+2026-12-04T18:30Z drop freelancer:40850716 block keyword: sales | B2B Lead-Generation Telesales Campaign
+2026-12-04T18:30Z drop freelancer:40850721 client: no deposit, new account | Tech Job Application Support
