@@ -1,5 +1,48 @@
 {
  "note": "Freelancer jobs waiting for the agy first-pass score. Job data only.",
  "agyAliveAt": 1796409121,
- "jobs": []
+ "jobs": [
+  {
+   "job": {
+    "url": "https://www.freelancer.com/projects/market-research/Namibia-Scrap-Yard-Price-Scout",
+    "title": "Namibia Scrap Yard Price Scout",
+    "description": "I need on-the-ground confirmation of current ferrite (iron) scrap prices around Walvis Bay. Because I’m comparing the market for both heavy and light grades, I’d like you—ideally a Namibian citizen with easy access to the coast—to visit at least three yards that represent a mix of big commercial operations and smaller local dealers.\n\nHere’s what each stop should yield for me:\n• the quoted price per ton for heavy and light iron scrap  \n• clear photos and a short video that show the actual piles on offer  \n• the yard’s name, location and a phone or WhatsApp contact  \n\nQuantity on hand isn’t a deal-breaker; record whatever they have, even if it’s just a few tons—accuracy is what matters. Once your visits are complete, package everything in a concise report (a simple spreadsheet or Word doc is fine) and upload the images and footage in their original resolution.\n\nTurnaround is flexible but the fresher the data, the better. If questions pop up while you’re in the field, message me right away so we keep the information reliable.",
+    "budgetType": "fixed",
+    "budgetMinUsd": 10,
+    "budgetMaxUsd": 30,
+    "bidCount": 0,
+    "location": null,
+    "employmentType": null,
+    "postedAt": 1796409019,
+    "tags": [
+     "Photography",
+     "Data Entry",
+     "Excel",
+     "Web Scraping",
+     "Report Writing",
+     "Web Search",
+     "Market Research",
+     "Data Collection"
+    ],
+    "source": "freelancer",
+    "id": "40850724",
+    "avgBid": null,
+    "avgBidUsd": null,
+    "escrow": false,
+    "currency": null,
+    "client": {
+     "paymentVerified": true,
+     "depositMade": true,
+     "identityVerified": false,
+     "registeredAt": 1567857600,
+     "reviews": 1,
+     "rating": 5,
+     "completed": 2,
+     "country": "Saudi Arabia"
+    },
+    "key": "freelancer:40850724"
+   },
+   "queuedAt": 1796409418
+  }
+ ]
 }
