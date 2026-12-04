@@ -1,5 +1,54 @@
 {
  "note": "Freelancer jobs waiting for the agy first-pass score. Job data only.",
  "agyAliveAt": 1796409961,
- "jobs": []
+ "jobs": [
+  {
+   "job": {
+    "url": "https://www.freelancer.com/projects/ai-image-generation/API-Driven-Jewelry-Image-Generator",
+    "title": "API-Driven Jewelry Image Generator",
+    "description": "I want an automated pipeline that turns the product photos I provide—usually several clear shots of each piece—into new photorealistic images of the jewelry. The process must run through an image-generation API (Stable Diffusion, DALL·E, or a comparable model is fine as long as it can be self-hosted or called securely from our stack). Your job is to design, configure, and document that setup so I can feed in the source photos and receive studio-quality renders on demand.\n\nWhat the system must respect\n• Exact jewelry shape, stones, and metal color  \n• Realistic lighting, reflections, and shadows  \n• Consistent background and product positioning  \n\nScope of work\nYou will handle model selection or fine-tuning, prompt engineering, and the scripting that ties everything together (Python preferred, but I’m open to suggestions). The workflow should accept multiple input angles, merge the visual cues accurately, and output high-resolution PNG or JPEG files ready for our e-commerce catalog.\n\nDeliverables\n• Fully functioning API script or endpoint with installation instructions  \n• Any fine-tuned model files or weights you create  \n• A short guide showing how to invoke the service, adjust parameters, and swap backgrounds if needed  \n• Five sample outputs per test item demonstrating the quality targets above  \n\nAcceptance criteria\nThe sample outputs must match the physical piece within a tolerance suitable for online shoppers, display even, realistic lighting, and align perfectly on a neutral background so images can be dropped into our site without extra retouching.\n\nIf you’ve built similar product-visual pipelines—especially for jewelry or other reflective items—let me see a quick example. Once we nail the core workflow I’m ready to scale this across our full catalog.",
+    "budgetType": "fixed",
+    "budgetMinUsd": 16.13,
+    "budgetMaxUsd": 134.45,
+    "bidCount": 10,
+    "location": null,
+    "employmentType": null,
+    "postedAt": 1796410487,
+    "tags": [
+     "PHP",
+     "Python",
+     "Software Architecture",
+     "3D Modelling",
+     "API Development",
+     "Stable Diffusion",
+     "Dall-E",
+     "AI Image Generation"
+    ],
+    "source": "freelancer",
+    "id": "40850746",
+    "avgBid": 5197.8,
+    "avgBidUsd": 55.91,
+    "escrow": false,
+    "currency": {
+     "code": "INR",
+     "sign": "₹",
+     "usdRate": 0.010756,
+     "min": 1500,
+     "max": 12500
+    },
+    "client": {
+     "paymentVerified": true,
+     "depositMade": true,
+     "identityVerified": false,
+     "registeredAt": 1725969600,
+     "reviews": 1,
+     "rating": 5,
+     "completed": 2,
+     "country": "India"
+    },
+    "key": "freelancer:40850746"
+   },
+   "queuedAt": 1796410556
+  }
+ ]
 }
