@@ -1,5 +1,51 @@
 {
  "note": "Freelancer jobs waiting for the agy first-pass score. Job data only.",
  "agyAliveAt": 1796368321,
- "jobs": []
+ "jobs": [
+  {
+   "job": {
+    "url": "https://www.freelancer.com/projects/catering-services/Christmas-BBQ-Chef-Needed",
+    "title": "Christmas BBQ Chef Needed",
+    "description": "I’m organising our company Christmas party and have decided on a relaxed BBQ rather than a formal sit-down meal. I need a qualified chef to run the entire service: grill classic BBQ meats and prepare fresh salads, then lay everything out on a buffet table so guests can help themselves throughout the afternoon.\n\nThe job covers:\n• Menu planning centred on classic sausages, steaks, chicken, and seasonal salads (vegetarian tweaks welcome if you have ideas)  \n• All food would be provided  \n• On-site cooking and buffet setup, including serving utensils and basic presentation gear  \n• Food-safe holding of dishes during service and a quick post-event clean-down\n\nThe venue has a covered outdoor space with a standard gas BBQ; let me know if you prefer to bring your own equipment. Current head-count is 20 to 30 estimated, and I’ll confirm numbers a week out.\n\nPublic-liability insurance and up-to-date food-safety certification are essential. When you reply, please share photos or links from similar events, outline your proposed menu, and flag any additional costs for equipment hire or travel.\n\nI’m keen to lock someone in soon so our team can simply relax and enjoy great food on the day.",
+    "budgetType": "fixed",
+    "budgetMinUsd": 164.58,
+    "budgetMaxUsd": 493.75,
+    "bidCount": 0,
+    "location": null,
+    "employmentType": null,
+    "postedAt": 1796368401,
+    "tags": [
+     "Event Planning",
+     "Customer Service",
+     "Time Management",
+     "Catering Services",
+     "Food Safety"
+    ],
+    "source": "freelancer",
+    "id": "40849875",
+    "avgBid": null,
+    "avgBidUsd": null,
+    "escrow": false,
+    "currency": {
+     "code": "AUD",
+     "sign": "$",
+     "usdRate": 0.658328,
+     "min": 250,
+     "max": 750
+    },
+    "client": {
+     "paymentVerified": true,
+     "depositMade": true,
+     "identityVerified": false,
+     "registeredAt": 1796385600,
+     "reviews": 0,
+     "rating": 0,
+     "completed": 0,
+     "country": "Australia"
+    },
+    "key": "freelancer:40849875"
+   },
+   "queuedAt": 1796368619
+  }
+ ]
 }
