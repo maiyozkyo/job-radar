@@ -9169,3 +9169,7 @@
 2026-12-04T18:57Z run scored scores=0 known=0 unknown=0 candidates=0
 2026-12-04T18:58Z agyscore 4 12h freelancer:40850746 wait=3m | API-Driven Jewelry Image Generator | https://www.freelancer.com/projects/ai-image-generation/API-Driven-Jewelry-Image-Generator
 2026-12-04T18:58Z run scored scores=1 known=1 unknown=0 candidates=0
+2026-12-04T19:00Z run poll quiet agy=alive queued=0 fallback=0/0 waiting=0 fresh=33 kept=0 night=0 held=0 boards=0 scored=0 unscored=0 alerts=0 sent=0 dropped: location=16, block keyword=13, no stack keyword=3, too many bids=1 by source: freelancer[no stack keyword=1, block keyword=1, too many bids=1] jobicy[location=16, block keyword=12, no stack keyword=2]
+2026-12-04T19:00Z drop freelancer:40850747 no stack keyword | Logo Redraw in AI
+2026-12-04T19:00Z drop freelancer:40850741 block keyword: data entry | Survey Response Data Entry
+2026-12-04T19:00Z drop freelancer:40850749 too many bids | Ecosistema IA para Gestión empresa de servicios agropecuarios
