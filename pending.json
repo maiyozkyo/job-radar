@@ -1,48 +1,5 @@
 {
  "note": "Freelancer jobs waiting for the agy first-pass score. Job data only.",
- "agyAliveAt": 1796408401,
- "jobs": [
-  {
-   "job": {
-    "url": "https://www.freelancer.com/projects/azure/Calculator-Admin-Controls-Upgrade",
-    "title": "Calculator Admin Controls Upgrade",
-    "description": "I need our online calculator’s administration portal refined so every administrator can confidently handle day-to-day user management without touching the database.  \n\nFirst, build a deletion / deactivation workflow. Deactivation must lock the account out of Firebase as well as our SQL database yet keep every historical calculation intact. If an account is deleted outright, those calculations stay in place and are simply tagged “deleted user” so existing project records remain valid for auditing. Each action should trigger a clear confirmation prompt, write an audit entry, and respect our existing security guardrails.\n\nSecond, add a simple role switcher inside the same portal. An authorised admin should be able to flip any user between Administrator, Distributor, or Member, with the updated permission set enforced immediately on both Firebase Auth and the application layer.\n\nWork happens in the staging environment first; when tests pass, push a pull request to our Azure DevOps repo for code review and release.  \n\nDeliverables  \n• Updated admin UI components and backend endpoints for delete, deactivate, reactivate, and role change  \n• Synchronisation logic covering Firebase Auth ↔ SQL tables  \n• Confirmation dialogs, audit logging, and automated tests proving:\n  – deactivated users cannot sign in  \n  – deleted users’ projects remain visible and marked “deleted user”  \n  – role changes take effect instantly  \n• Staging deployment and Azure DevOps PR ready for production merge  \n\nIf you have recent experience with Firebase security rules, role-based access, and CI/CD on Azure DevOps, this should be straightforward.",
-    "budgetType": "fixed",
-    "budgetMinUsd": 500,
-    "budgetMaxUsd": 2000,
-    "bidCount": 5,
-    "location": null,
-    "employmentType": null,
-    "postedAt": 1796408394,
-    "tags": [
-     "PHP",
-     "SQL",
-     "C# Programming",
-     "Azure",
-     "MySQL",
-     "Backend Development",
-     "Database Management",
-     "CI/CD"
-    ],
-    "source": "freelancer",
-    "id": "40850714",
-    "avgBid": 1014,
-    "avgBidUsd": 1014,
-    "escrow": false,
-    "currency": null,
-    "client": {
-     "paymentVerified": true,
-     "depositMade": true,
-     "identityVerified": true,
-     "registeredAt": 1653307200,
-     "reviews": 22,
-     "rating": 4.979777553083923,
-     "completed": 23,
-     "country": "United States"
-    },
-    "key": "freelancer:40850714"
-   },
-   "queuedAt": 1796408431
-  }
- ]
+ "agyAliveAt": 1796408521,
+ "jobs": []
 }
