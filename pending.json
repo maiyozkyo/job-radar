@@ -1,50 +1,5 @@
 {
  "note": "Freelancer jobs waiting for the agy first-pass score. Job data only.",
- "agyAliveAt": 1796394001,
- "jobs": [
-  {
-   "job": {
-    "url": "https://www.freelancer.com/projects/business-analysis/Remote-Part-Time-Consultant-Oil-40850406",
-    "title": "Remote Part-Time Consultant – Oil & Gas / Petrochemical Projects (Persian Speaking) - 04/12/2026 09:10 EST",
-    "description": "**Location:** Remote, based in selected Asian markets **Engagement:** Part-time, project-based, with occasional travel across Asia ### About the Role We are seeking experienced Iranian professionals based in Asia with a background in oil and gas, petrochemicals, or process engineering to support technical and industrial projects across the region. The role combines technical consulting, industrial equipment procurement, supplier identification, and project implementation support. The ideal candidate will bridge local market knowledge with technical expertise to help identify suitable equipment, connect with reliable suppliers, and support project execution across different Asian markets. ### Key Responsibilities * Identify and evaluate suppliers, manufacturers, and distributors of oil and gas, petrochemical, and industrial process equipment. * Support technical procurement by reviewing equipment specifications, technical documentation, and supplier proposals. * Provide technical insights and practical recommendations for project implementation, equipment selection, and operational requirements. * Coordinate with local suppliers, engineering teams, contractors, and project stakeholders. * Conduct market research, assess supplier capabilities, and support commercial negotiations where required. * Assist with site visits, technical meetings, and project coordination, including occasional travel within Asia. ### Candidate Profile * Native Iranian / Persian-speaking professional currently residing in Thailand, Japan, Malaysia, Indonesia, Hong Kong, South Korea, Uzbekistan, Turkmenistan, Kazakhstan or Turkey. * Degree or professional qualification in Petroleum Engineering, Chemical Engineering, Process Engineering or a related technical discipline. * Relevant experience in the oil and gas, petrochemical refining energy or industrial equipment sectors. * Practical knowledge of industrial equipment technical specifications procurement processes or project execution. * Established supplier contacts or familiarity with the local industrial supply chain is a strong advantage. * Strong communication research coordination and problem-solving skills. * Proficiency in English is required; Persian is essential. Knowledge of the local language is an advantage. * Willingness to travel occasionally for project meetings or site assessments across Asia is preferred. ### What We Offer * Flexible remote part-time engagement. * Project-based consulting opportunities across Asian ",
-    "budgetType": "fixed",
-    "budgetMinUsd": 30,
-    "budgetMaxUsd": 250,
-    "bidCount": 0,
-    "location": null,
-    "employmentType": null,
-    "postedAt": 1796393442,
-    "tags": [
-     "Project Management",
-     "Engineering",
-     "Research",
-     "Technical Writing",
-     "Chemical Engineering",
-     "Business Analysis",
-     "Market Research",
-     "Petroleum Engineering",
-     "Technical Documentation",
-     "Process Engineering"
-    ],
-    "source": "freelancer",
-    "id": "40850406",
-    "avgBid": null,
-    "avgBidUsd": null,
-    "escrow": false,
-    "currency": null,
-    "client": {
-     "paymentVerified": true,
-     "depositMade": true,
-     "identityVerified": false,
-     "registeredAt": 1792497600,
-     "reviews": 0,
-     "rating": 0,
-     "completed": 0,
-     "country": "Georgia"
-    },
-    "key": "freelancer:40850406"
-   },
-   "queuedAt": 1796394298
-  }
- ]
+ "agyAliveAt": 1796394361,
+ "jobs": []
 }
