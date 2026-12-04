@@ -1,5 +1,44 @@
 {
  "note": "Freelancer jobs waiting for the agy first-pass score. Job data only.",
  "agyAliveAt": 1796355121,
- "jobs": []
+ "jobs": [
+  {
+   "job": {
+    "url": "https://www.freelancer.com/projects/event-staffing/Hand-out-flyers-NeurIPS-Georgia",
+    "title": "Hand out flyers at NeurIPS 2026, Georgia World Congress Center Atlanta, 9–11 Dec",
+    "description": "I need 1 more person in Atlanta to hand out flyers to attendees outside the NeurIPS 2026 AI conference at the Georgia World Congress Center, 285 Andrew Young International Blvd NW, near the Hall C entrances (registration is in Hall C2), on Wednesday 9, Thursday 10 and Friday 11 December 2026.\r\n\r\nShifts: 4 hours each day, 7:30 to 11:30am, to catch morning arrivals. There's an optional extra 12:00 to 2:00pm lunch block at the same rate if you'd like it. You can do one, two or all three days.\r\n\r\nPay: USD 20 per hour (USD 80 for a 4-hour morning shift).\r\n\r\nWhat you'll do:\r\n- Hand flyers to people arriving at the conference, from public areas, politely and without blocking entrances.\r\n- Send a photo at the start and end of each shift showing you on site.\r\n- At the end of each shift, tell me roughly how many flyers you handed out and how many are left.\r\n\r\nWe organise the printing and get the flyers to you before the event. No experience needed, just be reliable, on time and friendly.\r\n\r\nIn your bid, please say which days you can do and whether you'd like the lunch block too.\r\n\r\nSent from Freelancer Connector for Claude",
+    "budgetType": "hourly",
+    "budgetMinUsd": 20,
+    "budgetMaxUsd": 20,
+    "bidCount": 0,
+    "location": null,
+    "employmentType": null,
+    "postedAt": 1796355420,
+    "tags": [
+     "Odd Jobs",
+     "Event Staffing",
+     "General Labor",
+     "Local Job"
+    ],
+    "source": "freelancer",
+    "id": "40849585",
+    "avgBid": null,
+    "avgBidUsd": null,
+    "escrow": false,
+    "currency": null,
+    "client": {
+     "paymentVerified": true,
+     "depositMade": true,
+     "identityVerified": true,
+     "registeredAt": 1244289600,
+     "reviews": 177,
+     "rating": 4.979766469130838,
+     "completed": 185,
+     "country": "Australia"
+    },
+    "key": "freelancer:40849585"
+   },
+   "queuedAt": 1796355626
+  }
+ ]
 }
