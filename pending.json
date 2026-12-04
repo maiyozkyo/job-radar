@@ -1,5 +1,48 @@
 {
  "note": "Freelancer jobs waiting for the agy first-pass score. Job data only.",
  "agyAliveAt": 1796393761,
- "jobs": []
+ "jobs": [
+  {
+   "job": {
+    "url": "https://www.freelancer.com/projects/customer-service/Temu-Order-Review-Tracking",
+    "title": "Temu Order Review and Tracking",
+    "description": "# Temu Shopping Assistant – Product Review, Order Placement & Tracking\n\n**Project Description:**\n\nI am looking for a reliable and detail-oriented freelancer to help me place an order on Temu and manage the entire purchasing process.\n\n**Responsibilities:**\n- Review the products I have selected on Temu.\n- Carefully check customer reviews, ratings, and real customer photos to verify product quality.\n- Identify potential quality issues or unreliable sellers.\n- Confirm product details, sizes, colors, quantities, and prices before purchasing.\n- Place the order using the funds I provide specifically for the purchase.\n- Monitor the order status and shipping updates.\n- Provide tracking information and regular updates until delivery.\n- Notify me immediately if there are any issues, delays, or changes.\n\n**Payment & Account Access:**\n\nI will provide the necessary funds to cover the full cost of the Temu order. The freelancer will be responsible for completing the payment using the agreed purchasing process.\n\nI will also provide the necessary account access through a secure method.\n\nThe freelancer's service fee will be paid separately through Freelancer.com.\n\n**Requirements:**\n- Experience purchasing products on Temu.\n- Ability to evaluate product quality through reviews and customer feedback.\n- Strong attention to detail.\n- Good communication skills.\n- Reliable and trustworthy.\n- Experience with online shopping and order tracking.\n\n**Important:**\n\nI am looking for someone who can handle the entire process, from reviewing the products to placing the order and monitoring delivery.\n\nPlease include your experience with Temu and your proposed service fee when submitting your bid.",
+    "budgetType": "fixed",
+    "budgetMinUsd": 10,
+    "budgetMaxUsd": 30,
+    "bidCount": 3,
+    "location": null,
+    "employmentType": null,
+    "postedAt": 1796393766,
+    "tags": [
+     "Data Entry",
+     "Excel",
+     "Virtual Assistant",
+     "Product Descriptions",
+     "Market Research",
+     "Customer Service",
+     "Account Management",
+     "Payment Processing"
+    ],
+    "source": "freelancer",
+    "id": "40850415",
+    "avgBid": 21.333333333333332,
+    "avgBidUsd": 21.33,
+    "escrow": false,
+    "currency": null,
+    "client": {
+     "paymentVerified": true,
+     "depositMade": true,
+     "identityVerified": true,
+     "registeredAt": 1793188800,
+     "reviews": 0,
+     "rating": 0,
+     "completed": 0,
+     "country": "Dominican Republic"
+    },
+    "key": "freelancer:40850415"
+   },
+   "queuedAt": 1796393877
+  }
+ ]
 }
