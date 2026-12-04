@@ -1,50 +1,5 @@
 {
  "note": "Freelancer jobs waiting for the agy first-pass score. Job data only.",
- "agyAliveAt": 1796373602,
- "jobs": [
-  {
-   "job": {
-    "url": "https://www.freelancer.com/projects/community-management/Growth-manager-for-tower-defence",
-    "title": "Growth manager for tower defence game beta (3 weeks) - iOS",
-    "description": "Growth manager for tower defense game beta (3 weeks) - iOS\n\nHi! I'm making Oddling Garden, a cozy mobile game where you hatch little creatures and use them to defend your garden (tower defense). The beta runs on iPhone through TestFlight. I want 250 real players in it, plus a friendly Discord where they tell us what they think and share bugs and feedback.\n\nYour targets\n1. Plan first: within your first 3 days, send me the communities you'll post in, a shortlist of creators who fit the game, and your outreach message. Outreach starts once I've approved it.\n2. Players: 250 real players in the beta, from Reddit, Discord servers, TikTok, Instagram and gaming groups, wherever cozy and tower defense fans hang out.\n3. Creators: reach out to at least 5 YouTube or Twitch creators from the approved shortlist. By the end of week 2, send me a short report on each: channel link, audience size, average views, what they offer (video, stream, short or review) and what it costs, or whether they'd play it for free. I choose who we work with. Any sponsorship budget is separate from your $250.\n4. Discord: run it actively, don't just watch it (it's already set up). Welcome every new member, answer questions within 24 hours, post at least 3 times a week (updates, polls, questions) and keep all bug reports and feedback in one place.\n5. Weekly summary: who joined, what players love and what they don't.\n\nAnything that speaks for the game in public needs my OK first: announcements, plans, dates and any deal with a creator. Everyday chat and replies in the Discord don't.\n\nAsk me for content whenever you need it: screenshots, clips, dev updates, sneak peeks. All outreach goes out from the game's own email address, which we'll give you.\n\nHow you get paid\n$1 for every real player you bring, up to 250 players ($250). You get your own beta link, so we see exactly who came through you. A player counts once they install from your link and win their first battle. TestFlight and our analytics track both.\nYou're paid in five $50 milestones, one for every 50 players. Players count if they join during the 3 weeks. The creator report and the Discord work are part of the job, and the last milestone is paid once they're done.\n\nAfter the beta\nIf your campaign works, I'd like you on the launch too, paid with a share (%) of total sales based on your results. We'd agree the % and the details in writing first.\n\nPlease don't\n1. Use bots, fake accounts or any automation, in the Discord or in the game. Eve",
-    "budgetType": "fixed",
-    "budgetMinUsd": 250,
-    "budgetMaxUsd": 750,
-    "bidCount": 4,
-    "location": null,
-    "employmentType": null,
-    "postedAt": 1796373699,
-    "tags": [
-     "Facebook Marketing",
-     "Social Media Marketing",
-     "Growth Hacking",
-     "Instagram Marketing",
-     "Content Strategy",
-     "Content Creation",
-     "Influencer Marketing",
-     "Discord",
-     "Reddit Marketing",
-     "Community Management"
-    ],
-    "source": "freelancer",
-    "id": "40850002",
-    "avgBid": 312.5,
-    "avgBidUsd": 312.5,
-    "escrow": false,
-    "currency": null,
-    "client": {
-     "paymentVerified": true,
-     "depositMade": true,
-     "identityVerified": false,
-     "registeredAt": 1795953600,
-     "reviews": 0,
-     "rating": 0,
-     "completed": 0,
-     "country": "Switzerland"
-    },
-    "key": "freelancer:40850002"
-   },
-   "queuedAt": 1796373837
-  }
- ]
+ "agyAliveAt": 1796373962,
+ "jobs": []
 }
