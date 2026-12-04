@@ -1,5 +1,44 @@
 {
  "note": "Freelancer jobs waiting for the agy first-pass score. Job data only.",
  "agyAliveAt": 1796423161,
- "jobs": []
+ "jobs": [
+  {
+   "job": {
+    "url": "https://www.freelancer.com/projects/public-relations/Specialist-Required-Guaranteed-Article",
+    "title": "PR Specialist Required – 7 Guaranteed Article Placements in US Retirement Publications",
+    "description": "# PR Specialist Required – 7 Guaranteed Article Placements in US Retirement Publications\n\n**Fixed budget:** $100 USD  \n**Deadline:** 15 calendar days  \n**Required outcome:** Seven published articles  \n**Payment model:** Performance-based, upon verified publication  \n**Additional publication fees:** $0\n\n## About RetirementNeuron.ai\n\nRetirementNeuron.ai is an AI-powered retirement planning platform designed to help US consumers make informed retirement decisions.\n\nWe are seeking an experienced PR specialist with established editorial relationships who can secure article publication and brand visibility in seven specific US retirement and personal finance publications.\n\n## Mandatory publication requirements\n\nAt least one article must be published in each of the following publications:\n\n| Publication | Suggested article topic | Milestone |\n|---|---|---:|\n| Kiplinger | Can I retire at 65 with $1 million? | $20 |\n| MarketWatch | Original retirement scenario comparisons | $20 |\n| AARP | AI technology for retirement planning | $20 |\n| Retirement Daily | Retirement withdrawal strategies | $10 |\n| Sixty and Me | How long will my retirement savings last? | $10 |\n| Savvy Senior | Free retirement planning calculators | $10 |\n| BOOMER Magazine | How much money do I need to retire? | $10 |\n\n**Total project budget: $100.**\n\n## Acceptance criteria\n\n- Seven separate articles published within 15 calendar days.\n- At least one article in each specified publication.\n- Every article must include a meaningful mention of RetirementNeuron.ai.\n- A relevant hyperlink to https://retirementneuron.ai is preferred wherever editorially permitted.\n- Articles must appear on the official publication websites.\n- All articles must be original, accurate and compliant with publisher editorial policies.\n- Published article URLs must be provided for verification.\n- No additional publication fees.\n- No substitute publications without prior written approval.\n\n## Unacceptable deliverables\n\n- Unpublished article submissions.\n- Journalist contact databases.\n- Outreach emails without publication.\n- Editorial acceptance without actual publication.\n- Press release syndication.\n- Sponsored content disguised as independent editorial coverage.\n- Private blog networks.\n- Duplicate or previously published articles.\n- Fabricated credentials, quotations or editorial relationships.\n\n## Payment terms\n\nPayment will be released separately for each successfully published and verified article according to the mileston",
+    "budgetType": "fixed",
+    "budgetMinUsd": 30,
+    "budgetMaxUsd": 250,
+    "bidCount": 3,
+    "location": null,
+    "employmentType": null,
+    "postedAt": 1796423637,
+    "tags": [
+     "Article Writing",
+     "Public Relations",
+     "Digital Marketing",
+     "Editorial Writing"
+    ],
+    "source": "freelancer",
+    "id": "40850942",
+    "avgBid": 90,
+    "avgBidUsd": 90,
+    "escrow": false,
+    "currency": null,
+    "client": {
+     "paymentVerified": true,
+     "depositMade": true,
+     "identityVerified": false,
+     "registeredAt": 1113393600,
+     "reviews": 17,
+     "rating": 4.9469691389850485,
+     "completed": 19,
+     "country": "India"
+    },
+    "key": "freelancer:40850942"
+   },
+   "queuedAt": 1796423816
+  }
+ ]
 }
