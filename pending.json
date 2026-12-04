@@ -1,5 +1,56 @@
 {
  "note": "Freelancer jobs waiting for the agy first-pass score. Job data only.",
  "agyAliveAt": 1796372642,
- "jobs": []
+ "jobs": [
+  {
+   "job": {
+    "url": "https://www.freelancer.com/projects/full-stack-development/Hiring-Full-Stack-Developer-Python",
+    "title": "Hiring: Full-Stack Developer: Python, Node, React-AI SaaS Monthly Basis Local prefer/freelancer Only",
+    "description": "Location: Mohali / Chandigarh\nExperience: 2–5 years\nSalary: ₹20,000 – ₹35,000 per month\nWorking Days: Monday to Friday\nWorking Hours: 6–8 hours per day\nWork Model: Work from office for the first 6 months, with a hybrid working option thereafter.\n\nRequired Technical Skills:\n\nReact.js, Next.js, JavaScript and TypeScript\n\nNode.js, NestJS or Python/FastAPI\n\nPostgreSQL, MySQL or MongoDB\n\nREST APIs and third-party integrations\n\nAWS, Git, Docker and CI/CD\n\nSaaS application development\n\nAdded Advantage: AI, LLM, RAG and Stripe integrations.\n\nCandidate Requirements:\n\nStrong problem-solving and debugging skills.\n\nAbility to work independently and take project ownership.\n\nWillingness to learn new technologies.\n\nMust be based in Mohali, Chandigarh or nearby areas.\n\nInterested candidates can share their updated resume, current salary, expected salary and notice period.\n\nImmediate joiners preferred.",
+    "budgetType": "fixed",
+    "budgetMinUsd": 215.12,
+    "budgetMaxUsd": 376.46,
+    "bidCount": 13,
+    "location": null,
+    "employmentType": null,
+    "postedAt": 1796372909,
+    "tags": [
+     "JavaScript",
+     "Python",
+     "NoSQL Couch & Mongo",
+     "Node.js",
+     "PostgreSQL",
+     "React.js",
+     "Typescript",
+     "Full Stack Development",
+     "Next.js",
+     "FastAPI"
+    ],
+    "source": "freelancer",
+    "id": "40849982",
+    "avgBid": 24905.23076923077,
+    "avgBidUsd": 267.88,
+    "escrow": false,
+    "currency": {
+     "code": "INR",
+     "sign": "₹",
+     "usdRate": 0.010756,
+     "min": 20000,
+     "max": 35000
+    },
+    "client": {
+     "paymentVerified": true,
+     "depositMade": true,
+     "identityVerified": true,
+     "registeredAt": 1460808000,
+     "reviews": 36,
+     "rating": 4.824263326540942,
+     "completed": 40,
+     "country": "India"
+    },
+    "key": "freelancer:40849982"
+   },
+   "queuedAt": 1796372946
+  }
+ ]
 }
