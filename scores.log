@@ -8726,3 +8726,6 @@
 2026-12-04T10:27Z drop freelancer:40850137 too many bids | Personalización GoRide y Despliegue VPS
 2026-12-04T10:28Z agyscore 4 20h freelancer:40850136 wait=2m | Shopify Store Modern Redesign | https://www.freelancer.com/projects/shopify-site/Shopify-Store-Modern-Redesign
 2026-12-04T10:28Z run scored scores=1 known=1 unknown=0 candidates=0
+2026-12-04T10:32Z run collect agy=alive queued=0 fallback=0/0 waiting=0 fresh=2 kept=0 night=0 held=0 boards=0 scored=0 unscored=0 alerts=0 sent=0 dropped: block keyword=1, no stack keyword=1 by source: freelancer[block keyword=1, no stack keyword=1]
+2026-12-04T10:32Z drop freelancer:40850143 block keyword: sales | B2B Finance Software Demo Presenter
+2026-12-04T10:32Z drop freelancer:40850144 no stack keyword | Dark Symbolic Music Cover Art
