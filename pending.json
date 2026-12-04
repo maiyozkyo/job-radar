@@ -1,50 +1,5 @@
 {
  "note": "Freelancer jobs waiting for the agy first-pass score. Job data only.",
- "agyAliveAt": 1796371202,
- "jobs": [
-  {
-   "job": {
-    "url": "https://www.freelancer.com/projects/content-writing/SEO-Freelancer-Linkaufbau-und-Deutsche",
-    "title": "SEO Freelancer - Linkaufbau und Deutsche Fachpresse-Links für Baubranche",
-    "description": "Titel: SEO-Freelancer (Deutsch als Muttersprache) für Linkaufbau und Fachpresse – Baubranche Berlin\n\nWir sind ein Fachbetrieb für Kernbohrungen, Betonsägen und Nutfräsen. Wir arbeiten nur für Gewerbekunden (Generalunternehmer, Bauträger, Elektro- und HKLS-Betriebe) in Berlin und Brandenburg. \n\nTechnik, Seitentexte und Auswertung der Website machen wir selbst. Was uns fehlt, sind Erwähnungen und Links von echten deutschen Seiten mit Bau- oder Berlin-Bezug. Dafür suchen wir Unterstützung.\n\nIhre Aufgabe\n- Passende deutsche Seiten finden: Fachmedien der Bau- und Haustechnikbranche, Verbände, Berliner Unternehmensnetzwerke, Lieferanten- und Partnerseiten.\n- Redaktionen ansprechen und Fachbeiträge oder Projektberichte unterbringen. Texte, Fotos und Zahlen liefern wir, Sie passen sie an das jeweilige Medium an.\n- Seiten finden, die uns schon nennen, aber nicht verlinken, und um den Link bitten.\n- Einmal im Monat ein kurzer Bericht: jede Platzierung mit Adresse, Datum und Art des Links.\n\nWas wir erwarten\n- Deutsch als Muttersprache, sicheres Schreiben an Redaktionen.\n- Nachweisbare Platzierungen in deutschen Fach- oder Regionalmedien. Bitte nennen Sie drei Beispiele mit Adresse.\n- Erfahrung mit Handwerk, Bau oder B2B ist ein Vorteil.\n- Jede Nachricht in unserem Namen geht vor dem Versand zur Freigabe an uns.\n\nWas wir ausdrücklich nicht wollen\n- Gekaufte Links, Linkpakete, Linknetzwerke.\n- Bookmarks, Foren-Profile, PDF-Ablagen, Kleinanzeigen, Kommentar-Links.\n- Einträge in Branchenverzeichnissen. Die pflegen wir selbst.\n- Werbe-E-Mails an fremde Firmen. Kontakt nur zu Redaktionen und zu Stellen, die Beiträge ausdrücklich annehmen.\n- Änderungen an unserer Website.\n\nZiel\nZwei bis vier echte Platzierungen im Monat auf Seiten, die ein Bauleiter in Berlin kennt oder lesen würde. Uns ist eine gute Platzierung lieber als fünfzig wertlose.\n\nIhre Bewerbung\n1. Drei Beispiele für Links oder Beiträge, die Sie für deutsche Kunden platziert haben.\n2. Fünf konkrete Seiten, bei denen Sie es für uns versuchen würden\n3. Ihr Preis je Monat oder je Platzierung.\n\nBewerbungen ohne diese drei Punkte lesen wir nicht.",
-    "budgetType": "fixed",
-    "budgetMinUsd": 30,
-    "budgetMaxUsd": 250,
-    "bidCount": 17,
-    "location": null,
-    "employmentType": null,
-    "postedAt": 1796371360,
-    "tags": [
-     "Internet Marketing",
-     "SEO",
-     "Link Building",
-     "Article Writing",
-     "Market Research",
-     "Content Writing",
-     "Digital Marketing",
-     "Content Marketing",
-     "Website Optimization",
-     "B2B Marketing"
-    ],
-    "source": "freelancer",
-    "id": "40849951",
-    "avgBid": 77.41176470588235,
-    "avgBidUsd": 77.41,
-    "escrow": false,
-    "currency": null,
-    "client": {
-     "paymentVerified": true,
-     "depositMade": true,
-     "identityVerified": false,
-     "registeredAt": 1321444800,
-     "reviews": 61,
-     "rating": 5,
-     "completed": 66,
-     "country": "Germany"
-    },
-    "key": "freelancer:40849951"
-   },
-   "queuedAt": 1796371438
-  }
- ]
+ "agyAliveAt": 1796371562,
+ "jobs": []
 }
