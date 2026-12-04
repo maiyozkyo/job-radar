@@ -1,5 +1,48 @@
 {
  "note": "Freelancer jobs waiting for the agy first-pass score. Job data only.",
  "agyAliveAt": 1796367722,
- "jobs": []
+ "jobs": [
+  {
+   "job": {
+    "url": "https://www.freelancer.com/projects/website-development/Website-Privacy-Policy-Link-Update",
+    "title": "Website Privacy Policy Link Update",
+    "description": "I need the privacy-policy link on mstcreativeworksproperties.com changed to its new, correct URL. Nothing else on the site needs touching right now—just that single link. Once it points to the right page, I also want to be sure the change is reflected in the sitemap and that no 404 errors appear on desktop or mobile.\n\nDeliverables\n• Updated privacy-policy link in the navigation, footer, and any hard-coded locations  \n• Regenerated sitemap (if required) and submission to Search Console  \n• Quick test on major browsers to confirm the page loads correctly  \n• A short change log outlining the exact files, lines, or CMS settings you modified\n\nPlease keep the adjustment neat, leave the rest of the site as is, and hand back the summary so I can file it with my records.",
+    "budgetType": "fixed",
+    "budgetMinUsd": 10,
+    "budgetMaxUsd": 30,
+    "bidCount": 0,
+    "location": null,
+    "employmentType": null,
+    "postedAt": 1796368280,
+    "tags": [
+     "PHP",
+     "Web Security",
+     "WordPress",
+     "CSS",
+     "HTML",
+     "Website Management",
+     "Web Design",
+     "Website Development"
+    ],
+    "source": "freelancer",
+    "id": "40849869",
+    "avgBid": null,
+    "avgBidUsd": null,
+    "escrow": false,
+    "currency": null,
+    "client": {
+     "paymentVerified": true,
+     "depositMade": true,
+     "identityVerified": false,
+     "registeredAt": 1425556800,
+     "reviews": 87,
+     "rating": 4.997663419882668,
+     "completed": 87,
+     "country": "Australia"
+    },
+    "key": "freelancer:40849869"
+   },
+   "queuedAt": 1796368264
+  }
+ ]
 }
