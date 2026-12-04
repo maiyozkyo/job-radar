@@ -1,48 +1,5 @@
 {
  "note": "Freelancer jobs waiting for the agy first-pass score. Job data only.",
- "agyAliveAt": 1796408521,
- "jobs": [
-  {
-   "job": {
-    "url": "https://www.freelancer.com/projects/ai-automation/Agent-Amazon-Listing-Automation",
-    "title": "AI Agent Amazon Listing Automation",
-    "description": "I want to hand off the repetitive side of managing my Amazon catalog to an AI-driven workflow. My catalog lives entirely inside Amazon Seller Central, and the first priority is automating everything related to product listings, copy, and inventory accuracy.\n\nHere is what the agent (or set of agents) needs to accomplish:\n\n• Create brand-new listings from the product data I supply (SKU sheet, specs, and photos).  \n• Improve existing titles, bullet points, and descriptions so they are keyword-rich, human-sounding, and fully compliant with Amazon style guidelines.  \n• Generate or enhance product images where needed, keeping Amazon’s image requirements in mind.  \n• Monitor inventory levels around the clock and push stock updates back to Seller Central before we ever hit “out of stock.”\n\nI’m comfortable with whichever tech stack gets the job done—Python, Node, no-code platforms, or a mix—but the solution has to plug into Amazon’s SP-API reliably. If you prefer using GPT-4, Claude, or another large-language model for the copy, that’s fine as long as the tone stays on-brand and free of policy violations.\n\nDeliverables will include the working automation scripts or app, clear setup documentation, and a short loom/video walkthrough so I can maintain it myself. I’ll test the agent on a small subset of ASINs first; once it performs as promised, we can expand it to the full catalog.\n\nIf this sounds like a straightforward build for you, tell me which tools you’d pick and how long you need to get a pilot up and running.",
-    "budgetType": "fixed",
-    "budgetMinUsd": 30,
-    "budgetMaxUsd": 250,
-    "bidCount": 20,
-    "location": null,
-    "employmentType": null,
-    "postedAt": 1796408969,
-    "tags": [
-     "PHP",
-     "Python",
-     "Software Architecture",
-     "Amazon Web Services",
-     "Node.js",
-     "Amazon App Development",
-     "API Development",
-     "AI Automation"
-    ],
-    "source": "freelancer",
-    "id": "40850723",
-    "avgBid": 156.45,
-    "avgBidUsd": 156.45,
-    "escrow": false,
-    "currency": null,
-    "client": {
-     "paymentVerified": true,
-     "depositMade": true,
-     "identityVerified": false,
-     "registeredAt": 1725969600,
-     "reviews": 1,
-     "rating": 5,
-     "completed": 2,
-     "country": "India"
-    },
-    "key": "freelancer:40850723"
-   },
-   "queuedAt": 1796409005
-  }
- ]
+ "agyAliveAt": 1796409121,
+ "jobs": []
 }
