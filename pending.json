@@ -1,54 +1,5 @@
 {
  "note": "Freelancer jobs waiting for the agy first-pass score. Job data only.",
- "agyAliveAt": 1796380681,
- "jobs": [
-  {
-   "job": {
-    "url": "https://www.freelancer.com/projects/woocommerce/Commerce-Website-Development-40850161",
-    "title": "E-Commerce Website Development",
-    "description": "I need a clean, responsive online store that lets visitors browse products, add them to a cart, and check out securely. The primary objective is to generate sales, so smooth navigation and a friction-free payment flow are essential.\n\nVisitors must be able to reach me instantly. Please make sure the site includes:  \n• Contact form  \n• Phone call button  \n• WhatsApp chat button  \n\nFeel free to suggest the most suitable platform—whether that’s WordPress + WooCommerce, Shopify, or a custom build—as long as it supports easy product management, secure payments, and good mobile performance. I will provide branding assets, product details, and any copy you need once we kick off.\n\nWhen you deliver, I should be able to:  \n• Add or update products on my own  \n• Track orders and receive payment notifications  \n• See that each contact method sends inquiries directly to my chosen inbox or number\n\nIf you have recent e-commerce work to showcase, a quick link would help me gauge style and functionality. Let’s create a store that converts visitors into customers with minimal hassle.",
-    "budgetType": "fixed",
-    "budgetMinUsd": 6.45,
-    "budgetMaxUsd": 16.13,
-    "bidCount": 15,
-    "location": null,
-    "employmentType": null,
-    "postedAt": 1796381009,
-    "tags": [
-     "PHP",
-     "Website Design",
-     "WordPress",
-     "eCommerce",
-     "Shopify",
-     "WooCommerce",
-     "Web Development",
-     "Payment Gateway Integration"
-    ],
-    "source": "freelancer",
-    "id": "40850161",
-    "avgBid": 3116.4666666666667,
-    "avgBidUsd": 33.51,
-    "escrow": false,
-    "currency": {
-     "code": "INR",
-     "sign": "₹",
-     "usdRate": 0.010753,
-     "min": 600,
-     "max": 1500
-    },
-    "client": {
-     "paymentVerified": true,
-     "depositMade": true,
-     "identityVerified": false,
-     "registeredAt": 1658404800,
-     "reviews": 1,
-     "rating": 5,
-     "completed": 1,
-     "country": "India"
-    },
-    "key": "freelancer:40850161"
-   },
-   "queuedAt": 1796381035
-  }
- ]
+ "agyAliveAt": 1796381161,
+ "jobs": []
 }
