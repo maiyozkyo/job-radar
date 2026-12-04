@@ -1,46 +1,5 @@
 {
  "note": "Freelancer jobs waiting for the agy first-pass score. Job data only.",
- "agyAliveAt": 1796415961,
- "jobs": [
-  {
-   "job": {
-    "url": "https://www.freelancer.com/projects/3d-design/Architectural-Rendering-for-Bank-Remodel",
-    "title": "Architectural Rendering for Bank Remodel",
-    "description": "I need detailed architectural renderings for both the interior and exterior of a bank remodel. The renderings will be used for presentation and approval purposes.\n\nKey Requirements:\n- High-quality, photorealistic images\n- Accurate dimensions and materials\n- Ability to depict both interior and exterior views\n\nIdeal Skills and Experience:\n- Proficiency in architectural rendering software (e.g., SketchUp, Revit, 3ds Max)\n- Strong understanding of architectural design and construction\n- Experience in commercial projects, specifically banking or financial institutions\n\nPlease include a portfolio showcasing similar work.",
-    "budgetType": "fixed",
-    "budgetMinUsd": 750,
-    "budgetMaxUsd": 1500,
-    "bidCount": 23,
-    "location": null,
-    "employmentType": null,
-    "postedAt": 1796415906,
-    "tags": [
-     "3D Rendering",
-     "SketchUp",
-     "3ds Max",
-     "3D Design",
-     "Architectural Rendering",
-     "3D Visualization"
-    ],
-    "source": "freelancer",
-    "id": "40850835",
-    "avgBid": 888,
-    "avgBidUsd": 888,
-    "escrow": false,
-    "currency": null,
-    "client": {
-     "paymentVerified": true,
-     "depositMade": true,
-     "identityVerified": false,
-     "registeredAt": 1796385600,
-     "reviews": 0,
-     "rating": 0,
-     "completed": 0,
-     "country": "United States"
-    },
-    "key": "freelancer:40850835"
-   },
-   "queuedAt": 1796416327
-  }
- ]
+ "agyAliveAt": 1796416441,
+ "jobs": []
 }
