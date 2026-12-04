@@ -1,54 +1,5 @@
 {
  "note": "Freelancer jobs waiting for the agy first-pass score. Job data only.",
- "agyAliveAt": 1796414881,
- "jobs": [
-  {
-   "job": {
-    "url": "https://www.freelancer.com/projects/marketing/Slovak-Web-Copy-Translation",
-    "title": "Slovak Web Copy Translation -- 2",
-    "description": "I have a set of Slovak marketing pages that need to sound as if they were written directly in American English. Accuracy is important, but so is tone—the copy sells a service, so I want the energy, calls-to-action, and any subtle cultural references to land with a U.S. audience.  \n\nYou will receive the source text as soon as we agree on timing and price; I will also share the exact word count then. No raw machine output, please—I’m looking for a polished, publication-ready result that reads naturally on the web.\n\nDeliverables  \n• Fully translated web copy in American English, delivered in Google Docs or Word (my choice)  \n• Any translator notes where wording was ambiguous or required adaptation  \n• Final pass proofread for grammar, flow, and consistency  \n\nAcceptance criteria  \n• Meaning, intent, and persuasive tone faithfully retained  \n• No untranslated fragments or Slovak calques  \n• Zero grammar or spelling errors in U.S. English  \n\nLet me know when you could start and how long you would need once you see the word count, along with your fee. If you have previous web or marketing translation samples, feel free to include a link—seeing your style will help speed up the decision. Looking forward to collaborating!",
-    "budgetType": "hourly",
-    "budgetMinUsd": 13,
-    "budgetMaxUsd": 19.49,
-    "bidCount": 6,
-    "location": null,
-    "employmentType": null,
-    "postedAt": 1796415166,
-    "tags": [
-     "Copywriting",
-     "Translation",
-     "Proofreading",
-     "Marketing",
-     "English (US) Translator",
-     "Creative Writing",
-     "Content Writing",
-     "SEO Writing"
-    ],
-    "source": "freelancer",
-    "id": "40850828",
-    "avgBid": 16.5,
-    "avgBidUsd": 17.87,
-    "escrow": false,
-    "currency": {
-     "code": "EUR",
-     "sign": "€",
-     "usdRate": 1.083009,
-     "min": 12,
-     "max": 18
-    },
-    "client": {
-     "paymentVerified": true,
-     "depositMade": false,
-     "identityVerified": false,
-     "registeredAt": 1742040000,
-     "reviews": 0,
-     "rating": 0,
-     "completed": 0,
-     "country": "Slovakia"
-    },
-    "key": "freelancer:40850828"
-   },
-   "queuedAt": 1796415297
-  }
- ]
+ "agyAliveAt": 1796415361,
+ "jobs": []
 }
