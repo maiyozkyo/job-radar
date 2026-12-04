@@ -8507,3 +8507,4 @@
 2026-12-04T07:00Z drop freelancer:40849846 block keyword: data annotation | Greek Audio Transcription Needed
 2026-12-04T07:00Z drop freelancer:40849854 too many bids | Business Website Design Build
 2026-12-04T07:00Z drop freelancer:40849851 no stack keyword | Exact PDF-to-Word Conversion
+2026-12-04T07:01Z run poll agy=alive queued=0 fallback=0/0 waiting=1 fresh=49 kept=0 night=0 held=0 boards=0 scored=0 unscored=0 alerts=0 sent=0 dropped: block keyword=34, location=13, full-time only=1, risk=1 by source: remoteok[location=1] jobicy[block keyword=34, location=12, full-time only=1, risk=1]
