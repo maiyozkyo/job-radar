@@ -1,45 +1,5 @@
 {
  "note": "Freelancer jobs waiting for the agy first-pass score. Job data only.",
- "agyAliveAt": 1796363281,
- "jobs": [
-  {
-   "job": {
-    "url": "https://www.freelancer.com/projects/zoho/Migrate-data-from-Tally-Zoho",
-    "title": "Migrate data from Tally 4.7 to Zoho books",
-    "description": "I need to migrate all 2026 accounting data from Tally 4.7 to Zoho Books. The data file is approximately 7 MB. Please ensure the complete data is migrated accurately and verify after migration that all balances match Tally.",
-    "budgetType": "fixed",
-    "budgetMinUsd": 10,
-    "budgetMaxUsd": 30,
-    "bidCount": 24,
-    "location": null,
-    "employmentType": null,
-    "postedAt": 1796363153,
-    "tags": [
-     "Excel",
-     "ERP",
-     "Zoho",
-     "Tally Definition Language",
-     "Data Analysis"
-    ],
-    "source": "freelancer",
-    "id": "40849740",
-    "avgBid": 25.875,
-    "avgBidUsd": 25.88,
-    "escrow": false,
-    "currency": null,
-    "client": {
-     "paymentVerified": true,
-     "depositMade": true,
-     "identityVerified": false,
-     "registeredAt": 1453377600,
-     "reviews": 92,
-     "rating": 5,
-     "completed": 92,
-     "country": "Kuwait"
-    },
-    "key": "freelancer:40849740"
-   },
-   "queuedAt": 1796363340
-  }
- ]
+ "agyAliveAt": 1796363401,
+ "jobs": []
 }
