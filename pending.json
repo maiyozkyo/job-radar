@@ -1,45 +1,5 @@
 {
  "note": "Freelancer jobs waiting for the agy first-pass score. Job data only.",
- "agyAliveAt": 1796353441,
- "jobs": [
-  {
-   "job": {
-    "url": "https://www.freelancer.com/projects/character-design/Gritty-Romance-Graphic-Novel-Adaptation",
-    "title": "Gritty 70s Romance Graphic Novel Adaptation",
-    "description": "I have just completed my prose manuscript, “In the Shadows of Darkness,” and now I’m turning it into a graphic novel. The story follows a young man navigating crime-ridden 1970s–1980s New York while entangled in a complicated romance full of secrets and betrayal.  \n\nWhat I need is a visual and narrative blueprint: panel-by-panel breakdowns, thumbnail layouts, and sample finished pages that capture the gritty realism of the era—think dim streetlights, smoke-filled clubs, graffiti, and looming brownstones. While the criminal undercurrent is ever-present, the primary focus throughout the adaptation must remain on the emotional push-and-pull of his relationship and how it shapes (and possibly ruins) both lovers.  \n\nDeliverables  \n• A brief style guide with color palette, reference photos, and key atmosphere notes  \n• Character sheets for the main couple and a handful of supporting figures  \n• A paginated storyboard or thumbnail set covering the core romance arc (roughly 60–70 pages)  \n• Three fully rendered sample pages demonstrating final line art, color, and lettering approach  \n\nAcceptance criteria  \nThe visuals must convincingly evoke late-70s to mid-80s Manhattan; the dialogue and expressions must clarify the lovers’ deception and shifting loyalties; and the finished sample pages should feel publication-ready. Digital workflow is fine—Clip Studio Paint, Procreate, Photoshop, or similar tools all work as long as layered files are provided.  \n\nIf you can translate my prose into a cinematic, street-level graphic narrative that keeps the heartbreak front and center, let’s move forward.",
-    "budgetType": "fixed",
-    "budgetMinUsd": 250,
-    "budgetMaxUsd": 750,
-    "bidCount": 13,
-    "location": null,
-    "employmentType": null,
-    "postedAt": 1796353629,
-    "tags": [
-     "Graphic Design",
-     "Illustration",
-     "Storyboard",
-     "Digital Art",
-     "Character Design"
-    ],
-    "source": "freelancer",
-    "id": "40849545",
-    "avgBid": 397.3076923076923,
-    "avgBidUsd": 397.31,
-    "escrow": false,
-    "currency": null,
-    "client": {
-     "paymentVerified": true,
-     "depositMade": true,
-     "identityVerified": false,
-     "registeredAt": 1730289600,
-     "reviews": 0,
-     "rating": 0,
-     "completed": 0,
-     "country": "United States"
-    },
-    "key": "freelancer:40849545"
-   },
-   "queuedAt": 1796353798
-  }
- ]
+ "agyAliveAt": 1796353921,
+ "jobs": []
 }
