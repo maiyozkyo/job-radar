@@ -1,5 +1,50 @@
 {
  "note": "Freelancer jobs waiting for the agy first-pass score. Job data only.",
  "agyAliveAt": 1796427721,
- "jobs": []
+ "jobs": [
+  {
+   "job": {
+    "url": "https://www.freelancer.com/projects/full-stack-development/BUSCA-DESARROLLADOR-FULL-STACK-VIETNAM",
+    "title": "SE BUSCA DESARROLLADOR FULL-STACK (VIETNAM) – MARKETPLACE CON BINANCE PAY",
+    "description": "Buscamos un programador experimentado (o equipo pequeño) radicado en Vietnam para desarrollar un marketplace internacional multivendedor estilo eBay, moderno y 100% adaptable a móviles.\n\nLo que necesitamos:\n\n* Marketplace completo: Buscador global, categorías, filtros avanzados, fichas con fotos y videos, tiendas individuales, carrito, favoritos y reseñas.\n* Paneles completos: Gestión para vendedores (inventario, precios, ventas), compradores (pedidos, seguimiento) y super admin (control total, idiomas, monedas y reportes).\n* Monetización: Comisiones por venta, suscripciones de vendedores y publicaciones destacadas.\n* Integración crítica: Conexión con la API oficial de Binance Pay (pagos en USDT y criptos, validación estricta por webhooks y seguridad de credenciales).\n\nRequisitos:\n\n* Experiencia comprobable en plataformas e-commerce multivendedor.\n* Dominio de integración de pasarelas cripto y Binance Pay.\n* Código escalable, seguro y buena comunicación.\n\nPostúlate enviando: Tu portafolio con proyectos similares, el stack tecnológico que propones, tiempo estimado de entrega y presupuesto por hitos.   importante enviar valor total del proyecto",
+    "budgetType": "fixed",
+    "budgetMinUsd": 10,
+    "budgetMaxUsd": 30,
+    "bidCount": 13,
+    "location": null,
+    "employmentType": null,
+    "postedAt": 1796427684,
+    "tags": [
+     "PHP",
+     "Mobile App Development",
+     "Shopping Cart Integration",
+     "eCommerce",
+     "HTML",
+     "Web Development",
+     "Full Stack Development",
+     "API Integration",
+     "Cryptocurrency",
+     "Marketplace Development"
+    ],
+    "source": "freelancer",
+    "id": "40851011",
+    "avgBid": 256.6923076923077,
+    "avgBidUsd": 256.69,
+    "escrow": false,
+    "currency": null,
+    "client": {
+     "paymentVerified": true,
+     "depositMade": false,
+     "identityVerified": false,
+     "registeredAt": 1698840000,
+     "reviews": 0,
+     "rating": 0,
+     "completed": 0,
+     "country": "Colombia"
+    },
+    "key": "freelancer:40851011"
+   },
+   "queuedAt": 1796428015
+  }
+ ]
 }
