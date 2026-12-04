@@ -1,49 +1,5 @@
 {
  "note": "Freelancer jobs waiting for the agy first-pass score. Job data only.",
- "agyAliveAt": 1796399041,
- "jobs": [
-  {
-   "job": {
-    "url": "https://www.freelancer.com/projects/english-us-translator/Native-English-Client-Communication-40850540",
-    "title": "Native US English Client Communication Partner -- 2",
-    "description": "Native American English Speaker Wanted – Long-Term Collaboration!\nHey everyone!\n\nWe're a small team of 4 developers building exciting web projects. We're looking for a native American English speaker to join our team as a long-term communication partner.\n\nWhat We're Looking For\nNative American English speaker with natural pronunciation.\nFluent and confident communication skills.\nComfortable participating in technical interviews and client calls.\nProfessional attitude and basic knowledge of web development. No coding required!\n\nAbout the Role\nOur clients are primarily based in the US. We need someone who can communicate naturally and professionally with them, participate in various interviews, and represent our development team.\n\nYou handle communication. We'll handle the code!\n\nApplication Requirement\nPlease submit a 2–3 minute video explaining React.js in English, just like you're participating in a real React technical interview.\n\nWe will evaluate your pronunciation, fluency, confidence, and communication skills.\n\nVideo assessment payment: $10 USD.\n\nWorking Time\nUS Eastern Time (EST/EDT).\n\nLong-Term Opportunity\nThis is not a one-time project. We're looking for the right person to collaborate with our team long-term and participate in ongoing client interviews, meetings, and communication.\n\nInterested? Submit your video and tell us a little about yourself!\n\nLet's build something awesome together!",
-    "budgetType": "hourly",
-    "budgetMinUsd": 15,
-    "budgetMaxUsd": 25,
-    "bidCount": 16,
-    "location": null,
-    "employmentType": null,
-    "postedAt": 1796399322,
-    "tags": [
-     "English (US) Translator",
-     "Software Development",
-     "React.js",
-     "Computer Science",
-     "Web Development",
-     "Backend Development",
-     "Frontend Development",
-     "English Teaching",
-     "English Tutoring"
-    ],
-    "source": "freelancer",
-    "id": "40850540",
-    "avgBid": 20.178125,
-    "avgBidUsd": 20.18,
-    "escrow": false,
-    "currency": null,
-    "client": {
-     "paymentVerified": true,
-     "depositMade": true,
-     "identityVerified": true,
-     "registeredAt": 1779883200,
-     "reviews": 0,
-     "rating": 0,
-     "completed": 0,
-     "country": "Moldova, Republic of"
-    },
-    "key": "freelancer:40850540"
-   },
-   "queuedAt": 1796399397
-  }
- ]
+ "agyAliveAt": 1796399521,
+ "jobs": []
 }
