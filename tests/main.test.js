@@ -8,6 +8,8 @@ import { loadConfig, makeJob } from '../src/job.js';
 import { appendLog, loadState, saveState } from '../src/state.js';
 
 const config = loadConfig();
+// These tests cover the plain Claude path; agy scoring has its own tests (tests/agy.test.js).
+config.agyScoring = { ...config.agyScoring, enabled: false };
 const NOW = 1794300000;
 const urgent = (id) => makeJob({ source: 'freelancer', id, title: 'Angular fix', url: `https://f/${id}`, budgetType: 'fixed', budgetMaxUsd: 50, bidCount: 1 });
 const board = (id) => makeJob({ source: 'remoteok', id, title: 'Contract Angular dev', url: `https://r/${id}`, location: 'Worldwide' });

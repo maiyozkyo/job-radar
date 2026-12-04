@@ -1,6 +1,9 @@
 import { test } from 'node:test';
 import assert from 'node:assert/strict';
 import worker, { cleanEnv, fastPoll, onMessage, onTap } from '../worker/index.js';
+import config from '../config.json' with { type: 'json' };
+// These tests cover the plain poll path; agy collect mode is tested in tests/agy.test.js.
+config.agyScoring = { ...config.agyScoring, enabled: false };
 
 const NOW = 1794300000;
 const kv = (init = {}) => {
