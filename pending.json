@@ -1,48 +1,5 @@
 {
  "note": "Freelancer jobs waiting for the agy first-pass score. Job data only.",
- "agyAliveAt": 1796497562,
- "jobs": [
-  {
-   "job": {
-    "url": "https://www.freelancer.com/projects/administrative-support/Gmail-Inbox-Calendar-Assistant-40852132",
-    "title": "Gmail Inbox & Calendar Assistant",
-    "description": "I’m looking for a reliable PA to keep my Gmail and Google Calendar running smoothly. The immediate priority is to sort and label every incoming email so I can always work from a clean, well-organised inbox. You’ll receive delegated access to my Google workspace and follow a simple label structure we agree on together, flagging anything that needs my attention and archiving what doesn’t. As you work through the mail, you’ll also keep an eye on the calendar to spot scheduling conflicts or missing invites and note them for me.\n\nFor our collaboration to work, I’ll need:\n\n• A daily sweep that leaves the inbox properly labelled and near-zero.  \n• A brief end-of-day summary highlighting anything urgent and any calendar clashes you notice.  \n\nIf you’re already comfortable with Gmail shortcuts, filters and label hierarchies, and you understand the importance of confidentiality, this should be straightforward. We’ll begin with a trial week and, if all goes well, turn it into an ongoing engagement.",
-    "budgetType": "fixed",
-    "budgetMinUsd": 10,
-    "budgetMaxUsd": 30,
-    "bidCount": 6,
-    "location": null,
-    "employmentType": null,
-    "postedAt": 1796497728,
-    "tags": [
-     "Project Management",
-     "Data Entry",
-     "Virtual Assistant",
-     "Customer Service",
-     "Time Management",
-     "Google Sheets",
-     "Google Docs",
-     "Administrative Support"
-    ],
-    "source": "freelancer",
-    "id": "40852132",
-    "avgBid": 16,
-    "avgBidUsd": 16,
-    "escrow": false,
-    "currency": null,
-    "client": {
-     "paymentVerified": true,
-     "depositMade": true,
-     "identityVerified": false,
-     "registeredAt": 1523880000,
-     "reviews": 11,
-     "rating": 5,
-     "completed": 11,
-     "country": "Greece"
-    },
-    "key": "freelancer:40852132"
-   },
-   "queuedAt": 1796497796
-  }
- ]
+ "agyAliveAt": 1796497922,
+ "jobs": []
 }
