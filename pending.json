@@ -1,54 +1,5 @@
 {
  "note": "Freelancer jobs waiting for the agy first-pass score. Job data only.",
- "agyAliveAt": 1796446441,
- "jobs": [
-  {
-   "job": {
-    "url": "https://www.freelancer.com/projects/administrative-support/Remote-Executive-Assistant-Needed-40851211",
-    "title": "Remote Executive Assistant Needed",
-    "description": "I’m looking for an experienced executive assistant who can stay perfectly in sync with my own business hours and keep my day running smoothly from wherever you are. You will have full responsibility for three core areas: keeping my calendar flawless (scheduling, rescheduling, and coordinating internal / external meetings plus occasional travel), acting as first-line contact for my inbox and calls (screening, prioritising, following up), and pulling together polished documents, reports, and slide decks whenever I need them.\n\nWe will work fully remotely, relying on email, video calls, and shared online workspaces. You should be comfortable in the usual stack—Google Workspace or Microsoft 365, Zoom or Teams for meetings, and any modern task or CRM tool that helps you keep meticulous records. Clear, concise written English, excellent judgement on what needs my attention and what you can resolve yourself, and an eye for detail in every spreadsheet or presentation are essential.\n\nIf you have a proven track record supporting senior leaders across time zones but can mirror my local business hours each day, I’d love to hear how you would approach the first week in the role and what systems you typically put in place to stay proactive rather than reactive.",
-    "budgetType": "fixed",
-    "budgetMinUsd": 134.42,
-    "budgetMaxUsd": 403.28,
-    "bidCount": 3,
-    "location": null,
-    "employmentType": null,
-    "postedAt": 1796446364,
-    "tags": [
-     "Project Management",
-     "Data Entry",
-     "Technical Writing",
-     "Virtual Assistant",
-     "Business Writing",
-     "Time Management",
-     "Administrative Support",
-     "Microsoft 365"
-    ],
-    "source": "freelancer",
-    "id": "40851211",
-    "avgBid": 16666.666666666668,
-    "avgBidUsd": 179.23,
-    "escrow": false,
-    "currency": {
-     "code": "INR",
-     "sign": "₹",
-     "usdRate": 0.010754,
-     "min": 12500,
-     "max": 37500
-    },
-    "client": {
-     "paymentVerified": true,
-     "depositMade": true,
-     "identityVerified": false,
-     "registeredAt": 1736596800,
-     "reviews": 4,
-     "rating": 5,
-     "completed": 4,
-     "country": "India"
-    },
-    "key": "freelancer:40851211"
-   },
-   "queuedAt": 1796446442
-  }
- ]
+ "agyAliveAt": 1796446561,
+ "jobs": []
 }
