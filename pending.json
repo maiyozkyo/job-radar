@@ -1,5 +1,56 @@
 {
  "note": "Freelancer jobs waiting for the agy first-pass score. Job data only.",
  "agyAliveAt": 1796477161,
- "jobs": []
+ "jobs": [
+  {
+   "job": {
+    "url": "https://www.freelancer.com/projects/adobe-illustrator/Premium-Envelope-Redesign",
+    "title": "Premium Envelope Redesign",
+    "description": "# Envelope Design – Modification & Professional Redesign\n\n\nI am looking for a clean, modern, premium and professional redesign of an envelope (125*170mm). The design pattern and layout shall be provided. You have the creative freedom to rearrange elements, improve typography, alignment, spacing and overall presentation wherever necessary. However, please ensure that the following instructions are strictly followed. \n\n## 1. FRONT SIDE\n\n- Change the heading from \"Vehicle Safety QR Decal\" to \"Vehicle Safety QR Sticker\".\n- The existing font style is not appealing. Please replace it with a more modern, attractive and professional typography.\n- Retain the App Store and Get it on Google Play logos at the extreme bottom. You may improve their positioning, sizing and overall presentation.\n- Follow the design pattern and visual direction provided in the AI artwork.\n\n## 2. BACK SIDE\n\n- The pricing information currently appearing on the top flap can be relocated to a more suitable position within the new design.\n- Change the price from ₹999 to ₹599.\n- Completely remove the following information currently appearing at the extreme bottom left:\n  - Mark MKT by Aarosafe\n  - Araino Technologies Private Limited, Bengaluru\n  - Telephone number\n- Include the number 12.26 somewhere on the back side. This is an internal batch reference number, so it should be in a very small font. It can also be positioned vertically.\n- Change the heading \"Includes\" to \"INSTRUCTIONS\" (all capital letters).\n- Remove the words \"Inside and Outside Sticker\" appearing below that heading.\n- Change \"Pasting\" to \"Application\" (only the first letter capitalised).\n- Retain all other existing text and content without modification.\n\n## 3. MANDATORY KEYWORDS & BRANDING\n\nPlease ensure that the following keywords/messages are incorporated naturally into the envelope design. You may creatively position them wherever they fit best without making the design cluttered.\n\n- Contact vehicle owner by scanning QR or Call.\n- Stay Connected\n- 100% Privacy\n- Website: www.daddysroad.com\n\nPlease ensure that the website is clearly visible and presented as part of the DaddysRoad branding.\n\n## 4. TECHNICAL & PRINTING SPECIFICATIONS\n\nThese requirements are mandatory:\n\n1. Strictly maintain all original envelope dimensions and layout specifications provided in the layout file.\n2. Provide a **3mm bleed on all four sides**.\n3. Artwork must be in **CMYK colour mode/profile**, suitable for professional printing.\n4. All fonts must be",
+    "budgetType": "fixed",
+    "budgetMinUsd": 6.45,
+    "budgetMaxUsd": 16.13,
+    "bidCount": 9,
+    "location": null,
+    "employmentType": null,
+    "postedAt": 1796477524,
+    "tags": [
+     "Graphic Design",
+     "Logo Design",
+     "Illustrator",
+     "Branding",
+     "Typography",
+     "Brochure Design",
+     "Creative Design",
+     "Adobe Illustrator",
+     "Visual Design",
+     "Print Design"
+    ],
+    "source": "freelancer",
+    "id": "40851813",
+    "avgBid": 1155.5555555555557,
+    "avgBidUsd": 12.43,
+    "escrow": false,
+    "currency": {
+     "code": "INR",
+     "sign": "₹",
+     "usdRate": 0.010755,
+     "min": 600,
+     "max": 1500
+    },
+    "client": {
+     "paymentVerified": true,
+     "depositMade": true,
+     "identityVerified": false,
+     "registeredAt": 1413547200,
+     "reviews": 11,
+     "rating": 4.999999999999999,
+     "completed": 12,
+     "country": "India"
+    },
+    "key": "freelancer:40851813"
+   },
+   "queuedAt": 1796477698
+  }
+ ]
 }
