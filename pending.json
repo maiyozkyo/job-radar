@@ -1,55 +1,5 @@
 {
  "note": "Freelancer jobs waiting for the agy first-pass score. Job data only.",
- "agyAliveAt": 1796431201,
- "jobs": [
-  {
-   "job": {
-    "url": "https://www.freelancer.com/projects/digital-marketing/Referral-Driven-Muslim-User-Growth",
-    "title": "Referral-Driven Muslim User Growth",
-    "description": "Qabail.co - a Muslim social and Zawaj centric platform.\n\nI’m ready to accelerate sign-ups for a brand-new platform built exclusively for Muslims. The very first milestone is clear: grow verified registrations, not just impressions or clicks.  \n\nThe audience is narrowly defined—people who already use the Jamaa app. Because they are comfortable with faith-based digital tools, they’re the fastest path to early traction. I want to reach them through a structured referral campaign that rewards current users for inviting friends and family.\n\nAdditional target markets: UK, CANADA, USA, Morocco, Algeria and Egypt\n\nHere’s what I need from you:\n\n• Target Jamaa app users with a completed registration on our platform.  \n• A lightweight tracking setup—UTM tags, Google Analytics (or Mixpanel, Branch, etc.)—so we can see exactly which referrers drive the highest-quality sign-ups.  \n• A clear rollout plan covering timing, launch channels, and any required integration touchpoints with our dev team.  \n\nAcceptance criteria  \n1. First 500 new verified users attributed to the referral links within 30 days of launch.  \n2. Dashboard or report that shows referral source, conversion rate, and cost per acquisition.  \n3. All copy and visuals respectful of Islamic values.\n\nIf you have run referral or ambassador programs before—particularly for faith-based, community, or niche apps—let’s talk.",
-    "budgetType": "fixed",
-    "budgetMinUsd": 21.07,
-    "budgetMaxUsd": 175.56,
-    "bidCount": 22,
-    "location": null,
-    "employmentType": null,
-    "postedAt": 1796431344,
-    "tags": [
-     "Internet Marketing",
-     "SEO",
-     "Email Marketing",
-     "Social Media Marketing",
-     "Conversion Rate Optimization",
-     "Growth Hacking",
-     "Digital Marketing",
-     "Content Marketing",
-     "Community Management"
-    ],
-    "source": "freelancer",
-    "id": "40851049",
-    "avgBid": 114.31818181818181,
-    "avgBidUsd": 80.28,
-    "escrow": false,
-    "currency": {
-     "code": "CAD",
-     "sign": "$",
-     "usdRate": 0.702223,
-     "min": 30,
-     "max": 250
-    },
-    "client": {
-     "paymentVerified": true,
-     "depositMade": true,
-     "identityVerified": false,
-     "registeredAt": 1329393600,
-     "reviews": 111,
-     "rating": 4.994071501135516,
-     "completed": 117,
-     "country": "Canada"
-    },
-    "key": "freelancer:40851049"
-   },
-   "queuedAt": 1796431435
-  }
- ]
+ "agyAliveAt": 1796431561,
+ "jobs": []
 }
