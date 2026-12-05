@@ -1,54 +1,5 @@
 {
  "note": "Freelancer jobs waiting for the agy first-pass score. Job data only.",
- "agyAliveAt": 1796479562,
- "jobs": [
-  {
-   "job": {
-    "url": "https://www.freelancer.com/projects/ai-automation/Ongoing-Automation-Projects",
-    "title": "Ongoing AI Automation Projects",
-    "description": "I’m juggling several AI initiatives and need an experienced partner who can jump straight into automation and data-driven work. The immediate priority is to streamline large volumes of operational data, surface actionable insights, and replace manual tasks with smart, self-service processes. \n\nYou’ll work with me to map each project, build the necessary pipelines or models, and deliver clean, well-documented solutions that I can maintain going forward. If you’re comfortable moving between prototyping and production, integrating APIs, and explaining your approach in plain language, we should make quick progress together.",
-    "budgetType": "fixed",
-    "budgetMinUsd": 806.63,
-    "budgetMaxUsd": 1613.25,
-    "bidCount": 10,
-    "location": null,
-    "employmentType": null,
-    "postedAt": 1796479931,
-    "tags": [
-     "Machine Learning (ML)",
-     "Data Science",
-     "Data Analysis",
-     "Data Integration",
-     "API Integration",
-     "AI Development",
-     "AI Automation",
-     "AI Workflow Automation"
-    ],
-    "source": "freelancer",
-    "id": "40851855",
-    "avgBid": 96630,
-    "avgBidUsd": 1039.26,
-    "escrow": false,
-    "currency": {
-     "code": "INR",
-     "sign": "₹",
-     "usdRate": 0.010755,
-     "min": 75000,
-     "max": 150000
-    },
-    "client": {
-     "paymentVerified": true,
-     "depositMade": false,
-     "identityVerified": false,
-     "registeredAt": 1519473600,
-     "reviews": 0,
-     "rating": 0,
-     "completed": 0,
-     "country": "India"
-    },
-    "key": "freelancer:40851855"
-   },
-   "queuedAt": 1796479978
-  }
- ]
+ "agyAliveAt": 1796480042,
+ "jobs": []
 }
