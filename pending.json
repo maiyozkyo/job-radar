@@ -1,5 +1,49 @@
 {
  "note": "Freelancer jobs waiting for the agy first-pass score. Job data only.",
  "agyAliveAt": 1796486521,
- "jobs": []
+ "jobs": [
+  {
+   "job": {
+    "url": "https://www.freelancer.com/projects/research/Supply-Chain-MBA-Project-Support",
+    "title": "Supply Chain MBA Project Support",
+    "description": "This is a master’s-level MBA project for the Global Supply Chain Management course.\n\nPlease follow every requirement in the attached project guidelines and provide research, analytical guidance, calculation support and feedback on our group’s work.\n\nThe project must focus on a real Kuwaiti company and cover the following:\n\n1. Diagnostic & Network Architecture\n\n* End-to-end supply chain network mapping.\n* Functional and innovative product classification.\n* Kraljic Matrix.\n* Bullwhip effect and supply chain vulnerabilities.\n\n2. Optimization & Strategic Redesign\n\n* Push-pull boundary.\n* Postponement and design for logistics.\n* Inventory optimization and risk-pooling calculations.\n* Vendor-Managed Inventory (VMI).\n* Strategic partnerships and supply contracts.\n\n3. Risk, Resilience & Implementation Plan\n\n* Risk Exposure analysis.\n* Time-to-Recover (TTR) and Time-to-Survive (TTS) calculations.\n* Flat-cost property and risk mitigation strategies.\n* SCOR process maturity.\n* ERP and Decision-Support Systems.\n* Carbon reduction across the six opportunities.\n* Implementation roadmap.\n\nRequirements\n\n* Target report length: 4,500–5,000 words, excluding references, tables and appendices.\n* APA 7th Edition referencing.\n* Use Simchi-Levi, Kaminsky, and Simchi-Levi (2021) as the primary textbook.\n* Use genuine peer-reviewed academic papers.\n* Use clear, professional and easy-to-understand English.\n* Support recommendations with data, calculations, diagrams and academic theories.\n* Avoid unnecessary theoretical descriptions. Focus on practical application to the selected company.\n* Provide guidance and feedback for a professional 10-minute executive PowerPoint presentation.\n* Use authentic company visit evidence and company information supplied by our group. Do not fabricate interviews, data or references.\n* Ensure every requirement in the attached PDF is addressed during the review.",
+    "budgetType": "fixed",
+    "budgetMinUsd": 30,
+    "budgetMaxUsd": 250,
+    "bidCount": 7,
+    "location": null,
+    "employmentType": null,
+    "postedAt": 1796486666,
+    "tags": [
+     "Project Management",
+     "Research",
+     "Business Analysis",
+     "ERP",
+     "Inventory Management",
+     "Risk Management",
+     "Data Analysis",
+     "Supply Chain",
+     "Strategic Planning"
+    ],
+    "source": "freelancer",
+    "id": "40851971",
+    "avgBid": 77.14285714285714,
+    "avgBidUsd": 77.14,
+    "escrow": false,
+    "currency": null,
+    "client": {
+     "paymentVerified": true,
+     "depositMade": true,
+     "identityVerified": false,
+     "registeredAt": 1717761600,
+     "reviews": 8,
+     "rating": 4.91578947368421,
+     "completed": 13,
+     "country": "Kuwait"
+    },
+    "key": "freelancer:40851971"
+   },
+   "queuedAt": 1796486713
+  }
+ ]
 }
