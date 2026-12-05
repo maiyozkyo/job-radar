@@ -1,5 +1,82 @@
 {
  "note": "Freelancer jobs waiting for the agy first-pass score. Job data only.",
  "agyAliveAt": 1796474521,
- "jobs": []
+ "jobs": [
+  {
+   "job": {
+    "url": "https://www.freelancer.com/projects/english-grammar/Native-English-writer-inventory-rule",
+    "title": "Native English writer: inventory of rule-wording tools in English (words like \"shall\", \"unless\", \"except\") - fixed USD 35, 2 days",
+    "description": "Small, well-defined writing task for a NATIVE English writer with a strong command of formal written English (teachers, editors, linguists, translators of religious or legal texts are a good fit). Knowledge of Arabic is NOT required.\n\nFIXED PRICE: USD 35. Delivery: 2 days. Bids above USD 35 will not be considered. Payment is by milestone, released after a short check.\n\nThe task - \"Inventory of rule-wording tools in English\":\nWhen a rule (religious or legal) is written in any language, small words and constructions fix its exact meaning: who is obliged, what act, within what limit, under what condition, with what exception, and with what effect. Examples in English would be \"shall\", \"only\", \"unless\", \"provided that\", \"except\", \"whoever ... then\".\n\nWe give you an empty table with 8 functions:\n1) Who is addressed / the obligated party\n2) The act required\n3) Limit of time or place, and scope\n4) Source of the ruling, and cross-reference\n5) Restriction (only / nothing but)\n6) Activating condition\n7) Exception\n8) Resulting effect\n\nFor each function you list the English words and constructions that perform it (40-80 tools in total). For each tool you write: the tool exactly as written; its meaning; when it operates; a look-alike that does NOT operate, and why; and three examples copied word for word, each with its verse number.\n\nSource text for the examples: the English translation of the meanings of the Qur'an \"Saheeh International\", as shown on quranenc.com. You quote only from that text, exactly. Every quotation is checked automatically, character by character, against the published text.\n\nAI tools: you may use them to help you search, but you must say so in the table, and you are responsible for every entry. An invented or altered quotation counts as an error.\n\nTo apply, answer in your bid: (a) your native language and your training in it, (b) three English rule-wording tools of your own choice with one sentence on what each does, (c) confirmation of USD 35 and 2 days.\n\nThe first half (about 20 tools) is due within 24 hours of the start, so that we confirm the direction early.",
+    "budgetType": "fixed",
+    "budgetMinUsd": 30,
+    "budgetMaxUsd": 250,
+    "bidCount": 2,
+    "location": null,
+    "employmentType": null,
+    "postedAt": 1796474603,
+    "tags": [
+     "Proofreading",
+     "Research Writing",
+     "English Grammar",
+     "Linguistics"
+    ],
+    "source": "freelancer",
+    "id": "40851760",
+    "avgBid": 40,
+    "avgBidUsd": 40,
+    "escrow": false,
+    "currency": null,
+    "client": {
+     "paymentVerified": true,
+     "depositMade": true,
+     "identityVerified": false,
+     "registeredAt": 1464264000,
+     "reviews": 273,
+     "rating": 4.96083284768212,
+     "completed": 282,
+     "country": "Saudi Arabia"
+    },
+    "key": "freelancer:40851760"
+   },
+   "queuedAt": 1796474639
+  },
+  {
+   "job": {
+    "url": "https://www.freelancer.com/projects/french-translator/Native-French-writer-inventory-rule",
+    "title": "Native French writer: inventory of rule-wording tools in French (words like \"sauf\", \"ne...que\", \"quiconque\") - fixed USD 35, 2 days",
+    "description": "Small, well-defined writing task for a NATIVE French writer with a strong command of formal written French (teachers, editors, linguists, translators of religious or legal texts are a good fit). Knowledge of Arabic is NOT required.\n\nFIXED PRICE: USD 35. Delivery: 2 days. Bids above USD 35 will not be considered. Payment is by milestone, released after a short check.\n\nThe task - \"Inventory of rule-wording tools in French\":\nWhen a rule (religious or legal) is written in any language, small words and constructions fix its exact meaning: who is obliged, what act, within what limit, under what condition, with what exception, and with what effect. Examples in English would be \"shall\", \"only\", \"unless\", \"provided that\", \"except\", \"whoever ... then\".\n\nWe give you an empty table with 8 functions:\n1) Who is addressed / the obligated party\n2) The act required\n3) Limit of time or place, and scope\n4) Source of the ruling, and cross-reference\n5) Restriction (only / nothing but)\n6) Activating condition\n7) Exception\n8) Resulting effect\n\nFor each function you list the French words and constructions that perform it (40-80 tools in total). For each tool you write: the tool exactly as written; its meaning; when it operates; a look-alike that does NOT operate, and why; and three examples copied word for word, each with its verse number.\n\nSource text for the examples: the French translation of the meanings of the Qur'an published by the Montada Islamic Foundation, as shown on quranenc.com. You quote only from that text, exactly. Every quotation is checked automatically, character by character, against the published text.\n\nAI tools: you may use them to help you search, but you must say so in the table, and you are responsible for every entry. An invented or altered quotation counts as an error.\n\nTo apply, answer in your bid: (a) your native language and your training in it, (b) three French rule-wording tools of your own choice with one sentence on what each does, (c) confirmation of USD 35 and 2 days.\n\nThe first half (about 20 tools) is due within 24 hours of the start, so that we confirm the direction early.",
+    "budgetType": "fixed",
+    "budgetMinUsd": 30,
+    "budgetMaxUsd": 250,
+    "bidCount": 3,
+    "location": null,
+    "employmentType": null,
+    "postedAt": 1796474600,
+    "tags": [
+     "Translation",
+     "Proofreading",
+     "French Translator",
+     "Linguistics"
+    ],
+    "source": "freelancer",
+    "id": "40851759",
+    "avgBid": 36.666666666666664,
+    "avgBidUsd": 36.67,
+    "escrow": false,
+    "currency": null,
+    "client": {
+     "paymentVerified": true,
+     "depositMade": true,
+     "identityVerified": false,
+     "registeredAt": 1464264000,
+     "reviews": 273,
+     "rating": 4.96083284768212,
+     "completed": 282,
+     "country": "Saudi Arabia"
+    },
+    "key": "freelancer:40851759"
+   },
+   "queuedAt": 1796474639
+  }
+ ]
 }
