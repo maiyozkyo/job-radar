@@ -10306,3 +10306,11 @@
 2026-12-05T22:00Z run poll quiet agy=alive queued=0 fallback=0/0 waiting=0 fresh=0 kept=0 night=0 held=0 boards=0 scored=0 unscored=0 alerts=0 sent=0
 2026-12-05T22:08Z run scored scores=0 known=0 unknown=0 candidates=0
 2026-12-05T22:20Z run scored scores=0 known=0 unknown=0 candidates=0
+2026-12-05T22:20Z run poll quiet agy=alive queued=0 fallback=0/0 waiting=0 fresh=27 kept=0 night=0 held=0 boards=0 scored=0 unscored=0 alerts=0 sent=0 dropped: location=12, block keyword=8, no stack keyword=5, full-time only=2 by source: freelancer[block keyword=4, no stack keyword=3] himalayas[location=12, block keyword=4, no stack keyword=2, full-time only=2]
+2026-12-05T22:20Z drop freelancer:40852255 block keyword: sales | Philippines Only -Customer Success & Creator Outreach Specialist 3
+2026-12-05T22:20Z drop freelancer:40852252 no stack keyword | Gundog Canine Centre Logo
+2026-12-05T22:20Z drop freelancer:40852254 block keyword: autocad | Two-Story Office Design in Revit
+2026-12-05T22:20Z drop freelancer:40852249 no stack keyword | Polish 2,700-Word Sister Story
+2026-12-05T22:20Z drop freelancer:40852250 block keyword: autocad | Revit Design for 2-Story Office
+2026-12-05T22:20Z drop freelancer:40852248 block keyword: illustration | Exact 2-Point Perspective Illustration
+2026-12-05T22:20Z drop freelancer:40852245 no stack keyword | Zoom Class Setup and Practice
