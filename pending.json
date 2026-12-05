@@ -1,48 +1,5 @@
 {
  "note": "Freelancer jobs waiting for the agy first-pass score. Job data only.",
- "agyAliveAt": 1796467801,
- "jobs": [
-  {
-   "job": {
-    "url": "https://www.freelancer.com/projects/blockchain/Build-Gold-Linked-Polygon-ERC",
-    "title": "Build Gold-Linked Polygon ERC-20 Token",
-    "description": "Project Title: Senior Blockchain Developer – Polygon ERC-20 Digital Currency Development\n\nWe are developing an international gold-price-linked digital currency and are looking for an experienced blockchain developer for a long-term project.\n\nTechnical Requirements:\n\n* Solidity and ERC-20 smart contracts\n* Polygon PoS blockchain\n* OpenZeppelin libraries\n* Chainlink or alternative price oracle integration\n* Controlled token minting and burning\n* Maximum supply enforcement\n* Multisignature administration\n* Smart contract security\n* Hardhat or Foundry\n* Polygon Amoy testnet deployment\n* GitHub and technical documentation\n\nInitial Deliverables:\n\n* ERC-20 token smart contract\n* Gold reference price integration\n* Controlled issuance and redemption prototype\n* Testnet deployment\n* Automated test cases\n* Complete source code and documentation\n\nExperience: Minimum 3 years of blockchain development preferred.\n\nApplicants must provide previous blockchain project references, GitHub profiles and deployed smart contract addresses.\n\nProject duration: 10 - 20 days.\n\nInitial budget: USD 2,000–4,000, payable against approved milestones.\n\nNDA and intellectual property assignment agreements are mandatory.\n\nSuccessful completion may lead to a long-term development partnership.",
-    "budgetType": "fixed",
-    "budgetMinUsd": 250,
-    "budgetMaxUsd": 750,
-    "bidCount": 16,
-    "location": null,
-    "employmentType": null,
-    "postedAt": 1796467876,
-    "tags": [
-     "PHP",
-     "Java",
-     "UML Design",
-     "Software Architecture",
-     "Blockchain",
-     "Solidity",
-     "Smart Contracts",
-     "Cryptocurrency"
-    ],
-    "source": "freelancer",
-    "id": "40851646",
-    "avgBid": 376.1875,
-    "avgBidUsd": 376.19,
-    "escrow": false,
-    "currency": null,
-    "client": {
-     "paymentVerified": true,
-     "depositMade": true,
-     "identityVerified": false,
-     "registeredAt": 1417003200,
-     "reviews": 82,
-     "rating": 4.985630026973093,
-     "completed": 88,
-     "country": "India"
-    },
-    "key": "freelancer:40851646"
-   },
-   "queuedAt": 1796468098
-  }
- ]
+ "agyAliveAt": 1796468161,
+ "jobs": []
 }
