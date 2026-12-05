@@ -9444,3 +9444,7 @@
 2026-12-05T02:10Z run collect agy=alive queued=1 fallback=0/0 waiting=1 fresh=1 kept=1 night=0 held=0 boards=0 scored=0 unscored=0 alerts=0 sent=0
 2026-12-05T02:12Z agyscore 2 - freelancer:40851096 wait=2m | TriNetX Cardiovascular Outcomes Analysis | https://www.freelancer.com/projects/data-analysis/TriNetX-Cardiovascular-Outcomes-Analysis
 2026-12-05T02:12Z run scored scores=1 known=1 unknown=0 candidates=0
+2026-12-05T02:20Z score 1 - vlance:95002 | Tham gia phỏng vấn online (có phí) về trải nghiệm tại cửa hàng tiện lợi | https://www.vlance.vn/viec-freelance/tham-gia-phong-van-online-co-phi-ve-trai-nghiem-tai-cua-hang-tien-loi
+2026-12-05T02:20Z run poll agy=alive queued=0 fallback=0/0 waiting=0 fresh=3 kept=1 night=0 held=0 boards=0 scored=1 unscored=0 alerts=0 sent=0 dropped: too many bids=1, block keyword=1 by source: freelancer[too many bids=1, block keyword=1]
+2026-12-05T02:20Z drop freelancer:40851097 too many bids | Document Evaluation Platform
+2026-12-05T02:20Z drop freelancer:40851103 block keyword: video editing | Luxury Real Estate Reel Editing
