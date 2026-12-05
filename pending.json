@@ -1,5 +1,52 @@
 {
  "note": "Freelancer jobs waiting for the agy first-pass score. Job data only.",
  "agyAliveAt": 1796454481,
- "jobs": []
+ "jobs": [
+  {
+   "job": {
+    "url": "https://www.freelancer.com/projects/article-writing/Freelance-Blog-Writer-Human-Written",
+    "title": "Freelance AI Blog Writer – 6 Human-Written Posts per Month (Ongoing)",
+    "description": "ToolTruth AI (tooltruthai.com) tracks what AI tools really cost, how they compare and how to cancel them. We are hiring one freelance writer for an ongoing monthly contract.\n\nWHAT YOU WILL WRITE – 6 posts per month, 1,000–1,500 words each\n- 2 pricing explainers (e.g. \"What does Midjourney really cost in India?\")\n- 2 tool vs tool comparisons (e.g. \"ChatGPT Plus vs Claude Pro\")\n- 1 cancel/refund guide with your own screenshots\n- 1 news or data piece on AI pricing changes\n\nTOPICS – YOU FIND THEM\nEach month you research and propose your own 6 topics. Every topic must be either linked to ToolTruth AI (AI tool prices, comparisons, cancel guides, the AI models behind apps) or a trending story from the AI industry. We approve topics before you start writing.\n\nHOW YOU WILL WORK\n- You register an account on tooltruthai.com and post your articles directly from it\n- You keep each draft in a Google Doc shared with us (for version history)\n- Delivery in pairs: posts 1–2 by day 10, 3–4 by day 20, 5–6 by day 28\n- One revision round per post within 3 working days\n- As a contracted writer you are NOT eligible for the ToolTruth AI writer's competition\n\nSTRICTLY HUMAN-WRITTEN\nYou may use AI for research or grammar checks only. Every sentence must be your own, with first-hand testing, screenshots and prices checked on official pages. CONDITION: any post written by AI, in whole or in part, will NOT be paid, even if already published. A second AI-written post ends the contract.\n\nYOU ARE A FIT IF YOU\n- Have published tech, SaaS or AI articles (share 2–3 links)\n- Personally use tools like ChatGPT, Claude, Gemini, Midjourney or Canva\n- Write clear, simple English and know basic on-page SEO\n- Meet deadlines reliably\n\nPAY\nRs 1,500–2,000 per accepted post (Rs 9,000–12,000 per month for 6 posts), based on experience. Paid monthly for all accepted posts. We start with one paid trial post, then a 1-month trial, then an ongoing contract.\n\nTO BID\nShare 2–3 writing samples, your per-post rate, and 3 headline ideas for ToolTruth AI. Start your bid with the word \"TOOLTRUTH\" so we know you read this. Bids without samples will not be reviewed.",
+    "budgetType": "fixed",
+    "budgetMinUsd": 96.79,
+    "budgetMaxUsd": 129.05,
+    "bidCount": 5,
+    "location": null,
+    "employmentType": null,
+    "postedAt": 1796454949,
+    "tags": [
+     "Technical Writing",
+     "Article Writing",
+     "Content Writing",
+     "Artificial Intelligence",
+     "Blog Writing",
+     "SEO Writing"
+    ],
+    "source": "freelancer",
+    "id": "40851402",
+    "avgBid": 10070,
+    "avgBidUsd": 108.29,
+    "escrow": false,
+    "currency": {
+     "code": "INR",
+     "sign": "₹",
+     "usdRate": 0.010754,
+     "min": 9000,
+     "max": 12000
+    },
+    "client": {
+     "paymentVerified": true,
+     "depositMade": true,
+     "identityVerified": false,
+     "registeredAt": 1576411200,
+     "reviews": 1,
+     "rating": 5,
+     "completed": 1,
+     "country": "India"
+    },
+    "key": "freelancer:40851402"
+   },
+   "queuedAt": 1796455020
+  }
+ ]
 }
