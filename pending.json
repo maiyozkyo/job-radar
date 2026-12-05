@@ -1,5 +1,54 @@
 {
  "note": "Freelancer jobs waiting for the agy first-pass score. Job data only.",
  "agyAliveAt": 1796468761,
- "jobs": []
+ "jobs": [
+  {
+   "job": {
+    "url": "https://www.freelancer.com/projects/selenium/Instagram-Facebook-Cat-Audience-Scraper",
+    "title": "Instagram/Facebook Cat Audience Scraper",
+    "description": "The immediate objective is to capture data from Instagram and Facebook, starting exclusively with cat-influencer and other cat-focused accounts. For every qualifying profile I want the scraper to record the influencer’s username, then drill down and collect the publicly listed email addresses of their audiences or followers—but only when those follower accounts are flagged as Business or Creator. No personal or hidden contact details should be mined.\n\nSpeed and accuracy matter, yet the solution must respect each platform’s rate limits, login requirements, and terms of service. Python with requests, Selenium, or the official Graph API is fine, as long as the final tool runs from a command line or simple GUI on my end and doesn’t depend on paid third-party services.\n\nDeliverables  \n• A well-commented script or small app that accepts a list of seed influencer usernames and automatically exports the data.  \n• CSV/Excel output containing: influencer_username, follower_username, follower_email.  \n• A brief README covering setup, any environment variables, and how to refresh or extend the scrape (e.g., luxury pet brands in the next phase).  \n\nI will test against a short list of profiles; once the file structure and data quality check out, the milestone is complete and we can talk about scaling or adding engagement metrics.",
+    "budgetType": "fixed",
+    "budgetMinUsd": 12.99,
+    "budgetMaxUsd": 25.98,
+    "bidCount": 15,
+    "location": null,
+    "employmentType": null,
+    "postedAt": 1796468808,
+    "tags": [
+     "Python",
+     "Data Processing",
+     "Web Scraping",
+     "Software Architecture",
+     "Google App Engine",
+     "Data Extraction",
+     "API",
+     "Selenium"
+    ],
+    "source": "freelancer",
+    "id": "40851658",
+    "avgBid": 15.333333333333334,
+    "avgBidUsd": 19.92,
+    "escrow": false,
+    "currency": {
+     "code": "GBP",
+     "sign": "£",
+     "usdRate": 1.2991,
+     "min": 10,
+     "max": 20
+    },
+    "client": {
+     "paymentVerified": true,
+     "depositMade": true,
+     "identityVerified": false,
+     "registeredAt": 1794744000,
+     "reviews": 0,
+     "rating": 0,
+     "completed": 0,
+     "country": "United Kingdom"
+    },
+    "key": "freelancer:40851658"
+   },
+   "queuedAt": 1796468873
+  }
+ ]
 }
