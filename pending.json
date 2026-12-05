@@ -1,5 +1,50 @@
 {
  "note": "Freelancer jobs waiting for the agy first-pass score. Job data only.",
  "agyAliveAt": 1796510402,
- "jobs": []
+ "jobs": [
+  {
+   "job": {
+    "url": "https://www.freelancer.com/projects/branding/Redesign-Brochure",
+    "title": "Redesign Brochure",
+    "description": "We are looking for a skilled graphic designer to redesign our existing Betalia brochure and give it a modern, professional and visually appealing look.\n\nThe new design should match our website, www.betalia.no, in terms of colours, typography, branding and overall visual identity.\n\nProject requirements\n\n* Redesign the entire existing brochure.\n* Update the content and product information using our website as a reference.\n* Maintain a consistent and professional design throughout the brochure.\n* Improve the presentation of our products, hardware, software solutions and pricing.\n* Add Smart Login – NOK 99/month under the “Other Hardware” section.\n* Keep the back cover clean and minimal, featuring only the Betalia logo and website address.\n\nTwo brochure versions\n\nWe require two separate versions of the brochure:\n\nVersion 1 – Complete brochure\n\n* All product and service information.\n* Include the existing four agreement and contract pages.\n\nVersion 2 – Information brochure\n\n* All product and service information.\n* Exclude the four agreement and contract pages.\n* Designed for marketing and distribution to potential customers.\n\nEditable design and fillable PDF\n\nAs some of our product images are not yet finalised, we need the flexibility to replace images and update text, prices and product information ourselves in the future.\n\nThe agreement and contract pages must also be created as an interactive, fillable PDF, allowing customers to enter their information directly into the document without printing it.\n\nFinal deliverables\n\n* Two high-resolution, print-ready PDF versions.\n* Two digitally optimised PDF versions.\n* Interactive and fillable contract pages.\n* Fully editable original source files.\n* All design assets used in the project.\n\nAll brochure content must remain in Norwegian.",
+    "budgetType": "fixed",
+    "budgetMinUsd": 10,
+    "budgetMaxUsd": 15,
+    "bidCount": 18,
+    "location": null,
+    "employmentType": null,
+    "postedAt": 1796511087,
+    "tags": [
+     "Graphic Design",
+     "Logo Design",
+     "Branding",
+     "Adobe InDesign",
+     "Corporate Identity",
+     "Brochure Design",
+     "Adobe Illustrator",
+     "Adobe Creative Suite",
+     "Visual Design",
+     "Adobe Photoshop"
+    ],
+    "source": "freelancer",
+    "id": "40852271",
+    "avgBid": 25.22222222222222,
+    "avgBidUsd": 25.22,
+    "escrow": false,
+    "currency": null,
+    "client": {
+     "paymentVerified": true,
+     "depositMade": true,
+     "identityVerified": false,
+     "registeredAt": 1738238400,
+     "reviews": 6,
+     "rating": 5,
+     "completed": 6,
+     "country": "Norway"
+    },
+    "key": "freelancer:40852271"
+   },
+   "queuedAt": 1796511118
+  }
+ ]
 }
