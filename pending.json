@@ -1,5 +1,56 @@
 {
  "note": "Freelancer jobs waiting for the agy first-pass score. Job data only.",
  "agyAliveAt": 1796464322,
- "jobs": []
+ "jobs": [
+  {
+   "job": {
+    "url": "https://www.freelancer.com/projects/api-integration/Enhance-DigiChakshu-With-New-Modules",
+    "title": "Enhance DigiChakshu With New Modules",
+    "description": "# Freelancer Required – Existing Project Enhancement & New Module Integration\n\n**Project Name: DigiChakshu**\n\nWe are looking for an experienced, reliable and cost-effective freelancer or a small development team to work on our existing project, DigiChakshu.\n\nDigiChakshu is an already-developed digital information and service platform. Our Android application, website, frontend, backend and admin panel are already developed.\n\n**This is not a new project development from scratch.** The requirement is to develop additional modules, enhance existing functionalities and integrate them into our existing platform.\n\n## Scope of Work\n\n### 1. ETL Pipeline and Database Migration\n- Automated Extract, Transform and Load (ETL) pipeline.\n- Implementation of our predefined 35-column data structure.\n- Automated data extraction, transformation, validation and processing.\n- AI API integration and cost optimization.\n- Sector-wise and entity-wise data management.\n- Migration of the existing MongoDB database to a suitable SQL database on MilesWeb hosting.\n- Integration with the existing backend and admin panel.\n\n### 2. Payment and Subscription\n- Payment gateway integration.\n- Subscription management system.\n- Individual feature subscriptions and Pay-Per-Use functionality.\n- Flexible pricing and plan management.\n- Admin-controlled activation and deactivation.\n- All features to remain free initially, with future monetization capabilities.\n\n### 3. WhatsApp API – Fully Automated Hybrid Chat\n- WhatsApp Cloud API integration.\n- Fully automated AI-based chatbot.\n- Predefined responses and intelligent query handling.\n- English and Hindi language support.\n- Integration with the existing DigiChakshu database.\n- Admin controls and API cost optimization.\n\n### 4. Latest Job Announcements\n- Development of a dedicated job announcement section.\n- Government and private sector job announcements.\n- Automated and manual data management.\n- Search, filters, categories and verification.\n- Integration with the existing homepage and admin panel.\n\n### 5. DigiAudio World\n- Admin-managed digital audiobook library.\n- PDF-to-MP3 audio generation.\n- English and Hindi language support.\n- Progressive audio generation.\n- Permanent audio storage and shared caching.\n- Male and female voice configuration.\n- Audio player and administrative controls.\n\n### 6. DigiTech Studio\nDevelopment and integration of various technical and digital utilities, including PDF tools, image tools, document conversion, file processing ",
+    "budgetType": "fixed",
+    "budgetMinUsd": 134.42,
+    "budgetMaxUsd": 403.28,
+    "bidCount": 23,
+    "location": null,
+    "employmentType": null,
+    "postedAt": 1796464901,
+    "tags": [
+     "Mobile App Development",
+     "SQL",
+     "Web Development",
+     "Payment Gateway Integration",
+     "MongoDB",
+     "ETL",
+     "Database Management",
+     "API Integration",
+     "AI Integration",
+     "Chatbot Development"
+    ],
+    "source": "freelancer",
+    "id": "40851599",
+    "avgBid": 23238.043478260868,
+    "avgBidUsd": 249.9,
+    "escrow": false,
+    "currency": {
+     "code": "INR",
+     "sign": "₹",
+     "usdRate": 0.010754,
+     "min": 12500,
+     "max": 37500
+    },
+    "client": {
+     "paymentVerified": true,
+     "depositMade": true,
+     "identityVerified": true,
+     "registeredAt": 1750248000,
+     "reviews": 0,
+     "rating": 0,
+     "completed": 0,
+     "country": "India"
+    },
+    "key": "freelancer:40851599"
+   },
+   "queuedAt": 1796464978
+  }
+ ]
 }
