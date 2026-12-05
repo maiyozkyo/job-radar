@@ -1,5 +1,55 @@
 {
  "note": "Freelancer jobs waiting for the agy first-pass score. Job data only.",
  "agyAliveAt": 1796483521,
- "jobs": []
+ "jobs": [
+  {
+   "job": {
+    "url": "https://www.freelancer.com/projects/google-slides/School-Leadership-Etiquette-Slide-Deck",
+    "title": "School Leadership Etiquette Slide Deck",
+    "description": "I need a concise yet insightful slide presentation that will be delivered to our school leaders and administrators during an upcoming professional development session. The deck should walk them through three key areas:\n\n• Leadership office etiquette and professional behavior  \n• Core values and ethical decision-making  \n• Roles, duties, and accountability  \n\nPlease structure the material so that it flows logically—begin with etiquette, move into values, and finish with clear responsibilities and accountability measures. Real-world school scenarios, short case studies, and practical take-away tips will keep the content relatable and actionable. Aim for about 20–25 visually clean slides created in PowerPoint or Google Slides, with brief presenter notes under each slide that highlight the talking points.\n\nDeliverables  \n1. Editable slide deck (.pptx or Google Slides link)  \n2. PDF version for easy distribution  \n3. Presenter notes outlining key discussion prompts  \n\nClarity, engaging visuals, and a professional tone are essential. Once the draft is ready, I’ll provide feedback for one revision round before final sign-off.",
+    "budgetType": "fixed",
+    "budgetMinUsd": 21.51,
+    "budgetMaxUsd": 43.02,
+    "bidCount": 9,
+    "location": null,
+    "employmentType": null,
+    "postedAt": 1796483750,
+    "tags": [
+     "Graphic Design",
+     "Powerpoint",
+     "Ghostwriting",
+     "Article Writing",
+     "Research Writing",
+     "Content Writing",
+     "Instructional Design",
+     "Public Speaking",
+     "Google Slides"
+    ],
+    "source": "freelancer",
+    "id": "40851914",
+    "avgBid": 2200,
+    "avgBidUsd": 23.66,
+    "escrow": false,
+    "currency": {
+     "code": "INR",
+     "sign": "₹",
+     "usdRate": 0.010755,
+     "min": 2000,
+     "max": 4000
+    },
+    "client": {
+     "paymentVerified": true,
+     "depositMade": true,
+     "identityVerified": false,
+     "registeredAt": 1530100800,
+     "reviews": 48,
+     "rating": 4.991838741396266,
+     "completed": 52,
+     "country": "India"
+    },
+    "key": "freelancer:40851914"
+   },
+   "queuedAt": 1796483759
+  }
+ ]
 }
