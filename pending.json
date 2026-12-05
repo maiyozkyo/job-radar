@@ -49,6 +49,54 @@
     "key": "freelancer:40852152"
    },
    "queuedAt": 1796499624
+  },
+  {
+   "job": {
+    "url": "https://www.freelancer.com/projects/web-development/Ongoing-Web-Development-Social-Ads",
+    "title": "Ongoing Web Development & Social Ads",
+    "description": "I manage a steady flow of digital projects and I’m looking for a dependable partner who can move easily between two core needs: building modern, responsive websites/web apps and designing eye-catching social media ads that grow brand awareness.\n\nOn the development side you’ll take ideas from wireframe to launch, handling front-end layout, clean semantic code, CMS or custom back-end work where needed, and the inevitable tweaks that follow a live release. Fast load times, mobile-first responsiveness, and clear, maintainable code are non-negotiable.\n\nBetween builds I’ll send you briefs for social posts and ad creatives aimed squarely at boosting our brand reach. That means thumb-stopping visuals sized correctly for channels like Facebook, Instagram, LinkedIn, or X, plus layered source files so I can edit copy later.\n\nKey deliverables for each assignment  \n• Fully-tested website or web app pushed to production (or staging)  \n• Optimised graphics for the requested social platforms, with editable originals  \n• Concise documentation or hand-off notes explaining what was done and how to iterate\n\nConsistency, clear communication, and the ability to juggle overlapping timelines matter more to me than a single standout portfolio piece. If you’re comfortable switching hats between coder and designer and you enjoy long-term collaboration, let’s talk about the first project and set up a smooth workflow for everything that follows.",
+    "budgetType": "fixed",
+    "budgetMinUsd": 19.75,
+    "budgetMaxUsd": 164.55,
+    "bidCount": 4,
+    "location": null,
+    "employmentType": null,
+    "postedAt": 1796499669,
+    "tags": [
+     "PHP",
+     "Website Design",
+     "Graphic Design",
+     "CSS",
+     "HTML",
+     "Social Media Marketing",
+     "Web Development",
+     "Frontend Development"
+    ],
+    "source": "freelancer",
+    "id": "40852156",
+    "avgBid": 95,
+    "avgBidUsd": 62.53,
+    "escrow": false,
+    "currency": {
+     "code": "AUD",
+     "sign": "$",
+     "usdRate": 0.6582,
+     "min": 30,
+     "max": 250
+    },
+    "client": {
+     "paymentVerified": true,
+     "depositMade": true,
+     "identityVerified": false,
+     "registeredAt": 1749470400,
+     "reviews": 6,
+     "rating": 5,
+     "completed": 6,
+     "country": "Australia"
+    },
+    "key": "freelancer:40852156"
+   },
+   "queuedAt": 1796499671
   }
  ]
 }
