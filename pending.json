@@ -1,5 +1,50 @@
 {
  "note": "Freelancer jobs waiting for the agy first-pass score. Job data only.",
  "agyAliveAt": 1796458441,
- "jobs": []
+ "jobs": [
+  {
+   "job": {
+    "url": "https://www.freelancer.com/projects/beautifulsoup/Python-Scraper-Business-Contacts",
+    "title": "Python Scraper: Business Contacts",
+    "description": "I need a clean, well-documented Python script that can visit several websites I will share with you and pull out key contact and business information. For every company found on those sites the scraper should capture:\n\n• Business name  \n• Website URL  \n• Phone number  \n• Email address  \n• Contact person  \n• Job title  \n\nThe script must loop through each site, respect robots.txt where possible, and gracefully handle pagination, lazy-loaded sections, or simple anti-bot measures. I’d like the final data delivered as a CSV (one row per business) and the code packaged so I can rerun it later by simply updating the list of target URLs.\n\nPlease build with widely supported libraries—requests/BeautifulSoup for static pages and Selenium or similar only when absolutely necessary—so the setup stays lightweight. Clear inline comments, a short README with install steps (virtualenv, requirements.txt), and an example command to launch the crawl will be part of the hand-off.\n\nOnce the script completes a successful test against at least one of the provided sites and the CSV matches the field list above, I’ll consider the project delivered.\nAlmost 50K data require to be scrap from the sites\n\nThank you",
+    "budgetType": "fixed",
+    "budgetMinUsd": 10,
+    "budgetMaxUsd": 30,
+    "bidCount": 8,
+    "location": null,
+    "employmentType": null,
+    "postedAt": 1796458446,
+    "tags": [
+     "JavaScript",
+     "Python",
+     "Data Processing",
+     "Web Scraping",
+     "Software Architecture",
+     "Data Extraction",
+     "BeautifulSoup",
+     "Selenium",
+     "Automation",
+     "Data Collection"
+    ],
+    "source": "freelancer",
+    "id": "40851484",
+    "avgBid": 18.75,
+    "avgBidUsd": 18.75,
+    "escrow": false,
+    "currency": null,
+    "client": {
+     "paymentVerified": true,
+     "depositMade": true,
+     "identityVerified": true,
+     "registeredAt": 1601467200,
+     "reviews": 41,
+     "rating": 4.854500602797122,
+     "completed": 43,
+     "country": "Pakistan"
+    },
+    "key": "freelancer:40851484"
+   },
+   "queuedAt": 1796458498
+  }
+ ]
 }
