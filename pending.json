@@ -1,5 +1,48 @@
 {
  "note": "Freelancer jobs waiting for the agy first-pass score. Job data only.",
  "agyAliveAt": 1796490001,
- "jobs": []
+ "jobs": [
+  {
+   "job": {
+    "url": "https://www.freelancer.com/projects/genealogy/Locate-Krohn-Family-Vital-Records",
+    "title": "Locate Krohn Family Vital Records",
+    "description": "I need a skilled genealogical researcher to track down the key vital records for my great-grandparents, August Carl Krohn and his wife, Dorothee Kreise Buss, beginning in Groß-Benz, Naugard, Pommern (today’s Przęwóz, Poland). My highest priority is locating their birth records so we can verify exact dates and, most importantly, identify August’s parents. Once those births are found, I would like you to move on to their marriage and death entries to complete their profile, then extend the search to August’s mother and father.\n\nContext you can build on  \n• Their known son, August Gottfried Wilhelm Krohn, was born 9 Dec 1851 in Groß-Benz, married in Naugard on 31 Oct 1873, and later emigrated to Wisconsin (arrived 11 Dec 1878 on the SS Lessing). I already hold full documentation on him and his wife, Marie Alwine Caroline Beyer.  \n• Aside from that, I have no direct evidence for August Carl or Dorothee—no dates, no places, no parents.\n\nWhat I hope you will deliver  \n– Digital images or certified copies of each located record, plus legible transcriptions and exact source citations.  \n– A concise research log showing archives consulted (civil registers, Lutheran parish books, Standesamt files, etc.) so I can follow your methodology and pick up the trail later if needed.  \n– A brief summary explaining how each document ties the family together.\n\nGerman-language paleography skills and familiarity with Pomeranian church and civil archives will be vital. If the early registers are missing, please suggest alternative record sets—adjacent parishes, regional duplicate copies, or emigration lists—before expanding the search.\n\nI am ready to answer questions or supply additional scans at any point, and I will release milestones as each record group is secured and documented.",
+    "budgetType": "fixed",
+    "budgetMinUsd": 30,
+    "budgetMaxUsd": 250,
+    "bidCount": 16,
+    "location": null,
+    "employmentType": null,
+    "postedAt": 1796490194,
+    "tags": [
+     "Data Entry",
+     "Research",
+     "Excel",
+     "Transcription",
+     "Research Writing",
+     "Genealogy",
+     "Documentation",
+     "Data Analysis"
+    ],
+    "source": "freelancer",
+    "id": "40852019",
+    "avgBid": 96.0625,
+    "avgBidUsd": 96.06,
+    "escrow": false,
+    "currency": null,
+    "client": {
+     "paymentVerified": true,
+     "depositMade": true,
+     "identityVerified": false,
+     "registeredAt": 1687262400,
+     "reviews": 5,
+     "rating": 5,
+     "completed": 5,
+     "country": "United States"
+    },
+    "key": "freelancer:40852019"
+   },
+   "queuedAt": 1796490360
+  }
+ ]
 }
