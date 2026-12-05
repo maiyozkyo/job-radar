@@ -1,50 +1,5 @@
 {
  "note": "Freelancer jobs waiting for the agy first-pass score. Job data only.",
- "agyAliveAt": 1796491681,
- "jobs": [
-  {
-   "job": {
-    "url": "https://www.freelancer.com/projects/microsoft-graph/Urgent-Teams-App-Copilot-Integration",
-    "title": "Urgent Teams App & Copilot Integration",
-    "description": "**Urgent: Microsoft Teams App + Copilot Studio Developer (2-Day Project)**\n\nI'm building a custom Microsoft Teams solution and need an experienced developer to work alongside me and help finish it in **2 days**.\n\n**What we're building:**\n\n- A native Microsoft Teams app connected to 100+ existing APIs\n- A chat bot in Teams that lets users ask questions about our data\n- **Notifications sent to the Teams activity feed**: real-time alerts triggered by events from our APIs and sent to specific users, teams or channels through Microsoft Graph. When a user clicks a notification, it should open the relevant content in the app.\n- A custom Copilot Studio integration so users can chat with the same data from Copilot\n\n**What you need to have:**\n\n- Hands-on experience with the Teams Toolkit / Microsoft 365 Agents Toolkit, Bot Framework and Adaptive Cards\n- Experience with Copilot Studio: custom connectors, actions, plugins or API integration\n- Microsoft Graph experience, including activity feed notifications\n- Experience sending activity feed notifications and proactive bot messages in Teams\n- Azure app registration, Entra ID (SSO/OAuth) and Teams app manifest deployment\n- Experience connecting large numbers of REST APIs (OpenAPI specs)\n\n**How we'll work:**\n\nI'm building this myself, so I need someone to pair with me, unblock problems quickly and help with the hard integration parts. You must be available to start right away and work in real time over the next 48 hours. (I'm on Pakistan time, UTC+5.)\n\n**To apply, please include:**\n\n1. Teams apps or Copilot Studio projects you've shipped\n2. Your availability over the next 2 days\n3. Your hourly or fixed rate\n\nPlease only apply if you can start today.",
-    "budgetType": "fixed",
-    "budgetMinUsd": 250,
-    "budgetMaxUsd": 750,
-    "bidCount": 14,
-    "location": null,
-    "employmentType": null,
-    "postedAt": 1796491843,
-    "tags": [
-     "Cloud Computing",
-     "Azure",
-     "Agile Development",
-     "Software Development",
-     "OAuth",
-     "Continuous Integration",
-     "Technical Documentation",
-     "API Integration",
-     "Microsoft Graph",
-     "Chatbot Development"
-    ],
-    "source": "freelancer",
-    "id": "40852041",
-    "avgBid": 390.7142857142857,
-    "avgBidUsd": 390.71,
-    "escrow": false,
-    "currency": null,
-    "client": {
-     "paymentVerified": true,
-     "depositMade": true,
-     "identityVerified": true,
-     "registeredAt": 1642507200,
-     "reviews": 0,
-     "rating": 0,
-     "completed": 0,
-     "country": "Pakistan"
-    },
-    "key": "freelancer:40852041"
-   },
-   "queuedAt": 1796491916
-  }
- ]
+ "agyAliveAt": 1796492041,
+ "jobs": []
 }
