@@ -1,48 +1,5 @@
 {
  "note": "Freelancer jobs waiting for the agy first-pass score. Job data only.",
- "agyAliveAt": 1796436242,
- "jobs": [
-  {
-   "job": {
-    "url": "https://www.freelancer.com/projects/data-analysis/TriNetX-Cardiovascular-Outcomes-Analysis",
-    "title": "TriNetX Cardiovascular Outcomes Analysis",
-    "description": "I am an internal-medicine physician planning a retrospective cardiovascular outcomes study using the TriNetX real-world data platform. Ideally, you already hold active credentials—through your hospital, an academic partnership, or your own licensed instance—so you can build the cohorts, define exposures, and extract the endpoints we finalise together.  \n\nIf you do not have direct TriNetX access, I can run the queries myself and forward the exported dataset; in that scenario I will rely on you primarily for the statistical work: cleaning, propensity matching or weighting, survival modelling, sensitivity checks, and turning the findings into publication-ready tables, figures, and adjusted effect estimates.\n\nI will supply the research question, inclusion criteria, covariate list, and ethics documentation. You should be comfortable working in R or SAS and familiar with contemporary cardiovascular-outcomes methodology.\n\nDeliverables  \n• Reproducible analysis scripts  \n• Annotated results tables and graphics suitable for submission  \n• A concise statistical methods write-up for the manuscript  \n\nA first analytic draft two weeks after receiving data would be ideal. When you respond, please outline your TriNetX access situation, preferred software, and any prior cardiovascular outcomes projects you have completed.",
-    "budgetType": "fixed",
-    "budgetMinUsd": 30,
-    "budgetMaxUsd": 250,
-    "bidCount": 11,
-    "location": null,
-    "employmentType": null,
-    "postedAt": 1796436624,
-    "tags": [
-     "Statistics",
-     "SAS",
-     "R Programming Language",
-     "Statistical Analysis",
-     "SPSS Statistics",
-     "Data Visualization",
-     "Data Analysis",
-     "Statistical Modeling"
-    ],
-    "source": "freelancer",
-    "id": "40851096",
-    "avgBid": 127.9090909090909,
-    "avgBidUsd": 127.91,
-    "escrow": false,
-    "currency": null,
-    "client": {
-     "paymentVerified": true,
-     "depositMade": true,
-     "identityVerified": false,
-     "registeredAt": 1778760000,
-     "reviews": 0,
-     "rating": 0,
-     "completed": 0,
-     "country": "United States"
-    },
-    "key": "freelancer:40851096"
-   },
-   "queuedAt": 1796436655
-  }
- ]
+ "agyAliveAt": 1796436722,
+ "jobs": []
 }
