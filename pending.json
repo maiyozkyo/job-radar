@@ -1,48 +1,5 @@
 {
  "note": "Freelancer jobs waiting for the agy first-pass score. Job data only.",
- "agyAliveAt": 1796493841,
- "jobs": [
-  {
-   "job": {
-    "url": "https://www.freelancer.com/projects/article-rewriting/Wikipedia-Page-Creation-for-Artist-40852072",
-    "title": "Wikipedia Page Creation for Artist - 05/12/2026 13:00 EST",
-    "description": "I need a new Wikipedia page for a musician. \n\nRequirements:\n- Must meet notability standards\n- Utilize independent sources for verification\n- Comprehensive coverage of the artist's career\n\nIdeal skills and experience:\n- Wikipedia editing and content creation\n- Familiarity with Wikipedia's notability guidelines\n- Experience with music industry and media",
-    "budgetType": "fixed",
-    "budgetMinUsd": 250,
-    "budgetMaxUsd": 750,
-    "bidCount": 13,
-    "location": null,
-    "employmentType": null,
-    "postedAt": 1796493712,
-    "tags": [
-     "Research",
-     "Editing",
-     "Article Writing",
-     "Article Rewriting",
-     "Wikipedia",
-     "SEO Writing",
-     "Writing",
-     "Content Creation"
-    ],
-    "source": "freelancer",
-    "id": "40852072",
-    "avgBid": 389.6923076923077,
-    "avgBidUsd": 389.69,
-    "escrow": false,
-    "currency": null,
-    "client": {
-     "paymentVerified": true,
-     "depositMade": true,
-     "identityVerified": false,
-     "registeredAt": 1748779200,
-     "reviews": 0,
-     "rating": 0,
-     "completed": 0,
-     "country": "United States"
-    },
-    "key": "freelancer:40852072"
-   },
-   "queuedAt": 1796493833
-  }
- ]
+ "agyAliveAt": 1796493961,
+ "jobs": []
 }
