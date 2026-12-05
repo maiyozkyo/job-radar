@@ -9963,3 +9963,8 @@
 2026-12-05T13:34Z drop freelancer:40851812 too many bids | Professional Website Revamp With Automations
 2026-12-05T13:36Z agyscore 1 - freelancer:40851813 wait=2m | Premium Envelope Redesign | https://www.freelancer.com/projects/adobe-illustrator/Premium-Envelope-Redesign
 2026-12-05T13:36Z run scored scores=1 known=1 unknown=0 candidates=0
+2026-12-05T13:40Z score 1 - jobicy:167500 | Manifest Law: Regional Immigration Fulfillment Manager, APAC | https://jobicy.com/jobs/167500-regional-immigration-fulfillment-manager-apac
+2026-12-05T13:40Z run poll agy=alive queued=0 fallback=0/0 waiting=0 fresh=15 kept=1 night=0 held=0 boards=1 scored=1 unscored=0 alerts=0 sent=0 dropped: location=11, client=1, block keyword=1, no stack keyword=1 by source: freelancer[client=1, block keyword=1, no stack keyword=1] wwr[location=1] remoteok[location=1] jobicy[location=9]
+2026-12-05T13:40Z drop freelancer:40851817 client: no deposit, new account | Swap Vaillant Thermostat For Hive
+2026-12-05T13:40Z drop freelancer:40851816 block keyword: video editing | Social Media Growth Manager
+2026-12-05T13:40Z drop freelancer:40851818 no stack keyword | Modern Two-Page Menu Design
