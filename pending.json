@@ -1,5 +1,54 @@
 {
  "note": "Freelancer jobs waiting for the agy first-pass score. Job data only.",
  "agyAliveAt": 1796497922,
- "jobs": []
+ "jobs": [
+  {
+   "job": {
+    "url": "https://www.freelancer.com/projects/ai-content-creation/Digital-Content-Social-Media-Specialist",
+    "title": "Digital Content & Social Media Specialist | AI & Automation & Education",
+    "description": "About the opportunity\n\nWaylo is an Australian technology business launching an innovative AI-enabled mapping, coaching and educational platform for learner drivers and their supervising parents, initially across Australia and New Zealand.\n\nWebsite: www.waylo.com.au  \nProduct demonstration: www.waylo.com.au/demo\n\nWe are looking for a creative, commercially minded and technically capable digital content specialist to help establish and manage our digital educational presence.\n\n**This is not a traditional social media management role.**\n\nWe have already developed a comprehensive educational knowledge library, brand guidelines, research and supporting product materials. We want someone who can curate this knowledge and transform it into contemporary, engaging and accessible digital content.\n\nScope of engagement\n\n- Educational content curation and strategy.\n- Social media content creation and ongoing management.\n- Development of public-facing educational website content.\n- High-quality AI-assisted video and realistic voice production.\n- Authentic Australian and New Zealand content localisation.\n- Creative design, copywriting, captions and hashtag strategy.\n- Editorial planning, automated publishing and audience development.\n- Establishment of scalable, efficient content production workflows.\n\nWe actively encourage the use of modern technology and AI, but the quality of the output must be exceptional. We are not interested in generic, artificial-looking AI content.\n\nCommercial arrangement\n\nWe envisage two phases:\n\n- A fixed-price initial establishment project.\n- An ongoing monthly management arrangement.\n\nWe are looking to establish a long-term working relationship with someone who is proactive, creative, resourceful and capable of operating independently.\n\nImportant application instructions\n\nWe have prepared a detailed brief explaining our business, objectives, scope, creative expectations and deliverables.\n\n**Do not submit a quotation without requesting and thoroughly reviewing the full brief.**\n\nAny quotation submitted within 30 minutes of receiving the brief will be rejected. Generic, automated or unsolicited proposals will also be disregarded.\n\nWe are interested in working with someone who takes the time to understand our requirements, asks intelligent questions and provides considered recommendations.\n\n**Your first action should be to message me requesting the full project brief.**\n\nOnce you have reviewed it, we welcome your questions and a considered prop",
+    "budgetType": "fixed",
+    "budgetMinUsd": 493.65,
+    "budgetMaxUsd": 987.3,
+    "bidCount": 13,
+    "location": null,
+    "employmentType": null,
+    "postedAt": 1796498489,
+    "tags": [
+     "Graphic Design",
+     "Logo Design",
+     "Facebook Marketing",
+     "Social Media Marketing",
+     "Digital Marketing",
+     "Social Media Management",
+     "Content Strategy",
+     "AI Content Creation"
+    ],
+    "source": "freelancer",
+    "id": "40852139",
+    "avgBid": 893.4615384615385,
+    "avgBidUsd": 588.08,
+    "escrow": false,
+    "currency": {
+     "code": "AUD",
+     "sign": "$",
+     "usdRate": 0.6582,
+     "min": 750,
+     "max": 1500
+    },
+    "client": {
+     "paymentVerified": true,
+     "depositMade": true,
+     "identityVerified": true,
+     "registeredAt": 1510920000,
+     "reviews": 38,
+     "rating": 4.983123851509785,
+     "completed": 38,
+     "country": "Australia"
+    },
+    "key": "freelancer:40852139"
+   },
+   "queuedAt": 1796498517
+  }
+ ]
 }
