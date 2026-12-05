@@ -1,52 +1,5 @@
 {
  "note": "Freelancer jobs waiting for the agy first-pass score. Job data only.",
- "agyAliveAt": 1796467442,
- "jobs": [
-  {
-   "job": {
-    "url": "https://www.freelancer.com/projects/web-development/Web-Sayfalar-Google-ndeksi",
-    "title": "Web Sayfaları İçin Hızlı Google İndeksi",
-    "description": "Web sitemdeki sayfaların Google’da mümkün olduğunca çabuk dizine eklenmesini istiyorum. Önceliğim, arama sonuçlarında hızla görünebilmek ve güncel içeriklerin gecikmeden keşfedilmesini sağlamak.  \n\nBeklediğim çalışma adımları:  \n• Sayfa ve site haritası taraması yaparak eksik veya engellenmiş URL’leri tespit etme  \n• Google Search Console yapılandırması ve gerekli doğrulamaların tamamlanması  \n• Robots.txt, meta robots ve canonical etiketlerinin kontrolü  \n• Gerektiğinde URL Inspection, manuel dizine gönderme ve toplu sitemap ping işlemleri  \n• İç linkleme, schema markup ve performans optimizasyonu gibi hızlı indekslemeyi destekleyen iyileştirmeler   ÖZELLİKLE PROGRAM \n\nÇıktı olarak, uygulanan adımları ve elde edilen sonuçları özetleyen kısa bir rapor bekliyorum. Yalnızca Google odaklı çalışılacak; Bing veya Yandex optimizasyonu bu kapsamda değil. Tecrübeli ve hızlı çözüm üretebilen bir uzmanla çalışmak istiyorum.",
-    "budgetType": "fixed",
-    "budgetMinUsd": 6.45,
-    "budgetMaxUsd": 16.13,
-    "bidCount": 4,
-    "location": null,
-    "employmentType": null,
-    "postedAt": 1796467677,
-    "tags": [
-     "PHP",
-     "Internet Marketing",
-     "Link Building",
-     "Web Development",
-     "Website Optimization",
-     "Web Design"
-    ],
-    "source": "freelancer",
-    "id": "40851641",
-    "avgBid": 2822.5,
-    "avgBidUsd": 30.35,
-    "escrow": false,
-    "currency": {
-     "code": "INR",
-     "sign": "₹",
-     "usdRate": 0.010754,
-     "min": 600,
-     "max": 1500
-    },
-    "client": {
-     "paymentVerified": true,
-     "depositMade": true,
-     "identityVerified": false,
-     "registeredAt": 1779105600,
-     "reviews": 3,
-     "rating": 5,
-     "completed": 3,
-     "country": "Turkey"
-    },
-    "key": "freelancer:40851641"
-   },
-   "queuedAt": 1796467737
-  }
- ]
+ "agyAliveAt": 1796467801,
+ "jobs": []
 }
