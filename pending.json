@@ -1,5 +1,45 @@
 {
  "note": "Freelancer jobs waiting for the agy first-pass score. Job data only.",
  "agyAliveAt": 1796441881,
- "jobs": []
+ "jobs": [
+  {
+   "job": {
+    "url": "https://www.freelancer.com/projects/english-grammar/Star-Wars-Empire-Building-Ghostwriter",
+    "title": "Star Wars Empire-Building Ghostwriter",
+    "description": "# Experienced Star Wars Fanfiction Ghostwriter Wanted\n\nI am looking for an experienced and dedicated ghostwriter to write a Star Wars self-insert fanfiction centered around a modern-day engineer reincarnated as Sheev Palpatine immediately following the murder of Darth Plagueis.\n\nThe story will focus heavily on technological uplift, political intrigue, military modernization, economic development, empire building, Sith reformation and the establishment of an Imperial dynasty. Unlike the original Palpatine, our protagonist intends to establish a prosperous, technologically advanced and militarily dominant Galactic Empire capable of surviving for thousands of years.\n\n**Mandatory Requirements**\n\nApplicants must be genuinely fluent in reading, writing and understanding English. An excellent command of English grammar, vocabulary, sentence structure and creative writing is absolutely essential. I am not interested in manuscripts that rely heavily on translation software or AI-generated prose.\n\n**Only genuine Star Wars fans should apply.** You must possess extensive knowledge of the Star Wars universe, preferably encompassing both Canon and Legends. A superficial understanding of the movies alone will not be sufficient for this project. You should be familiar with the political landscape, galactic history, military organizations, technology, prominent characters, the Sith and the Jedi.\n\n**Writing and Quality Expectations**\n\n- Excellent English prose with natural, engaging and individualized dialogue.\n- Substantial, cohesive paragraphs rather than excessively short, fragmented sentences.\n- Experience writing self-insert, alternate-history, empire-building or political fiction.\n- The ability to portray intelligent characters, complex political developments and believable military affairs.\n- Strong world-building, particularly concerning technological innovation, economic development and institutional reforms.\n- Consistent characterization, established lore and narrative continuity.\n- The ability to write multiple character perspectives using third-person limited narration.\n- Realistic character relationships, family dynamics and political rivalries.\n- No robotic dialogue, repetitive expressions, generic AI writing patterns or unnecessary filler.\n- Absolutely no plagiarism, stolen content or recycled manuscripts.\n\nThe protagonist should be ambitious, politically sophisticated, pragmatic and calculating. He will dismantle the Jedi Order, abolish the Sith Rule of Two,",
+    "budgetType": "fixed",
+    "budgetMinUsd": 250,
+    "budgetMaxUsd": 750,
+    "bidCount": 6,
+    "location": null,
+    "employmentType": null,
+    "postedAt": 1796442233,
+    "tags": [
+     "Ghostwriting",
+     "Fiction",
+     "Book Writing",
+     "Creative Writing",
+     "English Grammar"
+    ],
+    "source": "freelancer",
+    "id": "40851158",
+    "avgBid": 337.5,
+    "avgBidUsd": 337.5,
+    "escrow": false,
+    "currency": null,
+    "client": {
+     "paymentVerified": true,
+     "depositMade": true,
+     "identityVerified": false,
+     "registeredAt": 1793620800,
+     "reviews": 4,
+     "rating": 5,
+     "completed": 4,
+     "country": "Jamaica"
+    },
+    "key": "freelancer:40851158"
+   },
+   "queuedAt": 1796442296
+  }
+ ]
 }
