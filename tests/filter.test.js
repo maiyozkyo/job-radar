@@ -113,14 +113,17 @@ test('work Claude can do beyond code passes the keyword filter', () => {
   }
 });
 
-test('academic cheating and manual data entry stay blocked', () => {
+test('academic cheating and Freelancer PDF re-typing stay blocked', () => {
   assert.equal(keep(fl({ title: 'Write my essay on Excel history' })), false);
-  assert.equal(keep(fl({ title: 'Data entry from PDF to Excel' })), false);
+  assert.equal(keep(fl({ title: 'Data entry from PDF to Excel' })), false); // 'pdf to excel', Freelancer only
+});
+
+test('"data entry" in the title is scored, not blocked (đại ca 5/12): score.md keeps manual typing low', () => {
+  assert.equal(keep(fl({ title: 'Excel data entry, 150 pages', tags: ['Excel'] })), true);
 });
 
 test('a "Data Entry" tag alone does not block Excel cleanup', () => {
   assert.equal(keep(fl({ title: 'Excel Data Cleanup Expert', tags: ['Excel', 'Data Entry'] })), true);
-  assert.equal(keep(fl({ title: 'Excel data entry, 150 pages', tags: ['Excel'] })), false);
 });
 
 test('long keywords match at a word start: "excellent" is not Excel', () => {
