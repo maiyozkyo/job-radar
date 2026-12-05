@@ -1,48 +1,5 @@
 {
  "note": "Freelancer jobs waiting for the agy first-pass score. Job data only.",
- "agyAliveAt": 1796501641,
- "jobs": [
-  {
-   "job": {
-    "url": "https://www.freelancer.com/projects/blockchain/Fix-Wallet-Bugs-Blockchain-Game",
-    "title": "Fix Wallet Bugs in Blockchain Game",
-    "description": "We are planning to launch a blockchain-based multiplayer gaming platform integrated with Ethereum.\nWe are looking for an experienced blockchain and multiplayer game developer to develop a professional, secure, and scalable browser-based 2D multiplayer game with cryptocurrency reward functionality.\nWe initially planned to develop this project using AI-assisted development tools and have already generated an initial version of the source code, which is included in the attached file.\nThe README.md file contains the project requirements.\nPlease review the existing source code and evaluate its quality, functionality, architecture, and suitability for further development.\nHowever, if you believe that rebuilding the project from scratch would be more efficient, cost-effective, secure, or technically appropriate, we are open to considering your recommendation. Please provide clear technical reasons for your proposed approach.\nThe initial version will support free-entry competitions and Ethereum testnet rewards. Real ETH rewards will only be activated following independent security review, legal review, and client approval.\n\nIMPORTANT: DO NOT SUBMIT A PROPOSAL WITHOUT REVIEWING THE ATTACHED SOURCE CODE AND PROJECT REQUIREMENTS. GENERIC AND AUTOMATED PROPOSALS WILL BE REJECTED.\nTo demonstrate that you have reviewed the project, copy the first line of README.md exactly as written and include it at the very beginning of your proposal.\nPassword: 123456\n\nDeveloper Qualifications\n- Proven experience in multiplayer game development.\n- Experience with browser-based 2D games.\n- Strong knowledge of real-time multiplayer networking and game server architecture.\n- Experience with Ethereum blockchain integration.\n- Experience with Solidity and smart contract development.\n- Experience with cryptocurrency wallet integration.\n- Knowledge of game security, anti-cheat systems, and fraud prevention.\n- Experience with frontend, backend, and cloud deployment.\n\nProposal Requirements\n- Brief professional introduction.\n- Relevant technical skills and development experience.\n- Portfolio and links to previously developed games.\n- Examples of smart contract development.\n- Technical assessment of the existing AI-generated source code.\n- Estimated current project completion percentage.\n- Identified technical issues and missing functionality.\n- Recommendation on whether to improve the existing project or rebuild it from scratch, with supporting reasons.\n- Recommended technology stack and develo",
-    "budgetType": "hourly",
-    "budgetMinUsd": 25,
-    "budgetMaxUsd": 50,
-    "bidCount": 21,
-    "location": null,
-    "employmentType": null,
-    "postedAt": 1796502087,
-    "tags": [
-     "Game Design",
-     "Game Development",
-     "Blockchain",
-     "Ethereum",
-     "Backend Development",
-     "Frontend Development",
-     "Game Testing",
-     "Solidity"
-    ],
-    "source": "freelancer",
-    "id": "40852184",
-    "avgBid": 36.61904761904762,
-    "avgBidUsd": 36.62,
-    "escrow": false,
-    "currency": null,
-    "client": {
-     "paymentVerified": true,
-     "depositMade": false,
-     "identityVerified": false,
-     "registeredAt": 1774526400,
-     "reviews": 0,
-     "rating": 0,
-     "completed": 0,
-     "country": "United States"
-    },
-    "key": "freelancer:40852184"
-   },
-   "queuedAt": 1796502123
-  }
- ]
+ "agyAliveAt": 1796502241,
+ "jobs": []
 }
