@@ -1,5 +1,51 @@
 {
  "note": "Freelancer jobs waiting for the agy first-pass score. Job data only.",
  "agyAliveAt": 1796448722,
- "jobs": []
+ "jobs": [
+  {
+   "job": {
+    "url": "https://www.freelancer.com/projects/copy-editing/Proofread-Format-Booklet",
+    "title": "Proofread & Format Booklet",
+    "description": "I need a Word booklet checked and formatted for printing. The size should be A5 (half-page).\n\nRequirements:\n- Correct spelling and grammar\n- Improve page layout and formatting\n\nIdeal skills:\n- Proficiency in Microsoft Word\n- Experience with proofreading and formatting documents\n- Attention to detail",
+    "budgetType": "fixed",
+    "budgetMinUsd": 25.98,
+    "budgetMaxUsd": 324.77,
+    "bidCount": 22,
+    "location": null,
+    "employmentType": null,
+    "postedAt": 1796449012,
+    "tags": [
+     "Technical Writing",
+     "Editing",
+     "Word",
+     "English (US) Translator",
+     "Copy Editing"
+    ],
+    "source": "freelancer",
+    "id": "40851249",
+    "avgBid": 59.77272727272727,
+    "avgBidUsd": 77.65,
+    "escrow": false,
+    "currency": {
+     "code": "GBP",
+     "sign": "£",
+     "usdRate": 1.2991,
+     "min": 20,
+     "max": 250
+    },
+    "client": {
+     "paymentVerified": true,
+     "depositMade": true,
+     "identityVerified": false,
+     "registeredAt": 1796472000,
+     "reviews": 0,
+     "rating": 0,
+     "completed": 0,
+     "country": "United Kingdom"
+    },
+    "key": "freelancer:40851249"
+   },
+   "queuedAt": 1796449077
+  }
+ ]
 }

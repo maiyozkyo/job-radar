@@ -9561,3 +9561,6 @@
 2026-12-05T05:30Z drop freelancer:40851239 block keyword: lead generation | GoHighLevel Funnel Setup ASAP
 2026-12-05T05:32Z agyscore 2 - freelancer:40851246 wait=2m | Đội ngũ chuyển đổi số cho nhà máy công nghiệp quy mô lớn | https://www.freelancer.com/projects/project-management/chuy-cho-nghi-quy
 2026-12-05T05:32Z run scored scores=1 known=1 unknown=0 candidates=0
+2026-12-05T05:37Z run collect agy=alive queued=1 fallback=0/0 waiting=1 fresh=3 kept=1 night=0 held=0 boards=0 scored=0 unscored=0 alerts=0 sent=0 dropped: block keyword=1, no stack keyword=1 by source: freelancer[block keyword=1, no stack keyword=1]
+2026-12-05T05:37Z drop freelancer:40851251 block keyword: sales | Agentes B2B para Membresías Internacionales
+2026-12-05T05:37Z drop freelancer:40851247 no stack keyword | Parents & Workers Survey Participation
