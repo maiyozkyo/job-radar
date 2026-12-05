@@ -1,50 +1,5 @@
 {
  "note": "Freelancer jobs waiting for the agy first-pass score. Job data only.",
- "agyAliveAt": 1796462161,
- "jobs": [
-  {
-   "job": {
-    "url": "https://www.freelancer.com/projects/academic-writing/Scientific-Manuscript-Natural-Rewriting",
-    "title": "Scientific Manuscript Natural Rewriting",
-    "description": "Description:\nI am looking for an experienced human editor to review and revise short scientific texts (typically 400–3,000 words) so they read as natural, individual academic prose.\n\nWhat the work involves:\n\nLine-by-line manual editing to remove generic or formulaic writing\nPreserving every fact, number, citation, and technical term exactly as written\nVarying sentence structure and rhythm, and removing stock phrasing, filler transitions, and repetitive patterns\nReturning a tracked-changes Word file plus a clean copy\n\nRequirements:\n\nNative-level American English\nProven background in scientific or academic editing (please share samples or a portfolio)\nAll editing done by hand – no paraphrasing tools, \"humanizer\" software, or AI rewriting",
-    "budgetType": "fixed",
-    "budgetMinUsd": 30,
-    "budgetMaxUsd": 100,
-    "bidCount": 17,
-    "location": null,
-    "employmentType": null,
-    "postedAt": 1796462153,
-    "tags": [
-     "Proofreading",
-     "Technical Writing",
-     "Editing",
-     "Ghostwriting",
-     "Research Writing",
-     "Article Rewriting",
-     "Academic Writing",
-     "Copy Editing",
-     "Scientific Writing",
-     "Writing Tutoring"
-    ],
-    "source": "freelancer",
-    "id": "40851547",
-    "avgBid": 52.94117647058823,
-    "avgBidUsd": 52.94,
-    "escrow": false,
-    "currency": null,
-    "client": {
-     "paymentVerified": true,
-     "depositMade": true,
-     "identityVerified": false,
-     "registeredAt": 1319198400,
-     "reviews": 204,
-     "rating": 4.946197069407088,
-     "completed": 232,
-     "country": "Saudi Arabia"
-    },
-    "key": "freelancer:40851547"
-   },
-   "queuedAt": 1796462214
-  }
- ]
+ "agyAliveAt": 1796462281,
+ "jobs": []
 }
