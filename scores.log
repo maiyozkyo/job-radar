@@ -10024,3 +10024,7 @@
 2026-12-05T15:01Z run collect agy=alive queued=0 fallback=0/0 waiting=1 fresh=0 kept=0 night=0 held=0 boards=0 scored=0 unscored=0 alerts=0 sent=0
 2026-12-05T15:02Z agyscore 1 - freelancer:40851900 wait=2m | US Data Scientists for Hiring | https://www.freelancer.com/projects/data-science/Data-Scientists-for-Hiring
 2026-12-05T15:02Z run scored scores=1 known=1 unknown=0 candidates=0
+2026-12-05T15:10Z run collect agy=alive queued=0 fallback=0/0 waiting=0 fresh=3 kept=0 night=0 held=0 boards=0 scored=0 unscored=0 alerts=0 sent=0 dropped: block keyword=1, too many bids=1, no stack keyword=1 by source: freelancer[block keyword=1, too many bids=1, no stack keyword=1]
+2026-12-05T15:10Z drop freelancer:40851890 block keyword: sales | School ERP & Course Sales Partnership
+2026-12-05T15:10Z drop freelancer:40851905 too many bids | Google Apps Functional Testing
+2026-12-05T15:10Z drop freelancer:40851901 no stack keyword | Finance Podcast Interview Spotlight
