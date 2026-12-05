@@ -1,5 +1,50 @@
 {
  "note": "Freelancer jobs waiting for the agy first-pass score. Job data only.",
  "agyAliveAt": 1796493961,
- "jobs": []
+ "jobs": [
+  {
+   "job": {
+    "url": "https://www.freelancer.com/projects/conflict-resolution/Robert-Bucci",
+    "title": "Robert Bucci",
+    "description": "Yesterday I connected with a new contact and we settled on both the price and the scope of work. Since that call, however, I have started to wonder whether we truly share the same understanding of the deal. Before I send anything else, I need clear, practical guidance on how to proceed so we avoid crossed wires, protect goodwill, and keep the project moving.\n\nHere is what I’m looking for:\n\n• A concise action plan outlining the best-practice steps I should take next (e.g., how and when to confirm details, documents or questions I should raise, and the tone I should maintain).  \n• A short, ready-to-send follow-up message that gently double-checks our mutual understanding without sounding accusatory or defensive.  \n• Pointers on handling any pushback or additional concerns that might surface once I reach out.\n\nAcceptance criteria  \n— The plan must be specific to my situation (price and scope already agreed).  \n— The draft message should be no more than 200 words and written in a friendly yet professional voice.  \n— Advice must focus on resolving misunderstandings rather than renegotiating terms.\n\nIf you have a background in business communication, conflict resolution, or client management and can deliver these items quickly, I’d love to see how you can help.",
+    "budgetType": "fixed",
+    "budgetMinUsd": 250,
+    "budgetMaxUsd": 750,
+    "bidCount": 11,
+    "location": null,
+    "employmentType": null,
+    "postedAt": 1796494348,
+    "tags": [
+     "Project Management",
+     "Technical Writing",
+     "Report Writing",
+     "Article Writing",
+     "Research Writing",
+     "Customer Service",
+     "Business Writing",
+     "Business Strategy",
+     "Consulting",
+     "Conflict Resolution"
+    ],
+    "source": "freelancer",
+    "id": "40852086",
+    "avgBid": 295.90909090909093,
+    "avgBidUsd": 295.91,
+    "escrow": false,
+    "currency": null,
+    "client": {
+     "paymentVerified": true,
+     "depositMade": true,
+     "identityVerified": false,
+     "registeredAt": 1796385600,
+     "reviews": 0,
+     "rating": 0,
+     "completed": 0,
+     "country": "United States"
+    },
+    "key": "freelancer:40852086"
+   },
+   "queuedAt": 1796494452
+  }
+ ]
 }
