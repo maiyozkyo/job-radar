@@ -1,46 +1,5 @@
 {
  "note": "Freelancer jobs waiting for the agy first-pass score. Job data only.",
- "agyAliveAt": 1796465042,
- "jobs": [
-  {
-   "job": {
-    "url": "https://www.freelancer.com/projects/desktop-application/Windows-Desktop-App-for-Existing",
-    "title": "Windows Desktop App for Existing Python Audio Engine (Music Leveling)",
-    "description": "TrueBalance Audio LLC has a working audio-processing engine written in Python (numpy, scipy, ffmpeg) that balances bass, treble and volume across a music library. It has been tested on thousands of songs. We need an experienced developer to turn it into a simple, polished Windows desktop app.\n\nWhat the app needs to do:\n- Drag and drop songs or folders, then one click to process them\n- Accept FLAC, WAV and MP3 and save results to a separate output folder\n- Keep the original sample rate, bit depth, tags and cover art\n- Show a progress bar, and let the user pause or cancel\n- Offer a free trial (14 days or 50 songs), then unlock with a license key\n- Ship as a signed Windows installer (Windows 10 and 11, 64-bit) with no Python install needed\n\nMilestones (fixed price, paid per milestone):\n1. Working app that runs the engine on a folder of songs\n2. Simple, clean interface plus trial and license key\n3. Installer, code signing and bug fixes\n\nBudget: $4,000 to $5,000 total.\n\nTo apply, please send:\n- Links to desktop apps you've built, especially anything audio-related\n- Your approach for bundling Python and ffmpeg into a Windows app\n- Your estimated timeline\n\nThe shortlisted developer will do a small paid test (about $250) first. An NDA and a contract assigning all code to TrueBalance Audio LLC are required.\n\nCompany: TrueBalance Audio LLC",
-    "budgetType": "fixed",
-    "budgetMinUsd": 4000,
-    "budgetMaxUsd": 5000,
-    "bidCount": 24,
-    "location": null,
-    "employmentType": null,
-    "postedAt": 1796465417,
-    "tags": [
-     "Python",
-     "Windows Desktop",
-     "Software Development",
-     "NumPy",
-     "SciPy",
-     "Desktop Application"
-    ],
-    "source": "freelancer",
-    "id": "40851601",
-    "avgBid": 4294.041666666667,
-    "avgBidUsd": 4294.04,
-    "escrow": false,
-    "currency": null,
-    "client": {
-     "paymentVerified": true,
-     "depositMade": true,
-     "identityVerified": false,
-     "registeredAt": 1751284800,
-     "reviews": 0,
-     "rating": 0,
-     "completed": 0,
-     "country": "United States"
-    },
-    "key": "freelancer:40851601"
-   },
-   "queuedAt": 1796465458
-  }
- ]
+ "agyAliveAt": 1796465522,
+ "jobs": []
 }
