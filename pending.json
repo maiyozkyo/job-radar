@@ -1,56 +1,5 @@
 {
  "note": "Freelancer jobs waiting for the agy first-pass score. Job data only.",
- "agyAliveAt": 1796463482,
- "jobs": [
-  {
-   "job": {
-    "url": "https://www.freelancer.com/projects/game-testing/Closed-testing-service-real-Android",
-    "title": "Closed testing service: 15–20 real Android testers for 14 days only Indian testers Allowed",
-    "description": "Title: Closed testing service: 15–20 real Android testers for 14 days (Google Play, Hindi word game). Paid only when the test is cleared. Only Indian Testers Allowed\n\nAbout the app\nShabd Chakra is a Hindi word puzzle game for Android: you swipe Hindi letters on a wheel to fill a crossword, on a journey across India. It's in Google Play's closed testing. We need a team that provides real testers for Google's 14-day requirement before production access.\n\nWhat we need\n\n15–20 testers (12 required plus a buffer for dropouts). At least 12 must stay opted in for 14 days in a row.\nOne real person per tester, each with their own Google account and their own real Android device (Android 12 or newer). No emulators, device farms, shared accounts or VPNs.\nTesters based in India. The test track is available in India only.\nDaily use: each tester opens and plays the game for a few minutes every day during the 14 days. Hindi readers are preferred.\nReplacements: if a tester drops out, you replace them quickly so we stay at 12 or more.\nHow it works\n\nYou send us the testers' Gmail addresses in one list. We add them to our Play Console tester list.\nWe send you the opt-in link. Each tester opts in and installs Shabd Chakra from Google Play with that same Gmail.\nTesters keep the app installed and play daily for 14 days.\nAt the end, you send a short feedback report: crashes, bugs, anything confusing, with screenshots and device models.\nWhen the job is complete\nThe job is complete only when both of these are true:\n\nOur Google Play Console shows that at least 12 testers have stayed opted in for 14 days in a row.\nThe app has cleared the closed testing requirement: Play Console lets us apply for production access.\nIf testers drop out and the count falls below 12, the 14 days start again. You keep replacing testers until both conditions are met, at no extra cost.\n\nPayment\n\nFixed price for the full service.\nPayment is released only when the job is complete, as described above. Nothing is paid for partial completion, testers who don't stay opted in, or a test that doesn't clear.\nWe'll share a screenshot of the Play Console Dashboard as proof when both conditions are met.\nImportant\n\nAvoid ad clicks. The game shows normal ads. Testers must never tap ads on purpose, because that breaks Google's ad rules and can get our ad account suspended.\nNo passwords or access shared either way. We only need the testers' Gmail addresses.\nTesters must actually play. We check daily activity in our app sta",
-    "budgetType": "fixed",
-    "budgetMinUsd": 6.45,
-    "budgetMaxUsd": 16.13,
-    "bidCount": 1,
-    "location": null,
-    "employmentType": null,
-    "postedAt": 1796463627,
-    "tags": [
-     "Mobile App Development",
-     "Android",
-     "Game Design",
-     "Testing / QA",
-     "Test Automation",
-     "Usability Testing",
-     "Mobile App Testing",
-     "Game Testing",
-     "Regression Testing",
-     "Android App Development"
-    ],
-    "source": "freelancer",
-    "id": "40851580",
-    "avgBid": 2000,
-    "avgBidUsd": 21.51,
-    "escrow": false,
-    "currency": {
-     "code": "INR",
-     "sign": "₹",
-     "usdRate": 0.010754,
-     "min": 600,
-     "max": 1500
-    },
-    "client": {
-     "paymentVerified": true,
-     "depositMade": true,
-     "identityVerified": false,
-     "registeredAt": 1623585600,
-     "reviews": 4,
-     "rating": 5,
-     "completed": 4,
-     "country": "India"
-    },
-    "key": "freelancer:40851580"
-   },
-   "queuedAt": 1796463629
-  }
- ]
+ "agyAliveAt": 1796463722,
+ "jobs": []
 }
