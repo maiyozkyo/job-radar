@@ -1,48 +1,5 @@
 {
  "note": "Freelancer jobs waiting for the agy first-pass score. Job data only.",
- "agyAliveAt": 1796454001,
- "jobs": [
-  {
-   "job": {
-    "url": "https://www.freelancer.com/projects/executive-assistant/Executive-Assistant-for-Client-Relations",
-    "title": "Executive Assistant for Client Relations",
-    "description": "Executive Assistant, Client Relations - Sentient Legal Solutions  \n\nAbout Sentient Legal Solutions \nSentient Legal Solutions is a global management consulting firm that partners with organizations to solve complex business challenges, drive transformation, and deliver measurable results. The firm combines strategic insight, analytical expertise, and practical execution to help clients achieve sustainable business outcomes.  \n\nThe Role \nYou'll partner with firm leadership as a trusted point of contact for clients, and as a visible representative of Sentient Legal Solutions in day-to-day client interactions.  \n\nResponsibilities \n- Manage day-to-day relationships for assigned client accounts, ensuring responsive, accurate service. \n- Support transaction and advisory engagements: prepare materials, coordinate with outside advisors and counterparties, and track deal timelines. \n- Attend client and internal meetings, capture notes, and drive follow-up on action items. \n- Represent the firm in client communications with professionalism and discretion. \n- Manage executive calendars, travel and correspondence. \n- Prepare client reports, presentations and documentation.  \n\nQualifications \n- Excellent written and verbal communication. \n- Sound judgment with confidential client and financial information. \n- Strong organization across competing priorities. \n- Proficiency in Microsoft Office; CRM experience is a plus.",
-    "budgetType": "fixed",
-    "budgetMinUsd": 250,
-    "budgetMaxUsd": 750,
-    "bidCount": 10,
-    "location": null,
-    "employmentType": null,
-    "postedAt": 1796454336,
-    "tags": [
-     "Project Management",
-     "Report Writing",
-     "CRM",
-     "Time Management",
-     "Microsoft Office",
-     "Documentation",
-     "Business Consulting",
-     "Executive Assistant"
-    ],
-    "source": "freelancer",
-    "id": "40851390",
-    "avgBid": 293.5,
-    "avgBidUsd": 293.5,
-    "escrow": false,
-    "currency": null,
-    "client": {
-     "paymentVerified": true,
-     "depositMade": false,
-     "identityVerified": false,
-     "registeredAt": 1687694400,
-     "reviews": 0,
-     "rating": 0,
-     "completed": 0,
-     "country": "United States"
-    },
-    "key": "freelancer:40851390"
-   },
-   "queuedAt": 1796454415
-  }
- ]
+ "agyAliveAt": 1796454481,
+ "jobs": []
 }
