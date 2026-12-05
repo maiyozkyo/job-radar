@@ -1,5 +1,49 @@
 {
  "note": "Freelancer jobs waiting for the agy first-pass score. Job data only.",
  "agyAliveAt": 1796442961,
- "jobs": []
+ "jobs": [
+  {
+   "job": {
+    "url": "https://www.freelancer.com/projects/consulting/Consultant-Review-Nonprofit-Strategy",
+    "title": "Consultant Review of Nonprofit Strategy",
+    "description": "I have a 350-page strategic plan that sets the direction of a nonprofit for the next 12 months and the subsequent five years. Before I share it with my board, donors, partners, staff, and wider community, I want a seasoned management-consulting professional to put it through a rigorous sanity check.\n\nWhat I need from you  \n• A clear, evidence-based assessment of whether the plan is realistic and well structured.  \n• Identification of any gaps, risks, or missing priorities—especially around goals, success measures, funding streams, cost projections, governance, team capacity, and the delivery road-map.  \n• Practical suggestions on how to sharpen the narrative so different stakeholder groups grasp the vision quickly.\n\nHow you will demonstrate fit  \nPlease provide a CV or public profile that shows hands-on strategy work at a recognized consulting firm or boutique consultancy. Case examples or references that mirror nonprofit or mission-driven settings will help me trust your recommendations. I’m explicitly looking for human expertise; if AI and large-language-model tools play a supporting role, call that out upfront.\n\nExpected deliverables  \n1. An annotated copy of the deck (PDF or Word) highlighting issues, fixes, and questions.  \n2. A concise summary memo (3–5 pages) synthesizing key findings, risks, and next steps.  \n3. A 30-minute call to walk me through your conclusions.\n\nTimeline  \nI’d like the first read-through and high-level observations within one week of kickoff, with final materials delivered no later than two weeks after that.\n\nIf you have the nonprofit strategy chops and can back it up with real-world experience, I look forward to collaborating.",
+    "budgetType": "fixed",
+    "budgetMinUsd": 30,
+    "budgetMaxUsd": 250,
+    "bidCount": 6,
+    "location": null,
+    "employmentType": null,
+    "postedAt": 1796443142,
+    "tags": [
+     "Project Management",
+     "Business Plans",
+     "Research Writing",
+     "Business Analysis",
+     "Business Writing",
+     "Performance Management",
+     "Risk Assessment",
+     "Consulting",
+     "Strategic Planning"
+    ],
+    "source": "freelancer",
+    "id": "40851171",
+    "avgBid": 70,
+    "avgBidUsd": 70,
+    "escrow": false,
+    "currency": null,
+    "client": {
+     "paymentVerified": true,
+     "depositMade": true,
+     "identityVerified": false,
+     "registeredAt": 1337515200,
+     "reviews": 10,
+     "rating": 5,
+     "completed": 15,
+     "country": "Saudi Arabia"
+    },
+    "key": "freelancer:40851171"
+   },
+   "queuedAt": 1796443195
+  }
+ ]
 }
