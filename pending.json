@@ -1,5 +1,50 @@
 {
  "note": "Freelancer jobs waiting for the agy first-pass score. Job data only.",
  "agyAliveAt": 1796489761,
- "jobs": []
+ "jobs": [
+  {
+   "job": {
+    "url": "https://www.freelancer.com/projects/microsoft-365/Microsoft-Server-Overhaul",
+    "title": "Microsoft 365 & Server Overhaul",
+    "description": "I need an experienced systems engineer to take immediate ownership of our Microsoft 365 tenant, with a special focus on Exchange Online. The first milestone is to streamline mail flow, tighten security, and document every change so I can track exactly what has been adjusted. From there, I want to move through a staged refresh of our on-prem Windows Server environment.\n\nActive Directory and Group Policy have grown messy over time, DNS and DHCP are running on ageing hardware, file shares are scattered, and our virtual machines could use a health check. I’m looking for someone who can upgrade or re-configure these services in place, automate as much as possible with PowerShell, integrate solid monitoring, and leave me with clear step-by-step documentation.\n\nDeliverables (acceptance criteria)  \n• Exchange Online reviewed, optimised, and secure, with change log provided  \n• Active Directory cleaned up, GPOs rationalised, and user/account permissions verified  \n• DNS, DHCP, file shares, and storage reorganised and tested without service interruption  \n• Virtual machines and host environment audited, updated, and set up for proactive monitoring / remote access  \n• Final hand-over document that explains what was done and how to maintain it  \n\nTools in scope include the Microsoft 365 admin center, Azure AD, Intune (for mobile device policies), Windows Server, Hyper-V or VMware (as applicable), WSUS, and PowerShell scripting. If you are comfortable moving quickly, communicating clearly, and documenting thoroughly, I’m ready to get started right away.",
+    "budgetType": "hourly",
+    "budgetMinUsd": 15,
+    "budgetMaxUsd": 25,
+    "bidCount": 3,
+    "location": null,
+    "employmentType": null,
+    "postedAt": 1796489799,
+    "tags": [
+     "Windows Desktop",
+     "Microsoft Exchange",
+     "Active Directory",
+     "Windows Server",
+     "VMware",
+     "Powershell",
+     "Systems Engineering",
+     "Microsoft Azure",
+     "cPanel",
+     "Microsoft 365"
+    ],
+    "source": "freelancer",
+    "id": "40852016",
+    "avgBid": 18.333333333333332,
+    "avgBidUsd": 18.33,
+    "escrow": false,
+    "currency": null,
+    "client": {
+     "paymentVerified": true,
+     "depositMade": false,
+     "identityVerified": false,
+     "registeredAt": 1631361600,
+     "reviews": 0,
+     "rating": 0,
+     "completed": 0,
+     "country": "India"
+    },
+    "key": "freelancer:40852016"
+   },
+   "queuedAt": 1796489879
+  }
+ ]
 }
