@@ -10119,3 +10119,5 @@
 2026-12-05T17:00Z run poll quiet agy=alive queued=0 fallback=0/0 waiting=0 fresh=0 kept=0 night=0 held=0 boards=0 scored=0 unscored=0 alerts=0 sent=0
 2026-12-05T17:06Z run collect quiet agy=alive queued=1 fallback=0/0 waiting=1 fresh=2 kept=1 night=0 held=0 boards=0 scored=0 unscored=0 alerts=0 sent=0 dropped: block keyword=1 by source: freelancer[block keyword=1]
 2026-12-05T17:06Z drop freelancer:40852021 block keyword: verification | Type Handwritten Notes into Text
+2026-12-05T17:08Z agyscore 2 - freelancer:40852019 wait=3m | Locate Krohn Family Vital Records | https://www.freelancer.com/projects/genealogy/Locate-Krohn-Family-Vital-Records
+2026-12-05T17:08Z run scored scores=1 known=1 unknown=0 candidates=0
