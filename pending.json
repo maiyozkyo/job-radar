@@ -1,5 +1,49 @@
 {
  "note": "Freelancer jobs waiting for the agy first-pass score. Job data only.",
  "agyAliveAt": 1796451002,
- "jobs": []
+ "jobs": [
+  {
+   "job": {
+    "url": "https://www.freelancer.com/projects/network-engineer/Hotel-Network-Optimization-Camera-Fix",
+    "title": "Hotel Network Optimization & Camera Fix",
+    "description": "Our hotel runs on a MikroTik RouterBOARD 1100AHx4 core router, Ruckus access points, HP PoE switches, a Grandstream PBX, and LTS/Hikvision cameras over AT&T Fiber. Day-to-day internet, VOIP, casting, and the various Wi-Fi segments (admin, guest, long-term, staff) work, yet the one thing that absolutely must be restored is off-site access to the surveillance system: when I launch the LTS / Hik-Connect phone app from outside the property it cannot connect at all.\n\nI need an experienced network engineer to:\n\n• Trace and resolve whatever is blocking the NVR’s remote traffic so the phone app connects instantly from any external network.  \n• Review MikroTik RouterOS rules, NAT, firewall, VLANs, and DHCP scopes so each SSID (guest, staff, admin, etc.) is isolated, stable, and fast.  \n• Audit the Ruckus and HP switch configuration—channel planning, PoE power, trunk/edge ports—to squeeze the most out of our existing hardware.  \n• Verify that Grandstream VOIP and Chromecast-style casting still work once the cleanup is complete.  \n• Identify services or licenses we’re paying monthly that can be consolidated or eliminated and outline the savings.\n\nAcceptance criteria  \n1. Cameras load through LTS / Hik-Connect from off-site with no time-outs.  \n2. Guest and staff Wi-Fi sustain reliable throughput during peak occupancy.  \n3. No functionality is lost for VOIP, casting, or back-office systems after changes.  \n4. A brief report summarises all modifications plus any recommended cost-cutting steps.\n5. Landing page setup.\n6. Seurity, encription and ddos attack prevention/protection.\n\nYou’ll have remote access to RouterOS (WinBox / SSH), the Ruckus controller, HP switch CLI, and the NVR. I can arrange an on-site contact if a physical check is required.\n\nBuget is max $50 for entire setup & configuration. write orange if you read entire project description.",
+    "budgetType": "fixed",
+    "budgetMinUsd": 10,
+    "budgetMaxUsd": 30,
+    "bidCount": 12,
+    "location": null,
+    "employmentType": null,
+    "postedAt": 1796451221,
+    "tags": [
+     "Linux",
+     "Cisco",
+     "VoIP",
+     "Network Administration",
+     "Technical Documentation",
+     "Network Security",
+     "Network Engineering",
+     "Firewall",
+     "Network Monitoring"
+    ],
+    "source": "freelancer",
+    "id": "40851300",
+    "avgBid": 26.833333333333332,
+    "avgBidUsd": 26.83,
+    "escrow": false,
+    "currency": null,
+    "client": {
+     "paymentVerified": true,
+     "depositMade": true,
+     "identityVerified": false,
+     "registeredAt": 1587384000,
+     "reviews": 6,
+     "rating": 4.948594998498974,
+     "completed": 6,
+     "country": "United States"
+    },
+    "key": "freelancer:40851300"
+   },
+   "queuedAt": 1796451362
+  }
+ ]
 }
