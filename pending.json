@@ -1,42 +1,5 @@
 {
  "note": "Freelancer jobs waiting for the agy first-pass score. Job data only.",
- "agyAliveAt": 1796448362,
- "jobs": [
-  {
-   "job": {
-    "url": "https://www.freelancer.com/projects/project-management/chuy-cho-nghi-quy",
-    "title": "Đội ngũ chuyển đổi số cho nhà máy công nghiệp quy mô lớn",
-    "description": "[TUYỂN FREELANCER] Đội ngũ chuyển đổi số cho nhà máy công nghiệp quy mô lớn\n\nChúng tôi triển khai chương trình chuyển đổi số toàn diện cho một nhà máy hóa chất/phân bón quy mô lớn tại Việt Nam (khoảng 1.000 lao động, dây chuyền chạy liên tục 24/7). Phạm vi công việc trải dài từ khối văn phòng đến sàn sản xuất và logistics sản phẩm, gồm 9 mảng:\n\n1. ERP lõi: nhân sự, tài chính kế toán, mua hàng, bán hàng, văn phòng điện tử.\n2. Hạ tầng IT/OT: mạng riêng cho dây chuyền sản xuất, vùng đệm DMZ, an ninh mạng công nghiệp, máy chủ và lưu trữ.\n3. Bảo trì: CMMS (quản lý bảo trì thiết bị), hỗ trợ người dùng cuối, AI giám sát và dự báo hỏng hóc.\n4. Sản xuất thông minh: hàng trăm điểm cảm biến thu dữ liệu, giám sát và dự báo tình trạng máy.\n5. Chất lượng: LIMS (quản lý phòng thí nghiệm, kiểm nghiệm).\n6. Kho và truy xuất nguồn gốc: WMS, quản lý hàng hóa theo lô.\n7. Năng lượng: giám sát tiêu thụ, tối ưu năng lượng toàn nhà máy.\n8. MES: điều hành sản xuất tại xưởng, số hóa hoạt động sản xuất.\n9. Chuỗi cung ứng (SCM) và báo cáo quản trị (BI).\n\nVị trí cần tuyển (làm theo dự án, remote hoặc tại hiện trường):\n- Quản lý dự án chuyển đổi số công nghiệp\n- Kỹ sư tự động hóa: SCADA/DCS/PLC\n- Tư vấn triển khai ERP (SAP hoặc Oracle)\n- Kỹ sư MES / historian (dữ liệu thời gian thực)\n- Kỹ sư dữ liệu / BI / AI cho bảo trì dự đoán\n- Chuyên viên WMS/TMS, truy xuất nguồn gốc, tích hợp GPS/IoT\n- Chuyên viên an ninh mạng OT (IEC 62443, phân vùng mạng)\n- Chuyên viên LIMS, quản lý năng lượng, CMMS\n\nYêu cầu:\n- Kinh nghiệm thực tế tại nhà máy công nghiệp quy mô tương đương (hóa chất, phân bón, năng lượng, dầu khí): đã trực tiếp triển khai hoặc vận hành ít nhất một trong các hệ thống trên.\n- Quen môi trường sản xuất liên tục 24/7, hiểu quy trình nhà máy, an toàn công nghiệp.\n- Kỹ năng chuyên môn theo vị trí: Honeywell/ABB/Siemens/Rockwell, Modbus, OPC UA; SAP/Oracle (FI/CO, MM, PM, SD); Python, SQL, Power BI; WMS/TMS, REST API, IoT/GPS; IEC 62443.\n- Ưu tiên có chứng chỉ hoặc dự án chứng minh được.\n\nCách ứng tuyển: gửi hồ sơ qua nền tảng này, nêu rõ (1) vị trí ứng tuyển và số năm kinh nghiệm, (2) hai dự án tương tự đã làm (mô tả hệ thống và quy mô nhà máy, không cần tên khách hàng), (3) thời gian có thể bắt đầu và hình thức làm việc (remote/hiện trường).\n\n\nĐịa điểm làm việc: miền Bắc Việt Nam. Mở cho cả ứng viên Việt Nam và nước ngoài, không giới hạn quốc tịch.\n\nCâu hỏi dành cho ứng viên: Vui lòng mô tả kinh nghiệm liên quan của bạn.",
-    "budgetType": "fixed",
-    "budgetMinUsd": 999,
-    "budgetMaxUsd": 1000,
-    "bidCount": 2,
-    "location": null,
-    "employmentType": null,
-    "postedAt": 1796448600,
-    "tags": [
-     "Project Management",
-     "Data Analysis"
-    ],
-    "source": "freelancer",
-    "id": "40851246",
-    "avgBid": 999,
-    "avgBidUsd": 999,
-    "escrow": false,
-    "currency": null,
-    "client": {
-     "paymentVerified": true,
-     "depositMade": true,
-     "identityVerified": false,
-     "registeredAt": 1147867200,
-     "reviews": 1,
-     "rating": 5,
-     "completed": 1,
-     "country": "Singapore"
-    },
-    "key": "freelancer:40851246"
-   },
-   "queuedAt": 1796448655
-  }
- ]
+ "agyAliveAt": 1796448722,
+ "jobs": []
 }
