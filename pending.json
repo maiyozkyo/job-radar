@@ -1,5 +1,48 @@
 {
  "note": "Freelancer jobs waiting for the agy first-pass score. Job data only.",
  "agyAliveAt": 1796532361,
- "jobs": []
+ "jobs": [
+  {
+   "job": {
+    "url": "https://www.freelancer.com/projects/data-science/Data-Scientists-Junior-Senior-40852486",
+    "title": "US Data Scientists: Junior & Senior -- 2",
+    "description": "Hiring: Junior & Senior Data Scientists (US-Based)\n\nLocation: United States\nEmployment Type: Full-Time / Contract\nWork Arrangement: Remote / Hybrid (depending on role)\n\nAbout the Opportunity\n\nWe are seeking analytical, detail-oriented, and innovative Data Scientists at both Junior and Senior levels.\n\nThe ideal candidates will be passionate about transforming complex datasets into meaningful insights, developing predictive models, and helping organizations make informed, data-driven decisions.\n\nKey Responsibilities\n\nCollect, clean, process, and analyze structured and unstructured datasets.\n\nDevelop statistical models and machine learning solutions.\n\nIdentify trends, patterns, and opportunities through data analysis.\n\nBuild dashboards, reports, and data visualizations.\n\nCollaborate with cross-functional teams to solve business problems.\n\nCommunicate findings and recommendations to stakeholders.\n\nRequirements\n\nJunior Data Scientists\n\n0–2 years of professional experience (or equivalent academic/project experience).\n\nKnowledge of Python or R.\n\nUnderstanding of statistics, probability, and data analysis.\n\nFamiliarity with SQL and data visualization tools.\n\nBasic understanding of machine learning concepts.\n\nStrong analytical and problem-solving skills.\n\nSenior Data Scientists\n\n5+ years of professional experience in data science or a related field.\n\nAdvanced knowledge of Python, R, SQL, and statistical methods.\n\nExperience developing and deploying machine learning models.\n\nStrong understanding of predictive analytics and data modeling.\n\nExperience with large datasets and data processing frameworks.\n\nAbility to lead analytical projects and communicate insights to stakeholders.\n\nPreferred Qualifications\n\nExperience with TensorFlow, PyTorch, or Scikit-learn.\n\nFamiliarity with Tableau, Power BI, or similar visualization platforms.\n\nExperience with cloud-based data environments.\n\nKnowledge of big data technologies.\n\nWho Should Apply?\n\nCandidates currently based in the United States who are interested in junior or senior data science opportunities.\n\nTo Apply: Submit your updated resume/CV, LinkedIn profile, and a brief summary of your relevant experience.",
+    "budgetType": "fixed",
+    "budgetMinUsd": 1500,
+    "budgetMaxUsd": 3000,
+    "bidCount": 7,
+    "location": null,
+    "employmentType": null,
+    "postedAt": 1796532361,
+    "tags": [
+     "SQL",
+     "Statistics",
+     "Data Mining",
+     "Statistical Analysis",
+     "SPSS Statistics",
+     "Data Science",
+     "Data Visualization",
+     "Data Analysis"
+    ],
+    "source": "freelancer",
+    "id": "40852486",
+    "avgBid": 1802.142857142857,
+    "avgBidUsd": 1802.14,
+    "escrow": false,
+    "currency": null,
+    "client": {
+     "paymentVerified": true,
+     "depositMade": true,
+     "identityVerified": true,
+     "registeredAt": 1753099200,
+     "reviews": 3,
+     "rating": 5,
+     "completed": 3,
+     "country": "Nigeria"
+    },
+    "key": "freelancer:40852486"
+   },
+   "queuedAt": 1796532422
+  }
+ ]
 }
