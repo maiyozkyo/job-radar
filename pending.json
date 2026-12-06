@@ -1,5 +1,48 @@
 {
  "note": "Freelancer jobs waiting for the agy first-pass score. Job data only.",
  "agyAliveAt": 1796584562,
- "jobs": []
+ "jobs": [
+  {
+   "job": {
+    "url": "https://www.freelancer.com/projects/customer-service/Manchester-Part-Time-Job-Application",
+    "title": "Manchester Part-Time Job Application Support",
+    "description": "I need help finding and applying for suitable part-time jobs in Manchester around my university schedule. I am available to work on Saturdays, Sundays, Tuesdays and Thursdays between 6am and 11pm.\n\nPlease focus on hourly-paid, base-salary roles only, with no commission-based positions. I am open to retail, cafés, restaurants and customer service, as well as office, reception and university-related work. I also have a valid and up-to-date SIA Door Supervisor licence, so suitable security roles can be included.\n\nYour work will involve identifying relevant vacancies, completing applications accurately using my details and experience, and keeping me updated on the roles applied for. I will pay $45 once I am accepted for a job and have signed the contract.",
+    "budgetType": "fixed",
+    "budgetMinUsd": 30,
+    "budgetMaxUsd": 250,
+    "bidCount": 10,
+    "location": null,
+    "employmentType": null,
+    "postedAt": 1796584424,
+    "tags": [
+     "Data Processing",
+     "Data Entry",
+     "Research",
+     "Excel",
+     "Recruitment",
+     "Customer Service",
+     "Career Coaching",
+     "Interview Coaching"
+    ],
+    "source": "freelancer",
+    "id": "40853407",
+    "avgBid": 54,
+    "avgBidUsd": 54,
+    "escrow": false,
+    "currency": null,
+    "client": {
+     "paymentVerified": true,
+     "depositMade": true,
+     "identityVerified": false,
+     "registeredAt": 1763899200,
+     "reviews": 2,
+     "rating": 5,
+     "completed": 2,
+     "country": "United Kingdom"
+    },
+    "key": "freelancer:40853407"
+   },
+   "queuedAt": 1796584674
+  }
+ ]
 }
