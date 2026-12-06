@@ -1,45 +1,5 @@
 {
  "note": "Freelancer jobs waiting for the agy first-pass score. Job data only.",
- "agyAliveAt": 1796527321,
- "jobs": [
-  {
-   "job": {
-    "url": "https://www.freelancer.com/projects/payment-processing/USA-ONLY-test-card-subscription",
-    "title": "USA ONLY: test a $1.99 card subscription on our website (32 days, $15)",
-    "description": "USA ONLY: test a $1.99 card subscription on our website (32 days, $15 fixed)\n\nMUST (bids that don't meet both will be declined):\n1. You are PHYSICALLY IN THE USA right now (no VPN, no travel, no friend/proxy).\n2. You have your OWN US-ISSUED Visa or Mastercard.\n\nWhat you'll do:\nDay 0 (~15 min): Sign up on our website with a new email and buy the cheapest monthly plan (~$1.99) by card (choose Razorpay, currency USD). Tell us if your bank asked for any verification step. Send screenshots of the success screen, the active plan with its renewal date, and the receipt email.\nDay 31-32 (~10 min): Don't cancel before the renewal. Screenshot the second charge. Then cancel from the Subscription page on our website, and screenshot the refund amount shown, the confirmation and the refund email. Send one more screenshot when the refund arrives (5-10 business days).\n\nPay: $15 fixed. It covers both subscription charges, and any refund is yours to keep. Two milestones: $7.50 after Day 0, $7.50 after Day 32. Links are shared after hiring.\n\nIn your bid: confirm you are in the USA now, which US card you'll use, and that you'll be available on days 31-32.",
-    "budgetType": "fixed",
-    "budgetMinUsd": 14,
-    "budgetMaxUsd": 15,
-    "bidCount": 2,
-    "location": null,
-    "employmentType": null,
-    "postedAt": 1796527443,
-    "tags": [
-     "Testing / QA",
-     "Software Testing",
-     "Website Testing",
-     "Usability Testing",
-     "Payment Processing"
-    ],
-    "source": "freelancer",
-    "id": "40852428",
-    "avgBid": 15,
-    "avgBidUsd": 15,
-    "escrow": false,
-    "currency": null,
-    "client": {
-     "paymentVerified": true,
-     "depositMade": true,
-     "identityVerified": false,
-     "registeredAt": 1533470400,
-     "reviews": 5,
-     "rating": 5,
-     "completed": 6,
-     "country": "India"
-    },
-    "key": "freelancer:40852428"
-   },
-   "queuedAt": 1796527557
-  }
- ]
+ "agyAliveAt": 1796527681,
+ "jobs": []
 }
