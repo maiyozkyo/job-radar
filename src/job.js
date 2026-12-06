@@ -33,6 +33,8 @@ import { readFileSync } from 'node:fs';
  * @property {string[]} [titleBlockExceptions] title words (e.g. testing) that cancel a titleBlockKeywords match
  * @property {string[]} [titleBlockKeywords] matched in the title only
  * @property {string[]} [freelancerTitleBlockKeywords] matched in the title, Freelancer jobs only
+ * @property {string[]} [freelancerTitleBlockExceptions] title words (e.g. shopify) that cancel a freelancerTitleBlockKeywords match
+ * @property {string[]} [freelancerStackKeywords] Freelancer gate, matched in title and tags only; replaces stackKeywords there
  * @property {number} minFixedUsd
  * @property {number} minHourlyUsd
  * @property {number} maxBidCount

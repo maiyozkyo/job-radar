@@ -8,14 +8,17 @@ const fl = (over) => makeJob({
   source: 'freelancer', id: 1, title: 'Angular dashboard fix', description: '',
   budgetType: 'fixed', budgetMaxUsd: 50, bidCount: 3, ...over,
 });
+// Generic keyword gate (HN; same stackKeywords as boards, no budget or bid rules).
+const gen = (over) => makeJob({ source: 'hn', id: 4, title: 'Angular dashboard fix', description: '', ...over });
 const board = (source, over) => makeJob({
   source, id: 2, title: 'Angular developer', description: 'Contract role', ...over,
 });
 const keep = (job) => filterJob(job, config).keep;
 
-test('fixed budget floor is $15', () => {
-  assert.equal(keep(fl({ budgetMaxUsd: 14.99 })), false);
-  assert.equal(keep(fl({ budgetMaxUsd: 15 })), true);
+test('Freelancer fixed budget floor is $30 (client maximum, converted at the API rate)', () => {
+  assert.equal(keep(fl({ budgetMaxUsd: 29.99 })), false);
+  assert.equal(keep(fl({ budgetMaxUsd: 30 })), true);
+  assert.equal(filterJob(fl({ budgetMaxUsd: 22, currency: { code: 'INR', sign: '₹', usdRate: 0.0112, min: 600, max: 2000 } }), config).reason, 'budget below floor', 'INR 2000 is about $22');
 });
 
 test('hourly floor is $15/h', () => {
@@ -46,9 +49,9 @@ test('short keywords match whole tokens only', () => {
   assert.equal(keep(fl({ title: 'Salesforce expert' })), false); // no stack match
 });
 
-test('Freelancer jobs with 25 or more bids are dropped, boards are not counted', () => {
-  assert.equal(keep(fl({ bidCount: 25 })), false);
-  assert.equal(keep(fl({ bidCount: 24 })), true);
+test('Freelancer jobs with 15 or more bids are dropped, boards are not counted', () => {
+  assert.equal(keep(fl({ bidCount: 15 })), false);
+  assert.equal(keep(fl({ bidCount: 14 })), true);
   assert.equal(keep(board('remoteok', { bidCount: 60 })), true);
 });
 
@@ -109,7 +112,7 @@ test('Remotive and Jobicy follow the remote-board rules', () => {
 
 test('work Claude can do beyond code passes the keyword filter', () => {
   for (const title of ['Translate app from English to Vietnamese', 'Google Sheets automation', 'Clean and merge CSV data', 'Web scraping product prices', 'Write API documentation', 'Scrape tables from websites to CSV']) {
-    assert.equal(keep(fl({ title })), true, title);
+    assert.equal(keep(gen({ title })), true, title);
   }
 });
 
@@ -118,17 +121,18 @@ test('academic cheating and Freelancer PDF re-typing stay blocked', () => {
   assert.equal(keep(fl({ title: 'Data entry from PDF to Excel' })), false); // 'pdf to excel', Freelancer only
 });
 
-test('"data entry" in the title is scored, not blocked (đại ca 5/12): score.md keeps manual typing low', () => {
-  assert.equal(keep(fl({ title: 'Excel data entry, 150 pages', tags: ['Excel'] })), true);
+test('"data entry" in the title is scored, not blocked (đại ca 5/12), except on Freelancer (6/12)', () => {
+  assert.equal(keep(gen({ title: 'Excel data entry, 150 pages', tags: ['Excel'] })), true);
+  assert.equal(keep(fl({ title: 'Excel data entry, 150 pages', tags: ['Excel'] })), false);
 });
 
 test('a "Data Entry" tag alone does not block Excel cleanup', () => {
-  assert.equal(keep(fl({ title: 'Excel Data Cleanup Expert', tags: ['Excel', 'Data Entry'] })), true);
+  assert.equal(keep(gen({ title: 'Excel Data Cleanup Expert', tags: ['Excel', 'Data Entry'] })), true);
 });
 
 test('long keywords match at a word start: "excellent" is not Excel', () => {
-  assert.equal(keep(fl({ title: 'Office assistant', description: 'Excellent communication skills' })), false);
-  assert.equal(keep(fl({ title: 'Office assistant', description: 'Build reports in Excel' })), true);
+  assert.equal(keep(gen({ title: 'Office assistant', description: 'Excellent communication skills' })), false);
+  assert.equal(keep(gen({ title: 'Office assistant', description: 'Build reports in Excel' })), true);
 });
 
 test('junk clients are dropped with the reason; unverified payment and a new client with no history are kept', () => {
@@ -160,18 +164,18 @@ test('Vietnamese boards: no keyword gate (Claude scores every job), block words 
 
 test('QA, website audit and product upload jobs pass the keyword gate', () => {
   for (const title of ['QA tester for our web app', 'Manual testing of checkout flow', 'Website accessibility audit (WCAG 2.1)', 'Improve PageSpeed and Core Web Vitals', 'Find broken links on our site', 'Playwright end-to-end tests', 'Shopify product upload from CSV']) {
-    assert.equal(keep(fl({ title })), true, title);
+    assert.equal(keep(gen({ title })), true, title);
   }
   // whole words only: "qa" does not hit "Qatar"
-  assert.equal(keep(fl({ title: 'Logo for a Qatar bakery' })), false);
+  assert.equal(keep(gen({ title: 'Logo for a Qatar bakery' })), false);
 });
 
 test('code-based web design jobs pass the gate', () => {
-  assert.equal(keep(fl({ title: 'Landing page for my SaaS' })), true);
-  assert.equal(keep(fl({ title: 'Convert Figma to HTML', description: 'pixel perfect' })), true);
-  assert.equal(keep(fl({ title: 'Website redesign', description: 'restyle our portal' })), true);
-  assert.equal(keep(fl({ title: 'Fix mobile layout', description: 'responsive design issues with CSS' })), true);
-  assert.equal(keep(fl({ title: 'Shopify theme tweaks' })), true);
+  assert.equal(keep(gen({ title: 'Landing page for my SaaS' })), true);
+  assert.equal(keep(gen({ title: 'Convert Figma to HTML', description: 'pixel perfect' })), true);
+  assert.equal(keep(gen({ title: 'Website redesign', description: 'restyle our portal' })), true);
+  assert.equal(keep(gen({ title: 'Fix mobile layout', description: 'responsive design issues with CSS' })), true);
+  assert.equal(keep(gen({ title: 'Shopify theme tweaks' })), true);
 });
 
 test('no-code builders and pure design jobs are blocked', () => {
@@ -189,30 +193,30 @@ test('design words in Freelancer tags do not block a coded web job', () => {
     { title: 'Website UI/UX Redesign for an Existing Dating Platform', tags: ['PHP', 'Website Design', 'Graphic Design', 'User Interface / IA', 'UX / User Experience', 'UI / User Interface', 'Web Development', 'Web Design'] },
     { title: 'Corporate Website Full Modern Redesign', tags: ['Website Design', 'Graphic Design', 'User Interface / IA', 'HTML', 'UX / User Experience', 'UI / User Interface', 'Web Design', 'Illustrator', 'Logo Design'] },
   ];
-  for (const j of jobs) assert.deepEqual(filterJob(fl(j), config).keep, true, j.title);
+  for (const j of jobs) assert.deepEqual(filterJob(gen(j), config).keep, true, j.title);
 });
 
 test('wider scope keywords keep Node, slides and writing jobs', () => {
-  assert.equal(keep(fl({ title: 'Node.js Role-Based Access Control' })), true);
-  assert.equal(keep(fl({ title: 'SaaS Proposal Slide Refresh', description: 'Refresh our PowerPoint deck' })), true);
-  assert.equal(keep(fl({ title: 'Rewrite my CV', description: 'Tailor my resume' })), true);
-  assert.equal(keep(fl({ title: 'Tracking dashboard in Excel' })), true);
+  assert.equal(keep(gen({ title: 'Node.js Role-Based Access Control' })), true);
+  assert.equal(keep(gen({ title: 'SaaS Proposal Slide Refresh', description: 'Refresh our PowerPoint deck' })), true);
+  assert.equal(keep(gen({ title: 'Rewrite my CV', description: 'Tailor my resume' })), true);
+  assert.equal(keep(gen({ title: 'Tracking dashboard in Excel' })), true);
 });
 
 test('short keywords match whole words only', () => {
-  assert.equal(keep(fl({ title: 'Need a nodemailer expert', description: 'jsp pages and cvx files' })), false);
-  assert.equal(keep(fl({ title: 'Reactive music app', description: 'node-based audio' })), true); // "node" is a word here
-  assert.equal(keep(fl({ title: 'Reactive music app', description: 'jsonnet cvx' })), false);
+  assert.equal(keep(gen({ title: 'Need a nodemailer expert', description: 'jsp pages and cvx files' })), false);
+  assert.equal(keep(gen({ title: 'Reactive music app', description: 'node-based audio' })), true); // "node" is a word here
+  assert.equal(keep(gen({ title: 'Reactive music app', description: 'jsonnet cvx' })), false);
 });
 
 test('web game scope: Three.js/Phaser kept; gambling and engines blocked', () => {
-  assert.equal(keep(fl({ title: 'Three.js 3D viewer bug fix' })), true);
-  assert.equal(keep(fl({ title: 'Phaser 3 puzzle game', description: 'HTML5 game' })), true);
-  assert.equal(keep(fl({ title: 'Browser game prototype in canvas game style' })), true);
-  assert.equal(keep(fl({ title: 'Slot machine game in Phaser', description: 'casino' })), false);
-  assert.equal(keep(fl({ title: 'Online betting site', description: 'angular' })), false);
-  assert.equal(keep(fl({ title: 'Unity game developer', description: 'angular' })), false);
-  assert.equal(keep(fl({ title: 'Unreal Engine level', description: 'webgl' })), false);
+  assert.equal(keep(gen({ title: 'Three.js 3D viewer bug fix' })), true);
+  assert.equal(keep(gen({ title: 'Phaser 3 puzzle game', description: 'HTML5 game' })), true);
+  assert.equal(keep(gen({ title: 'Browser game prototype in canvas game style' })), true);
+  assert.equal(keep(gen({ title: 'Slot machine game in Phaser', description: 'casino' })), false);
+  assert.equal(keep(gen({ title: 'Online betting site', description: 'angular' })), false);
+  assert.equal(keep(gen({ title: 'Unity game developer', description: 'angular' })), false);
+  assert.equal(keep(gen({ title: 'Unreal Engine level', description: 'webgl' })), false);
 });
 
 test('INR projects with a budget maximum below minBudgetInr are dropped; others are untouched', () => {
@@ -236,8 +240,9 @@ test('the INR floor is for fixed-price projects only; hourly INR goes by the hou
   assert.equal(low.reason, 'hourly below floor', 'dropped by the hourly rule, not the INR rule');
   assert.equal(filterJob(h(100, 1.2), config).reason, 'hourly below floor');
   assert.equal(filterJob(inr(1499, { budgetMaxUsd: 18 }), config).reason, 'INR budget below floor');
-  assert.equal(filterJob(inr(1500, { budgetMaxUsd: 18 }), config).keep, true, 'fixed INR 1500 kept');
-  assert.equal(filterJob(fl({ currency: null, budgetMaxUsd: 20 }), config).keep, true, 'USD unaffected');
+  assert.equal(filterJob(inr(1500, { budgetMaxUsd: 18 }), config).reason, 'budget below floor', 'fixed INR 1500 passes the INR floor, not the USD floor');
+  assert.equal(filterJob(inr(3000, { budgetMaxUsd: 36 }), config).keep, true, 'fixed INR 3000 kept');
+  assert.equal(filterJob(fl({ currency: null, budgetMaxUsd: 30 }), config).keep, true, 'USD unaffected');
 });
 
 test('out-of-scope blockKeywords drop BI, academic, ads/sales, AI-rater, 18+, no-code/ERP/CAD/embedded, and VN junk', () => {
@@ -287,16 +292,16 @@ test('titleBlockKeywords drop mobile apps and non-dev support without blocking b
     'Call center representative',
     'Social media manager',
   ]) {
-    assert.equal(keep(fl({ title })), false, title);
+    assert.equal(keep(gen({ title })), false, title);
   }
-  assert.equal(keep(fl({ title: 'Fix CSS bug on iOS Safari' })), true);
-  assert.equal(keep(fl({ title: 'Fix responsive CSS on Android Chrome' })), true);
+  assert.equal(keep(gen({ title: 'Fix CSS bug on iOS Safari' })), true);
+  assert.equal(keep(gen({ title: 'Fix responsive CSS on Android Chrome' })), true);
 });
 
 test('tightened stackKeywords drop bare qa/blog/article while keeping specific phrases', () => {
-  assert.equal(keep(fl({ title: 'Customer support Q&A', description: 'Answer QA tickets' })), false);
-  assert.equal(keep(fl({ title: 'Travel blog', description: 'Write a blog' })), false);
-  assert.equal(keep(fl({ title: 'Write an article', description: 'General article' })), false);
+  assert.equal(keep(gen({ title: 'Customer support Q&A', description: 'Answer QA tickets' })), false);
+  assert.equal(keep(gen({ title: 'Travel blog', description: 'Write a blog' })), false);
+  assert.equal(keep(gen({ title: 'Write an article', description: 'General article' })), false);
 
   for (const title of [
     'QA testing for web app',
@@ -307,7 +312,7 @@ test('tightened stackKeywords drop bare qa/blog/article while keeping specific p
     'Article writing on APIs',
     'Technical article writer',
   ]) {
-    assert.equal(keep(fl({ title })), true, title);
+    assert.equal(keep(gen({ title })), true, title);
   }
 });
 
@@ -327,18 +332,18 @@ test('age filter drops stale Freelancer (>7d) and board (>21d) jobs when postedA
 
 test('review fixes: platform/ads words block only in the title, narrow VN phrases, blog/QA phrases pass', () => {
   for (const tags of [['Shopify', 'Magento'], ['Shopify', 'BigCommerce'], ['Website Design', 'Google Ads', 'PPC'], ['Shopify', 'Salesforce']]) {
-    assert.equal(keep(fl({ title: 'Shopify store fixes', tags })), true, tags.join(','));
+    assert.equal(keep(gen({ title: 'Shopify store fixes', tags })), true, tags.join(','));
   }
-  assert.equal(keep(fl({ title: 'Magento 2 store migration' })), false);
-  assert.equal(keep(fl({ title: 'Google Ads campaign setup' })), false);
+  assert.equal(keep(gen({ title: 'Magento 2 store migration' })), false);
+  assert.equal(keep(gen({ title: 'Google Ads campaign setup' })), false);
   const vn = (title) => makeJob({ source: 'freelancerviet', id: 9, title, description: '' });
   for (const title of ['Làm website bất động sản', 'Tư vấn kiến trúc phần mềm Node.js', 'Làm file Excel kế toán']) {
     assert.equal(keep(vn(title)), true, title);
   }
-  assert.equal(keep(fl({ title: 'Excel bubble chart dashboard' })), true);
-  assert.equal(keep(fl({ title: 'Python outlier detection script' })), true);
+  assert.equal(keep(gen({ title: 'Excel bubble chart dashboard' })), true);
+  assert.equal(keep(gen({ title: 'Python outlier detection script' })), true);
   for (const title of ['Blog writer for SaaS', 'Write blogs for our store', 'QA engineer for web app', 'QA automation with Playwright']) {
-    assert.equal(keep(fl({ title, description: '' })), true, title);
+    assert.equal(keep(gen({ title, description: '' })), true, title);
   }
 });
 
@@ -346,4 +351,41 @@ test('titleBlockExceptions let Android/mobile app testing titles through', () =>
   assert.equal(keep(fl({ title: 'Android app testing on real device', description: 'manual testing, bug report' })), true);
   assert.equal(keep(fl({ title: 'Mobile app QA tester', description: 'qa testing' })), true);
   assert.equal(keep(fl({ title: 'Android app bug fix' })), false);
+});
+
+test('Freelancer gate: only the proven stack, read from the title and skill tags', () => {
+  for (const [title, tags] of [
+    ['Shopify theme section fix', []],
+    ['Fix bug in our web API', ['.NET', 'C# Programming']],
+    ['ASP.NET Core MVC page', []],
+    ['Angular dashboard fix', []],
+    ['AI Chatbot Integration Needed', []],
+    ['Build an AI agent for support emails', []],
+    ['Comprehensive Manual Website Testing - No Development', []],
+    ['Small Business Web App QA', []],
+    ['Figma to HTML landing page', []],
+    ['Dockerize our API for Cloud Run', []],
+  ]) assert.equal(keep(fl({ title, tags })), true, title);
+  for (const [title, tags] of [
+    ['Python Scraper: Business Contacts', ['Python', 'Web Scraping']],
+    ['WooCommerce Gift Booking Cart Setup', ['WordPress', 'WooCommerce']],
+    ['Translate app from English to Vietnamese', ['Translation']],
+    ['Rewrite my CV', ['Resume Writing']],
+    ['Node.js Role-Based Access Control', ['Node.js']],
+    ['Build a dashboard', ['React.js']],
+  ]) assert.equal(filterJob(fl({ title, tags }), config).reason, 'not in Freelancer stack', title);
+  // A stack word only in the description does not count on Freelancer; it does elsewhere.
+  assert.equal(keep(fl({ title: 'Office helper', description: 'we use Shopify and ChatGPT' })), false);
+  assert.equal(keep(gen({ title: 'Office helper', description: 'we use Shopify and ChatGPT' })), true);
+});
+
+test('Freelancer title blocks: data entry, Excel/VBA, PDF conversion, accounting, transcription, lead lists; a core stack word cancels them', () => {
+  for (const title of ['PDF Survey Data to CSV', 'Copy Company Info from PDFs', 'Recreate PDF Tables in Excel', 'Excel VBA Dual-View Dashboard',
+    'Extract Invoice Data to Spreadsheet', 'Multi-Period Ledger Reconciliation Cleanup', 'Audit Accounting Spreadsheet Formulas',
+    'Audio transcription', 'Build a lead list of retailers', 'Data entry for our CRM'])
+    assert.equal(keep(fl({ title, tags: ['Shopify'] })), false, title); // tag passes the stack gate; the title still blocks
+  assert.equal(keep(fl({ title: 'Shopify product import from Excel' })), true);
+  assert.equal(keep(fl({ title: 'C# Excel add-in bug fix' })), true);
+  assert.equal(keep(fl({ title: 'Retype PDF pages', tags: ['Shopify'] })), false);
+  assert.equal(keep(gen({ title: 'Excel VBA Dual-View Dashboard' })), true, 'other sources unchanged');
 });

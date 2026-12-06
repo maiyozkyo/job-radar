@@ -199,8 +199,8 @@ test('poll writes each score and a run summary with drop reasons to scores.log',
   assert.equal(lines.length, 4);
   assert.match(lines[0], /^2026-\d\d-\d\dT\d\d:\d\dZ score 8 - freelancer:1 \| Angular fix \| https:\/\/f\/1$/);
   assert.match(lines[1], /score 6 - freelancer:2/);
-  assert.match(lines[2], /run poll fresh=3 kept=2 night=0 held=0 boards=0 scored=2 unscored=0 alerts=1 sent=1 dropped: no stack keyword=1 by source: freelancer\[no stack keyword=1\]$/);
-  assert.match(lines[3], /^2026-\d\d-\d\dT\d\d:\d\dZ drop freelancer:9 no stack keyword.* \| Cooking recipes$/);
+  assert.match(lines[2], /run poll fresh=3 kept=2 night=0 held=0 boards=0 scored=2 unscored=0 alerts=1 sent=1 dropped: not in Freelancer stack=1 by source: freelancer\[not in Freelancer stack=1\]$/);
+  assert.match(lines[3], /^2026-\d\d-\d\dT\d\d:\d\dZ drop freelancer:9 not in Freelancer stack.* \| Cooking recipes$/);
   assert.doesNotMatch(lines.join('\n'), /Hi/); // no proposals
 });
 

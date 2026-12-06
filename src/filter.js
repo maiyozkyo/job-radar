@@ -40,14 +40,22 @@ export function filterJob(job, config, now = Date.now() / 1000) {
   // Vietnamese boards: a few jobs a day, in Vietnamese the freelancer can check,
   // so Claude scores every one (rules in prompts/score.md) instead of a keyword gate.
   if (VN_BOARDS.has(job.source)) return { keep: true, reason: 'vn board' };
-  const stack = firstMatch(text, config.stackKeywords);
-  if (!stack) return drop('no stack keyword');
+  // Freelancer (đại ca 6/12, 31 bids and no hire): only the proven stack, read
+  // from the title and the project's skill tags (descriptions list every tool
+  // under the sun). Other sources keep the wide `stackKeywords` gate.
+  const flStack = job.source === 'freelancer' && config.freelancerStackKeywords;
+  const stack = flStack
+    ? firstMatch(`${title}\n${job.tags.join(' ').toLowerCase()}`, config.freelancerStackKeywords)
+    : firstMatch(text, config.stackKeywords);
+  if (!stack) return drop(flStack ? 'not in Freelancer stack' : 'no stack keyword');
 
   if (job.source === 'freelancer') {
     if (tooOld(job, config.maxAgeDaysFreelancer, now)) return drop('too old');
-    // PDF re-typing/conversion: crowded on Freelancer and won by reviewed
-    // bidders, so blocked there only; Upwork, Contra and boards keep them.
-    const flBlocked = firstMatch(title, config.freelancerTitleBlockKeywords ?? []);
+    // PDF re-typing/conversion, data entry, Excel, accounting, lead lists:
+    // crowded on Freelancer and won by reviewed bidders, so blocked there only;
+    // Upwork, Contra and boards keep them. A core stack word in the title
+    // (`freelancerTitleBlockExceptions`, e.g. "Shopify product import from Excel") cancels it.
+    const flBlocked = firstMatch(title, config.freelancerTitleBlockExceptions ?? []) ? null : firstMatch(title, config.freelancerTitleBlockKeywords ?? []);
     if (flBlocked) return drop(`block keyword: ${flBlocked}`);
     if (job.budgetMaxUsd == null) return drop('unknown budget');
     // Tiny fixed-price INR projects (budget in rupees, below the config threshold) are not worth a bid; hourly ones go by minHourlyUsd.
