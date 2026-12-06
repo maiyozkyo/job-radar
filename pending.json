@@ -1,48 +1,5 @@
 {
  "note": "Freelancer jobs waiting for the agy first-pass score. Job data only.",
- "agyAliveAt": 1796566441,
- "jobs": [
-  {
-   "job": {
-    "url": "https://www.freelancer.com/projects/tiktok/Update-Manage-TikTok-Shop",
-    "title": "Update and Manage TikTok Shop",
-    "description": "I need help updating my TikTok Shop, starting with my business address, contact details, and tax information. I already have the correct business documents and tax details ready to use for the update.\n\nI also need guidance on how to manage my TikTok Shop going forward, including changing products and handling the shop correctly. Please ensure all updates are completed accurately in TikTok Shop Seller Center and explain the steps so I can manage them confidently afterward.",
-    "budgetType": "fixed",
-    "budgetMinUsd": 10,
-    "budgetMaxUsd": 30,
-    "bidCount": 19,
-    "location": null,
-    "employmentType": null,
-    "postedAt": 1796566444,
-    "tags": [
-     "SEO",
-     "Product Management",
-     "Shopify",
-     "Customer Service",
-     "Digital Marketing",
-     "Social Media Management",
-     "TikTok",
-     "Content Creation"
-    ],
-    "source": "freelancer",
-    "id": "40853089",
-    "avgBid": 25.68421052631579,
-    "avgBidUsd": 25.68,
-    "escrow": false,
-    "currency": null,
-    "client": {
-     "paymentVerified": true,
-     "depositMade": true,
-     "identityVerified": true,
-     "registeredAt": 1537444800,
-     "reviews": 76,
-     "rating": 4.419895793077767,
-     "completed": 84,
-     "country": "United Kingdom"
-    },
-    "key": "freelancer:40853089"
-   },
-   "queuedAt": 1796566677
-  }
- ]
+ "agyAliveAt": 1796566801,
+ "jobs": []
 }
