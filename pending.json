@@ -1,5 +1,52 @@
 {
  "note": "Freelancer jobs waiting for the agy first-pass score. Job data only.",
  "agyAliveAt": 1796599682,
- "jobs": []
+ "jobs": [
+  {
+   "job": {
+    "url": "https://www.freelancer.com/projects/ai-automation/Automated-Trading-Signals-API",
+    "title": "Automated AI Trading Signals API Development",
+    "description": "I need an experienced developer to build an API for a fully automated AI platform. This platform will scan the MSCI 1500, commodities, and FX markets to identify ultra high probability trading entries and exits.\n\nKey Requirements:\n- Deliver trade alerts via an API\n- High accuracy and reliability\n- Lease capability for hedge funds\n\nIdeal Skills & Experience:\n- Strong background in financial markets and trading\n- Experience in building and deploying APIs\n- Expertise in AI and automation technologies\n- Familiarity with trading signals and strategies\n\nPlease share any relevant projects you have completed.",
+    "budgetType": "hourly",
+    "budgetMinUsd": 9.88,
+    "budgetMaxUsd": 16.47,
+    "bidCount": 12,
+    "location": null,
+    "employmentType": null,
+    "postedAt": 1796599614,
+    "tags": [
+     "Machine Learning (ML)",
+     "API Development",
+     "AI Model Development",
+     "AI Automation",
+     "AI Strategy",
+     "AI Training Data"
+    ],
+    "source": "freelancer",
+    "id": "40853622",
+    "avgBid": 35.666666666666664,
+    "avgBidUsd": 23.49,
+    "escrow": false,
+    "currency": {
+     "code": "AUD",
+     "sign": "$",
+     "usdRate": 0.658736,
+     "min": 15,
+     "max": 25
+    },
+    "client": {
+     "paymentVerified": true,
+     "depositMade": true,
+     "identityVerified": false,
+     "registeredAt": 1470657600,
+     "reviews": 0,
+     "rating": 0,
+     "completed": 0,
+     "country": "Australia"
+    },
+    "key": "freelancer:40853622"
+   },
+   "queuedAt": 1796599749
+  }
+ ]
 }
