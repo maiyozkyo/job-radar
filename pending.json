@@ -1,54 +1,5 @@
 {
  "note": "Freelancer jobs waiting for the agy first-pass score. Job data only.",
- "agyAliveAt": 1796533681,
- "jobs": [
-  {
-   "job": {
-    "url": "https://www.freelancer.com/projects/administrative-support/France-Long-Stay-Visa-Assistance",
-    "title": "France Long-Stay Visa Assistance",
-    "description": "I need help preparing documents for a France long-stay visa. I am joining family and need assistance with:  \n\n- Family relationship and civil status papers.  \n\nIdeal skills and experience:  \n- Familiarity with French visa requirements  \n- Experience in document preparation  \n- Attention to detail  \n- Fluent in French and English",
-    "budgetType": "fixed",
-    "budgetMinUsd": 1948.65,
-    "budgetMaxUsd": 3897.3,
-    "bidCount": 0,
-    "location": null,
-    "employmentType": null,
-    "postedAt": 1796533588,
-    "tags": [
-     "Translation",
-     "Canadian French Translator",
-     "French Translator",
-     "English (US) Translator",
-     "Legal Writing",
-     "Administrative Support",
-     "Family Law",
-     "Legal Consultation"
-    ],
-    "source": "freelancer",
-    "id": "40852501",
-    "avgBid": null,
-    "avgBidUsd": null,
-    "escrow": false,
-    "currency": {
-     "code": "GBP",
-     "sign": "£",
-     "usdRate": 1.2991,
-     "min": 1500,
-     "max": 3000
-    },
-    "client": {
-     "paymentVerified": true,
-     "depositMade": true,
-     "identityVerified": false,
-     "registeredAt": 1796558400,
-     "reviews": 0,
-     "rating": 0,
-     "completed": 0,
-     "country": "United Kingdom"
-    },
-    "key": "freelancer:40852501"
-   },
-   "queuedAt": 1796533801
-  }
- ]
+ "agyAliveAt": 1796533921,
+ "jobs": []
 }

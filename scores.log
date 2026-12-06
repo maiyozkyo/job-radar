@@ -10532,3 +10532,5 @@
 2026-12-06T05:10Z run collect agy=alive queued=1 fallback=0/0 waiting=1 fresh=3 kept=1 night=0 held=0 boards=0 scored=0 unscored=0 alerts=0 sent=0 dropped: block keyword=2 by source: freelancer[block keyword=2]
 2026-12-06T05:10Z drop freelancer:40852502 block keyword: sales | Venue SaaS Sales Closer
 2026-12-06T05:10Z drop freelancer:40852498 block keyword: video editing | Faceless YouTube Video Edit
+2026-12-06T05:12Z agyscore 1 - freelancer:40852501 wait=3m | France Long-Stay Visa Assistance | https://www.freelancer.com/projects/administrative-support/France-Long-Stay-Visa-Assistance
+2026-12-06T05:12Z run scored scores=1 known=1 unknown=0 candidates=0
