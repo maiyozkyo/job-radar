@@ -1,5 +1,51 @@
 {
  "note": "Freelancer jobs waiting for the agy first-pass score. Job data only.",
  "agyAliveAt": 1796539442,
- "jobs": []
+ "jobs": [
+  {
+   "job": {
+    "url": "https://www.freelancer.com/projects/social-media-management/Automate-Google-Business-Posts",
+    "title": "Automate Google Business Posts",
+    "description": "I already use GMBResponder.com and need an extra pair of hands to turn it into a “set-and-forget” engine for my Google Business Profile. Your task is to log into my account, connect the existing feeds, and schedule posts that highlight updates about our services, recent blog articles, and any newsworthy items the tool pulls in.  \n\nI want fresh content going out two to three times a week. Because GMBResponder can scrape the blog and craft captions on its own, you’ll mainly be responsible for:\n• configuring the content sources inside the dashboard  \n• choosing the right post type (Updates / News) for each slot  \n• double-checking wording, links, and images suggested by the platform  \n• loading the calendar with at least 30 days of queued posts and confirming they show as “Scheduled” in Google Business Profile\n\nOnce everything is live, send me a quick screen capture or PDF export of the calendar so I know the cadence is locked in. If you spot anything the tool can’t handle—broken links, missing images—just flag it and I’ll supply what’s needed.",
+    "budgetType": "hourly",
+    "budgetMinUsd": 9.88,
+    "budgetMaxUsd": 16.46,
+    "bidCount": 15,
+    "location": null,
+    "employmentType": null,
+    "postedAt": 1796539587,
+    "tags": [
+     "Digital Marketing",
+     "Social Media Management",
+     "Content Strategy",
+     "Automation",
+     "Content Creation"
+    ],
+    "source": "freelancer",
+    "id": "40852625",
+    "avgBid": 18.866666666666667,
+    "avgBidUsd": 12.42,
+    "escrow": false,
+    "currency": {
+     "code": "AUD",
+     "sign": "$",
+     "usdRate": 0.6584,
+     "min": 15,
+     "max": 25
+    },
+    "client": {
+     "paymentVerified": true,
+     "depositMade": true,
+     "identityVerified": false,
+     "registeredAt": 1541246400,
+     "reviews": 31,
+     "rating": 5.000000000000002,
+     "completed": 33,
+     "country": "Australia"
+    },
+    "key": "freelancer:40852625"
+   },
+   "queuedAt": 1796539619
+  }
+ ]
 }
