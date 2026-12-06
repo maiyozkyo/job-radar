@@ -10870,3 +10870,10 @@
 2026-12-06T12:45Z drop freelancer:40852990 block keyword: sales | Comercial remoto para concertar reuniones (software de control horario, España)
 2026-12-06T12:48Z agyscore 1 - freelancer:40852992 wait=3m | IA name : ORDRE NATIONAL DES CHIRURGIENS-DENTISTES CONSEIL DÉPARTEMENTAL DU GARD | https://www.freelancer.com/projects/photography/name-ORDRE-NATIONAL-DES-CHIRURGIENS
 2026-12-06T12:48Z run scored scores=1 known=1 unknown=0 candidates=0
+2026-12-06T12:51Z run collect agy=alive queued=1 fallback=0/0 waiting=1 fresh=7 kept=1 night=0 held=0 boards=0 scored=0 unscored=0 alerts=0 sent=0 dropped: client=3, no stack keyword=2, block keyword=1 by source: freelancer[client=3, no stack keyword=2, block keyword=1]
+2026-12-06T12:51Z drop freelancer:40852999 client: no deposit, new account | Design 11 Platform Screens
+2026-12-06T12:51Z drop freelancer:40852995 no stack keyword | Urgent Photoshop Arm Restoration
+2026-12-06T12:51Z drop freelancer:40852996 no stack keyword | Urgent Multi-Platform Product Listing
+2026-12-06T12:51Z drop freelancer:40853006 client: payment not verified | Comprehensive Daily KPI Dashboard - 06/12/2026 07:51 EST
+2026-12-06T12:51Z drop freelancer:40853007 client: no deposit, new account | Build a New Project Website
+2026-12-06T12:51Z drop freelancer:40853000 block keyword: sales | Remote Software Sales Partner
