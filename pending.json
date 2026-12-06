@@ -1,56 +1,5 @@
 {
  "note": "Freelancer jobs waiting for the agy first-pass score. Job data only.",
- "agyAliveAt": 1796564281,
- "jobs": [
-  {
-   "job": {
-    "url": "https://www.freelancer.com/projects/mvp-development/Build-International-PropTech-Marketplace",
-    "title": "Build International PropTech Marketplace MVP",
-    "description": "# MVP Development – International B2B Real Estate Marketplace (PropTech)\n\n## 1. Project Overview\n\nWe are looking for a freelance developer or a specialised development team to build the first version (MVP) of an international real estate technology platform.\n\nThe project involves developing a private marketplace connecting real estate developers, agencies and brokers from different countries, allowing them to share property inventory, find properties that match their buyers' requirements and establish commercial collaboration agreements.\n\nThe platform will be exclusively aimed at real estate professionals. It will not be a public property portal targeting individual buyers.\n\nThe idea is to create an international real estate collaboration network featuring an intelligent property-to-buyer matching system, inspired by recommendation platforms such as Hinge, but adapted to the professional real estate industry.\n\n## 2. User Types\n\nThe platform will have three main types of users:\n\n**A. Real Estate Developers**\n\n- Create corporate profiles.\n- Publish developments and individual properties.\n- Upload photographs, property details, locations and prices.\n- Set commercialisation and collaboration terms.\n- Specify commission percentages or fees offered to collaborating brokers.\n- Manage collaboration requests.\n\n**B. Real Estate Brokers and Agents**\n\n- Create professional and agency profiles.\n- Upload properties from their own portfolios.\n- Register buyer requirements.\n- Search for properties in other markets.\n- Receive property recommendations matching their buyers' requirements.\n- Find brokers with properties suitable for their clients.\n- Contact and collaborate with other real estate professionals.\n\n**C. Platform Administrator**\n\n- Manage users and agencies.\n- Verify professionals and companies.\n- Approve, suspend or block accounts.\n- Monitor property listings and buyer requirements.\n- Manage subscriptions.\n- Handle incidents and monitor platform activity.\n\n## 3. Main Features and Functionalities\n\n### 3.1. Registration and Professional Profiles\n\n- User and company registration.\n- Different user roles and access permissions.\n- Identity and company verification.\n- Professional and corporate profiles.\n- Private dashboard for each user.\n\n### 3.2. Property Listings\n\n- Create and edit property listings.\n- Upload photographs and property descriptions.\n- Country, city and location.\n- Price and currency.\n- Property type and floor area.\n- Specific property features and amen",
-    "budgetType": "fixed",
-    "budgetMinUsd": 5414.5,
-    "budgetMaxUsd": 10829,
-    "bidCount": 2,
-    "location": null,
-    "employmentType": null,
-    "postedAt": 1796564441,
-    "tags": [
-     "Cloud Computing",
-     "Software Testing",
-     "Web Development",
-     "Backend Development",
-     "Frontend Development",
-     "Database Management",
-     "API Development",
-     "Data Protection",
-     "MVP Development",
-     "SaaS Development"
-    ],
-    "source": "freelancer",
-    "id": "40853055",
-    "avgBid": 6250,
-    "avgBidUsd": 6768.13,
-    "escrow": false,
-    "currency": {
-     "code": "EUR",
-     "sign": "€",
-     "usdRate": 1.0829,
-     "min": 5000,
-     "max": 10000
-    },
-    "client": {
-     "paymentVerified": true,
-     "depositMade": true,
-     "identityVerified": false,
-     "registeredAt": 1632225600,
-     "reviews": 0,
-     "rating": 0,
-     "completed": 0,
-     "country": "Spain"
-    },
-    "key": "freelancer:40853055"
-   },
-   "queuedAt": 1796564433
-  }
- ]
+ "agyAliveAt": 1796564521,
+ "jobs": []
 }

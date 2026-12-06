@@ -10919,3 +10919,5 @@
 2026-12-06T13:38Z run scored scores=1 known=1 unknown=0 candidates=0
 2026-12-06T13:40Z run poll agy=alive queued=1 fallback=0/0 waiting=1 fresh=3 kept=1 night=0 held=0 boards=0 scored=0 unscored=0 alerts=0 sent=0 dropped: unknown budget=1, location=1 by source: freelancer[unknown budget=1] remoteok[location=1]
 2026-12-06T13:40Z drop freelancer:40853051 unknown budget | Senior Full-Stack Engineers (Blockchain, AI & Enterprise SaaS) – Remote
+2026-12-06T13:42Z agyscore 5 180h freelancer:40853055 wait=2m | Build International PropTech Marketplace MVP | https://www.freelancer.com/projects/mvp-development/Build-International-PropTech-Marketplace
+2026-12-06T13:42Z run scored scores=1 known=1 unknown=0 candidates=1 open=0 alerts=0 unscored=0 sent=0
