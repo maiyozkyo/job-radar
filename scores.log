@@ -10443,3 +10443,7 @@
 2026-12-06T02:21Z run scored scores=1 known=1 unknown=0 candidates=0
 2026-12-06T02:30Z run scored scores=0 known=0 unknown=0 candidates=0
 2026-12-06T02:40Z run scored scores=0 known=0 unknown=0 candidates=0
+2026-12-06T02:40Z run poll agy=alive queued=0 fallback=0/0 waiting=0 fresh=4 kept=0 night=0 held=0 boards=0 scored=0 unscored=0 alerts=0 sent=0 dropped: block keyword=3, no stack keyword=1 by source: freelancer[block keyword=2, no stack keyword=1] remoteok[block keyword=1]
+2026-12-06T02:40Z drop freelancer:40850407 block keyword: data annotation | Website Financial Data to Excel
+2026-12-06T02:40Z drop freelancer:40852399 no stack keyword | Set Up Discretionary Family Trust
+2026-12-06T02:40Z drop freelancer:40852394 block keyword: video editing | CapCut Cinematic Video Edit
