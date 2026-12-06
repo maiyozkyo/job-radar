@@ -1,56 +1,5 @@
 {
  "note": "Freelancer jobs waiting for the agy first-pass score. Job data only.",
- "agyAliveAt": 1796552881,
- "jobs": [
-  {
-   "job": {
-    "url": "https://www.freelancer.com/projects/api-integration/CRM-Development",
-    "title": "CRM Development -- 2",
-    "description": "I need a CRM tailored to manage enquiries \n\nThe system must collect and organize enquiries from social media and messaging channels, with integrations for:\n- WhatsApp\n- Facebook and Instagram\n\nI need a clear, easy-to-use dashboard to track leads, manage follow-ups, maintain enquiry records, and help the team respond efficiently. Please propose the most suitable technology stack and integration approach for these channels.",
-    "budgetType": "fixed",
-    "budgetMinUsd": 6.45,
-    "budgetMaxUsd": 16.13,
-    "bidCount": 13,
-    "location": null,
-    "employmentType": null,
-    "postedAt": 1796552746,
-    "tags": [
-     "PHP",
-     "JavaScript",
-     "Software Architecture",
-     "CRM",
-     "MySQL",
-     "Node.js",
-     "React.js",
-     "Web Development",
-     "Angular",
-     "API Integration"
-    ],
-    "source": "freelancer",
-    "id": "40852849",
-    "avgBid": 908.0769230769231,
-    "avgBidUsd": 9.77,
-    "escrow": false,
-    "currency": {
-     "code": "INR",
-     "sign": "₹",
-     "usdRate": 0.010755,
-     "min": 600,
-     "max": 1500
-    },
-    "client": {
-     "paymentVerified": true,
-     "depositMade": true,
-     "identityVerified": true,
-     "registeredAt": 1697889600,
-     "reviews": 1,
-     "rating": 5,
-     "completed": 2,
-     "country": "India"
-    },
-    "key": "freelancer:40852849"
-   },
-   "queuedAt": 1796552875
-  }
- ]
+ "agyAliveAt": 1796553001,
+ "jobs": []
 }
