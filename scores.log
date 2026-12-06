@@ -10422,3 +10422,6 @@
 2026-12-06T01:40Z drop freelancer:40852368 no stack keyword | Flyers Promocionales Servicio Profesional
 2026-12-06T01:42Z run scored scores=0 known=0 unknown=0 candidates=0
 2026-12-06T01:52Z run scored scores=0 known=0 unknown=0 candidates=0
+2026-12-06T01:57Z run collect agy=alive queued=0 fallback=0/0 waiting=0 fresh=2 kept=0 night=0 held=0 boards=0 scored=0 unscored=0 alerts=0 sent=0 dropped: too many bids=1, block keyword=1 by source: freelancer[too many bids=1, block keyword=1]
+2026-12-06T01:57Z drop freelancer:40852374 too many bids | Urgent WordPress Ownership Security Review
+2026-12-06T01:57Z drop freelancer:40852372 block keyword: youtube | Grow My YouTube Gaming Community
