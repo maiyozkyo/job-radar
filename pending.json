@@ -1,5 +1,46 @@
 {
  "note": "Freelancer jobs waiting for the agy first-pass score. Job data only.",
  "agyAliveAt": 1796596201,
- "jobs": []
+ "jobs": [
+  {
+   "job": {
+    "url": "https://www.freelancer.com/projects/voice-acting/Vietnamese-Voice-Recording-USA",
+    "title": "Vietnamese Voice Recording USA",
+    "description": "PROJECT MORAVA — PAID VOICE RECORDING OPPORTUNITY\nVietnamese Speakers Wanted | USA | Limited Spots\n\nDCP Global is recruiting native Vietnamese speakers currently living in USA for a paid voice recording project. This is a one-time session completed entirely on your smartphone.\n\nThis opportunity is open to individual freelancers only. Agencies and third-party recruiters must not apply.\n\nWHAT YOU'LL DO\n\nDownload our client's mobile app and record a set of short, scripted voice prompts in Vietnamese. The session takes approximately 2 hours in total, including reviewing the guidelines. Each person completes one session only.\n\nPAY\n\n$15.00 per completed session (USD)\n\nPayment is made directly to you via Freelancer.com once your session is approved. No invoicing required — DCP Global handles all payment administration on your behalf.\n\nREQUIREMENTS\n\nNative or fluent speaker of Vietnamese\nCurrently living in USA\n18 years or older\nOwn a smartphone compatible with our client's mobile app (iOS 15.3 or later / Android via Google Play)\nMust be able to complete your full recording session by end of business 15 December 2026 — no extensions\nApplying as an individual — not on behalf of an agency or group\n\nHOW IT WORKS\n\nApply individually and complete onboarding with DCP Global\nWe submit your details to our client — login credentials are created within 48 hours\nLog in to the app, review the guidelines, and complete your recording session\nSessions must be fully submitted by end of business 15 December 2026\nSessions are reviewed for quality — at least 90% of prompts must pass QA for the session to be approved and paid\nOnce approved, payment is released through Freelancer.com\nThere may be a short audio sample required (Unpaid) to verify your native speaking language.\n\nQUALITY NOTE\n\nEach session must have a minimum 90% QA pass rate to be accepted and paid. If a session falls just short, it may be sent back for rework depending on the type of error. Sessions with unfixable errors (such as wrong accent) will not be eligible for rework.\n\nDEADLINE — 15 DECEMBER 2026\n\nAll recording sessions must be fully completed and submitted by end of business 15 December 2026. Given credential creation takes up to 48 hours, you must apply and be onboarded no later than 13 December 2026 to guarantee access in time. Late submissions will not be accepted or paid.\n\nSPOTS ARE LIMITED — FIRST COME, FIRST SERVED\n\nOnly LIMITED spots are available for Vietnamese speakers in USA. Once filled, recruitment ",
+    "budgetType": "fixed",
+    "budgetMinUsd": 10,
+    "budgetMaxUsd": 30,
+    "bidCount": 0,
+    "location": null,
+    "employmentType": null,
+    "postedAt": 1796596125,
+    "tags": [
+     "Audio Services",
+     "Voice Talent",
+     "Vietnamese Translator",
+     "Audio Editing",
+     "Voice Over",
+     "Voice Acting"
+    ],
+    "source": "freelancer",
+    "id": "40853583",
+    "avgBid": null,
+    "avgBidUsd": null,
+    "escrow": false,
+    "currency": null,
+    "client": {
+     "paymentVerified": true,
+     "depositMade": true,
+     "identityVerified": true,
+     "registeredAt": 1745755200,
+     "reviews": 29,
+     "rating": 4.785183341762532,
+     "completed": 37,
+     "country": "Australia"
+    },
+    "key": "freelancer:40853583"
+   },
+   "queuedAt": 1796596439
+  }
+ ]
 }
