@@ -10922,3 +10922,7 @@
 2026-12-06T13:42Z agyscore 5 180h freelancer:40853055 wait=2m | Build International PropTech Marketplace MVP | https://www.freelancer.com/projects/mvp-development/Build-International-PropTech-Marketplace
 2026-12-06T13:42Z run scored scores=1 known=1 unknown=0 candidates=1 open=0 alerts=0 unscored=0 sent=0
 2026-12-06T13:52Z run scored scores=0 known=0 unknown=0 candidates=0
+2026-12-06T13:52Z run collect agy=alive queued=1 fallback=0/0 waiting=1 fresh=4 kept=1 night=0 held=0 boards=0 scored=0 unscored=0 alerts=0 sent=0 dropped: block keyword=2, no stack keyword=1 by source: freelancer[block keyword=2, no stack keyword=1]
+2026-12-06T13:52Z drop freelancer:40853036 block keyword: on-site | Hong Kong Data Centre | On-site Staff Recruitment
+2026-12-06T13:52Z drop freelancer:40853053 no stack keyword | Pixel-Perfect Document Text Edits
+2026-12-06T13:52Z drop freelancer:40853056 block keyword: video editing | Rap Music Video Editor Required
