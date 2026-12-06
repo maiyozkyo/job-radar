@@ -1,5 +1,54 @@
 {
  "note": "Freelancer jobs waiting for the agy first-pass score. Job data only.",
  "agyAliveAt": 1796537881,
- "jobs": []
+ "jobs": [
+  {
+   "job": {
+    "url": "https://www.freelancer.com/projects/social-media-management/Ongoing-Google-Business-Profile",
+    "title": "Ongoing Google Business Profile Management",
+    "description": "I run several Google Business Profiles and keep everything inside the GMBResponder.com dashboard. The workflow is straightforward, yet consistency is essential:\n\n• Every month, schedule one fresh post per profile through the built-in AI Scheduler.  \n• Monitor incoming reviews and craft professional, formal responses. If feedback is negative, reply politely and invite the customer to work with us on a resolution.  \n• When descriptions or services fall out of date, open the Profile Optimiser, revise the copy, and publish the update.\n\nAll tasks must be completed directly in GMBResponder—no outside tools are required. Reports showing the posts published, reviews answered, and any profile edits made should be sent at the end of each month so I can verify everything is up to date.",
+    "budgetType": "hourly",
+    "budgetMinUsd": 16.46,
+    "budgetMaxUsd": 32.92,
+    "bidCount": 13,
+    "location": null,
+    "employmentType": null,
+    "postedAt": 1796538087,
+    "tags": [
+     "Social Media Marketing",
+     "Customer Service",
+     "Digital Marketing",
+     "Social Media Management",
+     "Content Strategy",
+     "Content Creation",
+     "AI Content Creation",
+     "AI Automation"
+    ],
+    "source": "freelancer",
+    "id": "40852591",
+    "avgBid": 38.30769230769231,
+    "avgBidUsd": 25.22,
+    "escrow": false,
+    "currency": {
+     "code": "AUD",
+     "sign": "$",
+     "usdRate": 0.6584,
+     "min": 25,
+     "max": 50
+    },
+    "client": {
+     "paymentVerified": true,
+     "depositMade": true,
+     "identityVerified": false,
+     "registeredAt": 1541246400,
+     "reviews": 31,
+     "rating": 5.000000000000002,
+     "completed": 33,
+     "country": "Australia"
+    },
+    "key": "freelancer:40852591"
+   },
+   "queuedAt": 1796538123
+  }
+ ]
 }
