@@ -10917,3 +10917,5 @@
 2026-12-06T13:36Z run scored scores=0 known=0 unknown=0 candidates=0
 2026-12-06T13:38Z agyscore 1 - freelancer:40853050 wait=3m | the University of Islamic Sciences Mauritania (Université des Sciences Islamique | https://www.freelancer.com/projects/photography/the-University-Islamic-Sciences
 2026-12-06T13:38Z run scored scores=1 known=1 unknown=0 candidates=0
+2026-12-06T13:40Z run poll agy=alive queued=1 fallback=0/0 waiting=1 fresh=3 kept=1 night=0 held=0 boards=0 scored=0 unscored=0 alerts=0 sent=0 dropped: unknown budget=1, location=1 by source: freelancer[unknown budget=1] remoteok[location=1]
+2026-12-06T13:40Z drop freelancer:40853051 unknown budget | Senior Full-Stack Engineers (Blockchain, AI & Enterprise SaaS) – Remote
