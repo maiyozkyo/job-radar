@@ -1,46 +1,5 @@
 {
  "note": "Freelancer jobs waiting for the agy first-pass score. Job data only.",
- "agyAliveAt": 1796565121,
- "jobs": [
-  {
-   "job": {
-    "url": "https://www.freelancer.com/projects/data-collection/Starlink-Speed-Tests-Australia",
-    "title": "Starlink Speed Tests in Australia",
-    "description": "I need Starlink users based in Australia to run internet speed tests at three points during the day: morning, afternoon and evening.\n\nFor each test, please record the download speed, upload speed and ping. The final deliverable should include the complete results for all test times.",
-    "budgetType": "fixed",
-    "budgetMinUsd": 30,
-    "budgetMaxUsd": 250,
-    "bidCount": 13,
-    "location": null,
-    "employmentType": null,
-    "postedAt": 1796565010,
-    "tags": [
-     "Data Entry",
-     "Testing / QA",
-     "Website Testing",
-     "Data Analysis",
-     "Data Collection",
-     "Data Management"
-    ],
-    "source": "freelancer",
-    "id": "40853060",
-    "avgBid": 117.07692307692308,
-    "avgBidUsd": 117.08,
-    "escrow": false,
-    "currency": null,
-    "client": {
-     "paymentVerified": true,
-     "depositMade": true,
-     "identityVerified": true,
-     "registeredAt": 1268827200,
-     "reviews": 4,
-     "rating": 5,
-     "completed": 6,
-     "country": "Yemen"
-    },
-    "key": "freelancer:40853060"
-   },
-   "queuedAt": 1796565173
-  }
- ]
+ "agyAliveAt": 1796565241,
+ "jobs": []
 }
