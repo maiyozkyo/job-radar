@@ -11165,3 +11165,10 @@
 2026-12-06T19:30Z run scored scores=0 known=0 unknown=0 candidates=0
 2026-12-06T19:32Z agyscore 1 - freelancer:40853422 wait=3m | Record Supportive Piano Accompaniment | https://www.freelancer.com/projects/audio-editing/Record-Supportive-Piano-Accompaniment
 2026-12-06T19:32Z run scored scores=1 known=1 unknown=0 candidates=0
+2026-12-06T19:40Z run poll quiet agy=alive queued=0 fallback=0/0 waiting=0 fresh=6 kept=0 night=0 held=0 boards=0 scored=0 unscored=0 alerts=0 sent=0 dropped: not in Freelancer stack=4, risk=1, block keyword=1 by source: freelancer[not in Freelancer stack=4, risk=1, block keyword=1]
+2026-12-06T19:40Z drop freelancer:40853436 risk: Đòi seed phrase, private key, mật khẩu hoặc mã xác minh | Real Estate Auction MVP
+2026-12-06T19:40Z drop freelancer:40853433 not in Freelancer stack | Laundry Pod Formula & Manufacturing SOP
+2026-12-06T19:40Z drop freelancer:40853427 block keyword: sales | VICIdial VoIP Subscription Platform
+2026-12-06T19:40Z drop freelancer:40853432 not in Freelancer stack | Developmental Editor for Two Books
+2026-12-06T19:40Z drop freelancer:40853425 not in Freelancer stack | US English Grammar Proofreading
+2026-12-06T19:40Z drop freelancer:40853435 not in Freelancer stack | Submit Mental Health Insurance Claims with Followup
