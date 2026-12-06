@@ -1,54 +1,5 @@
 {
  "note": "Freelancer jobs waiting for the agy first-pass score. Job data only.",
- "agyAliveAt": 1796531401,
- "jobs": [
-  {
-   "job": {
-    "url": "https://www.freelancer.com/projects/accessibiliy/IAAP-WCAG-Audit-for-SEBI",
-    "title": "IAAP WCAG Audit for SEBI Website",
-    "description": "TITLE: IAAP-Certified WCAG 2.1 AA Accessibility Audit of a SEBI-Regulated Website (India) – Report + Re-test\n\nIMPORTANT: This is a regulated audit required by SEBI / BSE for a SEBI Registered Research Analyst. Only IAAP-certified auditors (CPACC / WAS / CPWA) may apply. Please share your IAAP certificate number in your proposal.\n\nABOUT THE PROJECT\nI need a formal digital accessibility audit of my website https://bindracapital.in (Python Flask, responsive, approx. 10 pages) under the SEBI digital accessibility circulars (reporting to BSE Ltd.).\n\nSCOPE\n- Pages: Home, Blog list, Blog post, SEBI Compliance, Performance, Privacy Policy, Terms, Investor Charter and Complaints Data, Accessibility Statement\n- One PDF document (Investor Charter)\n- Interactive elements: forms, payment QR pop-up, chat widget, image viewer, data tables\n- Standards: WCAG 2.1 Level AA and IS 17802:2021\n\nWHAT I ALREADY DID\nAutomated checks pass (Lighthouse Accessibility 100, axe-core has no serious or critical issues). I need an independent manual audit, not only an automated scan.\n\nDELIVERABLES\n1. Signed audit report mapped to WCAG success criteria, with severity, page URL, screenshots and clear fix recommendations\n2. Manual testing with keyboard only and at least one screen reader (NVDA or JAWS), plus mobile (TalkBack / VoiceOver)\n3. Free re-test after I fix the issues, and a final compliance certificate or letter in the SEBI/BSE format, with your IAAP details\n\nREQUIREMENTS\n- Valid IAAP certification (number to be shared)\n- Prior experience with SEBI, RBI or other regulated-entity audits is preferred\n- Report in English\n\nTIMELINE: First report within 7 days of award. Re-test within 5 days of my request. Entire work must finish before 15 January 2027.\n\nBUDGET: Up to INR 12,000 (fixed price). Please quote the exact scope covered, including the re-test.\n\nTO APPLY: Send your IAAP certificate number, a sample (redacted) audit report, your approach and your fixed price.",
-    "budgetType": "fixed",
-    "budgetMinUsd": 16.13,
-    "budgetMaxUsd": 134.44,
-    "bidCount": 4,
-    "location": null,
-    "employmentType": null,
-    "postedAt": 1796531606,
-    "tags": [
-     "JavaScript",
-     "Python",
-     "Django",
-     "HTML",
-     "Accessibility",
-     "JAWS",
-     "NVDA",
-     "TALKBACK"
-    ],
-    "source": "freelancer",
-    "id": "40852474",
-    "avgBid": 7687.5,
-    "avgBidUsd": 82.68,
-    "escrow": false,
-    "currency": {
-     "code": "INR",
-     "sign": "₹",
-     "usdRate": 0.010755,
-     "min": 1500,
-     "max": 12500
-    },
-    "client": {
-     "paymentVerified": true,
-     "depositMade": false,
-     "identityVerified": false,
-     "registeredAt": 1591790400,
-     "reviews": 0,
-     "rating": 0,
-     "completed": 0,
-     "country": "India"
-    },
-    "key": "freelancer:40852474"
-   },
-   "queuedAt": 1796531635
-  }
- ]
+ "agyAliveAt": 1796531761,
+ "jobs": []
 }
