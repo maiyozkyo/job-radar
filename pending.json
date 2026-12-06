@@ -1,5 +1,48 @@
 {
  "note": "Freelancer jobs waiting for the agy first-pass score. Job data only.",
  "agyAliveAt": 1796519041,
- "jobs": []
+ "jobs": [
+  {
+   "job": {
+    "url": "https://www.freelancer.com/projects/tiktok/TikTok-Shop-Indonesia-Setup-Expert",
+    "title": "TikTok Shop Indonesia Setup Expert",
+    "description": "# Hiring: TikTok Shop Setup Specialist – Indonesia (Must Have NIB)\n\n**Employment Type:** Freelance / One-time Project  \n**Location:** Indonesia  \n**Platform:** TikTok Shop Indonesia\n\n### About the Job\n\nI am looking for an Indonesian freelancer who can help create and set up a TikTok Shop account.\n\nThe ideal candidate must be Indonesian-based and have a valid NIB (Nomor Induk Berusaha) and the necessary documents to complete TikTok Shop seller registration.\n\n### Responsibilities\n\n- Create and register a TikTok Shop seller account.\n- Assist with seller verification and documentation.\n- Complete the shop setup.\n- Configure shop information and settings.\n- Set up product categories and shipping settings.\n- Ensure the shop is ready to receive product listings and orders.\n- Provide guidance on managing the shop.\n\n### Requirements\n\n- Must have a valid Indonesian NIB.\n- Must have the necessary documents for TikTok Shop Indonesia registration.\n- Must understand TikTok Shop Indonesia seller registration.\n- Previous experience setting up TikTok Shops is an advantage.\n- Must be reliable and available to complete the project.\n\n### Application\n\nPlease provide:\n1. Your location in Indonesia.\n2. Confirmation that you have a valid NIB.\n3. Your experience setting up TikTok Shop accounts.\n4. Your proposed service fee.\n5. Confirmation of which registration and verification documents you can legally provide.\n\n**This is a paid freelance project. I am looking for someone who can complete the setup professionally.**",
+    "budgetType": "fixed",
+    "budgetMinUsd": 10,
+    "budgetMaxUsd": 30,
+    "bidCount": 1,
+    "location": null,
+    "employmentType": null,
+    "postedAt": 1796519148,
+    "tags": [
+     "Customer Support",
+     "Freelance",
+     "Market Research",
+     "Digital Marketing",
+     "Social Media Management",
+     "Account Management",
+     "TikTok",
+     "Content Creation"
+    ],
+    "source": "freelancer",
+    "id": "40852352",
+    "avgBid": 22,
+    "avgBidUsd": 22,
+    "escrow": false,
+    "currency": null,
+    "client": {
+     "paymentVerified": true,
+     "depositMade": true,
+     "identityVerified": false,
+     "registeredAt": 1736683200,
+     "reviews": 6,
+     "rating": 4.96,
+     "completed": 7,
+     "country": "Kenya"
+    },
+    "key": "freelancer:40852352"
+   },
+   "queuedAt": 1796519281
+  }
+ ]
 }
