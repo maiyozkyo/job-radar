@@ -10402,3 +10402,5 @@
 2026-12-06T01:08Z run collect agy=alive queued=1 fallback=0/0 waiting=1 fresh=3 kept=1 night=0 held=0 boards=0 scored=0 unscored=0 alerts=0 sent=0 dropped: no stack keyword=1, block keyword=1 by source: freelancer[no stack keyword=1, block keyword=1]
 2026-12-06T01:08Z drop freelancer:40852353 no stack keyword | Expert Photoshop Editing for Social Media -- 2
 2026-12-06T01:08Z drop freelancer:40852351 block keyword: sales | Acquire Clients for Jumia Seller Services
+2026-12-06T01:10Z agyscore 1 - freelancer:40852352 wait=3m | TikTok Shop Indonesia Setup Expert | https://www.freelancer.com/projects/tiktok/TikTok-Shop-Indonesia-Setup-Expert
+2026-12-06T01:10Z run scored scores=1 known=1 unknown=0 candidates=0
