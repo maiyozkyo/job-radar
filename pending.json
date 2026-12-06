@@ -1,5 +1,49 @@
 {
  "note": "Freelancer jobs waiting for the agy first-pass score. Job data only.",
  "agyAliveAt": 1796560681,
- "jobs": []
+ "jobs": [
+  {
+   "job": {
+    "url": "https://www.freelancer.com/projects/photography/name-ORDRE-NATIONAL-DES-CHIRURGIENS",
+    "title": "IA name : ORDRE NATIONAL DES CHIRURGIENS-DENTISTES CONSEIL DÉPARTEMENTAL DU GARD IA address : MPLS - 85, allée N. Wiener 30035 Nîmes",
+    "description": "1. Site Visit & Photography:\nPhysically visit the institution and take at least 5 to 6  clear, geotagged photos of the institute's name board (captured from outside the building, and preferably inside too). Please use a geotagging app (e.g., GPS Map Camera: www.gpsmapcamera.com). Note: Geotagged photos are strictly mandatory in all scenarios.\n2. Form Completion:\nGet the official Verification Form filled out, signed, and officially stamped by the HR department or the relevant academic authority.\n3. Verifier Details:\nCollect the full details of the person verifying the document, including: Full Name, Designation, Department, and Official Contact Number/Email.\n4. Refusal Protocol:\nIn case of refusal to fill out the form, obtain a written refusal statement with an official stamp or signature as proof. Crucially, if they refuse to fill out the form, you must ask them to provide the official email address, full name, and designation of the authorized person or department who can provide the verification directly to our team. \n5. Address Not Found Protocol:\nIf the institution is not found at the given address, take 7–8 geotagged photos of the exact address (including left/right neighboring name boards) and record a short (10-15 second) video of the location. Additionally, gather details (name, business name, and contact) of a nearby business of at least two owner who can confirm whether the institution exists there or has relocated.\n6. Name Discrepancy Check:\nEnsure the name on the candidate's document matches the name on the institution's signboard. If there is a discrepancy, ask for the reason and request a one-line written explanation on the form or a copy of their Business Registration Certificate (BRC).\n7. On-Site Quality Check:\nBefore leaving the site, cross-check the completed form against the candidate's certificate. Ensure the start date, end date, and designation match exactly.\n8. Form Completeness:\nVerify that all fields on the verification form are properly filled out with no blanks.",
+    "budgetType": "fixed",
+    "budgetMinUsd": 10,
+    "budgetMaxUsd": 60,
+    "bidCount": 0,
+    "location": null,
+    "employmentType": null,
+    "postedAt": 1796561053,
+    "tags": [
+     "Photography",
+     "Project Management",
+     "Report Writing",
+     "Compliance",
+     "Customer Service",
+     "Documentation",
+     "Administrative Support",
+     "Data Collection",
+     "Field Research"
+    ],
+    "source": "freelancer",
+    "id": "40852992",
+    "avgBid": null,
+    "avgBidUsd": null,
+    "escrow": false,
+    "currency": null,
+    "client": {
+     "paymentVerified": true,
+     "depositMade": true,
+     "identityVerified": false,
+     "registeredAt": 1785758400,
+     "reviews": 46,
+     "rating": 4.99831016207082,
+     "completed": 49,
+     "country": "Pakistan"
+    },
+    "key": "freelancer:40852992"
+   },
+   "queuedAt": 1796561157
+  }
+ ]
 }

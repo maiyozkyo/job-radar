@@ -10863,3 +10863,8 @@
 2026-12-06T12:38Z run scored scores=1 known=1 unknown=0 candidates=0
 2026-12-06T12:40Z run poll agy=alive queued=0 fallback=0/0 waiting=0 fresh=22 kept=0 night=0 held=0 boards=0 scored=0 unscored=0 alerts=0 sent=0 dropped: location=15, no stack keyword=4, block keyword=3 by source: freelancer[no stack keyword=1] remoteok[block keyword=1] himalayas[location=15, no stack keyword=3, block keyword=2]
 2026-12-06T12:40Z drop freelancer:40852987 no stack keyword | Transcribe Historical Handwriting Exactly
+2026-12-06T12:45Z run collect agy=alive queued=1 fallback=0/0 waiting=1 fresh=5 kept=1 night=0 held=0 boards=0 scored=0 unscored=0 alerts=0 sent=0 dropped: client=2, block keyword=2 by source: freelancer[client=2, block keyword=2]
+2026-12-06T12:45Z drop freelancer:40852991 client: no deposit, new account | AI Training for Customer Service
+2026-12-06T12:45Z drop freelancer:40852994 client: no deposit, new account | Website Development Needed
+2026-12-06T12:45Z drop freelancer:40852993 block keyword: video editing | Clean YouTube Video Editing
+2026-12-06T12:45Z drop freelancer:40852990 block keyword: sales | Comercial remoto para concertar reuniones (software de control horario, España)
