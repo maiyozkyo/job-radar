@@ -1,5 +1,44 @@
 {
  "note": "Freelancer jobs waiting for the agy first-pass score. Job data only.",
  "agyAliveAt": 1796523121,
- "jobs": []
+ "jobs": [
+  {
+   "job": {
+    "url": "https://www.freelancer.com/projects/medical-writing/Licensed-Doctor-Note-for-Allergies",
+    "title": "Licensed Doctor Note for Allergies",
+    "description": "I already have documented medical diagnoses confirming that I am allergic to both corn and calcium hydroxide. What I need now is an official, employer-ready doctor’s note issued by a U.S.-licensed physician that clearly:\n\n• States the two confirmed allergies  \n• Explains how exposure in the current food-processing area aggravates my condition  \n• Recommends that I be reassigned away from that environment as a reasonable workplace accommodation\n\nI can supply previous test results and any supporting records you require. The finished note must be on your practice letterhead, dated, and signed with your full credentials and contact information so my HR department can verify it.\n\nPlease let me know the documentation you need from me, your expected turnaround time, and how you prefer to deliver the signed note (scanned PDF is fine).",
+    "budgetType": "fixed",
+    "budgetMinUsd": 30,
+    "budgetMaxUsd": 250,
+    "bidCount": 2,
+    "location": null,
+    "employmentType": null,
+    "postedAt": 1796523434,
+    "tags": [
+     "Medical Writing",
+     "Legal Writing",
+     "Documentation",
+     "Medical Research"
+    ],
+    "source": "freelancer",
+    "id": "40852390",
+    "avgBid": 92.5,
+    "avgBidUsd": 92.5,
+    "escrow": false,
+    "currency": null,
+    "client": {
+     "paymentVerified": true,
+     "depositMade": true,
+     "identityVerified": false,
+     "registeredAt": 1599566400,
+     "reviews": 3,
+     "rating": 5,
+     "completed": 3,
+     "country": "United States"
+    },
+    "key": "freelancer:40852390"
+   },
+   "queuedAt": 1796523483
+  }
+ ]
 }
