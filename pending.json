@@ -1,5 +1,54 @@
 {
  "note": "Freelancer jobs waiting for the agy first-pass score. Job data only.",
  "agyAliveAt": 1796520001,
- "jobs": []
+ "jobs": [
+  {
+   "job": {
+    "url": "https://www.freelancer.com/projects/account-management/Needed-Create-Outlook-Emails-eBay",
+    "title": "VA Needed: Create 10 Outlook Emails & 10 UK eBay Seller Accounts",
+    "description": "I need a reliable Virtual Assistant to set up email addresses and inboxes, and then create UK eBay Individual seller accounts for dropshipping stores.\n\nI’ll pass along the personal information I already have (personal name, store names, and UK address.\n\nYou’ll register new, unique email inboxes first (ideally Outlook), then use them to open the corresponding eBay UK accounts. Each eBay profile must be ready for me to step in and start listing—no pending verifications, holds, or welcome tasks left unfinished.\n\nTotal number required: 10\n\nYou will then walk me through anything that’s still missing so every account meets eBay’s verification requirements without hiccups.\n\nDeliverables  \n1. A spreadsheet with login credentials for each new email and its paired eBay UK account.  \n2. Confirmation that every eBay account is seller-ready.\n3. A brief handover note outlining any next steps I should know before listing my first items.  \n\nIf you’ve set up eBay seller accounts before and know the ins-and-outs of UK verification, this should be straightforward. Reliability and strict confidentiality are a must—these accounts will become the backbone of my online dropshipping stores and its storefront.",
+    "budgetType": "fixed",
+    "budgetMinUsd": 12.99,
+    "budgetMaxUsd": 25.98,
+    "bidCount": 4,
+    "location": null,
+    "employmentType": null,
+    "postedAt": 1796520402,
+    "tags": [
+     "Data Entry",
+     "Virtual Assistant",
+     "eBay",
+     "Email Marketing",
+     "Compliance",
+     "Email Handling",
+     "Account Management",
+     "Dropshipping"
+    ],
+    "source": "freelancer",
+    "id": "40852367",
+    "avgBid": 16.25,
+    "avgBidUsd": 21.11,
+    "escrow": false,
+    "currency": {
+     "code": "GBP",
+     "sign": "£",
+     "usdRate": 1.2991,
+     "min": 10,
+     "max": 20
+    },
+    "client": {
+     "paymentVerified": true,
+     "depositMade": true,
+     "identityVerified": false,
+     "registeredAt": 1786881600,
+     "reviews": 2,
+     "rating": 4.999999999999999,
+     "completed": 2,
+     "country": "United Kingdom"
+    },
+    "key": "freelancer:40852367"
+   },
+   "queuedAt": 1796520605
+  }
+ ]
 }
