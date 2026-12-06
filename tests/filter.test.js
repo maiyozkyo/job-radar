@@ -121,9 +121,9 @@ test('academic cheating and Freelancer PDF re-typing stay blocked', () => {
   assert.equal(keep(fl({ title: 'Data entry from PDF to Excel' })), false); // 'pdf to excel', Freelancer only
 });
 
-test('"data entry" in the title is scored, not blocked (đại ca 5/12), except on Freelancer (6/12)', () => {
+test('"data entry" in the title is scored, not blocked (đại ca 5/12), Freelancer too (6/12)', () => {
   assert.equal(keep(gen({ title: 'Excel data entry, 150 pages', tags: ['Excel'] })), true);
-  assert.equal(keep(fl({ title: 'Excel data entry, 150 pages', tags: ['Excel'] })), false);
+  assert.equal(keep(fl({ title: 'Excel data entry, 150 pages', tags: ['Excel'] })), true);
 });
 
 test('a "Data Entry" tag alone does not block Excel cleanup', () => {
@@ -369,7 +369,7 @@ test('Freelancer gate: only the proven stack, read from the title and skill tags
   for (const [title, tags] of [
     ['Python Scraper: Business Contacts', ['Python', 'Web Scraping']],
     ['WooCommerce Gift Booking Cart Setup', ['WordPress', 'WooCommerce']],
-    ['Translate app from English to Vietnamese', ['Translation']],
+    ['Translate website into Spanish', ['Translation']],
     ['Rewrite my CV', ['Resume Writing']],
     ['Node.js Role-Based Access Control', ['Node.js']],
     ['Build a dashboard', ['React.js']],
@@ -379,11 +379,14 @@ test('Freelancer gate: only the proven stack, read from the title and skill tags
   assert.equal(keep(gen({ title: 'Office helper', description: 'we use Shopify and ChatGPT' })), true);
 });
 
-test('Freelancer title blocks: data entry, Excel/VBA, PDF conversion, accounting, transcription, lead lists; a core stack word cancels them', () => {
-  for (const title of ['PDF Survey Data to CSV', 'Copy Company Info from PDFs', 'Recreate PDF Tables in Excel', 'Excel VBA Dual-View Dashboard',
-    'Extract Invoice Data to Spreadsheet', 'Multi-Period Ledger Reconciliation Cleanup', 'Audit Accounting Spreadsheet Formulas',
-    'Audio transcription', 'Build a lead list of retailers', 'Data entry for our CRM'])
+test('Freelancer title blocks: PDF conversion/re-typing, accounting, lead lists; a core stack word cancels them', () => {
+  for (const title of ['Copy Company Info from PDFs', 'Recreate PDF Tables in Excel',
+    'Multi-Period Ledger Reconciliation Cleanup', 'Audit Accounting Spreadsheet Formulas', 'Build a lead list of retailers'])
     assert.equal(keep(fl({ title, tags: ['Shopify'] })), false, title); // tag passes the stack gate; the title still blocks
+  // Reopened 6/12 (đại ca "mở lại data excel transcription"): data entry, Excel/VBA, spreadsheets, CSV, transcription.
+  for (const title of ['Excel VBA Dual-View Dashboard', 'Extract Invoice Data to Spreadsheet', 'Audio transcription, English podcast',
+    'Data entry for our CRM', 'Clean and merge CSV files', 'Google Sheets formulas', 'Translate app strings into Vietnamese'])
+    assert.equal(keep(fl({ title })), true, title);
   assert.equal(keep(fl({ title: 'Shopify product import from Excel' })), true);
   assert.equal(keep(fl({ title: 'C# Excel add-in bug fix' })), true);
   assert.equal(keep(fl({ title: 'Retype PDF pages', tags: ['Shopify'] })), false);
