@@ -26182,48 +26182,7 @@
   "freelancer:40853457": 1796588622,
   "wwr:https://weworkremotely.com/remote-jobs/elvoro-ai-creative-engineer-social-media": 1796588622
  },
- "pending": [
-  {
-   "url": "https://himalayas.app/companies/mercor/jobs/imaging-specialist-fully-remote-upto-130-hr-4827374020?utm_source=api",
-   "title": "Mercor: Imaging Specialist - Fully Remote | Upto $130/hr",
-   "description": "About the job\nMercor connects elite creative and technical talent with leading AI research labs. Headquartered in San Francisco, our investors include Benchmark, General Catalyst, Peter Thiel, Adam D'Angelo, Larry Summers, and Jack Dorsey.\nPosition: Domain Expert – Radiology (Visage 7 Research)\nType:Contract\nCompensation:$100–$130/hour\nLocation:Remote\nRole Responsibilities\nEvaluate patient/study records to ensure they reflect actual observations, not assumptions, especially on partial handoffs.\nGrade findings using structured tools like TI-RADS and O-RADS and record them with follow-up recommendations.\nDistinguish preliminary measurements/annotations from finalized report entries to maintain clarity in documentation.\nJudge the completeness of cases to ensure understanding and readiness for the next reviewer or sign-off.\nVerify that recorded outcomes are traceable and auditable, ensuring compliance with regulatory standards.\nQualifications\nMust-Have\nFrequent Visage 7 use — weekly or more — in your current or recent role.\n2+ years of professional experience in radiology, medical imaging, or a related clinical-imaging function.\nReflexive familiarity with structured reporting tools, measurement workflows, and preliminary-vs-final distinctions.\nRelevant clinical degree or certification (e.g., MD/DO with radiology board certification, ARRT for technologists) or equivalent hands-on PACS/imaging experience.\nApplication Process (Takes 20–30 mins to complete)\nUpload resume\nAI interview based on your resume\nSubmit form\nResources & Support\nFor details about the interview process and platform information, please check: \nFor any help or support, reach out to: \nPS: Our team reviews applications daily. Please complete your AI interview and application steps to be considered for this opportunity.\nOriginally posted on Himalayas",
-   "budgetType": "salary",
-   "budgetMinUsd": 100,
-   "budgetMaxUsd": 130,
-   "bidCount": null,
-   "location": "Albania, Algeria, Angola, Antigua and Barbuda, Argentina, Australia, Austria, Bahrain, Bangladesh, Belgium, Benin, Bolivia, Bosnia and Herzegovina, Botswana, Brazil, Brunei Darussalam, Bulgaria, Canada, Chile, Colombia, Costa Rica, Croatia, Cyprus, Czechia, Côte d'Ivoire, Denmark, Dominican Republic, Ecuador, Egypt, El Salvador, Estonia, Finland, France, Gabon, Gambia, Germany, Ghana, Greece, Guatemala, Guyana, Hungary, Iceland, India, Indonesia, Ireland, Israel, Italy, Jamaica, Japan, Jordan, Kuwait, Lao People's Democratic Republic, Latvia, Lithuania, Luxembourg, Madagascar, Malaysia, Malta, Mauritius, Mexico, Monaco, Mongolia, Morocco, Mozambique, Namibia, Nepal, Netherlands, New Zealand, Nigeria, North Macedonia, Norway, Oman, Panama, Paraguay, Peru, Philippines, Poland, Portugal, Qatar, Romania, Rwanda, Saint Lucia, San Marino, Saudi Arabia, Senegal, Serbia, Singapore, Slovakia, Slovenia, South Africa, South Korea, Spain, Sri Lanka, Sweden, Switzerland, Taiwan, Tanzania, Thailand, Trinidad and Tobago, Tunisia, Turkey, United Arab Emirates, United Kingdom, United States, Uruguay, Uzbekistan, Vietnam",
-   "employmentType": "Contractor",
-   "postedAt": 1796583092,
-   "tags": [
-    "Radiology",
-    "Medical-Imaging",
-    "Radiology-Specialists",
-    "Clinical-Imaging",
-    "Healthcare-Imaging"
-   ],
-   "source": "himalayas",
-   "id": "https://himalayas.app/companies/mercor/jobs/imaging-specialist-fully-remote-upto-130-hr-4827374020",
-   "key": "himalayas:https://himalayas.app/companies/mercor/jobs/imaging-specialist-fully-remote-upto-130-hr-4827374020"
-  },
-  {
-   "url": "https://weworkremotely.com/remote-jobs/elvoro-ai-creative-engineer-social-media?utm_source=rss&utm_medium=feed&utm_campaign=remote-back-end-programming-jobs",
-   "title": "Elvoro: AI Creative Engineer (Social Media)",
-   "description": "Headquarters: Elvoro\n    \nURL: https://elvoro.com/\nPython AI Creative Engineer (Social Media) – Elvoro Ltd\n \nEngagement: Project-based contract with planned expansion to Full-time\nLocation: Remote, Worldwide\nCompensation: To be agreed\n \nAbout & Mission\nElvoro is a founder-led AI social media marketing and advertising company. We are on an important mission to deliver the world’s best AI-native marketing solutions to our clients for remarkable business growth (without AI slop). The AI revolution has changed what’s possible and our proprietary system, built around 100+ API’s, makes it work. We are now looking for an expert engineer with exceptional creative taste to lead this system.\n \nResponsibilities\nLead the codebase and creative output of Elvoro’s proprietary social media engine\nTurn client briefs into large-scale short-form videos, carousels, static posts and ads\nUse your exceptional creative taste, knowledge on what type of content goes viral and converts well on social media, and large amounts of performance data to continuously, independently refine and improve the codebase to produce better content output.\nSchedule-post our high-quality content across numerous accounts using social media APIs\nCapture performance data via official APIs and use your creative taste and content conversion knowledge to refine content quality and test new creatives\nMaintain and extend the production codebase. Integrate numerous media and publishing APIs, test changes and monitor failures and cost per approved post\nFix weak creative hooks, ai slop and pacing and product inaccuracies. Turn successful results into reusable yet unique systems\nRefine, manage and improve our code pipelines that produce thousands of different social media posts using unique processes\n \nTech Stack Qualifications\nProfessional software engineering experience building and maintaining large production codebases.\nAdvanced Python\nREST API integrations OAuth 2.0 (eg: Anthropic, Runway, SpaceXSI, Instagram, ...)\nVideo, audio and image processing (FFmpeg, MoviePy, Pillow, ...)\nGoogle Cloud Storage (GCS)\nGit, GitHub, GitHub Actions\nPreferred: SQL, HTML/CSS, JavaScript (React)\n \nAI-Native Workflow Qualifications\nStrong prompt engineering skills. Proactively using AI for efficiency, speed, and quality. Agents such as: Claude Code, Cursor/xAI, Codex, etc.\nJudgment to manually review AI output and full accountability for all AI-generated code.\n \nBenefits\nYou get to lead Elvoro’s proprietary AI marketing engine and shape its technical and creative direction alongside the founder. An engineer previously working with Elvoro's founder has now gained a high-level job at Meta. Build a track record leading both engineering and creative production. You’ll lead campaigns for many established consumer brands and learn firsthand which creative decisions build brand awareness with hundreds of millions of views across social media and what turns attention into conversions such as sales and signups. The advantages of an ambitious, early stage startup: Work remotely from anywhere, at any time, on your own terms. Join a straightforward, no-nonsense environment focused on efficiency and results. Impact the world of marketing, get things done with the founder as your only approval point and see your ideas positively impact client campaigns. The codebase you are leading in this job has been built by engineers from TikTok and Stanford.\nTo apply: https://weworkremotely.com/remote-jobs/elvoro-ai-creative-engineer-social-media?utm_source=rss&utm_medium=feed&utm_campaign=remote-back-end-programming-jobs",
-   "budgetType": "salary",
-   "budgetMinUsd": null,
-   "budgetMaxUsd": null,
-   "bidCount": null,
-   "location": "Anywhere in the World",
-   "employmentType": null,
-   "postedAt": 1794960751,
-   "tags": [
-    "Back-End Programming"
-   ],
-   "source": "wwr",
-   "id": "https://weworkremotely.com/remote-jobs/elvoro-ai-creative-engineer-social-media",
-   "key": "wwr:https://weworkremotely.com/remote-jobs/elvoro-ai-creative-engineer-social-media"
-  }
- ],
+ "pending": [],
  "night": [],
  "nightAlerts": [],
  "clientDrops": {

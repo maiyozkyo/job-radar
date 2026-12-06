@@ -11196,3 +11196,6 @@
 2026-12-06T20:20Z drop freelancer:40853457 block keyword: sales | Cold Caller for Website Sales
 2026-12-06T20:23Z run poll quiet agy=alive queued=0 fallback=0/0 waiting=0 fresh=0 kept=0 night=0 held=0 boards=0 scored=0 unscored=0 alerts=0 sent=0
 2026-12-06T20:30Z run scored scores=0 known=0 unknown=0 candidates=0
+2026-12-06T20:36Z score 1 - himalayas:https://himalayas.app/companies/mercor/jobs/imaging-specialist-fully-remote-upto-130-hr-4827374020 | Mercor: Imaging Specialist - Fully Remote | Upto $130/hr | https://himalayas.app/companies/mercor/jobs/imaging-specialist-fully-remote-upto-130-hr-4827374020?utm_source=api
+2026-12-06T20:36Z score 3 - wwr:https://weworkremotely.com/remote-jobs/elvoro-ai-creative-engineer-social-media | Elvoro: AI Creative Engineer (Social Media) | https://weworkremotely.com/remote-jobs/elvoro-ai-creative-engineer-social-media?utm_source=rss&utm_medium=feed&utm_campaign=remote-back-end-programming-jobs
+2026-12-06T20:36Z run digest pending=2 alerts=0 sent=0
