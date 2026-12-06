@@ -1,48 +1,5 @@
 {
  "note": "Freelancer jobs waiting for the agy first-pass score. Job data only.",
- "agyAliveAt": 1796581321,
- "jobs": [
-  {
-   "job": {
-    "url": "https://www.freelancer.com/projects/mobile-app-testing/Google-Play-Closed-Testing-Support",
-    "title": "Google Play Closed Testing Support",
-    "description": "I need end-user testing for Android apps and games before publishing on the Google Play Store. The work should include running a closed test that meets our criteria and demonstrates that the app meets Google Play testing and policy requirements.\n\nPlease provide real-user testing evidence and support needed for a compliant Google Play closed testing process, so the apps can be prepared for publication.",
-    "budgetType": "fixed",
-    "budgetMinUsd": 10,
-    "budgetMaxUsd": 30,
-    "bidCount": 3,
-    "location": null,
-    "employmentType": null,
-    "postedAt": 1796581298,
-    "tags": [
-     "Mobile App Development",
-     "Android",
-     "Testing / QA",
-     "Software Testing",
-     "Mobile App Testing",
-     "Test Plan Writing",
-     "Mobile Development",
-     "User Experience Research"
-    ],
-    "source": "freelancer",
-    "id": "40853365",
-    "avgBid": 22,
-    "avgBidUsd": 22,
-    "escrow": false,
-    "currency": null,
-    "client": {
-     "paymentVerified": true,
-     "depositMade": true,
-     "identityVerified": true,
-     "registeredAt": 1556280000,
-     "reviews": 6,
-     "rating": 5,
-     "completed": 6,
-     "country": "Pakistan"
-    },
-    "key": "freelancer:40853365"
-   },
-   "queuedAt": 1796581377
-  }
- ]
+ "agyAliveAt": 1796581441,
+ "jobs": []
 }
