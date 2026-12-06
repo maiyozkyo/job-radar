@@ -1,5 +1,52 @@
 {
  "note": "Freelancer jobs waiting for the agy first-pass score. Job data only.",
  "agyAliveAt": 1796518081,
- "jobs": []
+ "jobs": [
+  {
+   "job": {
+    "url": "https://www.freelancer.com/projects/administrative-support/Australian-Event-Vendor-Opportunity",
+    "title": "Australian Event Vendor Opportunity Researcher",
+    "description": "Event Research & Vendor Application Coordinator – Remote, Long-Term\n\nWe are an established Australian food business operating multiple food stalls and participating in festivals, markets, major events and exhibitions across Australia.\n\nWe are looking for a reliable, proactive and highly organised freelancer to research upcoming events, identify food vendor opportunities and complete applications on behalf of our businesses.\n\nTarget Locations:\n\n* Melbourne and Regional Victoria\n* Sydney and Regional NSW\n* Adelaide and South Australia\n* Canberra and ACT\n\nKey Responsibilities:\n\n* Research upcoming events and food vendor opportunities daily.\n* Find open vendor applications and expressions of interest (EOIs).\n* Complete and submit applications for our various food stall brands.\n* Contact event organisers via email to enquire about vendor opportunities.\n* Follow up on submitted applications.\n* Identify annual events and monitor future application opening dates.\n* Maintain an organised spreadsheet containing event names, dates, locations, application links, vendor fees, deadlines, organiser contact details and application status.\n* Provide daily updates and weekly progress reports.\n* Ensure application deadlines are not missed.\n\nTypes of Events to Research:\n\n* Food and cultural festivals\n* Night markets and street festivals\n* Music festivals and concerts\n* Agricultural and Royal Shows\n* Christmas markets\n* Ramadan and multicultural festivals\n* Community and council events\n* Sporting events\n* Exhibitions and trade shows\n* Major public celebrations\n\nRequirements:\n\n* Excellent online research skills.\n* Strong written English and professional email communication.\n* Experience with Google Sheets or Microsoft Excel.\n* Excellent attention to detail.\n* Ability to work independently with minimal supervision.\n* Strong organisational and time management skills.\n* Experience researching Australian events is highly desirable.\n\nEmployment Details:\n\n* Fully remote position.\n* Flexible working hours.\n* Ongoing monthly contract.\n* Long-term opportunity for the right candidate.\n* Monthly payment $200-250\n\nHow to Apply:\n\nPlease provide:\n\n1. A brief introduction about yourself.\n2. Your relevant research or administrative experience.\n3. Three examples of upcoming Australian events currently accepting food vendor applications, including direct \n\nWe are looking for someone who takes initiative, delivers consistent results and actively finds new business opportunities rather than waitin",
+    "budgetType": "fixed",
+    "budgetMinUsd": 19.75,
+    "budgetMaxUsd": 164.55,
+    "bidCount": 17,
+    "location": null,
+    "employmentType": null,
+    "postedAt": 1796517992,
+    "tags": [
+     "Excel",
+     "Event Planning",
+     "Market Research",
+     "Internet Research",
+     "Google Sheets",
+     "Administrative Support"
+    ],
+    "source": "freelancer",
+    "id": "40852335",
+    "avgBid": 96.29411764705883,
+    "avgBidUsd": 63.38,
+    "escrow": false,
+    "currency": {
+     "code": "AUD",
+     "sign": "$",
+     "usdRate": 0.6582,
+     "min": 30,
+     "max": 250
+    },
+    "client": {
+     "paymentVerified": true,
+     "depositMade": true,
+     "identityVerified": false,
+     "registeredAt": 1786536000,
+     "reviews": 1,
+     "rating": 4.999999999999999,
+     "completed": 1,
+     "country": "Australia"
+    },
+    "key": "freelancer:40852335"
+   },
+   "queuedAt": 1796518317
+  }
+ ]
 }
