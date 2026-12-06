@@ -1,5 +1,54 @@
 {
  "note": "Freelancer jobs waiting for the agy first-pass score. Job data only.",
  "agyAliveAt": 1796517481,
- "jobs": []
+ "jobs": [
+  {
+   "job": {
+    "url": "https://www.freelancer.com/projects/human-resources/Remote-Working-Policy-Research-Report",
+    "title": "UK Remote Working Policy Research Report",
+    "description": "I need to do my project: \n\nYou are a policy researcher at the Chartered Institute of Personnel and Development (CIPD) in the UK. You have been requested to write a Research Policy Report contemplating homeworking/remote working for employees and employers.\n\nResearch Report Recommended Structure\n\nTitle Page\nExecutive Summary – synopsis of the policy brief (problem, policy options, recommendations; no more than 1-page long)\nIntroduction – introduce the aim of the report and offer a brief outline of how the aim will be achieved.\nMain body\nScope of the Problem in detail (importance, relevance, why should we care)\nResearch Approach (how the study was conducted)\nResearch Findings (e.g., extant studies, policy alternatives, critical analysis of each option).\nPolicy Recommendation(s)\nConclusion – briefly summarise the main point(s) of argument and critical analysis\nReference List – include all reference sources you have cited in the report\nAppendices\nAppendix 1 (if any)\nAppendix 2 (if any) …\n\nThis assignment is designed to assess the following module learning outcomes. Your submission will be marked using the Grading Criteria given in the section below.\n\nLO 1. Critique and apply approaches to people management in a variety of organisational contexts and/or international settings.\nLO 4. Promote an ethical, inclusive, innovative and supportive culture that generates continuous and responsible business improvement.\n\nYour submission will be graded according to the following criteria. The Canvas Assignment Tool (SpeedGrader) provides a Comment Area for each assignment. Please be aware that it is College policy that staff will not be actively engaging in conversations over matters of feedback and grades within SpeedGrader.\n\nIntroduction and problem statement (/10 marks)\nReading and critical understanding of theory and existing work (/30 marks)\nPolicy Analysis (/30 marks)\nDevelopment of insight (/20 marks)\nPresentation (format and style) (/10 marks)",
+    "budgetType": "fixed",
+    "budgetMinUsd": 23.15,
+    "budgetMaxUsd": 192.95,
+    "bidCount": 9,
+    "location": null,
+    "employmentType": null,
+    "postedAt": 1796517919,
+    "tags": [
+     "Research",
+     "Technical Writing",
+     "Report Writing",
+     "Human Resources",
+     "Research Writing",
+     "Content Writing",
+     "Academic Research",
+     "Content Development"
+    ],
+    "source": "freelancer",
+    "id": "40852334",
+    "avgBid": 50,
+    "avgBidUsd": 38.59,
+    "escrow": false,
+    "currency": {
+     "code": "SGD",
+     "sign": "$",
+     "usdRate": 0.771784,
+     "min": 30,
+     "max": 250
+    },
+    "client": {
+     "paymentVerified": true,
+     "depositMade": true,
+     "identityVerified": true,
+     "registeredAt": 1760616000,
+     "reviews": 1,
+     "rating": 5,
+     "completed": 2,
+     "country": "Singapore"
+    },
+    "key": "freelancer:40852334"
+   },
+   "queuedAt": 1796517958
+  }
+ ]
 }
