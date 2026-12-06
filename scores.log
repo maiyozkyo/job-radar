@@ -10439,3 +10439,5 @@
 2026-12-06T02:18Z drop freelancer:40852391 no stack keyword | Exact 100-Page PDF Conversion
 2026-12-06T02:20Z score 1 - himalayas:https://himalayas.app/companies/mercor/jobs/marketing-specialist-fully-remote-upto-160-hr | Mercor: Marketing Specialist - Fully Remote | Upto $160/hr | https://himalayas.app/companies/mercor/jobs/marketing-specialist-fully-remote-upto-160-hr?utm_source=api
 2026-12-06T02:20Z run poll agy=alive queued=0 fallback=0/0 waiting=1 fresh=21 kept=1 night=0 held=0 boards=1 scored=1 unscored=0 alerts=0 sent=0 dropped: location=14, block keyword=4, no stack keyword=2 by source: remoteok[block keyword=1] himalayas[location=14, block keyword=3, no stack keyword=2]
+2026-12-06T02:21Z agyscore 1 - freelancer:40852390 wait=4m | Licensed Doctor Note for Allergies | https://www.freelancer.com/projects/medical-writing/Licensed-Doctor-Note-for-Allergies
+2026-12-06T02:21Z run scored scores=1 known=1 unknown=0 candidates=0
