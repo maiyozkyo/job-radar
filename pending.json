@@ -1,5 +1,53 @@
 {
  "note": "Freelancer jobs waiting for the agy first-pass score. Job data only.",
  "agyAliveAt": 1796548201,
- "jobs": []
+ "jobs": [
+  {
+   "job": {
+    "url": "https://www.freelancer.com/projects/academic-writing/Textbook-HEALTH-NURSING-INFORMATICS-AND",
+    "title": "Textbook on HEALTH / NURSING INFORMATICS AND TECHNOLOGY",
+    "description": "I need writing and research support for a Textbook on HEALTH / NURSING INFORMATICS AND TECHNOLOGY as per Revised INC Syllbus focused on electronic health records and patient data.\n\nThe work should use credible, relevant sources and present the topic clearly in an organized academic format. Please ensure the final document includes well-supported analysis, accurate citations, and polished grammar.",
+    "budgetType": "fixed",
+    "budgetMinUsd": 6.45,
+    "budgetMaxUsd": 16.13,
+    "bidCount": 2,
+    "location": null,
+    "employmentType": null,
+    "postedAt": 1796548387,
+    "tags": [
+     "Research",
+     "Technical Writing",
+     "Research Writing",
+     "Medical Writing",
+     "Academic Writing",
+     "Health Care Management",
+     "Healthcare Education"
+    ],
+    "source": "freelancer",
+    "id": "40852782",
+    "avgBid": 1550,
+    "avgBidUsd": 16.67,
+    "escrow": false,
+    "currency": {
+     "code": "INR",
+     "sign": "₹",
+     "usdRate": 0.010755,
+     "min": 600,
+     "max": 1500
+    },
+    "client": {
+     "paymentVerified": true,
+     "depositMade": true,
+     "identityVerified": false,
+     "registeredAt": 1789300800,
+     "reviews": 0,
+     "rating": 0,
+     "completed": 0,
+     "country": "India"
+    },
+    "key": "freelancer:40852782"
+   },
+   "queuedAt": 1796548438
+  }
+ ]
 }
