@@ -1,45 +1,5 @@
 {
  "note": "Freelancer jobs waiting for the agy first-pass score. Job data only.",
- "agyAliveAt": 1796529121,
- "jobs": [
-  {
-   "job": {
-    "url": "https://www.freelancer.com/projects/chemical-engineering/Copolymer-Texture-Additive-Formulation",
-    "title": "Copolymer Texture Additive Formulation",
-    "description": "I need a reliable formulation for an inert copolymer additive that produces a decorative texture when dry added to a polyaspartic coating. \n\nWe are currently purchasing our decorative additives but would like to formulate and produce our own to increase flexibility and decrease warehouse storage requirements.\n\nDeliverables I will need from you:\n1. A complete lab recipe with raw material grades, weight percentages, and a concise set of processing steps (temperature, pH, order of addition).  \n2. A short rationale that ties the copolymer’s Tg, particle size, and morphology to the texture outcome.  \n3. Suggested letdown protocol for production-scale blending, including any dispersing agents or defoamers required.  \n4. Guidance on a simple QC test (e.g., drawdown height gauge) so my team can verify texture build before pilot trials.\n5. Direction and adaptation for scaling production.\n\nExperience with decorative coatings, rheology modifiers, or effect pigments will help you move quickly here.\n\nLet me know your estimated turnaround time for the lab recipe and any questions you need answered before you start.",
-    "budgetType": "fixed",
-    "budgetMinUsd": 250,
-    "budgetMaxUsd": 750,
-    "bidCount": 4,
-    "location": null,
-    "employmentType": null,
-    "postedAt": 1796529243,
-    "tags": [
-     "Chemical Engineering",
-     "Technical Documentation",
-     "Product Development",
-     "Process Engineering",
-     "Materials Science"
-    ],
-    "source": "freelancer",
-    "id": "40852446",
-    "avgBid": 528.75,
-    "avgBidUsd": 528.75,
-    "escrow": false,
-    "currency": null,
-    "client": {
-     "paymentVerified": true,
-     "depositMade": true,
-     "identityVerified": false,
-     "registeredAt": 1466596800,
-     "reviews": 2,
-     "rating": 4.94,
-     "completed": 3,
-     "country": "United States"
-    },
-    "key": "freelancer:40852446"
-   },
-   "queuedAt": 1796529476
-  }
- ]
+ "agyAliveAt": 1796529601,
+ "jobs": []
 }
