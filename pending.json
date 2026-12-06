@@ -1,55 +1,5 @@
 {
  "note": "Freelancer jobs waiting for the agy first-pass score. Job data only.",
- "agyAliveAt": 1796559962,
- "jobs": [
-  {
-   "job": {
-    "url": "https://www.freelancer.com/projects/keyword-research/SEO-GEO-AEO-for-TutorMitra",
-    "title": "SEO, GEO & AEO for TutorMitra",
-    "description": "I need a comprehensive SEO, GEO, and AEO strategy and execution plan for TutorMitra, an established website with approximately 8,000 indexed pages. The initial scope is to optimise 500 pages targeting around 1,000 keywords, with the primary goal of achieving higher rankings in Google search.\n\nPlease prioritise Pages for school subjects and classes, focusing on moderate- and difficult-competition keywords with a realistic path to top-10 Google positions. The work should include keyword mapping, on-page SEO improvements, technical SEO recommendations where needed, internal linking, content optimisation, and performance tracking.\n\nGEO and AEO should also help TutorMitra become more likely to be recommended by AI search tools such as ChatGPT and Gemini, particularly for Finding tutors by subject or class.\n\nIn your proposal, please share your monthly budget, expected timeline for ranking progress, your approach for the 500 pages, and examples of similar SEO results you have achieved.",
-    "budgetType": "fixed",
-    "budgetMinUsd": 6.45,
-    "budgetMaxUsd": 1075.5,
-    "bidCount": 10,
-    "location": null,
-    "employmentType": null,
-    "postedAt": 1796560505,
-    "tags": [
-     "SEO",
-     "Link Building",
-     "Marketing",
-     "SEO Auditing",
-     "Digital Marketing",
-     "Content Strategy",
-     "Keyword Research",
-     "Generative Engine Optimization (GEO)",
-     "Answer Engine Optimization (AEO)"
-    ],
-    "source": "freelancer",
-    "id": "40852986",
-    "avgBid": 20148.05,
-    "avgBidUsd": 216.69,
-    "escrow": false,
-    "currency": {
-     "code": "INR",
-     "sign": "₹",
-     "usdRate": 0.010755,
-     "min": 600,
-     "max": 100000
-    },
-    "client": {
-     "paymentVerified": true,
-     "depositMade": true,
-     "identityVerified": true,
-     "registeredAt": 1627732800,
-     "reviews": 13,
-     "rating": 5.000000000000002,
-     "completed": 13,
-     "country": "India"
-    },
-    "key": "freelancer:40852986"
-   },
-   "queuedAt": 1796560558
-  }
- ]
+ "agyAliveAt": 1796560681,
+ "jobs": []
 }
