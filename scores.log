@@ -10473,3 +10473,5 @@
 2026-12-06T03:28Z agyscore 1 0.5h freelancer:40852428 wait=3m | USA ONLY: test a $1.99 card subscription on our website (32 days, $15) | https://www.freelancer.com/projects/payment-processing/USA-ONLY-test-card-subscription
 2026-12-06T03:28Z run scored scores=1 known=1 unknown=0 candidates=0
 2026-12-06T03:31Z run collect agy=alive queued=1 fallback=0/0 waiting=1 fresh=1 kept=1 night=0 held=0 boards=0 scored=0 unscored=0 alerts=0 sent=0
+2026-12-06T03:34Z agyscore 1 0.5h freelancer:40852431 wait=3m | USA ONLY: test a $1.99 Google Play subscription on Android (32 days, $15) | https://www.freelancer.com/projects/mobile-app-testing/USA-ONLY-test-Google-Play
+2026-12-06T03:34Z run scored scores=1 known=1 unknown=0 candidates=0
