@@ -1,5 +1,53 @@
 {
  "note": "Freelancer jobs waiting for the agy first-pass score. Job data only.",
  "agyAliveAt": 1796584802,
- "jobs": []
+ "jobs": [
+  {
+   "job": {
+    "url": "https://www.freelancer.com/projects/audio-editing/Record-Supportive-Piano-Accompaniment",
+    "title": "Record Supportive Piano Accompaniment",
+    "description": "I need a simple and supportive piano accompaniment recorded for music I can send you. The accompaniment should be designed to play along with a singer and follow the provided music accurately.\n\nPlease deliver the completed recording as an audio file only.",
+    "budgetType": "fixed",
+    "budgetMinUsd": 25.97,
+    "budgetMaxUsd": 324.59,
+    "bidCount": 3,
+    "location": null,
+    "employmentType": null,
+    "postedAt": 1796585278,
+    "tags": [
+     "Audio Services",
+     "Music",
+     "Audio Production",
+     "Audio Editing",
+     "Sound Engineering",
+     "Music Production",
+     "Music Transcription"
+    ],
+    "source": "freelancer",
+    "id": "40853422",
+    "avgBid": 90,
+    "avgBidUsd": 116.85,
+    "escrow": false,
+    "currency": {
+     "code": "GBP",
+     "sign": "£",
+     "usdRate": 1.298355,
+     "min": 20,
+     "max": 250
+    },
+    "client": {
+     "paymentVerified": true,
+     "depositMade": true,
+     "identityVerified": false,
+     "registeredAt": 1796558400,
+     "reviews": 0,
+     "rating": 0,
+     "completed": 0,
+     "country": "United Kingdom"
+    },
+    "key": "freelancer:40853422"
+   },
+   "queuedAt": 1796585399
+  }
+ ]
 }
