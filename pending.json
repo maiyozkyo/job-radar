@@ -1,56 +1,5 @@
 {
  "note": "Freelancer jobs waiting for the agy first-pass score. Job data only.",
- "agyAliveAt": 1796535121,
- "jobs": [
-  {
-   "job": {
-    "url": "https://www.freelancer.com/projects/content-writing/Nationwide-SEO-via-Blog-Content",
-    "title": "Nationwide SEO via Blog Content -- Should show live results",
-    "description": "I want to turn my website into a steady source of online enquiries by publishing search-focused blog posts and supporting on-page tweaks that move the site onto page one across the whole country. The audience I am chasing is people already poised to buy, so every piece of content must target high-intent keywords, answer purchase-stage questions, and guide readers straight into my funnel.\n\nProven success is essential—please be ready to show live ranking examples or analytics from past campaigns that demonstrate real, measurable lifts in organic traffic and conversions.\n\nScope of work\n• Research and agree on a shortlist of commercial-intent keywords with national reach.  \n• Build a content calendar and deliver regular, optimised blog articles (length and cadence we’ll finalise together).  \n• Handle internal linking, meta data, schema markup, and any supporting on-page adjustments needed to push each article quickly into Google’s index.  \n• Provide monthly performance snapshots showing ranking movement, clicks, and enquiry growth tied to the new content.\n\nAcceptance criteria\nThe project is considered on track when the first wave of agreed keywords begin climbing into the top 20 within the expected time frame and we can trace a lift in qualified enquiries that matches the traffic reports you provide.\n\nIf this is the kind of campaign you have already executed successfully, I’m ready to get started.",
-    "budgetType": "fixed",
-    "budgetMinUsd": 16.13,
-    "budgetMaxUsd": 134.44,
-    "bidCount": 5,
-    "location": null,
-    "employmentType": null,
-    "postedAt": 1796535362,
-    "tags": [
-     "Internet Marketing",
-     "SEO",
-     "Link Building",
-     "Marketing",
-     "Analytics",
-     "Content Writing",
-     "Digital Marketing",
-     "Content Marketing",
-     "Blog Writing",
-     "Keyword Research"
-    ],
-    "source": "freelancer",
-    "id": "40852535",
-    "avgBid": 4557.6,
-    "avgBidUsd": 49.02,
-    "escrow": false,
-    "currency": {
-     "code": "INR",
-     "sign": "₹",
-     "usdRate": 0.010755,
-     "min": 1500,
-     "max": 12500
-    },
-    "client": {
-     "paymentVerified": true,
-     "depositMade": true,
-     "identityVerified": false,
-     "registeredAt": 1767787200,
-     "reviews": 0,
-     "rating": 0,
-     "completed": 0,
-     "country": "India"
-    },
-    "key": "freelancer:40852535"
-   },
-   "queuedAt": 1796535416
-  }
- ]
+ "agyAliveAt": 1796535481,
+ "jobs": []
 }
