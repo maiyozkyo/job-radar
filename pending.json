@@ -1,5 +1,50 @@
 {
  "note": "Freelancer jobs waiting for the agy first-pass score. Job data only.",
  "agyAliveAt": 1796586722,
- "jobs": []
+ "jobs": [
+  {
+   "job": {
+    "url": "https://www.freelancer.com/projects/data-entry/Remote-Device-Testing-Assistants-Needed-40853452",
+    "title": "Remote Device Testing Assistants Needed -- 3",
+    "description": "# Remote Device Testing Assistant\n\n**Job Type:** Freelance / Part-Time  \n**Work Arrangement:** Remote  \n**Experience Level:** Entry-Level\n\n### Job Description\n\nI'm looking for reliable individuals who can help test basic computer functions and electronic devices from their homes.\n\nThis is a simple remote task that does not require specialized technical knowledge or professional IT experience. You will follow straightforward instructions and report your observations.\n\n### Responsibilities\n- Check basic computer and device functionality.\n- Test whether devices operate as expected.\n- Follow simple testing instructions.\n- Report any issues or unusual behavior.\n- Provide brief feedback about your testing experience.\n\n### Requirements\n- Access to a computer and a stable internet connection.\n- Basic familiarity with using computers and electronic devices.\n- Ability to follow instructions carefully.\n- Good communication and attention to detail.\n- No professional technical experience required.\n\n### Payment\nCompensation will be discussed and agreed upon before the work begins.\n\n### How to Apply\nPlease submit a short introduction describing your experience using computers and electronic devices, along with your availability.\n\nI look forward to working with reliable freelancers!\n\nApplicant Location: United States only. Applicants must currently reside in the United States.",
+    "budgetType": "fixed",
+    "budgetMinUsd": 250,
+    "budgetMaxUsd": 750,
+    "bidCount": 8,
+    "location": null,
+    "employmentType": null,
+    "postedAt": 1796586887,
+    "tags": [
+     "Data Entry",
+     "Testing / QA",
+     "Virtual Assistant",
+     "Business Plans",
+     "Software Testing",
+     "Word",
+     "Business Coaching",
+     "Virtualization",
+     "AI Assisted Research",
+     "Executive Assistant"
+    ],
+    "source": "freelancer",
+    "id": "40853452",
+    "avgBid": 381.875,
+    "avgBidUsd": 381.88,
+    "escrow": false,
+    "currency": null,
+    "client": {
+     "paymentVerified": true,
+     "depositMade": false,
+     "identityVerified": false,
+     "registeredAt": 1794484800,
+     "reviews": 0,
+     "rating": 0,
+     "completed": 0,
+     "country": "United States"
+    },
+    "key": "freelancer:40853452"
+   },
+   "queuedAt": 1796587076
+  }
+ ]
 }
