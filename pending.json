@@ -1,5 +1,46 @@
 {
  "note": "Freelancer jobs waiting for the agy first-pass score. Job data only.",
  "agyAliveAt": 1796528041,
- "jobs": []
+ "jobs": [
+  {
+   "job": {
+    "url": "https://www.freelancer.com/projects/ios/USA-ONLY-test-App-Store",
+    "title": "USA ONLY: test a $1.99 App Store subscription on iPhone (32 days, $15)",
+    "description": "USA ONLY: test a $1.99 App Store subscription on iPhone (32 days, $15 fixed)\n\nMUST (bids that don't meet both will be declined):\n1. You are PHYSICALLY IN THE USA right now (no VPN, no travel, no friend/proxy).\n2. You have your OWN iPhone with a US Apple ID and a US payment method on it.\n\nWhat you'll do:\nDay 0 (~15 min): Install our iPhone app from the App Store, sign up with a new email, and buy the cheapest monthly plan (~$1.99) with Apple in-app purchase. Send screenshots of the success screen, the active plan with its renewal date, and the Apple receipt email.\nDay 31-32 (~10 min): Don't cancel before the renewal. Screenshot the second charge from your Apple purchase history. Then cancel in iPhone Settings > your name > Subscriptions, and screenshot the confirmation. (Apple doesn't let us refund you; the $15 already covers both charges.)\n\nPay: $15 fixed. It covers both subscription charges. Two milestones: $7.50 after Day 0, $7.50 after Day 32. Links are shared after hiring.\n\nIn your bid: confirm you are in the USA now, that your Apple ID is a US account, and that you'll be available on days 31-32.",
+    "budgetType": "fixed",
+    "budgetMinUsd": 14,
+    "budgetMaxUsd": 15,
+    "bidCount": 1,
+    "location": null,
+    "employmentType": null,
+    "postedAt": 1796527985,
+    "tags": [
+     "iPhone",
+     "Testing / QA",
+     "Software Testing",
+     "Mobile App Testing",
+     "Payment Processing",
+     "iOS"
+    ],
+    "source": "freelancer",
+    "id": "40852434",
+    "avgBid": 15,
+    "avgBidUsd": 15,
+    "escrow": false,
+    "currency": null,
+    "client": {
+     "paymentVerified": true,
+     "depositMade": true,
+     "identityVerified": false,
+     "registeredAt": 1533470400,
+     "reviews": 5,
+     "rating": 5,
+     "completed": 6,
+     "country": "India"
+    },
+    "key": "freelancer:40852434"
+   },
+   "queuedAt": 1796528340
+  }
+ ]
 }
