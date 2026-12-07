@@ -1,5 +1,54 @@
 {
  "note": "Freelancer jobs waiting for the agy first-pass score. Job data only.",
  "agyAliveAt": 1796612041,
- "jobs": []
+ "jobs": [
+  {
+   "job": {
+    "url": "https://www.freelancer.com/projects/administrative-support/Remote-Clinic-Administration-Support",
+    "title": "Remote Clinic Administration Support",
+    "description": "Remote Administration Contractor | DOCTOR SHAMMI | Melbourne, Australia\n\nAbout the business\n\nDOCTOR SHAMMI is a luxury dermatology clinic based in Melbourne, Australia. We are seeking a reliable, professional administration contractor to provide ongoing remote support to our Australian-based team.\n\nThe engagement is for 20 hours per week, structured as four five-hour shifts across Monday, Tuesday, Wednesday and Friday.\n\nYou may choose to commence your shift at either 9:00 am or 10:00 am Australian Eastern Standard Time (AEST), subject to agreeing on your preferred schedule in advance.\n\n\nYour responsibilities will include:\n\nClient bookings and administration\n- Emailing clients regarding upcoming appointments.\n- Scheduling, rescheduling and cancelling appointments.\n- Collecting client details and creating new client profiles.\n- Responding to website enquiries and direct messages.\n- Managing general email enquiries and ensuring timely follow-up.\n\nClient enquiries and service knowledge\n- Responding to enquiries about treatment pricing, services and appointment requirements.\n- Explaining how our treatments and technologies work, their intended applications and suitability.\n- Providing accurate information about our devices, treatment protocols and pricing.\n- Escalating clinical questions relating to medications, prescribed devices, treatment side effects or medical concerns to the appropriate member of our Australian-based team.\n\nBooking conversion\n- Supporting the conversion of enquiries into confirmed appointments.\n- Developing a sound understanding of our services, technologies, pricing and intended client demographic.\n- Communicating confidently and professionally with prospective and existing clients.\n\nService expectations\n\nThe nature of our clinic requires a high standard of client service, attention to detail and professionalism.\n\nWe have clear expectations around how clients are communicated with. Casual or overly familiar language, rude or dismissive responses, and unnecessary delays are not acceptable.\n\nPrompt responses, clear communication (written and spoken- english) and a professional manner are essential. You will be representing a premium Australian medical clinic and must maintain the standard of service our clients expect.\n\nTraining and support\n\nYou will work alongside our Australian-based team and receive remote training to familiarise yourself with our systems, processes, services and client communication standards.\n\nOngoing guidance and sup",
+    "budgetType": "hourly",
+    "budgetMinUsd": 9.86,
+    "budgetMaxUsd": 16.44,
+    "bidCount": 7,
+    "location": null,
+    "employmentType": null,
+    "postedAt": 1796612143,
+    "tags": [
+     "Data Entry",
+     "Training",
+     "Customer Service",
+     "Time Management",
+     "Email Handling",
+     "Administrative Support",
+     "Appointment Setting",
+     "Privacy Compliance"
+    ],
+    "source": "freelancer",
+    "id": "40853827",
+    "avgBid": 22.857142857142858,
+    "avgBidUsd": 15.03,
+    "escrow": false,
+    "currency": {
+     "code": "AUD",
+     "sign": "$",
+     "usdRate": 0.657475,
+     "min": 15,
+     "max": 25
+    },
+    "client": {
+     "paymentVerified": true,
+     "depositMade": true,
+     "identityVerified": false,
+     "registeredAt": 1785240000,
+     "reviews": 2,
+     "rating": 5,
+     "completed": 2,
+     "country": "Australia"
+    },
+    "key": "freelancer:40853827"
+   },
+   "queuedAt": 1796612277
+  }
+ ]
 }
