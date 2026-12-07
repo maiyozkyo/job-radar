@@ -11352,3 +11352,7 @@
 2026-12-07T00:40Z drop freelancer:40853678 not in Freelancer stack | Canva Presentation and Flyer Refresh
 2026-12-07T00:42Z run scored scores=0 known=0 unknown=0 candidates=0
 2026-12-07T00:52Z run scored scores=0 known=0 unknown=0 candidates=0
+2026-12-07T01:00Z run poll agy=alive queued=0 fallback=0/0 waiting=0 fresh=24 kept=0 night=0 held=0 boards=0 scored=0 unscored=0 alerts=0 sent=0 dropped: location=12, no stack keyword=6, block keyword=4, too many bids=1, not in Freelancer stack=1 by source: freelancer[too many bids=1, block keyword=1, not in Freelancer stack=1] remoteok[location=1] himalayas[location=11, no stack keyword=6, block keyword=3]
+2026-12-07T01:00Z drop freelancer:40853692 too many bids | LLM Prompt Engineering Technical Writer
+2026-12-07T01:00Z drop freelancer:40853693 block keyword: sales | Remote Revenue Generation & Sales Representative – Canadian Market
+2026-12-07T01:00Z drop freelancer:40853697 not in Freelancer stack | Private Finland Prototype Phase 1
