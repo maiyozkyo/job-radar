@@ -11487,3 +11487,5 @@
 2026-12-07T04:28Z run collect agy=alive queued=1 fallback=0/0 waiting=1 fresh=3 kept=1 night=0 held=0 boards=0 scored=0 unscored=0 alerts=0 sent=0 dropped: client=1, not in Freelancer stack=1 by source: freelancer[client=1, not in Freelancer stack=1]
 2026-12-07T04:28Z drop freelancer:40851562 client: no deposit, new account | Tulis Balasan Chat Akrab
 2026-12-07T04:28Z drop freelancer:40853929 not in Freelancer stack | Fun Picture Book Adventure
+2026-12-07T04:30Z agyscore 2 - freelancer:40853934 wait=2m | Personal Review Management Support | https://www.freelancer.com/projects/social-media-management/Personal-Review-Management-Support
+2026-12-07T04:30Z run scored scores=1 known=1 unknown=0 candidates=0

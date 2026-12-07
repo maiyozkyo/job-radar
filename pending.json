@@ -1,48 +1,5 @@
 {
  "note": "Freelancer jobs waiting for the agy first-pass score. Job data only.",
- "agyAliveAt": 1796617442,
- "jobs": [
-  {
-   "job": {
-    "url": "https://www.freelancer.com/projects/social-media-management/Personal-Review-Management-Support",
-    "title": "Personal Review Management Support",
-    "description": "Project Description\n\nI'm looking for an experienced virtual assistant to help with online review and comment management.\n\nResponsibilities:\n- Research relevant websites and online platforms.\n- Identify opportunities for legitimate customer feedback and engagement.\n- Publish comments based on genuine experiences and authorized content.\n- Organize and track published content.\n- Follow each platform's policies and guidelines.\n- Provide links and screenshots confirming completed work.\nRequirements:\n- Experience with online reputation management.\n- Excellent written English.\n- Familiarity with Google and social media platforms.\n- No fake reviews, misleading identities, purchased engagement, or spam.\nDeliverables: A report documenting completed, policy-compliant online engagement.",
-    "budgetType": "fixed",
-    "budgetMinUsd": 30,
-    "budgetMaxUsd": 250,
-    "bidCount": 10,
-    "location": null,
-    "employmentType": null,
-    "postedAt": 1796617685,
-    "tags": [
-     "Data Entry",
-     "Research",
-     "Report Writing",
-     "Virtual Assistant",
-     "Customer Service",
-     "Internet Research",
-     "Social Media Management",
-     "Content Creation"
-    ],
-    "source": "freelancer",
-    "id": "40853934",
-    "avgBid": 96.5,
-    "avgBidUsd": 96.5,
-    "escrow": false,
-    "currency": null,
-    "client": {
-     "paymentVerified": true,
-     "depositMade": true,
-     "identityVerified": true,
-     "registeredAt": 1534075200,
-     "reviews": 10,
-     "rating": 5,
-     "completed": 12,
-     "country": "United States"
-    },
-    "key": "freelancer:40853934"
-   },
-   "queuedAt": 1796617737
-  }
- ]
+ "agyAliveAt": 1796617802,
+ "jobs": []
 }
