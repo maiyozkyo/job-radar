@@ -11757,3 +11757,20 @@
 2026-12-07T09:44Z run scored scores=0 known=0 unknown=0 candidates=0
 2026-12-07T09:53Z run digest pending=0 sent=0
 2026-12-07T09:54Z run scored scores=0 known=0 unknown=0 candidates=0
+2026-12-07T10:00Z score 1 - vlance:95017 | Tuyển dụng Telesale/ chăm sóc khách hàng cho Bank | https://www.vlance.vn/viec-freelance/tuyen-dung-telesale-cham-soc-khach-hang-cho-bank
+2026-12-07T10:00Z run poll agy=alive queued=0 fallback=0/0 waiting=0 fresh=36 kept=1 night=0 held=0 boards=0 scored=1 unscored=0 alerts=0 sent=0 dropped: block keyword=11, location=9, not in Freelancer stack=6, no stack keyword=6, too many bids=1, hourly below floor=1, client=1 by source: freelancer[block keyword=6, not in Freelancer stack=6, too many bids=1, hourly below floor=1, client=1] himalayas[location=9, no stack keyword=6, block keyword=5]
+2026-12-07T10:00Z drop freelancer:40854401 too many bids | Creating Chatbot for Hotel
+2026-12-07T10:00Z drop freelancer:40854394 hourly below floor | Senior-Friendly AI Computer Assistant
+2026-12-07T10:00Z drop freelancer:40854397 block keyword: verification | Site Verification in Dongguan, Guangdong, China -- 2
+2026-12-07T10:00Z drop freelancer:40854405 client: no deposit, new account | Review Arabic Academic Writing
+2026-12-07T10:00Z drop freelancer:40854386 block keyword: video editing | Custom Wedding Projection Mapping Experience
+2026-12-07T10:00Z drop freelancer:40854400 not in Freelancer stack | Fashion Dropshipping Website Development
+2026-12-07T10:00Z drop freelancer:40854410 not in Freelancer stack | Migrate WordPress Site to New Hosting
+2026-12-07T10:00Z drop freelancer:40854406 block keyword: autocad | Residential Construction Drawings
+2026-12-07T10:00Z drop freelancer:40854404 block keyword: autocad | Geodome Support Deck plan and footing
+2026-12-07T10:00Z drop freelancer:40854403 not in Freelancer stack | Convert Complex PDF to Word
+2026-12-07T10:00Z drop freelancer:40854402 not in Freelancer stack | Build Instagram Affiliate Media Kit
+2026-12-07T10:00Z drop freelancer:40854399 block keyword: pdf to word | Convert PDF to Word
+2026-12-07T10:00Z drop freelancer:40854393 not in Freelancer stack | Arabic Spelling and Grammar Revi
+2026-12-07T10:00Z drop freelancer:40854391 not in Freelancer stack | Customer Support
+2026-12-07T10:00Z drop freelancer:40854392 block keyword: verification | Accurate Handwriting to Word Conversion
