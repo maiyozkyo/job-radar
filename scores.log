@@ -12074,3 +12074,19 @@
 2026-12-07T16:02Z run collect agy=alive queued=0 fallback=0/0 waiting=1 fresh=2 kept=0 night=0 held=0 boards=0 scored=0 unscored=0 alerts=0 sent=0 dropped: block keyword=1, not in Freelancer stack=1 by source: freelancer[block keyword=1, not in Freelancer stack=1]
 2026-12-07T16:02Z drop freelancer:40854888 block keyword: data annotation | Collect Daily US Weather Reports
 2026-12-07T16:02Z drop freelancer:40854886 not in Freelancer stack | Academic Paper Proofreading
+2026-12-07T16:20Z score 2 - freelancer:40854880 | Pre-Employment Vetting Project - Belgrade, Serbia | https://www.freelancer.com/projects/background-research/Pre-Employment-Vetting-Project-Belgrade
+2026-12-07T16:20Z run poll agy=down queued=0 fallback=1/1 waiting=0 fresh=14 kept=0 night=0 held=0 boards=0 scored=1 unscored=0 alerts=0 sent=0 dropped: not in Freelancer stack=8, block keyword=6 by source: freelancer[not in Freelancer stack=8, block keyword=6]
+2026-12-07T16:20Z drop freelancer:40854897 block keyword: video editing | Automated AI Instagram Reel Profile
+2026-12-07T16:20Z drop freelancer:40854891 not in Freelancer stack | Create 30 Proxelion LinkedIn Posts
+2026-12-07T16:20Z drop freelancer:40854854 not in Freelancer stack | Long-Term Tech Research Assistant
+2026-12-07T16:20Z drop freelancer:40854898 not in Freelancer stack | Tech Media Feature Writing
+2026-12-07T16:20Z drop freelancer:40854907 not in Freelancer stack | GX3 Fault Diagnosis Specialist
+2026-12-07T16:20Z drop freelancer:40854608 block keyword: video editing | Edit Engaging Social Media Videos
+2026-12-07T16:20Z drop freelancer:40854909 block keyword: solidworks | Long-Term SolidWorks Furniture Designer (Egypt-based)
+2026-12-07T16:20Z drop freelancer:40854908 block keyword: casino | Seeking a Junior Marketing Strategist for an Online Casino Platform
+2026-12-07T16:20Z drop freelancer:40854904 block keyword: video editing | Malayalam Resort Offer Reel
+2026-12-07T16:20Z drop freelancer:40854903 not in Freelancer stack | Digital Corporate Furniture Catalogs
+2026-12-07T16:20Z drop freelancer:40854902 block keyword: verification | Verification Support in Germany
+2026-12-07T16:20Z drop freelancer:40854901 not in Freelancer stack | Native Greek Voice Recording Task 3
+2026-12-07T16:20Z drop freelancer:40854896 not in Freelancer stack | Native Greek Voice Recording Task -- 2
+2026-12-07T16:20Z drop freelancer:40854893 not in Freelancer stack | Boost Local Remapping Business

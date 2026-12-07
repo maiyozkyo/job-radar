@@ -1,49 +1,5 @@
 {
  "note": "Freelancer jobs waiting for the agy first-pass score. Job data only.",
  "agyAliveAt": 1796658481,
- "jobs": [
-  {
-   "job": {
-    "url": "https://www.freelancer.com/projects/background-research/Pre-Employment-Vetting-Project-Belgrade",
-    "title": "Pre-Employment Vetting Project - Belgrade, Serbia",
-    "description": "I need employment verification completed for a candidate based in Belgrade, Serbia. Please conduct the necessary checks to confirm the candidate’s stated employment history and provide a clear, reliable verification report with supporting evidence where available.\n\nThe final deliverable should summarize the verified employment details, the verification method used, and any discrepancies or unavailable information.",
-    "budgetType": "fixed",
-    "budgetMinUsd": 10,
-    "budgetMaxUsd": 50,
-    "bidCount": 0,
-    "location": null,
-    "employmentType": null,
-    "postedAt": 1796659065,
-    "tags": [
-     "Photography",
-     "Data Entry",
-     "Report Writing",
-     "Phone Support",
-     "Documentation",
-     "Administrative Support",
-     "Data Collection",
-     "Data Management",
-     "Background Research"
-    ],
-    "source": "freelancer",
-    "id": "40854880",
-    "avgBid": null,
-    "avgBidUsd": null,
-    "escrow": false,
-    "currency": null,
-    "client": {
-     "paymentVerified": true,
-     "depositMade": true,
-     "identityVerified": true,
-     "registeredAt": 1649246400,
-     "reviews": 64,
-     "rating": 4.947503201024328,
-     "completed": 70,
-     "country": "Pakistan"
-    },
-    "key": "freelancer:40854880"
-   },
-   "queuedAt": 1796659255
-  }
- ]
+ "jobs": []
 }
