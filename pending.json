@@ -1,54 +1,5 @@
 {
  "note": "Freelancer jobs waiting for the agy first-pass score. Job data only.",
- "agyAliveAt": 1796638561,
- "jobs": [
-  {
-   "job": {
-    "url": "https://www.freelancer.com/projects/blockchain/Multi-Network-Test-Token-Software",
-    "title": "Multi-Network Test Token Software",
-    "description": "I need software for legitimate testing on blockchain test networks, supporting ERC20, TRC20, and BEP20 test tokens.\n\nThe software should let me create, send, split, track, and set an expiry date for test tokens, with configurable validity of up to 365 days. It should support high-volume test transactions, wallet-to-wallet transfers, external test wallet compatibility, and multi-network deployment and management.\n\nKey functionality should include transaction history, tracking, and verification, along with flexible test-token generation and denomination splitting. The system should be designed to work with compatible cryptocurrency and trading platforms only where their test-asset acceptance policies allow it.\n\nPlease provide a secure, user-friendly solution with clear support for managing ERC20, TRC20, and BEP20 test tokens across the relevant test environments.",
-    "budgetType": "fixed",
-    "budgetMinUsd": 134.78,
-    "budgetMaxUsd": 404.33,
-    "bidCount": 3,
-    "location": null,
-    "employmentType": null,
-    "postedAt": 1796638554,
-    "tags": [
-     "Testing / QA",
-     "Software Architecture",
-     "Software Testing",
-     "Test Automation",
-     "Blockchain",
-     "Ethereum",
-     "Smart Contracts",
-     "Cryptocurrency"
-    ],
-    "source": "freelancer",
-    "id": "40854428",
-    "avgBid": 20846.666666666668,
-    "avgBidUsd": 224.77,
-    "escrow": false,
-    "currency": {
-     "code": "INR",
-     "sign": "₹",
-     "usdRate": 0.010782,
-     "min": 12500,
-     "max": 37500
-    },
-    "client": {
-     "paymentVerified": true,
-     "depositMade": true,
-     "identityVerified": false,
-     "registeredAt": 1772539200,
-     "reviews": 1,
-     "rating": 5,
-     "completed": 1,
-     "country": "India"
-    },
-    "key": "freelancer:40854428"
-   },
-   "queuedAt": 1796638674
-  }
- ]
+ "agyAliveAt": 1796638801,
+ "jobs": []
 }
