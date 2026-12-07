@@ -12006,3 +12006,9 @@
 2026-12-07T15:00Z drop freelancer:40854786 not in Freelancer stack | Conversion-Focused Website Design
 2026-12-07T15:01Z run collect agy=alive queued=0 fallback=0/0 waiting=0 fresh=0 kept=0 night=0 held=0 boards=0 scored=0 unscored=0 alerts=0 sent=0
 2026-12-07T15:06Z run scored scores=0 known=0 unknown=0 candidates=0
+2026-12-07T15:06Z run collect agy=alive queued=1 fallback=0/0 waiting=1 fresh=6 kept=1 night=0 held=0 boards=0 scored=0 unscored=0 alerts=0 sent=0 dropped: not in Freelancer stack=4, block keyword=1 by source: freelancer[not in Freelancer stack=4, block keyword=1]
+2026-12-07T15:06Z drop freelancer:40854814 not in Freelancer stack | U.S. Developer for AI Project Partnership
+2026-12-07T15:06Z drop freelancer:40854811 not in Freelancer stack | Urgent WordPress Hack Recovery Needed
+2026-12-07T15:06Z drop freelancer:40854812 not in Freelancer stack | Engaging Social Media Copywriting
+2026-12-07T15:06Z drop freelancer:40854813 block keyword: autocad | Complete Luxury House Design – Architectural, Structural, MEP, Plumbing & 3D Vis
+2026-12-07T15:06Z drop freelancer:40854807 not in Freelancer stack | Estate Agency Marketing Campaign
