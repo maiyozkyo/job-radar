@@ -1,50 +1,5 @@
 {
  "note": "Freelancer jobs waiting for the agy first-pass score. Job data only.",
- "agyAliveAt": 1796657881,
- "jobs": [
-  {
-   "job": {
-    "url": "https://www.freelancer.com/projects/social-media-management/Based-Operation-Support-Specialist-40854860",
-    "title": "US-Based Operation Support Specialist -- 2",
-    "description": "I’m looking for a dependable U.S.-based virtual assistant to keep our hiring pipeline moving smoothly. Each week you’ll take the job ad copy I provide and publish it on Indeed, ZipRecruiter, LinkedIn, and Facebook. When candidates reply with a quick question or send a résumé, you’ll either forward the message to me or send a brief, pre-approved response, then note the exchange in our shared tracker so I always know what’s happening. A short end-of-day update—sometimes just a sentence or two—is all I need to stay in the loop.\n\nBecause you’ll be the public face of these postings, U.S. citizenship and a professional online presence are essential. If you’re already active on the major platforms, enjoy light, repetitive tasks, and can spare 5–10 flexible hours a week, this will be an easy, long-term fit. Reliability, a friendly tone, and quick turnaround are more important to me than deep recruiting experience.\n\nSound good? Drop me a brief introduction and attach your résumé so we can start building a steady working relationship.",
-    "budgetType": "hourly",
-    "budgetMinUsd": 5,
-    "budgetMaxUsd": 40,
-    "bidCount": 3,
-    "location": null,
-    "employmentType": null,
-    "postedAt": 1796658294,
-    "tags": [
-     "Project Management",
-     "Data Entry",
-     "Customer Support",
-     "Virtual Assistant",
-     "Recruitment",
-     "Content Writing",
-     "Customer Service",
-     "Email Handling",
-     "Social Media Management",
-     "Administrative Support"
-    ],
-    "source": "freelancer",
-    "id": "40854860",
-    "avgBid": 28.333333333333332,
-    "avgBidUsd": 28.33,
-    "escrow": false,
-    "currency": null,
-    "client": {
-     "paymentVerified": true,
-     "depositMade": false,
-     "identityVerified": true,
-     "registeredAt": 1793793600,
-     "reviews": 0,
-     "rating": 0,
-     "completed": 0,
-     "country": "Ukraine"
-    },
-    "key": "freelancer:40854860"
-   },
-   "queuedAt": 1796658365
-  }
- ]
+ "agyAliveAt": 1796658481,
+ "jobs": []
 }
