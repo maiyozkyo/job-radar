@@ -1,51 +1,5 @@
 {
  "note": "Freelancer jobs waiting for the agy first-pass score. Job data only.",
- "agyAliveAt": 1796655961,
- "jobs": [
-  {
-   "job": {
-    "url": "https://www.freelancer.com/projects/dot-net/Marketplace-40854815",
-    "title": "B2B B2C Marketplace -- 2",
-    "description": "Project Title: Development of a B2B & B2C E-Commerce Marketplace. I'm looking for MVP at the best possible price.\n\nWe are looking for an experienced development team or full-stack developer to build a scalable, modern B2B and B2C e-commerce platform.\n\nThe platform should support individual customers, wholesalers, retailers, suppliers, and business buyers through a unified marketplace.\n\nKey Requirements:\n- B2B and B2C customer registration and management\n- Multi-vendor marketplace with seller dashboards\n- Product catalogue, categories, and inventory management\n- Retail, wholesale, and tier-based pricing\n- Bulk ordering, minimum order quantities (MOQ), and quotation requests\n- Shopping cart, checkout, and payment gateway integration\n- Order processing, shipping, and returns management\n- Vendor commissions and settlement management\n- Customer, vendor, and administrator dashboards\n- Discounts, promotional offers, and coupon management\n- Responsive, SEO-friendly web application\n- Scalable backend with secure APIs\n\nPreferred Technology: Next.js/React, Node.js/.NET Core, and PostgreSQL or equivalent modern technologies.\n\nExpectations:\nWe need a developer who understands e-commerce business workflows, can recommend improvements, and deliver a secure, high-performance, production-ready platform.\n\nPlease share your relevant experience, similar projects, proposed technology stack, estimated timeline, and development cost.\n\nWe are looking for a reliable development partner for potential long-term collaboration.",
-    "budgetType": "fixed",
-    "budgetMinUsd": 16.18,
-    "budgetMaxUsd": 134.8,
-    "bidCount": 3,
-    "location": null,
-    "employmentType": null,
-    "postedAt": 1796655974,
-    "tags": [
-     ".NET",
-     "C# Programming",
-     "Software Architecture",
-     "C++ Programming",
-     "ASP.NET"
-    ],
-    "source": "freelancer",
-    "id": "40854815",
-    "avgBid": 4466.666666666667,
-    "avgBidUsd": 48.17,
-    "escrow": false,
-    "currency": {
-     "code": "INR",
-     "sign": "₹",
-     "usdRate": 0.010784,
-     "min": 1500,
-     "max": 12500
-    },
-    "client": {
-     "paymentVerified": true,
-     "depositMade": true,
-     "identityVerified": false,
-     "registeredAt": 1373630400,
-     "reviews": 25,
-     "rating": 4.742634713498791,
-     "completed": 27,
-     "country": "India"
-    },
-    "key": "freelancer:40854815"
-   },
-   "queuedAt": 1796656019
-  }
- ]
+ "agyAliveAt": 1796656081,
+ "jobs": []
 }
