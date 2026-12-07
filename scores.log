@@ -11318,3 +11318,12 @@
 2026-12-06T23:40Z drop freelancer:40853623 not in Freelancer stack | Xero Financial Reporting and Cash Flow
 2026-12-06T23:50Z run scored scores=0 known=0 unknown=0 candidates=0
 2026-12-07T00:00Z run scored scores=0 known=0 unknown=0 candidates=0
+2026-12-07T00:00Z score 1 - himalayas:https://himalayas.app/companies/mercor/jobs/consumer-planning-specialist-fully-remote-upto-120-hr | Mercor: Consumer Planning Specialist - Fully Remote | Upto $120/hr | https://himalayas.app/companies/mercor/jobs/consumer-planning-specialist-fully-remote-upto-120-hr?utm_source=api
+2026-12-07T00:00Z run poll agy=alive queued=0 fallback=0/0 waiting=0 fresh=9 kept=0 night=0 held=0 boards=1 scored=1 unscored=0 alerts=0 sent=1 errors=hn: The operation was aborted due to timeout dropped: block keyword=4, not in Freelancer stack=2, budget below floor=1, no stack keyword=1, location=1 by source: freelancer[block keyword=4, not in Freelancer stack=2, budget below floor=1] remoteok[no stack keyword=1, location=1]
+2026-12-07T00:00Z drop freelancer:40853654 block keyword: essay | Humanize My Law School Statement
+2026-12-07T00:00Z drop freelancer:40853641 block keyword: telemarketing | US Client Outreach Virtual Assistant
+2026-12-07T00:00Z drop freelancer:40853658 budget below floor | Set Up GTM Phone Call Tracking
+2026-12-07T00:00Z drop freelancer:40853635 block keyword: google ads | Strukturera Google Ads och Merchant Center
+2026-12-07T00:00Z drop freelancer:40853650 not in Freelancer stack | Pentest Keamanan Web ERP
+2026-12-07T00:00Z drop freelancer:40853655 block keyword: video editing | Satire Video Animation
+2026-12-07T00:00Z drop freelancer:40853648 not in Freelancer stack | Civil Settlement Negotiation Counsel
