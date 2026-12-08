@@ -12471,3 +12471,8 @@
 2026-12-08T02:49Z run collect agy=alive queued=0 fallback=0/0 waiting=0 fresh=1 kept=0 night=0 held=0 boards=0 scored=0 unscored=0 alerts=0 sent=0 dropped: too many bids=1 by source: freelancer[too many bids=1]
 2026-12-08T02:49Z drop freelancer:40855609 too many bids | Excel Tutoring for ESPN Results
 2026-12-08T02:52Z run scored scores=0 known=0 unknown=0 candidates=0
+2026-12-08T03:00Z score 1 - himalayas:https://himalayas.app/companies/mercor/jobs/investment-analyst-fully-remote-upto-160-hr | Mercor: Investment Analyst - Fully Remote | Upto $160/hr | https://himalayas.app/companies/mercor/jobs/investment-analyst-fully-remote-upto-160-hr?utm_source=api
+2026-12-08T03:00Z run poll agy=alive queued=0 fallback=0/0 waiting=0 fresh=24 kept=1 night=0 held=0 boards=1 scored=1 unscored=0 alerts=0 sent=0 errors=wwr: The operation was aborted due to timeout dropped: location=12, block keyword=7, not in Freelancer stack=2, no stack keyword=2 by source: freelancer[not in Freelancer stack=2, block keyword=1] remoteok[location=1] himalayas[location=11, block keyword=6, no stack keyword=2]
+2026-12-08T03:00Z drop freelancer:40855617 not in Freelancer stack | Personal Errands and Appointment Assistant
+2026-12-08T03:00Z drop freelancer:40855600 block keyword: video editing | CapCut Cinematic Video Edit - 07/12/2026 21:39 EST
+2026-12-08T03:00Z drop freelancer:40855602 not in Freelancer stack | Cleaning Staff for rental
