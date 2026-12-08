@@ -12505,3 +12505,11 @@
 2026-12-08T04:01Z run collect agy=alive queued=0 fallback=0/0 waiting=1 fresh=0 kept=0 night=0 held=0 boards=0 scored=0 unscored=0 alerts=0 sent=0
 2026-12-08T04:08Z run scored scores=0 known=0 unknown=0 candidates=0
 2026-12-08T04:20Z run scored scores=0 known=0 unknown=0 candidates=0
+2026-12-08T04:20Z run poll agy=alive queued=0 fallback=0/1 waiting=0 fresh=7 kept=0 night=0 held=0 boards=0 scored=0 unscored=0 alerts=0 sent=0 dropped: block keyword=5, not in Freelancer stack=2 by source: freelancer[block keyword=5, not in Freelancer stack=2]
+2026-12-08T04:20Z drop freelancer:40855695 block keyword: arduino | Fall guard detection system
+2026-12-08T04:20Z drop freelancer:40855698 block keyword: meta ads | Meta Ads Cloaking Specialist - Peptides
+2026-12-08T04:20Z drop freelancer:40855692 block keyword: video editing | AI Tool for Promotional Reels
+2026-12-08T04:20Z drop freelancer:40855696 not in Freelancer stack | Translate Website Content Into English
+2026-12-08T04:20Z drop freelancer:40855690 block keyword: graphic designer | Graphic Designer – Lived Experience Storytelling Guide
+2026-12-08T04:20Z drop freelancer:40855688 not in Freelancer stack | Migrate Lovable Website to Hostinger
+2026-12-08T04:20Z drop freelancer:40855689 block keyword: verification | Source Laptops and Interactive Screens
