@@ -1,5 +1,56 @@
 {
  "note": "Freelancer jobs waiting for the agy first-pass score. Job data only.",
  "agyAliveAt": 1796716322,
- "jobs": []
+ "jobs": [
+  {
+   "job": {
+    "url": "https://www.freelancer.com/projects/ai-chatbot/Medical-Records-Reviewing-Summarizing",
+    "title": "Medical Records Reviewing (Summarizing) AI Platform",
+    "description": "I want a personal AI-powered app or website that lets me upload medical records and generate clear, guidede medical summaries using ChatGPT or a comparable AI integration.\n\nThe first version should support PDF files and scanned documents. It should extract and organize key details from each record, including diagnoses, medicines, and test results as per the instructions and guidelines I feed to the system.\n\nThe platform should be designed with privacy and secure handling of sensitive medical information in mind. I will provide the guidelines that should shape how records are reviewed and summarized which should be editable and modifiable as per needs and updates, it should also have a cloud storage to store some recordings and files for training.",
+    "budgetType": "fixed",
+    "budgetMinUsd": 16.19,
+    "budgetMaxUsd": 134.95,
+    "bidCount": 9,
+    "location": null,
+    "employmentType": null,
+    "postedAt": 1796716558,
+    "tags": [
+     "Medical Writing",
+     "Machine Learning (ML)",
+     "Natural Language Processing",
+     "AI Text-to-text",
+     "Natural Language Generation",
+     "AI Chatbot",
+     "AI Content Creation",
+     "AI Integration",
+     "Medical Coding",
+     "AI Workflow Automation"
+    ],
+    "source": "freelancer",
+    "id": "40856040",
+    "avgBid": 5905,
+    "avgBidUsd": 63.75,
+    "escrow": false,
+    "currency": {
+     "code": "INR",
+     "sign": "₹",
+     "usdRate": 0.010796,
+     "min": 1500,
+     "max": 12500
+    },
+    "client": {
+     "paymentVerified": true,
+     "depositMade": false,
+     "identityVerified": false,
+     "registeredAt": 1590148800,
+     "reviews": 0,
+     "rating": 0,
+     "completed": 0,
+     "country": "India"
+    },
+    "key": "freelancer:40856040"
+   },
+   "queuedAt": 1796716616
+  }
+ ]
 }
