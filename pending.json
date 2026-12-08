@@ -1,44 +1,5 @@
 {
  "note": "Freelancer jobs waiting for the agy first-pass score. Job data only.",
- "agyAliveAt": 1796743802,
- "jobs": [
-  {
-   "job": {
-    "url": "https://www.freelancer.com/projects/software-testing/Android-App-Testers-Needed",
-    "title": "Android TV App Testers Needed",
-    "description": "Testers needed: Android TV / Google TV app, 14 days\n\nEN: Install our TV app X GO from Google Play and use it a few minutes a day for 14 days. You need an Android TV or Google TV with Play Store (not a phone) and a Google account. Any country. We give you a test account. At the end: 2 screenshots and a short comment.\n\nES: Instala nuestra app de TV X GO desde Google Play y úsala unos minutos al día durante 14 días. Necesitas un Android TV o Google TV con Play Store (no un teléfono) y una cuenta de Google. Cualquier país. Te damos una cuenta de prueba. Al final: 2 capturas y un comentario corto.\n\nPT: Instale nosso app de TV X GO pelo Google Play e use alguns minutos por dia durante 14 dias. Você precisa de um Android TV ou Google TV com Play Store (não um celular) e uma conta Google. Qualquer país. Damos uma conta de teste. No final: 2 capturas e um comentário curto.\n\nFR: Installez notre application TV X GO depuis Google Play et utilisez-la quelques minutes par jour pendant 14 jours. Il vous faut un Android TV ou Google TV avec Play Store (pas un téléphone) et un compte Google. Tous pays. Nous vous donnons un compte de test. À la fin : 2 captures et un court commentaire.\n\nWhen you bid, tell us your TV model and your country.",
-    "budgetType": "fixed",
-    "budgetMinUsd": 30,
-    "budgetMaxUsd": 75,
-    "bidCount": 9,
-    "location": null,
-    "employmentType": null,
-    "postedAt": 1796744306,
-    "tags": [
-     "Android",
-     "Software Testing",
-     "Usability Testing",
-     "Mobile App Testing"
-    ],
-    "source": "freelancer",
-    "id": "40856676",
-    "avgBid": 65.44444444444444,
-    "avgBidUsd": 65.44,
-    "escrow": false,
-    "currency": null,
-    "client": {
-     "paymentVerified": true,
-     "depositMade": true,
-     "identityVerified": true,
-     "registeredAt": 1559908800,
-     "reviews": 28,
-     "rating": 5,
-     "completed": 31,
-     "country": "Uruguay"
-    },
-    "key": "freelancer:40856676"
-   },
-   "queuedAt": 1796744341
-  }
- ]
+ "agyAliveAt": 1796744402,
+ "jobs": []
 }
