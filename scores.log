@@ -12428,3 +12428,9 @@
 2026-12-08T01:25Z drop freelancer:40855510 too many bids | Audit and Launch Credit2Home
 2026-12-08T01:30Z run scored scores=0 known=0 unknown=0 candidates=0
 2026-12-08T01:40Z run scored scores=0 known=0 unknown=0 candidates=0
+2026-12-08T01:40Z run poll agy=alive queued=0 fallback=0/0 waiting=0 fresh=6 kept=0 night=0 held=0 boards=0 scored=0 unscored=0 alerts=0 sent=0 dropped: too many bids=3, not in Freelancer stack=2, no stack keyword=1 by source: freelancer[too many bids=3, not in Freelancer stack=2] remoteok[no stack keyword=1]
+2026-12-08T01:40Z drop freelancer:40855534 too many bids | Senior Data Platform Engineer Needed
+2026-12-08T01:40Z drop freelancer:40855520 not in Freelancer stack | AI-Inspired Portrait Painting
+2026-12-08T01:40Z drop freelancer:40855530 too many bids | Test UPI In-App Purchase
+2026-12-08T01:40Z drop freelancer:40855516 too many bids | Shopify E-commerce Store Setup for Ladies Fashion Boutique
+2026-12-08T01:40Z drop freelancer:40855531 not in Freelancer stack | Urgent CRA Tax Assessment Objection
