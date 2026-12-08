@@ -13124,3 +13124,11 @@
 2026-12-08T16:28Z agyscore 1 - freelancer:40856730 wait=3m | IA Name: Don Carlos Doctors Hospital IA Address: E. Aguinaldo St. Poblacion Sur, | https://www.freelancer.com/projects/photography/Name-Don-Carlos-Doctors-Hospital
 2026-12-08T16:28Z run scored scores=1 known=1 unknown=0 candidates=0
 2026-12-08T16:38Z run scored scores=0 known=0 unknown=0 candidates=0
+2026-12-08T16:40Z run poll quiet agy=alive queued=0 fallback=0/0 waiting=0 fresh=17 kept=0 night=0 held=0 boards=0 scored=0 unscored=0 alerts=0 sent=0 dropped: location=8, block keyword=4, not in Freelancer stack=3, too many bids=1, no stack keyword=1 by source: freelancer[block keyword=3, not in Freelancer stack=3, too many bids=1] jobicy[location=8, no stack keyword=1, block keyword=1]
+2026-12-08T16:40Z drop freelancer:40856504 block keyword: pcb | Build Industrial AI IoT Intelligence Platform
+2026-12-08T16:40Z drop freelancer:40856736 block keyword: sales | Generate Shopify B2B and B2C Leads
+2026-12-08T16:40Z drop freelancer:40856735 too many bids | Scrape Healthcare Executive Leads -- 3
+2026-12-08T16:40Z drop freelancer:40856746 not in Freelancer stack | Short Character Story Animation - 08/12/2026 11:35 EST
+2026-12-08T16:40Z drop freelancer:40856748 block keyword: autocad | Update Revit Utility Manhole Design
+2026-12-08T16:40Z drop freelancer:40856741 not in Freelancer stack | Improve Biology English Pronunciation
+2026-12-08T16:40Z drop freelancer:40856737 not in Freelancer stack | Urgent Drone Roof Condition Photography in Harpenden, Herts
