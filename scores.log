@@ -13050,3 +13050,12 @@
 2026-12-08T15:07Z drop freelancer:40856624 too many bids | SaaS Platform – Research & Proof of Concept (PoC)
 2026-12-08T15:10Z run scored scores=0 known=0 unknown=0 candidates=0
 2026-12-08T15:20Z run scored scores=0 known=0 unknown=0 candidates=0
+2026-12-08T15:20Z score 3 - himalayas:https://himalayas.app/companies/mercor/jobs/product-development-specialist-fully-remote-upto-160-hr | Mercor: Product Development Specialist - Fully Remote | Upto $160/hr | https://himalayas.app/companies/mercor/jobs/product-development-specialist-fully-remote-upto-160-hr?utm_source=api
+2026-12-08T15:20Z run poll agy=alive queued=0 fallback=0/0 waiting=0 fresh=57 kept=1 night=0 held=0 boards=1 scored=1 unscored=0 alerts=0 sent=0 dropped: location=30, block keyword=18, no stack keyword=5, not in Freelancer stack=3 by source: freelancer[block keyword=4, not in Freelancer stack=3] himalayas[location=11, no stack keyword=5, block keyword=3] jobicy[location=19, block keyword=11]
+2026-12-08T15:20Z drop freelancer:40856644 block keyword: video editing | Documentary Film Editor for Jammu Heritage Series
+2026-12-08T15:20Z drop freelancer:40856634 block keyword: video editing | Ethiopian Food TikTok Promo Video
+2026-12-08T15:20Z drop freelancer:40856630 block keyword: sales | Global Stock and Sales ERP
+2026-12-08T15:20Z drop freelancer:40856628 not in Freelancer stack | Integrate Peplink Syslog with Cisco
+2026-12-08T15:20Z drop freelancer:40856641 not in Freelancer stack | Elegant Digital Café Menu Design
+2026-12-08T15:20Z drop freelancer:40856626 not in Freelancer stack | Technology Blog Writer Needed
+2026-12-08T15:20Z drop freelancer:40856629 block keyword: 3d model | Print Flexible Parts
