@@ -1,5 +1,53 @@
 {
  "note": "Freelancer jobs waiting for the agy first-pass score. Job data only.",
  "agyAliveAt": 1796702282,
- "jobs": []
+ "jobs": [
+  {
+   "job": {
+    "url": "https://www.freelancer.com/projects/product-management/Shopify-Product-Uploads-From-Excel",
+    "title": "Shopify Product Uploads From Excel",
+    "description": "I need products uploaded and updated in my Shopify store using data from an Excel file. This will be paid on a per-product basis.\n\nFor each product, please handle the required details, including:\n- Product title, description, price, and images\n- Stock quantity and product details\n- Product variants, categories, and tags\n\nProduct images should be added by copying the image address from the web. Please ensure each Shopify listing is accurate, complete, and matches the Excel data.",
+    "budgetType": "fixed",
+    "budgetMinUsd": 16.22,
+    "budgetMaxUsd": 135.13,
+    "bidCount": 14,
+    "location": null,
+    "employmentType": null,
+    "postedAt": 1796702380,
+    "tags": [
+     "Data Processing",
+     "Data Entry",
+     "Excel",
+     "eCommerce",
+     "Web Search",
+     "Inventory Management",
+     "Product Management"
+    ],
+    "source": "freelancer",
+    "id": "40855682",
+    "avgBid": 4315.596428571428,
+    "avgBidUsd": 46.65,
+    "escrow": false,
+    "currency": {
+     "code": "INR",
+     "sign": "₹",
+     "usdRate": 0.01081,
+     "min": 1500,
+     "max": 12500
+    },
+    "client": {
+     "paymentVerified": true,
+     "depositMade": true,
+     "identityVerified": true,
+     "registeredAt": 1603454400,
+     "reviews": 21,
+     "rating": 4.993217273343885,
+     "completed": 21,
+     "country": "India"
+    },
+    "key": "freelancer:40855682"
+   },
+   "queuedAt": 1796702446
+  }
+ ]
 }
