@@ -1,5 +1,50 @@
 {
  "note": "Freelancer jobs waiting for the agy first-pass score. Job data only.",
  "agyAliveAt": 1796744402,
- "jobs": []
+ "jobs": [
+  {
+   "job": {
+    "url": "https://www.freelancer.com/projects/java/Platform-Architecture-Consultation",
+    "title": "AI Platform Architecture Consultation -",
+    "description": "We are building a new AI powered sourcing and RFP platform, with development planned for Q1 2027.\n\nBefore development begins, we want to connect with experienced AI developers for paid consulting to help us make smart decisions around AI architecture, workflows, integrations, scalability, and product development.\n\nThis is not a job posting. We are looking for experienced developers who can provide practical advice as we prepare the product for development.\n\nIf we work well together, there may also be an opportunity to hire you or your team for the actual development in 2027.\n\nInterested? Send us a short introduction with your experience and areas of expertise.",
+    "budgetType": "fixed",
+    "budgetMinUsd": 10,
+    "budgetMaxUsd": 30,
+    "bidCount": 6,
+    "location": null,
+    "employmentType": null,
+    "postedAt": 1796744747,
+    "tags": [
+     "Java",
+     "Website Design",
+     "Graphic Design",
+     "UML Design",
+     "AI Consulting",
+     "AI Model Development",
+     "AI Development",
+     "AI Integration",
+     "AI Automation",
+     "AI Strategy"
+    ],
+    "source": "freelancer",
+    "id": "40856686",
+    "avgBid": 20.166666666666668,
+    "avgBidUsd": 20.17,
+    "escrow": false,
+    "currency": null,
+    "client": {
+     "paymentVerified": true,
+     "depositMade": true,
+     "identityVerified": false,
+     "registeredAt": 1697112000,
+     "reviews": 0,
+     "rating": 0,
+     "completed": 0,
+     "country": "India"
+    },
+    "key": "freelancer:40856686"
+   },
+   "queuedAt": 1796744758
+  }
+ ]
 }
