@@ -1,5 +1,51 @@
 {
  "note": "Freelancer jobs waiting for the agy first-pass score. Job data only.",
  "agyAliveAt": 1796725561,
- "jobs": []
+ "jobs": [
+  {
+   "job": {
+    "url": "https://www.freelancer.com/projects/research/Bangladesh-Land-Records-Investigation",
+    "title": "Bangladesh Land Records Investigation",
+    "description": "Bangladesh Land Records Investigation Specialist — On-Site Research, Habiganj\n\nProject Type: Fixed Price Only  \nTotal Professional Budget: £1,125 GBP  \nLocation: Nabiganj, Habiganj, Bangladesh, and other relevant government record offices  \nExperience Required: Minimum 5 years of practical land-record office experience\n\nProject Description\n\nI am seeking an experienced, trustworthy and independent Bangladesh-based land-record investigator to conduct a comprehensive historical property-record investigation.\n\nThis is a physical government-office investigation, NOT an online research assignment.\n\nThe work involves tracing historical land ownership, registered deeds, survey records, mutations, transfers and associated official documents.\n\nThe research covers approximately 69 historical inventory observations, 47 registered-deed leads and seven additional searches, spanning six historical mouza headings. Some references overlap and do not necessarily represent separate properties.\n\nRequired Work\n\nThe successful investigator must:\n\n- Personally visit relevant Sub-Registry Offices, AC Land Offices, District Record Rooms, settlement offices and other appropriate government record custodians.\n- Examine historical deed indexes, Balam registers, CS/SA/RS khatians, mutation records and relevant survey maps.\n- Trace ownership changes, registered transfers, partition documents and related historical transactions.\n- Obtain relevant certified government documents, with prior approval of official charges.\n- Document every official search, including unsuccessful searches, using the supplied investigation forms.\n- Produce an organised factual report supported by verifiable government-record references.\n- Deliver clear electronic copies and original certified documents securely to the UK.\n\nThe assignment is documentary research only. Legal representation, litigation and private enquiries among local residents are not required.\n\nFixed Budget and Milestones\n\nThe total professional fee is £1,125, covering all professional work, travel, accommodation, office visits, administration and reporting.\n\nPayment is divided into four milestones:\n\n1. £160 — Preliminary investigation: At least two physical government-office visits, eight documented record checks, completed search forms and verifiable official references.\n2. £340 — Historical registered deeds: Investigation and accounting for all 47 supplied deed leads, including relevant official evidence and certified-copy applications.\n3. ",
+    "budgetType": "fixed",
+    "budgetMinUsd": 975.22,
+    "budgetMaxUsd": 1950.44,
+    "bidCount": 0,
+    "location": null,
+    "employmentType": null,
+    "postedAt": 1796725646,
+    "tags": [
+     "Data Entry",
+     "Research",
+     "Report Writing",
+     "Legal Research",
+     "Property Checks"
+    ],
+    "source": "freelancer",
+    "id": "40856262",
+    "avgBid": null,
+    "avgBidUsd": null,
+    "escrow": false,
+    "currency": {
+     "code": "GBP",
+     "sign": "£",
+     "usdRate": 1.30029,
+     "min": 750,
+     "max": 1500
+    },
+    "client": {
+     "paymentVerified": true,
+     "depositMade": true,
+     "identityVerified": false,
+     "registeredAt": 1794657600,
+     "reviews": 0,
+     "rating": 0,
+     "completed": 0,
+     "country": "United Kingdom"
+    },
+    "key": "freelancer:40856262"
+   },
+   "queuedAt": 1796725678
+  }
+ ]
 }
