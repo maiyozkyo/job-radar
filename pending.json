@@ -1,5 +1,50 @@
 {
  "note": "Freelancer jobs waiting for the agy first-pass score. Job data only.",
  "agyAliveAt": 1796711041,
- "jobs": []
+ "jobs": [
+  {
+   "job": {
+    "url": "https://www.freelancer.com/projects/background-research/Pre-Employment-Vetting-Auvergne-Alpes",
+    "title": "Pre Employment Vetting, Auvergne-Rhône-Alpes France",
+    "description": "I need pre-employment vetting support for office and administrative candidates in Auvergne-Rhône-Alpes, France. The work will focus on verifying each candidate’s education and professional qualifications.\n\nPlease provide clear, reliable verification results for each candidate, including supporting evidence or confirmation details where available, while handling all information confidentially and in line with applicable French data-protection requirements.",
+    "budgetType": "fixed",
+    "budgetMinUsd": 10,
+    "budgetMaxUsd": 120,
+    "bidCount": 3,
+    "location": null,
+    "employmentType": null,
+    "postedAt": 1796711143,
+    "tags": [
+     "Data Entry",
+     "Excel",
+     "Virtual Assistant",
+     "Human Resources",
+     "French Translator",
+     "Compliance",
+     "Administrative Support",
+     "Data Protection",
+     "Document Checking",
+     "Background Research"
+    ],
+    "source": "freelancer",
+    "id": "40855905",
+    "avgBid": 53.333333333333336,
+    "avgBidUsd": 53.33,
+    "escrow": false,
+    "currency": null,
+    "client": {
+     "paymentVerified": true,
+     "depositMade": true,
+     "identityVerified": false,
+     "registeredAt": 1688644800,
+     "reviews": 58,
+     "rating": 4.8708724832214765,
+     "completed": 65,
+     "country": "Pakistan"
+    },
+    "key": "freelancer:40855905"
+   },
+   "queuedAt": 1796711348
+  }
+ ]
 }
