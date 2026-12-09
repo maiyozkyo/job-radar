@@ -1,49 +1,5 @@
 {
  "note": "Freelancer jobs waiting for the agy first-pass score. Job data only.",
- "agyAliveAt": 1796833922,
- "jobs": [
-  {
-   "job": {
-    "url": "https://www.freelancer.com/projects/android-app-development/Google-Play-testers-Android-Google",
-    "title": "Google Play testers: 12-15 Android TV / Google TV users for 14 days",
-    "description": "Google Play closed test: we need a GROUP of 12-15 real testers for 14 days.\n\nApp: X GO, a video app for Android TV / Google TV and Android phones.\n\nEach tester needs:\n- their own Android TV, Google TV or Android TV box with the Google Play Store (preferred). Up to 5 testers can use an Android phone instead.\n- a Gmail account.\n\nThe job:\n- join the Google Play test with the link we send, install X GO, open it and use it a few minutes every day for 14 days in a row. Never leave the test.\n- at the end: 2 screenshots (or photos of the TV screen) and a short comment.\n\nHow it works (no exceptions):\n1. You send the list first: Gmail, device model and country of each tester.\n2. We add them and they join the test.\n3. Then we award the project and create the milestone.\n4. The milestone is released only when the 14 days are complete AND Google approves the app.\n\nFixed price for the whole group, full job. Only bid if you can deliver the full group with real devices.",
-    "budgetType": "fixed",
-    "budgetMinUsd": 30,
-    "budgetMaxUsd": 250,
-    "bidCount": 4,
-    "location": null,
-    "employmentType": null,
-    "postedAt": 1796834419,
-    "tags": [
-     "Mobile App Development",
-     "Android",
-     "Testing / QA",
-     "Software Testing",
-     "Test Automation",
-     "Usability Testing",
-     "Mobile App Testing",
-     "Regression Testing",
-     "Android App Development"
-    ],
-    "source": "freelancer",
-    "id": "40858525",
-    "avgBid": 80,
-    "avgBidUsd": 80,
-    "escrow": false,
-    "currency": null,
-    "client": {
-     "paymentVerified": true,
-     "depositMade": true,
-     "identityVerified": true,
-     "registeredAt": 1559908800,
-     "reviews": 28,
-     "rating": 5,
-     "completed": 31,
-     "country": "Uruguay"
-    },
-    "key": "freelancer:40858525"
-   },
-   "queuedAt": 1796834429
-  }
- ]
+ "agyAliveAt": 1796834528,
+ "jobs": []
 }
