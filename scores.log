@@ -13866,3 +13866,5 @@
 2026-12-09T10:00Z agyscore 1 - freelancer:40857968 wait=2m | Ukrainian Audio Recording Participants Needed | https://www.freelancer.com/projects/voice-acting/Ukrainian-Audio-Recording-Participants
 2026-12-09T10:00Z agyscore 1 - freelancer:40857960 wait=2m | Pakistan Archival Genealogy Research | https://www.freelancer.com/projects/genealogy/Pakistan-Archival-Genealogy-Research
 2026-12-09T10:00Z run scored scores=2 known=2 unknown=0 candidates=0
+2026-12-09T10:00Z run poll agy=alive queued=0 fallback=0/0 waiting=0 fresh=1 kept=0 night=0 held=0 boards=0 scored=0 unscored=0 alerts=0 sent=0 dropped: not in Freelancer stack=1 by source: freelancer[not in Freelancer stack=1]
+2026-12-09T10:00Z drop freelancer:40857972 not in Freelancer stack | Driver QR Meter App MVP
