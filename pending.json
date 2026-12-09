@@ -1,5 +1,48 @@
 {
  "note": "Freelancer jobs waiting for the agy first-pass score. Job data only.",
  "agyAliveAt": 1796833202,
- "jobs": []
+ "jobs": [
+  {
+   "job": {
+    "url": "https://www.freelancer.com/projects/ai-automation/Recruit-Singapore-Chatbot-Users",
+    "title": "Recruit Singapore AI Chatbot Users",
+    "description": "I need 10 active AI chatbot users in Singapore for a 120-minute online research interview/discussion.\n\nParticipants must use AI chatbots a few times a week and mainly use them for personal learning or everyday questions. They should have recent hands-on experience with Grok, BOT, and MUSE.\n\nDuring the session, participants will share their usage habits, experiences, opinions, challenges, and expectations around AI tools. The discussion will focus particularly on Grok and other AI chatbots, including perceived strengths, limitations, and areas for improvement.\n\nThe deliverable is 10 qualified Singapore-based participants who meet the screening criteria and can attend the online session.",
+    "budgetType": "fixed",
+    "budgetMinUsd": 30,
+    "budgetMaxUsd": 250,
+    "bidCount": 8,
+    "location": null,
+    "employmentType": null,
+    "postedAt": 1796833774,
+    "tags": [
+     "Data Entry",
+     "Research",
+     "Web Search",
+     "Health",
+     "AI Chatbot",
+     "AI Research",
+     "User Research",
+     "AI Automation"
+    ],
+    "source": "freelancer",
+    "id": "40858503",
+    "avgBid": 144.75,
+    "avgBidUsd": 144.75,
+    "escrow": false,
+    "currency": null,
+    "client": {
+     "paymentVerified": true,
+     "depositMade": true,
+     "identityVerified": false,
+     "registeredAt": 1362744000,
+     "reviews": 29,
+     "rating": 4.610654205607476,
+     "completed": 46,
+     "country": "India"
+    },
+    "key": "freelancer:40858503"
+   },
+   "queuedAt": 1796833862
+  }
+ ]
 }
