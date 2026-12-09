@@ -1,5 +1,56 @@
 {
  "note": "Freelancer jobs waiting for the agy first-pass score. Job data only.",
  "agyAliveAt": 1796808601,
- "jobs": []
+ "jobs": [
+  {
+   "job": {
+    "url": "https://www.freelancer.com/projects/php/Australian-Web-Site-Build-FREELANCER",
+    "title": "Australian .au Web Site Build - FREELANCER FROM AUSTRALIA ONLY -- 2",
+    "description": "!! ONLY PEPLE WHO HAS EXPERIENCE IN .AU DOMAIN HOSTING HANDLING APPLY !!\nI need help from someone based in Australia who can set up and launch a new .au website focused on guides, resources, and other educational material aimed at students and learners.  \n\nThe job starts with securing (or transferring) an eligible .au domain and moves straight into putting a clean, responsive site in place—WordPress is fine, but I’m open to another CMS if you can justify the choice. Navigation must stay simple so students can move from topic to topic without feeling lost, and the layout needs to present text-heavy pages, downloadable PDFs, and short embedded videos without clutter.\n\nHere’s what I consider a complete hand-off:  \n• the .au domain registered to the correct eligibility details and pointing to live hosting  \n• a lightweight theme customised to my colour palette and logo  \n• four template pages (home, category, single guide, contact) ready for me to duplicate  \n• basic SEO settings configured so new content is indexed quickly  \n• a short walkthrough—video or written—showing how to add future guides and resources\n\nIf you’re comfortable with Australian domain policies, familiar with student-friendly UX, and can deliver the above in a tidy package, let’s get started.",
+    "budgetType": "hourly",
+    "budgetMinUsd": 13.51,
+    "budgetMaxUsd": 27.01,
+    "bidCount": 9,
+    "location": null,
+    "employmentType": null,
+    "postedAt": 1796808806,
+    "tags": [
+     "PHP",
+     ".NET",
+     "Website Design",
+     "SEO",
+     "WordPress",
+     "CMS",
+     "HTML",
+     "Website Management",
+     "Web Hosting",
+     "Web Development"
+    ],
+    "source": "freelancer",
+    "id": "40857931",
+    "avgBid": 1803.111111111111,
+    "avgBidUsd": 19.48,
+    "escrow": false,
+    "currency": {
+     "code": "INR",
+     "sign": "₹",
+     "usdRate": 0.010805,
+     "min": 1250,
+     "max": 2500
+    },
+    "client": {
+     "paymentVerified": true,
+     "depositMade": true,
+     "identityVerified": false,
+     "registeredAt": 1342008000,
+     "reviews": 35,
+     "rating": 4.993295531045909,
+     "completed": 36,
+     "country": "India"
+    },
+    "key": "freelancer:40857931"
+   },
+   "queuedAt": 1796808846
+  }
+ ]
 }
