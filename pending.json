@@ -1,47 +1,5 @@
 {
  "note": "Freelancer jobs waiting for the agy first-pass score. Job data only.",
- "agyAliveAt": 1796805482,
- "jobs": [
-  {
-   "job": {
-    "url": "https://www.freelancer.com/projects/genealogy/Genealogy-Research-Bhakkar-Sibi-Pakistan",
-    "title": "Genealogy Research in Bhakkar / Sibi, Pakistan - Descendants of Qadi Dawood Al-Sindi (d. 981 AH) - Family Tree - Ancestors of Dawood Description:",
-    "description": "Hello, I need a local researcher in Pakistan for archival genealogy research about my ancestor. Ancestor Information - From Primary Source: Name: Al-Qadi Sheikh Dawood Al-Sindi Al-Hanafi\nSource: Nuzhat Al-Khawatir by Abdul Hayy Al-Hasani, Vol. 4, Biography No. 195\nText: \"One of the famous Qadis in Bhakkar in Bilad Al-Sindh, origin from Fatehpur village in Siwi district, Sindh. He moved to Bhakkar in the days of Mahmud Shah Al-Sindi, who appointed him as Qadi. He served for a long time and was known for good conduct. Mentioned by Al-Nahawandi in Al-Athar: He was imprisoned then killed by poison in year 981 Hijri / 1573 CE.\"I need you to answer 3 questions:1. Descendants in Sindh - Family Tree:\nWho are the descendants of Qadi Dawood Al-Sindi who stayed in Bhakkar / Sibi / Fatehpur after 981 AH?\nI need a full Shajra-e-Nasab / Family Tree from Dawood to present day, with names and villages.2. Is Attiya Son or Grandson of Dawood?\nAttiya bin Dawood Al-Sindi migrated from Bhakkar to Makkah after 981 AH.\nIs Attiya the direct son of Dawood, or the grandson? I need a document photo that proves it. Do not guess.3. Who are the Ancestors of Dawood?\nWho is the father of Dawood? Who is the grandfather? What is his tribe / family in Fatehpur, Siwi? Where to Search:\nPunjab Archives Lahore, Sindh Archives Karachi, District Record Room Bhakkar, District Record Room Sibi, Board of Revenue, Waqf Records, Qazi Family Records in Bhakkar and Fatehpur.\nBooks to check: Tuhfat Al-Kiram, Tarikh-e-Masumi, Ma'athir Al-Umara.Deliverables:\n1. Clear photos of every original document / Shajra page - with Archive Name, File No., Page No.\n2. Family Tree in Excel / PDF: Ancestors of Dawood -> Dawood (d. 981) -> Attiya -> Descendants in Sindh",
-    "budgetType": "fixed",
-    "budgetMinUsd": 50000,
-    "budgetMaxUsd": 100000,
-    "bidCount": 4,
-    "location": null,
-    "employmentType": null,
-    "postedAt": 1796805867,
-    "tags": [
-     "Data Entry",
-     "Research",
-     "Excel",
-     "Genealogy",
-     "Local Job",
-     "Data Collection",
-     "Field Research"
-    ],
-    "source": "freelancer",
-    "id": "40857870",
-    "avgBid": 57925,
-    "avgBidUsd": 57925,
-    "escrow": false,
-    "currency": null,
-    "client": {
-     "paymentVerified": true,
-     "depositMade": true,
-     "identityVerified": false,
-     "registeredAt": 1579176000,
-     "reviews": 0,
-     "rating": 0,
-     "completed": 0,
-     "country": "Saudi Arabia"
-    },
-    "key": "freelancer:40857870"
-   },
-   "queuedAt": 1796805904
-  }
- ]
+ "agyAliveAt": 1796805961,
+ "jobs": []
 }
