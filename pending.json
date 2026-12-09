@@ -1,5 +1,55 @@
 {
  "note": "Freelancer jobs waiting for the agy first-pass score. Job data only.",
  "agyAliveAt": 1796799722,
- "jobs": []
+ "jobs": [
+  {
+   "job": {
+    "url": "https://www.freelancer.com/projects/content-creation/Tamil-Speaking-Startup-Personal",
+    "title": "Tamil-Speaking Startup Personal Assistant",
+    "description": "I need a reliable personal assistant to support me as I build a seed-stage startup. You should be comfortable communicating in Tamil and have a good awareness of AI agents, generative AI, and content creation.\n\nYour main focus will be supporting me with day-to-day coordination, including managing my calendar and reminders independently, planning my schedule, and keeping follow-ups on track. I need someone who can take ownership, stay organized, and help ensure important meetings, tasks, and commitments do not get missed.\n\nPlease be proactive, dependable, and comfortable working in a fast-moving startup environment.",
+    "budgetType": "fixed",
+    "budgetMinUsd": 16.25,
+    "budgetMaxUsd": 135.41,
+    "bidCount": 1,
+    "location": null,
+    "employmentType": null,
+    "postedAt": 1796800329,
+    "tags": [
+     "Project Management",
+     "Virtual Assistant",
+     "Tamil Translator",
+     "Entrepreneurship",
+     "Time Management",
+     "Startup Consulting",
+     "Content Creation",
+     "Generative AI",
+     "AI Agents"
+    ],
+    "source": "freelancer",
+    "id": "40857709",
+    "avgBid": 7000,
+    "avgBidUsd": 75.83,
+    "escrow": false,
+    "currency": {
+     "code": "INR",
+     "sign": "₹",
+     "usdRate": 0.010833,
+     "min": 1500,
+     "max": 12500
+    },
+    "client": {
+     "paymentVerified": true,
+     "depositMade": true,
+     "identityVerified": false,
+     "registeredAt": 1587729600,
+     "reviews": 0,
+     "rating": 0,
+     "completed": 0,
+     "country": "India"
+    },
+    "key": "freelancer:40857709"
+   },
+   "queuedAt": 1796800373
+  }
+ ]
 }
