@@ -1,5 +1,54 @@
 {
  "note": "Freelancer jobs waiting for the agy first-pass score. Job data only.",
  "agyAliveAt": 1796788561,
- "jobs": []
+ "jobs": [
+  {
+   "job": {
+    "url": "https://www.freelancer.com/projects/ai-chatbot/Simple-PDF-Chatbot-Development",
+    "title": "Simple AI PDF Chatbot Development",
+    "description": "Looking for a Developer to Build a Simple AI PDF Chatbot\n\nI’m looking for a developer who can build a basic AI chatbot that allows users to upload PDF files and ask questions about the documents.\n\nThe chatbot should read the uploaded PDF and provide relevant answers based on its content.\n\nMain requirements:\n- Upload and read PDF documents.\n- Ask questions about uploaded PDFs.\n- Generate answers using AI.\n- Simple chat interface.\n- Basic chat history.\n- Clean and user-friendly design.\n\nPreferred technologies: Python, Flask/FastAPI, OpenAI API, HTML, CSS and JavaScript.\n\nI don't need anything too complicated or advanced. A simple working solution with clean code will be enough.\n\nBudget:1500-2000 inr (Fixed Price)\n\nTimeline: 2–3 days.\n\nPlease share any similar projects you have worked on and your estimated delivery time.\n\nLooking forward to working with someone who can deliver a good solution within a small budget.",
+    "budgetType": "fixed",
+    "budgetMinUsd": 16.2,
+    "budgetMaxUsd": 135,
+    "bidCount": 0,
+    "location": null,
+    "employmentType": null,
+    "postedAt": 1796788840,
+    "tags": [
+     "JavaScript",
+     "Python",
+     "CSS",
+     "HTML",
+     "Flask",
+     "FastAPI",
+     "AI Chatbot",
+     "AI Development"
+    ],
+    "source": "freelancer",
+    "id": "40857459",
+    "avgBid": null,
+    "avgBidUsd": null,
+    "escrow": false,
+    "currency": {
+     "code": "INR",
+     "sign": "₹",
+     "usdRate": 0.0108,
+     "min": 1500,
+     "max": 12500
+    },
+    "client": {
+     "paymentVerified": true,
+     "depositMade": false,
+     "identityVerified": true,
+     "registeredAt": 1773230400,
+     "reviews": 0,
+     "rating": 0,
+     "completed": 0,
+     "country": "India"
+    },
+    "key": "freelancer:40857459"
+   },
+   "queuedAt": 1796788839
+  }
+ ]
 }
