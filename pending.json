@@ -1,43 +1,5 @@
 {
  "note": "Freelancer jobs waiting for the agy first-pass score. Job data only.",
- "agyAliveAt": 1796809562,
- "jobs": [
-  {
-   "job": {
-    "url": "https://www.freelancer.com/projects/photography/Site-Verifier-Needed-Verona-Italy-40857951",
-    "title": "Site Verifier Needed in Verona, Italy",
-    "description": "Confirmis (www.confirmis.com) is a Singapore-based business information provider specializing in connecting businesses with global capabilities; comprised of industry veterans, Confirmis's business model is designed to overcome perennial lack of data (let alone quality data) to support effective decision-making, particularly in developing economies.\n\nAs a Site Verifier, you will be responsible for verifying a residence existence through visual data by conducting a site visit to ensure that we provide reliable and accurate information to our client.\n\nJOB DESCRIPTION:\n• Take pictures of the residence and its vicinity per Confirmis’ standard operating guidelines.\n• Take picture of the surrounding area and provide observation about the residence\n\nREQUIREMENTS:\n• Must be living in (or nearby) VIA ANDREA DORIA 6,SOMMACAMPAGNA, Verona, 37066, Italy\n\n• Has a camera or phone/tablet of quality with a camera, internet access\n• Must be available during business hours (9 AM - 4 PM) on working days\n\nPlease see the attached file for the site visit guidelines. You are only required to deliver the pictures, video & observations and are not expected to assemble a report like the Sample Report.\n\nNote:\n- 1 city can only be taken by one freelancer (on a first-come, first-served basis)\n- The milestone will be released the following week (Monday) after the site visit to give us time to organize the report and contact you if we need additional clarification.",
-    "budgetType": "fixed",
-    "budgetMinUsd": 30,
-    "budgetMaxUsd": 70,
-    "bidCount": 0,
-    "location": null,
-    "employmentType": null,
-    "postedAt": 1796809906,
-    "tags": [
-     "Photography",
-     "Data Entry",
-     "Local Job"
-    ],
-    "source": "freelancer",
-    "id": "40857951",
-    "avgBid": null,
-    "avgBidUsd": null,
-    "escrow": false,
-    "currency": null,
-    "client": {
-     "paymentVerified": true,
-     "depositMade": true,
-     "identityVerified": true,
-     "registeredAt": 1620216000,
-     "reviews": 665,
-     "rating": 4.950501958685835,
-     "completed": 859,
-     "country": "Vietnam"
-    },
-    "key": "freelancer:40857951"
-   },
-   "queuedAt": 1796809975
-  }
- ]
+ "agyAliveAt": 1796810042,
+ "jobs": []
 }
