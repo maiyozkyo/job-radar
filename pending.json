@@ -1,5 +1,48 @@
 {
  "note": "Freelancer jobs waiting for the agy first-pass score. Job data only.",
  "agyAliveAt": 1796837761,
- "jobs": []
+ "jobs": [
+  {
+   "job": {
+    "url": "https://www.freelancer.com/projects/audio-services/Music-Download-Link-Sourcing-Specialist",
+    "title": "Music Download Link Sourcing Specialist",
+    "description": "I’m looking for someone to complete a music sourcing project for me.\n\nI will provide a complete song list, and your task will be to:\n\n* Search for each track across Beatport, Bandcamp, Juno Download, Traxsource and other legitimate music download platforms.\n* Prioritise official WAV download and purchase links.\n* If WAV is unavailable, find the highest-quality alternative, preferably AIFF or 320kbps MP3.\n* Provide individual, clickable and verified purchase or download links for every track.\n* Organise everything into an Excel or Google Sheets spreadsheet, maintaining the exact order of my original song list.\n* Clearly highlight any tracks that cannot be found.\n\nPlease ensure all links are functional and correspond to the correct artist, track and version.\n\nLet me know your price and estimated turnaround time for completing this project.",
+    "budgetType": "fixed",
+    "budgetMinUsd": 30,
+    "budgetMaxUsd": 250,
+    "bidCount": 6,
+    "location": null,
+    "employmentType": null,
+    "postedAt": 1796838139,
+    "tags": [
+     "Audio Services",
+     "Project Management",
+     "Data Entry",
+     "Excel",
+     "Music",
+     "Time Management",
+     "Google Sheets",
+     "Data Management"
+    ],
+    "source": "freelancer",
+    "id": "40858598",
+    "avgBid": 65,
+    "avgBidUsd": 65,
+    "escrow": false,
+    "currency": null,
+    "client": {
+     "paymentVerified": true,
+     "depositMade": true,
+     "identityVerified": false,
+     "registeredAt": 1796817600,
+     "reviews": 0,
+     "rating": 0,
+     "completed": 0,
+     "country": "Thailand"
+    },
+    "key": "freelancer:40858598"
+   },
+   "queuedAt": 1796838180
+  }
+ ]
 }
