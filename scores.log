@@ -13868,3 +13868,6 @@
 2026-12-09T10:00Z run scored scores=2 known=2 unknown=0 candidates=0
 2026-12-09T10:00Z run poll agy=alive queued=0 fallback=0/0 waiting=0 fresh=1 kept=0 night=0 held=0 boards=0 scored=0 unscored=0 alerts=0 sent=0 dropped: not in Freelancer stack=1 by source: freelancer[not in Freelancer stack=1]
 2026-12-09T10:00Z drop freelancer:40857972 not in Freelancer stack | Driver QR Meter App MVP
+2026-12-09T10:04Z run collect agy=alive queued=0 fallback=0/0 waiting=0 fresh=2 kept=0 night=0 held=0 boards=0 scored=0 unscored=0 alerts=0 sent=0 dropped: block keyword=1, not in Freelancer stack=1 by source: freelancer[block keyword=1, not in Freelancer stack=1]
+2026-12-09T10:04Z drop freelancer:40857974 block keyword: video editing | Premium Cinematic UDAAN Logo Intro
+2026-12-09T10:04Z drop freelancer:40857975 not in Freelancer stack | Software Tutor for Work or School
