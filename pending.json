@@ -1,5 +1,92 @@
 {
  "note": "Freelancer jobs waiting for the agy first-pass score. Job data only.",
  "agyAliveAt": 1796810042,
- "jobs": []
+ "jobs": [
+  {
+   "job": {
+    "url": "https://www.freelancer.com/projects/voice-acting/Ukrainian-Audio-Recording-Participants",
+    "title": "Ukrainian Audio Recording Participants Needed",
+    "description": "I’m recruiting native Ukrainian speakers aged 18–35 for an audio data collection project with Digital Gate AI.\n\nYou will record 551 Ukrainian sentences using an Android phone or iPhone in a quiet room at home. I need 4 female participants and 9 male participants who meet these requirements.\n\nPayment is €6 per completed participant. After registration, I will provide the recording instructions and next steps.",
+    "budgetType": "fixed",
+    "budgetMinUsd": 10,
+    "budgetMaxUsd": 30,
+    "bidCount": 0,
+    "location": null,
+    "employmentType": null,
+    "postedAt": 1796810283,
+    "tags": [
+     "Translation",
+     "Audio Services",
+     "Data Entry",
+     "Voice Talent",
+     "Ukrainian Translator",
+     "Voice Over",
+     "Voice Acting",
+     "Voice Modulation and Audio Programming"
+    ],
+    "source": "freelancer",
+    "id": "40857968",
+    "avgBid": null,
+    "avgBidUsd": null,
+    "escrow": false,
+    "currency": null,
+    "client": {
+     "paymentVerified": true,
+     "depositMade": true,
+     "identityVerified": true,
+     "registeredAt": 1608638400,
+     "reviews": 0,
+     "rating": 0,
+     "completed": 0,
+     "country": "Pakistan"
+    },
+    "key": "freelancer:40857968"
+   },
+   "queuedAt": 1796810336
+  },
+  {
+   "job": {
+    "url": "https://www.freelancer.com/projects/genealogy/Pakistan-Archival-Genealogy-Research",
+    "title": "Pakistan Archival Genealogy Research",
+    "description": "Genealogy Research in Bhakkar / Sibi, Pakistan - Descendants of Qadi Dawood Al-Sindy (d. 981 AH) - Family Tree - Ancestors of Dawood Description:\n\nHello\nI need a local researcher in Pakistan for archival genealogy research about my ancestor. Ancestor Information - From Primary Source: Name: Al-Qadi Sheikh Dawood Al-Sindi Al-Hanafi\nSource: Nuzhat Al-Khawatir by Abdul Hayy Al-Hasani, Vol. 4, Biography No. 195\n\nText: \"One of the famous Qadis in Bhakkar in Bilad Al-Sindh, origin from Fatehpur village in Siwi district, Sindh. He moved to Bhakkar in the days of Mahmud Shah Al-Sindi, who appointed him as Qadi. He served for a long time and was known for good conduct. Mentioned by Al-Nahawandi in Al-Athar: He was imprisoned then killed by poison in year 981 Hijri / 1573 CE.\n\"I need you to answer 3 questions:\n\n1. Descendants in Sindh - Family Tree:\nWho are the descendants of Qadi Dawood Al-Sindi who stayed in Bhakkar / Sibi / Fatehpur after 981 AH? I need a full Family Tree from Dawood to present day, with names and villages.\n2. Is Attiya Son or Grandson of Dawood? Attiya bin Dawood Al-Sindi migrated from Bhakkar to Makkah after 981 AH. Is Attiya the direct son of Dawood, or the grandson?\n I need a document photo that proves it. Do not guess.\n3. Who are the Ancestors of Dawood?\nWho is the father of Dawood? Who is the grandfather? What is his tribe / family in Fatehpur, Siwi? Where to Search:\nPunjab Archives Lahore, Sindh Archives Karachi, District Record Room Bhakkar, District Record Room Sibi, Board of Revenue, Waqf Records, Qazi Family Records in Bhakkar and Fatehpur.\nBooks to check: Tuhfat Al-Kiram, Tarikh-e-Masumi, Ma'athir Al-Umara.Deliverables:\n1. Clear photos of every original document / Shajra page - with Archive Name, File No., Page No.\n2. Family Tree in Excel / PDF: Ancestors of Dawood -> Dawood (d. 981) -> Attiya -> Descendants in Sindh\n3. 3-page report in English answering the 3 questions, with sources for each answer.\n\n- Must be in Lahore / Bhakkar / Sibi / Karachi, Pakistan\n- Must have visited Punjab Archives Lahore or Sindh Archives Karachi before\n- Must read Urdu, Persian, Sindhi / Saraiki\n- Must have done genealogy research before\n- Do NOT do Google search only. I need archival photos, not internet articles.\n- Do NOT create a fake family tree. If not found, write \"Not Found\" - I will still pay for honest \nThank you,\nKhalid - Beit Attiya - Makkah, Saudi Arabia",
+    "budgetType": "fixed",
+    "budgetMinUsd": 50,
+    "budgetMaxUsd": 125,
+    "bidCount": 10,
+    "location": null,
+    "employmentType": null,
+    "postedAt": 1796810042,
+    "tags": [
+     "Data Entry",
+     "Research",
+     "Excel",
+     "Report Writing",
+     "Research Writing",
+     "Web Search",
+     "Genealogy",
+     "Data Analysis",
+     "Data Collection",
+     "Field Research"
+    ],
+    "source": "freelancer",
+    "id": "40857960",
+    "avgBid": 70.1,
+    "avgBidUsd": 70.1,
+    "escrow": false,
+    "currency": null,
+    "client": {
+     "paymentVerified": true,
+     "depositMade": true,
+     "identityVerified": false,
+     "registeredAt": 1579176000,
+     "reviews": 0,
+     "rating": 0,
+     "completed": 0,
+     "country": "Saudi Arabia"
+    },
+    "key": "freelancer:40857960"
+   },
+   "queuedAt": 1796810336
+  }
+ ]
 }
