@@ -1,48 +1,5 @@
 {
  "note": "Freelancer jobs waiting for the agy first-pass score. Job data only.",
- "agyAliveAt": 1796892602,
- "jobs": [
-  {
-   "job": {
-    "url": "https://www.freelancer.com/projects/voice-acting/Native-Greek-Voice-Recording-Trial",
-    "title": "Native Greek Voice Recording (2nd batch) ",
-    "description": "We are looking for native Greek speakers to participate in a large-scale Greek Voice Recording project (500 total hours across teams), starting with an urgent trial task.\r\n\r\n• Task: Record yourself reading approximately 800 short Greek sentences (4 to 15 words per sentence).\r\n• Rate: $30 \r\n• Requirement: Native Greek speakers\r\n• Next Steps: Participants who pass the audio quality inspection will be onboarded into the main 500-hour recording project.\r\n\r\nTo start complete this form: https://script.google.com/macros/s/AKfycbzrbPKGGeHkwf1HPihiYYue_tCAaqnIrYQl6BkubruywtC_GhI5vq0r2CEGj6VGA4g/exec?f=FRM-0002",
-    "budgetType": "fixed",
-    "budgetMinUsd": 30,
-    "budgetMaxUsd": 30,
-    "bidCount": 2,
-    "location": null,
-    "employmentType": null,
-    "postedAt": 1796892600,
-    "tags": [
-     "Audio Services",
-     "Transcription",
-     "Voice Talent",
-     "Greek Translator",
-     "English (US) Translator",
-     "Audio Editing",
-     "Voice Over",
-     "Voice Acting"
-    ],
-    "source": "freelancer",
-    "id": "40859618",
-    "avgBid": 30,
-    "avgBidUsd": 30,
-    "escrow": false,
-    "currency": null,
-    "client": {
-     "paymentVerified": true,
-     "depositMade": true,
-     "identityVerified": false,
-     "registeredAt": 1796212800,
-     "reviews": 0,
-     "rating": 0,
-     "completed": 0,
-     "country": "Vietnam"
-    },
-    "key": "freelancer:40859618"
-   },
-   "queuedAt": 1796892836
-  }
- ]
+ "agyAliveAt": 1796892962,
+ "jobs": []
 }
