@@ -1,5 +1,50 @@
 {
  "note": "Freelancer jobs waiting for the agy first-pass score. Job data only.",
  "agyAliveAt": 1796916842,
- "jobs": []
+ "jobs": [
+  {
+   "job": {
+    "url": "https://www.freelancer.com/projects/seo-writing/High-Converting-Landing-Page-Content",
+    "title": "High-Converting Landing Page Content for video generation",
+    "description": "The content needs to be firsthand, unique, authentic, authoritative, and written for people. please with useful and  helpful contents ,offer a different unique perspective,\nadd a clear structure with first-hand experience,demonstrated experience,add a real point of view without forced hot takes,check outlines:\nhttps://docs.google.com/document/d/1WcD8knyoWoAlPOu8-IVpN8SLdsoAt0tJhK6zqxaWy30/edit?tab=t.0",
+    "budgetType": "fixed",
+    "budgetMinUsd": 30,
+    "budgetMaxUsd": 250,
+    "bidCount": 12,
+    "location": null,
+    "employmentType": null,
+    "postedAt": 1796917180,
+    "tags": [
+     "Copywriting",
+     "Ghostwriting",
+     "Article Writing",
+     "Content Writing",
+     "Digital Marketing",
+     "Marketing Strategy",
+     "Content Strategy",
+     "SEO Writing",
+     "Content Creation",
+     "Content Development"
+    ],
+    "source": "freelancer",
+    "id": "40860100",
+    "avgBid": 87.5225,
+    "avgBidUsd": 87.52,
+    "escrow": false,
+    "currency": null,
+    "client": {
+     "paymentVerified": true,
+     "depositMade": true,
+     "identityVerified": true,
+     "registeredAt": 1754049600,
+     "reviews": 0,
+     "rating": 0,
+     "completed": 0,
+     "country": "China"
+    },
+    "key": "freelancer:40860100"
+   },
+   "queuedAt": 1796917230
+  }
+ ]
 }
