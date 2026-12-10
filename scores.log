@@ -15028,3 +15028,11 @@
 2026-12-10T12:40Z run poll agy=alive queued=0 fallback=0/0 waiting=0 fresh=22 kept=1 night=0 held=0 boards=1 scored=1 unscored=0 alerts=0 sent=0 dropped: location=14, no stack keyword=4, block keyword=3 by source: freelancer[block keyword=1] remoteok[location=1] himalayas[location=13, no stack keyword=4, block keyword=2]
 2026-12-10T12:40Z drop freelancer:40859893 block keyword: video editing | Cinematic 2D/3D Storytelling Video
 2026-12-10T12:52Z run scored scores=0 known=0 unknown=0 candidates=0
+2026-12-10T13:01Z run poll agy=alive queued=0 fallback=0/0 waiting=0 fresh=8 kept=0 night=0 held=0 boards=0 scored=0 unscored=0 alerts=0 sent=0 dropped: block keyword=6, not in Freelancer stack=2 by source: freelancer[block keyword=5, not in Freelancer stack=2] remoteok[block keyword=1]
+2026-12-10T13:01Z drop freelancer:40859896 not in Freelancer stack | Offline Mac Infographic Resume Builder
+2026-12-10T13:01Z drop freelancer:40859895 block keyword: lead generation | Desarrollo de Webs con Claude en máximo 24 horas de entrega cada proyecto y 24 h
+2026-12-10T13:01Z drop freelancer:40859904 not in Freelancer stack | Spain Non-Lucrative Visa Application
+2026-12-10T13:01Z drop freelancer:40859905 block keyword: video editing | Event Highlights Reel Creation
+2026-12-10T13:01Z drop freelancer:40859906 block keyword: video editing | Create Aesthetic Social Media Reels
+2026-12-10T13:01Z drop freelancer:40859886 block keyword: lead generation | Facebook & Instagram Lead Generation
+2026-12-10T13:01Z drop freelancer:40859902 block keyword: pcb | Reverse Engineer Aerospace Components and PCBs
