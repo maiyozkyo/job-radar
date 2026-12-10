@@ -15024,3 +15024,6 @@
 2026-12-10T12:36Z drop freelancer:40859873 not in Freelancer stack | Promote lister.fr Across France
 2026-12-10T12:36Z drop freelancer:40859891 not in Freelancer stack | Social Media Executive for SME
 2026-12-10T12:40Z run scored scores=0 known=0 unknown=0 candidates=0
+2026-12-10T12:40Z score 1 - himalayas:https://himalayas.app/companies/welo-global/jobs/english-to-georgian-review-lead-for-ui-marketing-product-content | Welo Global: English to Georgian Review Lead for UI, Marketing & Product Content | https://himalayas.app/companies/welo-global/jobs/english-to-georgian-review-lead-for-ui-marketing-product-content?utm_source=api
+2026-12-10T12:40Z run poll agy=alive queued=0 fallback=0/0 waiting=0 fresh=22 kept=1 night=0 held=0 boards=1 scored=1 unscored=0 alerts=0 sent=0 dropped: location=14, no stack keyword=4, block keyword=3 by source: freelancer[block keyword=1] remoteok[location=1] himalayas[location=13, no stack keyword=4, block keyword=2]
+2026-12-10T12:40Z drop freelancer:40859893 block keyword: video editing | Cinematic 2D/3D Storytelling Video
