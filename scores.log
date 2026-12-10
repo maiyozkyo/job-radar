@@ -14971,3 +14971,8 @@
 2026-12-10T11:14Z run scored scores=1 known=1 unknown=0 candidates=1 open=0 alerts=0 unscored=0 sent=0
 2026-12-10T11:20Z run poll agy=alive queued=0 fallback=0/0 waiting=0 fresh=10 kept=0 night=0 held=0 boards=0 scored=0 unscored=0 alerts=0 sent=0 dropped: location=8, block keyword=1, no stack keyword=1 by source: jobicy[location=8, block keyword=1, no stack keyword=1]
 2026-12-10T11:26Z run scored scores=0 known=0 unknown=0 candidates=0
+2026-12-10T11:32Z run poll agy=alive queued=0 fallback=0/0 waiting=0 fresh=4 kept=0 night=0 held=0 boards=0 scored=0 unscored=0 alerts=0 sent=0 dropped: not in Freelancer stack=2, budget below floor=1, block keyword=1 by source: freelancer[not in Freelancer stack=2, budget below floor=1, block keyword=1]
+2026-12-10T11:32Z drop freelancer:40859814 budget below floor | Evaluate Spanish AI Voice Interview
+2026-12-10T11:32Z drop freelancer:40859822 not in Freelancer stack | Write Clear, Engaging Content
+2026-12-10T11:32Z drop freelancer:40859823 not in Freelancer stack | Refonte WordPress bilingue avec Amelia Pro
+2026-12-10T11:32Z drop freelancer:40859812 block keyword: data annotation | Extract PDF Contacts to Spreadsheet
