@@ -1,5 +1,46 @@
 {
  "note": "Freelancer jobs waiting for the agy first-pass score. Job data only.",
  "agyAliveAt": 1796896081,
- "jobs": []
+ "jobs": [
+  {
+   "job": {
+    "url": "https://www.freelancer.com/projects/electronics/Electronics-technician-Singapore",
+    "title": "Electronics technician (Singapore) - inspection and teardown of small battery-powered devices",
+    "description": "We are looking for an electronics technician based in Singapore for a short hands-on job.\n\nScope:\n- Receive small battery-powered electronic devices by courier (delivery within Singapore at our cost)\n- Visual inspection, basic power-on and USB checks\n- Careful teardown, multimeter measurements, close-up photos\n- Safe removal of Li-ion batteries and proper disposal\n- Ship the remaining circuit boards (no batteries) by registered mail (postage reimbursed)\n\nOur engineer will guide you over a video call. Detailed instructions are shared after the NDA is signed.\n\nRequirements:\n- Located in Singapore\n- Board-level electronics repair or failure-analysis experience\n- Multimeter, soldering station, magnifier\n- Experience handling Li-ion cells\n- A PC with Chrome\n\nPlease quote your rate per device (inspection, teardown, battery removal and photo report). Postage is reimbursed separately.\n\nSigning an NDA before the details are shared is required. Please include your availability.",
+    "budgetType": "fixed",
+    "budgetMinUsd": 30,
+    "budgetMaxUsd": 250,
+    "bidCount": 0,
+    "location": null,
+    "employmentType": null,
+    "postedAt": 1796896677,
+    "tags": [
+     "Electronics",
+     "Testing / QA",
+     "Electrical Engineering",
+     "Soldering",
+     "Prototyping",
+     "Electronics repair"
+    ],
+    "source": "freelancer",
+    "id": "40859703",
+    "avgBid": null,
+    "avgBidUsd": null,
+    "escrow": false,
+    "currency": null,
+    "client": {
+     "paymentVerified": true,
+     "depositMade": true,
+     "identityVerified": false,
+     "registeredAt": 1796904000,
+     "reviews": 0,
+     "rating": 0,
+     "completed": 0,
+     "country": "Moldova, Republic of"
+    },
+    "key": "freelancer:40859703"
+   },
+   "queuedAt": 1796896740
+  }
+ ]
 }
