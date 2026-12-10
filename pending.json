@@ -1,5 +1,51 @@
 {
  "note": "Freelancer jobs waiting for the agy first-pass score. Job data only.",
  "agyAliveAt": 1796940001,
- "jobs": []
+ "jobs": [
+  {
+   "job": {
+    "url": "https://www.freelancer.com/projects/email-handling/Create-Mailcheck-Seed-Accounts",
+    "title": "Create 20 Mailcheck Seed Accounts",
+    "description": "We need 20 new free email accounts. They will work as seed mailboxes in Mailcheck, our inbox placement tool:\n\n5 × Gmail (@gmail.com)\n5 × Outlook (@outlook.com)\n5 × Hotmail (@hotmail.com)\n5 × Yahoo Mail (@yahoo.com)\nFor each account:\n\nCreate it with a fictional name and a strong, unique password. Verify it with your own mobile phone, and use the recovery email given in the guide.\nPrepare it. For Outlook and Hotmail, turn on IMAP. For Gmail and Yahoo, turn on 2-Step Verification and create an app password.\nRegister it in the Mailcheck admin (mailcheck.skeyon.com/admin). Always choose the agent local-pc-1, then check that the mailbox reaches «Activo» (Active).\nRecord the details in the vault we share with you. Never send passwords by email or chat.\nThe attached guide (Mailcheck seed mailboxes – Setup guide v1.1) explains every step with screenshots.\n\nTime: about 10–15 minutes per mailbox, roughly 5 hours in total. New Yahoo accounts can take a few days before app passwords are available. Register those mailboxes once they are. If a provider starts asking for extra checks or refuses new accounts, stop and carry on the next day.\n\nBefore you start: send us the email address you will use to sign in to Mailcheck, so that we can give you access.\n\nDone when:\n\nall 20 mailboxes show «Activo» in Mailcheck, or \"app password pending\" for Yahoo;\nthe hand-over details for every mailbox are recorded in the vault.",
+    "budgetType": "fixed",
+    "budgetMinUsd": 37.67,
+    "budgetMaxUsd": 43.05,
+    "bidCount": 1,
+    "location": null,
+    "employmentType": null,
+    "postedAt": 1796940569,
+    "tags": [
+     "Data Entry",
+     "Email Handling",
+     "Data Extraction",
+     "Account Management",
+     "Administrative Support"
+    ],
+    "source": "freelancer",
+    "id": "40860565",
+    "avgBid": 40,
+    "avgBidUsd": 43.05,
+    "escrow": false,
+    "currency": {
+     "code": "EUR",
+     "sign": "€",
+     "usdRate": 1.076306,
+     "min": 35,
+     "max": 40
+    },
+    "client": {
+     "paymentVerified": true,
+     "depositMade": true,
+     "identityVerified": false,
+     "registeredAt": 1174046400,
+     "reviews": 13,
+     "rating": 5,
+     "completed": 15,
+     "country": "Spain"
+    },
+    "key": "freelancer:40860565"
+   },
+   "queuedAt": 1796940598
+  }
+ ]
 }
