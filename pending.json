@@ -1,5 +1,49 @@
 {
  "note": "Freelancer jobs waiting for the agy first-pass score. Job data only.",
  "agyAliveAt": 1796874002,
- "jobs": []
+ "jobs": [
+  {
+   "job": {
+    "url": "https://www.freelancer.com/projects/mobile-app-development/Google-Play-testers-real-devices-40859219",
+    "title": "Google Play testers: 12-15 real devices (TV with Play Store + phones), 14 days, NO emulators -- 2",
+    "description": "Google Play closed test: we need ONE GROUP of 12-15 real testers for 14 days.\n\nApp: X GO, a video player app for Android TV / Google TV and Android phones.\n\nNO EMULATORS. Every tester must use a REAL physical device. Emulators, virtual devices, cloud phones, device farms or the same device shared by several accounts are NOT accepted. Google shows us the device model of each tester; any emulator or duplicated device = that tester does not count and the job is not complete.\n\nEach tester needs their own device and their own Gmail:\n- at least 6 testers with a real Android TV, Google TV or Android TV box that HAS the Google Play Store (Samsung Tizen, LG webOS, Hisense VIDAA, Roku and Fire TV do NOT count);\n- the rest (up to 9) with a real Android phone.\n\nThe job:\n- join the Google Play test with the link we send, install X GO, open it and use it a few minutes every day for 14 days in a row. Never leave the test.\n- at the end: 2 screenshots (or photos of the TV screen) and a short comment.\n\nHow it works (fixed, no exceptions):\n1. You send the list first: Gmail, device model and country of each tester.\n2. We add the emails and they join the test.\n3. Then we award the project and create the milestone.\n4. The milestone is released only when the 14 days are complete AND Google approves the app.\n- We never give access to our developer console. Only the tester emails are needed.\n\nBudget: USD 75 total for the whole group, full job. Only bid if you can deliver the full group with real devices (no emulators).",
+    "budgetType": "fixed",
+    "budgetMinUsd": 30,
+    "budgetMaxUsd": 250,
+    "bidCount": 11,
+    "location": null,
+    "employmentType": null,
+    "postedAt": 1796874422,
+    "tags": [
+     "Mobile App Development",
+     "Android",
+     "Testing / QA",
+     "Software Testing",
+     "Usability Testing",
+     "Mobile App Testing",
+     "Mobile Development",
+     "Regression Testing",
+     "Android App Development"
+    ],
+    "source": "freelancer",
+    "id": "40859219",
+    "avgBid": 96,
+    "avgBidUsd": 96,
+    "escrow": false,
+    "currency": null,
+    "client": {
+     "paymentVerified": true,
+     "depositMade": true,
+     "identityVerified": true,
+     "registeredAt": 1559908800,
+     "reviews": 28,
+     "rating": 5,
+     "completed": 31,
+     "country": "Uruguay"
+    },
+    "key": "freelancer:40859219"
+   },
+   "queuedAt": 1796874474
+  }
+ ]
 }
