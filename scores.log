@@ -14960,3 +14960,10 @@
 2026-12-10T11:01Z run collect agy=alive queued=0 fallback=0/0 waiting=0 fresh=1 kept=0 night=0 held=0 boards=0 scored=0 unscored=0 alerts=0 sent=0 dropped: too many bids=1 by source: freelancer[too many bids=1]
 2026-12-10T11:01Z drop freelancer:40859788 too many bids | Automated UK Property Sourcing Pipeline (Searchland CSV + MCP -> GPT-4o Vision -
 2026-12-10T11:12Z run scored scores=0 known=0 unknown=0 candidates=0
+2026-12-10T11:13Z run collect agy=alive queued=1 fallback=0/0 waiting=1 fresh=7 kept=1 night=0 held=0 boards=0 scored=0 unscored=0 alerts=0 sent=0 dropped: not in Freelancer stack=4, block keyword=1, too many bids=1 by source: freelancer[not in Freelancer stack=4, block keyword=1, too many bids=1]
+2026-12-10T11:13Z drop freelancer:40859794 block keyword: unity | Unity Baseball Simulator Animation
+2026-12-10T11:13Z drop freelancer:40859795 too many bids | AI Training for Office Automation in Person in Kolkata
+2026-12-10T11:13Z drop freelancer:40859801 not in Freelancer stack | Build a Company Website
+2026-12-10T11:13Z drop freelancer:40859799 not in Freelancer stack | Teen Mental Health Article Writing
+2026-12-10T11:13Z drop freelancer:40859724 not in Freelancer stack | Verify Business Site in Kuala Ketil
+2026-12-10T11:13Z drop freelancer:40859790 not in Freelancer stack | Build Resume Search HR System
