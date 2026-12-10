@@ -1,5 +1,49 @@
 {
  "note": "Freelancer jobs waiting for the agy first-pass score. Job data only.",
  "agyAliveAt": 1796940721,
- "jobs": []
+ "jobs": [
+  {
+   "job": {
+    "url": "https://www.freelancer.com/projects/test-automation/Testing-for-SaaS-Launch",
+    "title": "QA Testing for SaaS Launch",
+    "description": "Website & SaaS Platform QA Tester Needed – Comprehensive Testing Before Launch\n\nProject Overview\n\nWe are looking for an experienced QA Tester / Software Tester to thoroughly test a SaaS web application before its official launch.\n\nThe platform is designed for individual insurance brokers and includes client and policy management, commission tracking, insurance company statement uploads, commission matching and reconciliation.\n\nWe need someone who can test the complete application, identify bugs, verify functionality, and provide a detailed QA report with actionable recommendations.\n\nScope of Work\n\n1. Website Testing\n\n* Test all website pages and navigation.\n* Check all buttons, links and forms.\n* Test registration and login.\n* Test free-trial registration and subscription workflows.\n* Check responsive design on desktop, tablet and mobile.\n* Identify broken links and visual issues.\n\n2. Application Functionality Testing\n\n* User registration and onboarding.\n* Dashboard functionality.\n* Client management.\n* Policy management.\n* Renewal tracking.\n* Commission setup and calculations.\n* Commission statement uploads.\n* Reports and data exports.\n* Policy and commission history.\n\n3. Commission Matching & Reconciliation Testing\n\nThis is a critical part of the project.\n\nWe need detailed testing of:\n\n* Uploading commission statements in supported formats (PDF, Excel and CSV).\n* Processing and extracting statement information.\n* Matching insurer transactions against existing client and policy records.\n* Identifying matched and unmatched transactions.\n* Detecting missing or short-paid commissions.\n* Handling duplicate transactions.\n* Identifying incorrect or incomplete data.\n* Verifying commission calculations and reconciliation accuracy.\n\nWe want to ensure the matching process works accurately under different real-world scenarios.\n\n4. Security & Data Privacy Testing\n\n* Verify that each user can access only their authorized data.\n* Test user authentication and authorization.\n* Check account isolation between different users.\n* Test session management and logout.\n* Review common web application security vulnerabilities.\n* Check access restrictions and privacy-related functionality.\n\nSecurity testing must be performed only within the authorized testing scope.\n\n5. UI/UX Testing\n\n* Review the overall user experience.\n* Identify confusing workflows.\n* Check consistency across pages.\n* Test mobile responsiveness.\n* Recommend improvements to navigation and usability.\n* Identify",
+    "budgetType": "fixed",
+    "budgetMinUsd": 16.17,
+    "budgetMaxUsd": 134.78,
+    "bidCount": 10,
+    "location": null,
+    "employmentType": null,
+    "postedAt": 1796941116,
+    "tags": [
+     "Testing / QA",
+     "Test Automation",
+     "Website Testing"
+    ],
+    "source": "freelancer",
+    "id": "40860576",
+    "avgBid": 8627,
+    "avgBidUsd": 93.02,
+    "escrow": false,
+    "currency": {
+     "code": "INR",
+     "sign": "₹",
+     "usdRate": 0.010782,
+     "min": 1500,
+     "max": 12500
+    },
+    "client": {
+     "paymentVerified": true,
+     "depositMade": true,
+     "identityVerified": false,
+     "registeredAt": 1504699200,
+     "reviews": 0,
+     "rating": 0,
+     "completed": 0,
+     "country": "Canada"
+    },
+    "key": "freelancer:40860576"
+   },
+   "queuedAt": 1796941196
+  }
+ ]
 }
