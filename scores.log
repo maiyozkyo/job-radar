@@ -14969,3 +14969,4 @@
 2026-12-10T11:13Z drop freelancer:40859790 not in Freelancer stack | Build Resume Search HR System
 2026-12-10T11:14Z agyscore 5 - freelancer:40859802 wait=2m | Extract Government Public Records | https://www.freelancer.com/projects/data-extraction/Extract-Government-Public-Records
 2026-12-10T11:14Z run scored scores=1 known=1 unknown=0 candidates=1 open=0 alerts=0 unscored=0 sent=0
+2026-12-10T11:20Z run poll agy=alive queued=0 fallback=0/0 waiting=0 fresh=10 kept=0 night=0 held=0 boards=0 scored=0 unscored=0 alerts=0 sent=0 dropped: location=8, block keyword=1, no stack keyword=1 by source: jobicy[location=8, block keyword=1, no stack keyword=1]
