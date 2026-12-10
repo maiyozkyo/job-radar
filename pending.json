@@ -1,54 +1,5 @@
 {
  "note": "Freelancer jobs waiting for the agy first-pass score. Job data only.",
- "agyAliveAt": 1796901121,
- "jobs": [
-  {
-   "job": {
-    "url": "https://www.freelancer.com/projects/data-extraction/Extract-Government-Public-Records",
-    "title": "Extract Government Public Records",
-    "description": "I need a one-time full download of public records and listings from a government website, delivered in a clean Excel or CSV spreadsheet.\n\nPlease extract the available records accurately, organize the fields clearly, and ensure the final file is complete and ready for review or analysis.",
-    "budgetType": "fixed",
-    "budgetMinUsd": 134.83,
-    "budgetMaxUsd": 404.48,
-    "bidCount": 11,
-    "location": null,
-    "employmentType": null,
-    "postedAt": 1796901141,
-    "tags": [
-     "Data Processing",
-     "Data Entry",
-     "Excel",
-     "Web Scraping",
-     "Data Cleansing",
-     "Data Extraction",
-     "Data Analysis",
-     "Data Management"
-    ],
-    "source": "freelancer",
-    "id": "40859802",
-    "avgBid": 16772.636363636364,
-    "avgBidUsd": 180.91,
-    "escrow": false,
-    "currency": {
-     "code": "INR",
-     "sign": "₹",
-     "usdRate": 0.010786,
-     "min": 12500,
-     "max": 37500
-    },
-    "client": {
-     "paymentVerified": true,
-     "depositMade": true,
-     "identityVerified": false,
-     "registeredAt": 1584100800,
-     "reviews": 5,
-     "rating": 5.000000000000002,
-     "completed": 5,
-     "country": "India"
-    },
-    "key": "freelancer:40859802"
-   },
-   "queuedAt": 1796901180
-  }
- ]
+ "agyAliveAt": 1796901242,
+ "jobs": []
 }
