@@ -1,56 +1,5 @@
 {
  "note": "Freelancer jobs waiting for the agy first-pass score. Job data only.",
- "agyAliveAt": 1796885042,
- "jobs": [
-  {
-   "job": {
-    "url": "https://www.freelancer.com/projects/recruitment/Indeed-Job-Posting-Specialist-Must-40859460",
-    "title": "Indeed Job Posting Specialist – Must Have Active Indeed Employer Account",
-    "description": "We are looking for an experienced Indeed Job Posting Specialist who has access to an active Indeed Employer Account and can assist with publishing job advertisements for our hiring requirements.\n\nThe ideal freelancer should have hands-on experience creating, publishing and managing job postings on Indeed and understand Indeed's job posting guidelines and requirements.\n\nResponsibilities:\n\nPublish job advertisements through your Indeed Employer Account.\n\nCreate and optimize job postings using the information provided.\n\nSelect appropriate job titles, locations and employment types.\n\nMonitor job posting status and applicant activity.\n\nShare applicant details and reports in Excel or Google Sheets.\n\nProvide updates regarding job posting performance.\n\nFollow Indeed's policies and job posting guidelines.\n\nRequirements:\n\nMust have an active Indeed Employer Account.\n\nPrevious experience publishing jobs on Indeed.\n\nUnderstanding of Indeed job posting policies.\n\nGood communication and reporting skills.\n\nAbility to manage multiple job postings.\n\nMust provide genuine applicant data and transparent reporting.\n\nEngagement Details:\n\nRemote freelance opportunity.\n\nOngoing work available for the right candidate.\n\nPayment based on mutually agreed job posting requirements and workload.\n\nTo Apply, Please Answer:\n\nDo you currently have an active Indeed Employer Account?\n\nHow long have you been using Indeed Employer?\n\nHow many job postings can you manage per week?\n\nWhich countries can you publish job advertisements for?\n\nHave you previously managed Indeed job postings for clients?\n\nPlease apply only if you have hands-on experience with Indeed Employer.",
-    "budgetType": "fixed",
-    "budgetMinUsd": 16.17,
-    "budgetMaxUsd": 134.74,
-    "bidCount": 0,
-    "location": null,
-    "employmentType": null,
-    "postedAt": 1796885632,
-    "tags": [
-     "Data Entry",
-     "Advertising",
-     "Virtual Assistant",
-     "Human Resources",
-     "Recruitment",
-     "Classifieds Posting",
-     "Content Writing",
-     "Social Media Marketing",
-     "Digital Marketing",
-     "Account Management"
-    ],
-    "source": "freelancer",
-    "id": "40859460",
-    "avgBid": null,
-    "avgBidUsd": null,
-    "escrow": false,
-    "currency": {
-     "code": "INR",
-     "sign": "₹",
-     "usdRate": 0.010779,
-     "min": 1500,
-     "max": 12500
-    },
-    "client": {
-     "paymentVerified": true,
-     "depositMade": true,
-     "identityVerified": true,
-     "registeredAt": 1718452800,
-     "reviews": 0,
-     "rating": 0,
-     "completed": 0,
-     "country": "India"
-    },
-    "key": "freelancer:40859460"
-   },
-   "queuedAt": 1796885698
-  }
- ]
+ "agyAliveAt": 1796885761,
+ "jobs": []
 }
