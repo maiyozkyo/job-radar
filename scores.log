@@ -14555,3 +14555,8 @@
 2026-12-10T02:00Z drop freelancer:40859100 not in Freelancer stack | Online Store Management & Marketing
 2026-12-10T02:06Z run scored scores=0 known=0 unknown=0 candidates=0
 2026-12-10T02:16Z run scored scores=0 known=0 unknown=0 candidates=0
+2026-12-10T02:20Z run poll agy=alive queued=0 fallback=0/0 waiting=0 fresh=5 kept=0 night=0 held=0 boards=0 scored=0 unscored=0 alerts=0 sent=0 dropped: block keyword=2, not in Freelancer stack=2, budget below floor=1 by source: freelancer[not in Freelancer stack=2, block keyword=1, budget below floor=1] remoteok[block keyword=1]
+2026-12-10T02:20Z drop freelancer:40859109 block keyword: ios app | Build an On-Device AI iOS App
+2026-12-10T02:20Z drop freelancer:40859114 budget below floor | Fix Shopify Mobile Cart Drawer
+2026-12-10T02:20Z drop freelancer:40859111 not in Freelancer stack | Cervical Cancer NK-Cell Multiomics Analysis
+2026-12-10T02:20Z drop freelancer:40859116 not in Freelancer stack | U.S. Publishing Partner for Book Series
