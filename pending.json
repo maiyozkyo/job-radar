@@ -1,48 +1,5 @@
 {
  "note": "Freelancer jobs waiting for the agy first-pass score. Job data only.",
- "agyAliveAt": 1796929442,
- "jobs": [
-  {
-   "job": {
-    "url": "https://www.freelancer.com/projects/administrative-support/Remote-Platform-Data-Entry-Assistant-40860375",
-    "title": "Remote AI Platform Data Entry Assistant - US Based Only",
-    "description": "We are looking for a reliable and detail-oriented Data Entry Assistant to join our growing team working with AI training platforms.\n\nThis is a fully remote opportunity for individuals looking for flexible work and potential long-term collaboration. No previous experience in artificial intelligence is required, as guidance will be provided.\n\nResponsibilities\n\nPerform basic data entry and administrative tasks.\n\nAssist with authorized account creation and setup in accordance with platform policies.\n\nFollow provided instructions and procedures.\n\nMaintain accurate information and records.\n\nCommunicate effectively with our team.\n\nComplete assigned tasks in a timely manner.\n\nRequirements\n\nMust currently reside in the United States.\n\nBasic computer and internet skills.\n\nGood written communication skills.\n\nStrong attention to detail.\n\nReliable and responsive.\n\nAbility to follow instructions and work independently.\n\nNo previous AI experience required.\n\nWhat We Offer\n\n100% remote work.\n\nFlexible working arrangements.\n\nCompetitive compensation.\n\nGuidance and support from our team.\n\nOpportunity for long-term collaboration.\n\nFixed compensation or a mutually agreed revenue-sharing partnership.",
-    "budgetType": "fixed",
-    "budgetMinUsd": 250,
-    "budgetMaxUsd": 750,
-    "bidCount": 4,
-    "location": null,
-    "employmentType": null,
-    "postedAt": 1796929355,
-    "tags": [
-     "Data Entry",
-     "Excel",
-     "Virtual Assistant",
-     "Copy Typing",
-     "Time Management",
-     "Account Management",
-     "Administrative Support",
-     "Data Management"
-    ],
-    "source": "freelancer",
-    "id": "40860375",
-    "avgBid": 396.25,
-    "avgBidUsd": 396.25,
-    "escrow": false,
-    "currency": null,
-    "client": {
-     "paymentVerified": true,
-     "depositMade": false,
-     "identityVerified": true,
-     "registeredAt": 1731499200,
-     "reviews": 0,
-     "rating": 0,
-     "completed": 0,
-     "country": "Pakistan"
-    },
-    "key": "freelancer:40860375"
-   },
-   "queuedAt": 1796929504
-  }
- ]
+ "agyAliveAt": 1796929562,
+ "jobs": []
 }
