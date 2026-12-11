@@ -15552,3 +15552,6 @@
 2026-12-11T00:10Z agyscore 2 5h freelancer:40860694 wait=3m | Product Image Quality Reviewer | https://www.freelancer.com/projects/ai-image-generation/Product-Image-Quality-Reviewer
 2026-12-11T00:10Z run scored scores=1 known=1 unknown=0 candidates=0
 2026-12-11T00:20Z run scored scores=0 known=0 unknown=0 candidates=0
+2026-12-11T00:20Z run poll agy=alive queued=0 fallback=0/0 waiting=0 fresh=23 kept=0 night=0 held=0 boards=0 scored=0 unscored=0 alerts=0 sent=0 dropped: location=12, block keyword=6, no stack keyword=3, not in Freelancer stack=1, too many bids=1 by source: freelancer[not in Freelancer stack=1, too many bids=1] remoteok[location=1] himalayas[location=11, block keyword=6, no stack keyword=3]
+2026-12-11T00:20Z drop freelancer:40860695 not in Freelancer stack | UK Temu Product Research and UK Store Management Expert
+2026-12-11T00:20Z drop freelancer:40860697 too many bids | 1-on-1 WordPress Trainer: Claude Code, Codex & Safe Deployment
