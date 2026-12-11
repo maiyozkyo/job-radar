@@ -1,5 +1,46 @@
 {
  "note": "Freelancer jobs waiting for the agy first-pass score. Job data only.",
  "agyAliveAt": 1796947322,
- "jobs": []
+ "jobs": [
+  {
+   "job": {
+    "url": "https://www.freelancer.com/projects/ai-image-generation/Product-Image-Quality-Reviewer",
+    "title": "Product Image Quality Reviewer",
+    "description": "Title: AI Product Image Checker – Approve/Decline via Telegram (Easy, Remote)\n\nDescription:\nI need a careful person to review AI-generated product images in a private Telegram group. No design skills needed — just a sharp eye.\n\nHOW IT WORKS\n• You join my Telegram group. A bot sends you images to review.\n• Each product has 3 generated images:\n  1. Main image (product on white background)\n  2. Details image (close-ups of the product)\n  3. Lifestyle image (product in use)\n• For each image, you compare it with the REAL product photo and press Approve or Decline.\n\nWHEN YOU DECLINE\n• Choose \"Note & Retry\": write a short note on what's wrong (e.g. \"handle should be purple\", \"logo missing\") — the bot regenerates the image with your note.\n• Up to 3 retries per image. If it's still wrong after the 4th try, choose \"Dismiss\" to skip it.\n\nWHAT MATTERS MOST\n• Accuracy. The generated product must match the real one 100%: shape, colors, logo, buttons, handles, proportions.\n• Be extra strict with the MAIN and DETAILS images — the lifestyle image is built from the main one.\n• Never approve an image that \"looks close enough\".\n\nTIME & PAY\n• Each product takes about 1–3 minutes (mostly waiting for the bot).\n• Pay: $10 per batch of 200 products (3 images each).\n• Ongoing work for the right person.\n\nREQUIREMENTS\n• Telegram account\n• Good attention to detail\n• Available to respond while a batch is running\n• Basic English (notes can be short)\n\nTo apply, start your proposal with the word \"ACCURATE\" and tell me your availability (hours per day, time zone).",
+    "budgetType": "fixed",
+    "budgetMinUsd": 10,
+    "budgetMaxUsd": 30,
+    "bidCount": 6,
+    "location": null,
+    "employmentType": null,
+    "postedAt": 1796947563,
+    "tags": [
+     "Data Entry",
+     "Time Management",
+     "Image Processing",
+     "Product Photography",
+     "AI Image Generation",
+     "AI Quality Assurance"
+    ],
+    "source": "freelancer",
+    "id": "40860694",
+    "avgBid": 50,
+    "avgBidUsd": 50,
+    "escrow": false,
+    "currency": null,
+    "client": {
+     "paymentVerified": true,
+     "depositMade": true,
+     "identityVerified": true,
+     "registeredAt": 1788091200,
+     "reviews": 1,
+     "rating": 5,
+     "completed": 1,
+     "country": "Morocco"
+    },
+    "key": "freelancer:40860694"
+   },
+   "queuedAt": 1796947678
+  }
+ ]
 }
