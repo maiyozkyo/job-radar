@@ -119,6 +119,17 @@ test('fetchAll: Remotive and Jobicy are rate-limited per their API terms', async
   assert.equal(lastFetch.jobicy, NOW);
 });
 
+test('fetchAll: disabledSources are never called (Freelancer off)', async () => {
+  const calls = [];
+  const fetchFn = async (url) => { calls.push(url); return allFetch()(url); };
+  const { okSources } = await fetchAll({ freelancerQueries: ['angular'], disabledSources: ['freelancer'] }, fetchFn, NOW);
+  assert.ok(!calls.some((u) => u.includes('freelancer.com')), 'Freelancer API called while disabled');
+  assert.ok(!okSources.includes('freelancer'));
+  assert.ok(okSources.includes('hn'));
+  const collect = await fetchAll({ disabledSources: ['freelancer'] }, fetchFn, NOW, {}, {}, ['freelancer']);
+  assert.deepEqual(collect.okSources, []);
+});
+
 test('fetchAll: Jobicy waits a little over an hour between calls', async () => {
   const ask = async (ago) => {
     const calls = [];

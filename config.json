@@ -1,4 +1,5 @@
 {
+  "disabledSources": ["freelancer"],
   "freelancerQueries": [
     "angular",
     ".net",
