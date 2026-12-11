@@ -1,50 +1,5 @@
 {
  "note": "Freelancer jobs waiting for the agy first-pass score. Job data only.",
- "agyAliveAt": 1796949721,
- "jobs": [
-  {
-   "job": {
-    "url": "https://www.freelancer.com/projects/c-sharp-programming/Windows-Proxy-App-Development",
-    "title": "Windows Proxy App Development",
-    "description": "Develop a standalone Windows application with the following essential features:\n\nImportant clarification: I will use Proxifier to route my internet traffic through the configured proxy. Therefore, I do not need this application to replace Proxifier or independently handle all system-wide proxy routing.\n\nThe primary purpose of this application is to ensure that DNS requests never bypass the proxy connection or leak to my local ISP Or any other apps on the computer..\n\n\n\n1. **Proxy Configuration:** Manual proxy setup with IP, Port, Username, Password and SOCKS5/HTTP CONNECT support.\n\n2. **Full System-Wide Proxy:** Route all computer internet traffic through the configured proxy.\n\n3. **DNS Leak Protection:** Route all DNS queries through the proxy, preventing exposure of local ISP DNS.\n\n4. **Automatic Proxy Connection:** Automatically establish and maintain the configured proxy connection.\n\n5. **Kill Switch:** Block all direct internet and DNS traffic if the proxy disconnects.\n\n6. **Automatic Country Detection:** Detect the proxy server's country.\n\n7. **Automatic Time Zone:** Automatically change Windows Time Zone according to the proxy's country, with manual override.\n\n8. **Automatic Time Synchronization:** Maintain accurate system time.\n\n9. **IP & DNS Leak Test:** Verify that internet and DNS traffic are not bypassing the proxy.\n\n10. **Simple GUI:** Provide Connect/Disconnect, connection status, proxy details, DNS status and traffic monitoring.\n\n**Platform:** Windows 10/11.\n\n**Objective:** Build a lightweight, reliable, independent proxy application that provides full-system proxy routing, DNS leak protection and automatic time zone management without requiring Proxifier.\n\n\nPlease confirm whether the following features and requirements will be fully implemented in the application:\n\n1. **System-Wide Traffic Routing:** The application must control and route TCP and UDP traffic from all applications, not just Chrome or applications that follow Windows proxy settings.\n\n2. **DNS Leak Protection:** DNS requests must never bypass the proxy or be exposed directly to my local ISP.\n\n3. **WFP Kill Switch:** The Windows Filtering Platform (WFP) Kill Switch must remain effective if the application crashes, Windows restarts, or the proxy connection is interrupted. No direct internet connection or DNS fallback should be allowed.\n\n4. **IPv6 and UDP Leak Protection:** Both IPv6 and UDP traffic must be properly handled to prevent real IP address leaks or traffic bypassing the",
-    "budgetType": "fixed",
-    "budgetMinUsd": 10,
-    "budgetMaxUsd": 30,
-    "bidCount": 9,
-    "location": null,
-    "employmentType": null,
-    "postedAt": 1796950005,
-    "tags": [
-     "C# Programming",
-     "Software Architecture",
-     "Software Testing",
-     "Windows API",
-     "Software Development",
-     "Internet Security",
-     "Application Performance Monitoring",
-     "Network Security",
-     "API Development",
-     "System Administration"
-    ],
-    "source": "freelancer",
-    "id": "40860727",
-    "avgBid": 26.333333333333332,
-    "avgBidUsd": 26.33,
-    "escrow": false,
-    "currency": null,
-    "client": {
-     "paymentVerified": true,
-     "depositMade": true,
-     "identityVerified": false,
-     "registeredAt": 1792497600,
-     "reviews": 0,
-     "rating": 0,
-     "completed": 0,
-     "country": "Bangladesh"
-    },
-    "key": "freelancer:40860727"
-   },
-   "queuedAt": 1796950079
-  }
- ]
+ "agyAliveAt": 1796950201,
+ "jobs": []
 }
