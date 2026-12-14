@@ -219,6 +219,12 @@ export function formatUnscored(jobs, warning) {
   ].join('\n\n');
 }
 
+/** Optional forum-group topic: TELEGRAM_THREAD_ID unset or not a positive integer = no thread (DM behaviour). */
+export const threadExtra = (env) => {
+  const n = Number(String(env.TELEGRAM_THREAD_ID ?? '').trim());
+  return Number.isInteger(n) && n > 0 ? { message_thread_id: n } : {};
+};
+
 const GAP_MS = 1100; // Telegram allows about one message a second per chat.
 const RETRY_MS = 5000;
 const sleepReal = (ms) => new Promise((r) => setTimeout(r, ms));
@@ -237,7 +243,7 @@ export async function sendMessage(message, env, fetchFn = fetch, sleep = sleepRe
   const post = (part) => fetchFn(url, {
     method: 'POST',
     headers: { 'Content-Type': 'application/json' },
-    body: JSON.stringify({ chat_id: env.TELEGRAM_CHAT_ID, text: part, disable_web_page_preview: true, ...extra }),
+    body: JSON.stringify({ chat_id: env.TELEGRAM_CHAT_ID, ...threadExtra(env), text: part, disable_web_page_preview: true, ...extra }),
     // Without a limit a hung Telegram gateway held a run for two minutes.
     signal: AbortSignal.timeout(30_000),
   });
