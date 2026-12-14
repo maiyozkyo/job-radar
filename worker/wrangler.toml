@@ -16,6 +16,7 @@ GH_REPO = "maiyozkyo/job-radar"
 
 # Secrets (npx wrangler secret put <NAME>):
 #   TELEGRAM_BOT_TOKEN, TELEGRAM_CHAT_ID   same as the Actions secrets
+#   TELEGRAM_OWNER_ID, TELEGRAM_THREAD_ID  optional: group-topic mode (CHAT_ID = group, THREAD_ID = topic, OWNER_ID = the only user whose taps count)
 #   TG_WEBHOOK_SECRET                      any random string, also given to setWebhook
 #   FREELANCER_TOKEN                       Freelancer OAuth token that may place bids
 #   BIDS_READ_KEY                          read key for GET /bids.json (owner's dashboard): npx wrangler secret put BIDS_READ_KEY

@@ -408,3 +408,76 @@ test('fastPoll starts at most one run per 20 minutes and skips without marking p
   assert.equal(await fastPoll(e, second.fetchFn, NOW + 20 * 60), 1);
   assert.equal(dispatches(calls).length + dispatches(second.calls).length, 2);
 });
+
+// --- forum group topic (TELEGRAM_THREAD_ID) ---
+
+const GROUP = '-1005805357861';
+const grpEnv = (extra = {}) => ({ ...msgEnv(), TELEGRAM_CHAT_ID: GROUP, TELEGRAM_OWNER_ID: '42', TELEGRAM_THREAD_ID: '13', FREELANCER_TOKEN: 'FL', ...extra });
+const grpMsg = { ...message, chat: { id: Number(GROUP) }, message_thread_id: 13 };
+const grpTap = (data, from = 42, msg = grpMsg) => ({ id: 'cq1', from: { id: from }, data, message: msg });
+
+test('group topic: the owner\'s ✅ tap in the right topic places the bid', async () => {
+  const { bids, fetchFn } = tapFetch();
+  await onTap(grpTap('b:1:45:2:100'), grpEnv(), fetchFn);
+  assert.equal(bids.length, 1);
+});
+
+test('group topic: taps from another user, another topic, no topic or another group bid nothing', async () => {
+  for (const cq of [
+    grpTap('b:1:45:2:100', 999),
+    grpTap('b:1:45:2:100', 42, { ...grpMsg, message_thread_id: 14 }),
+    grpTap('b:1:45:2:100', 42, { ...grpMsg, message_thread_id: undefined }),
+    grpTap('b:1:45:2:100', 42, { ...grpMsg, chat: { id: -100999 } }),
+  ]) {
+    const { tg, bids, fetchFn } = tapFetch();
+    await onTap(cq, grpEnv(), fetchFn);
+    assert.equal(bids.length, 0);
+    assert.deepEqual(tg.map((c) => c.method), ['answerCallbackQuery']);
+  }
+});
+
+test('group topic: the owner\'s DM tap still works', async () => {
+  const { bids, fetchFn } = tapFetch();
+  await onTap(tap('b:1:45:2:100', 42), grpEnv(), fetchFn);
+  assert.equal(bids.length, 1);
+});
+
+test('group topic: a group tap without TELEGRAM_OWNER_ID is refused (fail closed)', async () => {
+  const { bids, fetchFn } = tapFetch();
+  const env = grpEnv(); delete env.TELEGRAM_OWNER_ID;
+  await onTap(grpTap('b:1:45:2:100', 42), env, fetchFn);
+  assert.equal(bids.length, 0);
+});
+
+test('group topic: owner message in the topic starts job mode and the reply stays in the topic', async () => {
+  const sent = [];
+  const dispatched = [];
+  const fetchFn = async (url, init = {}) => {
+    if (url.includes('api.github.com')) { dispatched.push(1); return { ok: true, status: 204 }; }
+    sent.push(JSON.parse(init.body));
+    return { ok: true, status: 200 };
+  };
+  await onMessage({ message_id: 1, chat: { id: Number(GROUP) }, message_thread_id: 13, from: owner, text: post }, grpEnv(), fetchFn);
+  assert.equal(dispatched.length, 1);
+  assert.equal(sent[0].message_thread_id, 13);
+  assert.equal(sent[0].chat_id, Number(GROUP));
+});
+
+test('group topic: messages from others, other topics or the General topic are ignored; DM from owner works without a thread field', async () => {
+  const { dispatched, sent, fetchFn } = msgFetch();
+  const g = Number(GROUP);
+  await onMessage({ message_id: 1, chat: { id: g }, message_thread_id: 13, from: { id: 7 }, text: post }, grpEnv(), fetchFn);
+  await onMessage({ message_id: 2, chat: { id: g }, message_thread_id: 99, from: owner, text: post }, grpEnv(), fetchFn);
+  await onMessage({ message_id: 3, chat: { id: g }, from: owner, text: post }, grpEnv(), fetchFn);
+  assert.equal(dispatched.length, 0);
+  assert.equal(sent.length, 0);
+  await onMessage({ message_id: 4, chat: { id: 42 }, from: owner, text: post }, grpEnv(), fetchFn);
+  assert.equal(dispatched.length, 1);
+});
+
+test('no thread configured: group messages from the owner are accepted anywhere in that group, DM replies carry no thread', async () => {
+  const sent = [];
+  const fetchFn = async (url, init = {}) => { if (!url.includes('api.github.com')) sent.push(JSON.parse(init.body)); return { ok: true, status: 204 }; };
+  await onMessage({ message_id: 1, chat: { id: 42 }, from: owner, text: post }, msgEnv(), fetchFn);
+  assert.equal('message_thread_id' in sent[0], false);
+});

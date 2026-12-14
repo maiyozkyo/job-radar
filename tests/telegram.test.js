@@ -276,3 +276,16 @@ test('Vietnamese board alert: VND price line, Vietnamese proposal label, no bid 
   assert.match(m.text, /Đơn chào/);
   assert.deepEqual(m.buttons, []);
 });
+
+test('sendMessage carries message_thread_id only when TELEGRAM_THREAD_ID is a positive integer', async () => {
+  const bodies = [];
+  const f = async (_u, init) => { bodies.push(JSON.parse(init.body)); return { ok: true, status: 200 }; };
+  const base = { TELEGRAM_BOT_TOKEN: 'T', TELEGRAM_CHAT_ID: '-1005805357861' };
+  await sendMessage('hi', { ...base, TELEGRAM_THREAD_ID: '13' }, f, async () => {});
+  await sendMessage('hi', base, f, async () => {});
+  await sendMessage('hi', { ...base, TELEGRAM_THREAD_ID: '' }, f, async () => {});
+  await sendMessage('hi', { ...base, TELEGRAM_THREAD_ID: 'abc' }, f, async () => {});
+  assert.equal(bodies[0].message_thread_id, 13);
+  assert.equal(bodies[0].chat_id, '-1005805357861');
+  for (const b of bodies.slice(1)) assert.equal('message_thread_id' in b, false);
+});

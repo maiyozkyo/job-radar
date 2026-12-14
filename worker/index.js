@@ -19,6 +19,26 @@ import { findFreelancerLink, MAX_PASTE } from '../src/paste.js';
 import { fetchMyBids, formatBids, isBidsCommand } from '../src/mybids.js';
 import { bidsJson, logBid } from '../src/bidlog.js';
 
+/** The owner's Telegram user id: TELEGRAM_OWNER_ID, else TELEGRAM_CHAT_ID (the DM case, where both are the same). */
+const ownerId = (env) => String(env.TELEGRAM_OWNER_ID || env.TELEGRAM_CHAT_ID);
+const threadId = (env) => { const n = Number(String(env.TELEGRAM_THREAD_ID ?? '').trim()); return Number.isInteger(n) && n > 0 ? n : null; };
+
+/**
+ * Where a message or tap may come from. Only the owner, and either in the
+ * configured chat (with TELEGRAM_THREAD_ID set: only in that topic) or in his
+ * own DM. Everything else (other users, other topics, other groups) is ignored.
+ */
+export function fromOwnerPlace(from, chat, threadOfMsg, env) {
+  if (String(from?.id) !== ownerId(env)) return false;
+  if (String(chat?.id) === ownerId(env)) return true; // DM
+  if (String(chat?.id) !== String(env.TELEGRAM_CHAT_ID)) return false;
+  const t = threadId(env);
+  return t == null || Number(threadOfMsg) === t;
+}
+
+/** Replies stay in the topic the message came from. */
+const inThread = (msg, env) => (threadId(env) != null && String(msg.chat?.id) === String(env.TELEGRAM_CHAT_ID) && String(msg.chat?.id) !== ownerId(env) ? { message_thread_id: threadId(env) } : {});
+
 const nowSec = () => Math.floor(Date.now() / 1000);
 
 /** Starts radar.yml in poll mode when a new matching project appears. KV is written only then (free plan: 1,000 writes a day). */
@@ -75,7 +95,7 @@ const JOB_URL = /https:\/\/www\.freelancer\.com\/projects\/\S+/;
 export async function onTap(cq, env, fetchFn = fetch) {
   const tg = telegram(env, fetchFn);
   const answer = (text, alert = false) => tg('answerCallbackQuery', { callback_query_id: cq.id, text, show_alert: alert });
-  if (String(cq.from?.id) !== String(env.TELEGRAM_CHAT_ID)) return answer('Không có quyền');
+  if (!fromOwnerPlace(cq.from, cq.message?.chat, cq.message?.message_thread_id, env)) return answer('Không có quyền');
   const action = parseCallback(cq.data);
   const msg = cq.message;
   if (!action || !msg) return answer('');
@@ -106,7 +126,7 @@ export async function onTap(cq, env, fetchFn = fetch) {
       }
       const red = lines.filter((l) => l.startsWith('🚩')).length;
       await answer(`✅ Job còn mở · ${st.bidCount ?? '?'} bid${red ? `\n🚩 ${red} cờ đỏ về khách, xem tin trả lời` : ''}`, true);
-      await tg('sendMessage', { chat_id: msg.chat.id, reply_to_message_id: msg.message_id, text: lines.join('\n') });
+      await tg('sendMessage', { chat_id: msg.chat.id, ...inThread(msg, env), reply_to_message_id: msg.message_id, text: lines.join('\n') });
       return;
     }
     // Closed: drop ✅ so a bid is not tried on it; keep the link.
@@ -149,7 +169,7 @@ export async function onTap(cq, env, fetchFn = fetch) {
         ],
       },
     });
-    await tg('sendMessage', { chat_id: msg.chat.id, reply_to_message_id: msg.message_id, text: `⚠️ Bid lỗi: ${String(err.message).slice(0, 300)}` });
+    await tg('sendMessage', { chat_id: msg.chat.id, ...inThread(msg, env), reply_to_message_id: msg.message_id, text: `⚠️ Bid lỗi: ${String(err.message).slice(0, 300)}` });
   }
 }
 
@@ -157,16 +177,16 @@ const HELP = 'Đại ca gửi em link job Freelancer, hoặc dán/chuyển tiế
 
 /** A message from the owner goes to job mode: a Freelancer link as is, other text as paste:<key>. Others are ignored. */
 export async function onMessage(msg, env, fetchFn = fetch) {
-  if (String(msg.chat?.id) !== String(env.TELEGRAM_CHAT_ID) || String(msg.from?.id) !== String(env.TELEGRAM_CHAT_ID)) return;
+  if (!fromOwnerPlace(msg.from, msg.chat, msg.message_thread_id, env)) return;
   const tg = telegram(env, fetchFn);
   // remove_keyboard: the desk bot once shared this token and left a reply
   // keyboard (📝 Xem đơn / ❌ Bỏ) in this chat; this bot never uses one.
-  const reply = (text) => tg('sendMessage', { chat_id: msg.chat.id, reply_to_message_id: msg.message_id, text, reply_markup: { remove_keyboard: true } });
+  const reply = (text) => tg('sendMessage', { chat_id: msg.chat.id, ...inThread(msg, env), reply_to_message_id: msg.message_id, text, reply_markup: { remove_keyboard: true } });
   const text = String(msg.text ?? msg.caption ?? '').trim();
   if (isBidsCommand(text)) {
     try {
       const { text: body, entities } = formatBids(await fetchMyBids(env.FREELANCER_TOKEN, fetchFn));
-      return tg('sendMessage', { chat_id: msg.chat.id, reply_to_message_id: msg.message_id, text: body, entities, link_preview_options: { is_disabled: true }, reply_markup: { remove_keyboard: true } });
+      return tg('sendMessage', { chat_id: msg.chat.id, ...inThread(msg, env), reply_to_message_id: msg.message_id, text: body, entities, link_preview_options: { is_disabled: true }, reply_markup: { remove_keyboard: true } });
     } catch (err) {
       return reply(`⚠️ Không đọc được bid Freelancer: ${String(err.message).slice(0, 200)}`);
     }
