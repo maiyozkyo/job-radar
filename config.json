@@ -586,6 +586,6 @@
     "maxClaudeFallback": 10,
     "agyMinScore": 5,
     "maxQueueMin": 180,
-    "collectMinDispatchMin": 6
+    "collectMinDispatchMin": 5
   }
 }
