@@ -15667,3 +15667,19 @@
 2026-12-11T03:40Z run poll agy=alive queued=0 fallback=0/0 waiting=0 fresh=0 kept=0 night=0 held=0 boards=0 scored=0 unscored=0 alerts=0 sent=0
 2026-12-15T13:35Z run collect agy=down queued=0 fallback=0/0 waiting=0 fresh=0 kept=0 night=0 held=0 boards=0 scored=0 unscored=0 alerts=0 sent=1
 2026-12-15T13:36Z run scored scores=0 known=0 unknown=0 candidates=0
+2026-12-15T13:40Z score 3 - vlance:95081 | Tạo trang và viết tiểu sử Wikipedia cho một nhân vật | https://www.vlance.vn/viec-freelance/tao-trang-va-viet-tieu-su-wikipedia-cho-mot-nhan-vat
+2026-12-15T13:40Z score 1 - vlance:95080 | CHỈNH SỬA ẢNH | https://www.vlance.vn/viec-freelance/chinh-sua-anh-47
+2026-12-15T13:40Z score 1 - vlance:95078 | Thuê người cài đặt ứng dụng Tammi Viettel và nhập mã giới thiệu | https://www.vlance.vn/viec-freelance/thue-nguoi-cai-dat-ung-dung-tammi-viettel-va-nhap-ma-gioi-thieu
+2026-12-15T13:40Z score 2 - vlance:95073 | Biến camera thường bằng camera AI | https://www.vlance.vn/viec-freelance/bien-camera-thuong-bang-camera-ai
+2026-12-15T13:40Z score 2 - vlance:95072 | Tuyển CTV đánh giá âm thanh tiếng Việt (giọng Bắc hoặc giọng Nam) – làm online,  | https://www.vlance.vn/viec-freelance/tuyen-ctv-danh-gia-am-thanh-tieng-viet-giong-bac-hoac-giong-nam-lam-online-theo-lo-viec
+2026-12-15T13:40Z score 1 - vlance:95069 | Cộng tác viên Săn hàng về cho shop bán | https://www.vlance.vn/viec-freelance/cong-tac-vien-san-hang-ve-cho-shop-ban
+2026-12-15T13:40Z score 1 - vlance:95067 | Đồng hành thiết kế ứng dụng | https://www.vlance.vn/viec-freelance/dong-hanh-thiet-ke-ung-dung
+2026-12-15T13:40Z score 1 - vlance:95064 | Cộng tác viên bán hàng Úc | https://www.vlance.vn/viec-freelance/cong-tac-vien-ban-hang-uc-15
+2026-12-15T13:40Z score 2 - vlance:95063 | dịch phim trung quốc | https://www.vlance.vn/viec-freelance/dich-phim-trung-quoc-1
+2026-12-15T13:40Z score 4 - vlance:95062 | Tuyển lập trình viên phát triển Tool Automation chạy trên PC | https://www.vlance.vn/viec-freelance/tuyen-lap-trinh-vien-phat-trien-tool-automation-chay-tren-pc-2
+2026-12-15T13:40Z score 1 - himalayas:https://himalayas.app/companies/micro1/jobs/video-data-collector-insta360-x5-or-x6-series | micro1: Video Data Collector (Insta360 X5 or X6 series) | https://himalayas.app/companies/micro1/jobs/video-data-collector-insta360-x5-or-x6-series?utm_source=api
+2026-12-15T13:40Z score 1 - remoteok:1138918 | Adobe: Customer Success Account Manager | https://remoteOK.com/remote-jobs/remote-customer-success-account-manager-adobe-1138918
+2026-12-15T13:40Z score 1 - remoteok:1138875 | Turing Enterprise Inc.: Shipping Receiving and Inventory Clerks | https://remoteOK.com/remote-jobs/remote-shipping-receiving-and-inventory-clerks-turing-enterprise-inc-1138875
+2026-12-15T13:40Z score 1 - remoteok:1138858 | Elation Health: Director, Customer Services | https://remoteOK.com/remote-jobs/remote-director-customer-services-elation-health-1138858
+2026-12-15T13:40Z score 1 - remoteok:1138846 | Turing Enterprise Inc.: Real Estate & Property Law Specialist | https://remoteOK.com/remote-jobs/remote-real-estate-property-law-specialist-turing-enterprise-inc-1138846
+2026-12-15T13:40Z run poll agy=alive queued=0 fallback=0/0 waiting=0 fresh=149 kept=15 night=0 held=0 boards=5 scored=15 unscored=0 alerts=0 sent=0 dropped: location=63, block keyword=36, no stack keyword=17, too old=13, risk=4, full-time only=1 by source: wwr[too old=13, risk=3] remoteok[location=24, block keyword=17, no stack keyword=9, risk=1] himalayas[location=9, block keyword=4, no stack keyword=4] jobicy[location=30, block keyword=15, no stack keyword=4, full-time only=1]
