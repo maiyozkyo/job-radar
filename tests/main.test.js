@@ -38,8 +38,8 @@ test('first run sends only the start message and initializes state', async () =>
   assert.equal(loadState(stateDir).initialized, true);
 });
 
-test('urgent job scored 8 is alerted, scored 6 is not', async () => {
-  const { deps, sent } = setup({ jobs: [urgent(1), urgent(2)], scores: { 'freelancer:2': 6 } });
+test('urgent job scored 8 is alerted, scored 5 is not', async () => {
+  const { deps, sent } = setup({ jobs: [urgent(1), urgent(2)], scores: { 'freelancer:2': 5 } });
   await run('poll', deps);
   assert.equal(sent.length, 1);
   assert.equal(sent[0].html, true);
@@ -193,12 +193,12 @@ test('scores are logged with key and title, proposals are not', async () => {
 
 test('poll writes each score and a run summary with drop reasons to scores.log', async () => {
   const offStack = makeJob({ source: 'freelancer', id: 9, title: 'Cooking recipes', url: 'https://f/9', budgetType: 'fixed', budgetMaxUsd: 50, bidCount: 1 });
-  const { deps, stateDir } = setup({ jobs: [urgent(1), urgent(2), offStack], scores: { 'freelancer:2': 6 } });
+  const { deps, stateDir } = setup({ jobs: [urgent(1), urgent(2), offStack], scores: { 'freelancer:2': 5 } });
   await run('poll', deps);
   const lines = readFileSync(join(stateDir, 'scores.log'), 'utf8').trim().split('\n');
   assert.equal(lines.length, 4);
   assert.match(lines[0], /^2026-\d\d-\d\dT\d\d:\d\dZ score 8 - freelancer:1 \| Angular fix \| https:\/\/f\/1$/);
-  assert.match(lines[1], /score 6 - freelancer:2/);
+  assert.match(lines[1], /score 5 - freelancer:2/);
   assert.match(lines[2], /run poll fresh=3 kept=2 night=0 held=0 boards=0 scored=2 unscored=0 alerts=1 sent=1 dropped: not in Freelancer stack=1 by source: freelancer\[not in Freelancer stack=1\]$/);
   assert.match(lines[3], /^2026-\d\d-\d\dT\d\d:\d\dZ drop freelancer:9 not in Freelancer stack.* \| Cooking recipes$/);
   assert.doesNotMatch(lines.join('\n'), /Hi/); // no proposals
@@ -217,14 +217,14 @@ const NIGHT = Date.UTC(2026, 10, 19, 17, 30) / 1000;
 const MORNING = Date.UTC(2026, 10, 20, 0, 10) / 1000;
 
 test('quiet hours: urgent jobs are scored without proposals, the good ones held, nothing sent', async () => {
-  const { deps, sent, stateDir } = setup({ jobs: [urgent(1), urgent(2)], scores: { 'freelancer:2': 6 } });
+  const { deps, sent, stateDir } = setup({ jobs: [urgent(1), urgent(2)], scores: { 'freelancer:2': 5 } });
   const calls = [];
   const score = deps.scoreJobs;
-  deps.scoreJobs = async (list, opts) => { calls.push({ n: list.length, draftMin: opts.draftMin, redraftMin: opts.redraftMin }); return score(list, opts); };
+  deps.scoreJobs = async (list, opts) => { calls.push({ n: list.length, draftMin: opts.draftMin, freelancerDraftMin: opts.freelancerDraftMin, vnDraftMin: opts.vnDraftMin, redraftMin: opts.redraftMin }); return score(list, opts); };
   deps.now = NIGHT;
   await run('poll', deps);
   assert.equal(sent.length, 0);
-  assert.deepEqual(calls, [{ n: 2, draftMin: 11, redraftMin: null }], 'one call, no drafts, no Opus');
+  assert.deepEqual(calls, [{ n: 2, draftMin: 11, freelancerDraftMin: 11, vnDraftMin: 11, redraftMin: null }], 'one call, no drafts, no Opus');
   const state = loadState(stateDir);
   assert.deepEqual(state.nightAlerts.map((h) => [h.job.key, h.score]), [['freelancer:1', 8]]);
   assert.deepEqual(state.night, []);
@@ -385,11 +385,12 @@ test('jobs dropped for their client are counted and reported once, on the next m
   assert.equal(sent.length, 2, 'the report goes out once');
 });
 
-test('Vietnamese boards alert from vnAlertScore (6); other sources still need alertScore', async () => {
+test('Vietnamese boards alert from vnAlertScore (6); HN still needs alertScore (7)', async () => {
   const vn = makeJob({ source: 'vlance', id: 5, title: 'Thiết kế slide', url: 'https://www.vlance.vn/viec-freelance/a' });
-  const { deps, sent } = setup({ jobs: [vn, urgent(1)], scores: { 'vlance:5': 6, 'freelancer:1': 6 } });
-  deps.fetchAll = async () => ({ jobs: [vn, urgent(1)], errors: [], okSources: ['freelancer', 'vlance'] });
-  saveState(deps.stateDir, { initialized: true, seeded: { freelancer: true, vlance: true }, seen: {}, pending: [] });
+  const hn = makeJob({ source: 'hn', id: 1, title: 'SEEKING FREELANCER Angular', url: 'https://news.ycombinator.com/item?id=1' });
+  const { deps, sent } = setup({ jobs: [vn, hn], scores: { 'vlance:5': 6, 'hn:1': 6 } });
+  deps.fetchAll = async () => ({ jobs: [vn, hn], errors: [], okSources: ['hn', 'vlance'] });
+  saveState(deps.stateDir, { initialized: true, seeded: { hn: true, vlance: true }, seen: {}, pending: [] });
   let opts;
   const score = deps.scoreJobs;
   deps.scoreJobs = async (list, o) => { opts = o; return score(list, o); };
@@ -398,6 +399,49 @@ test('Vietnamese boards alert from vnAlertScore (6); other sources still need al
   assert.equal(opts.vnDraftMin, 6, 'proposals are drafted from 6 on the Vietnamese boards');
   assert.equal(sent.length, 1);
   assert.match(sent[0].text, /vlance\.vn/);
+});
+
+test('Freelancer alerts from freelancerAlertScore (6) with proposal and bid button; HN 6 does not; fallback to alertScore when unset', async () => {
+  const fl = urgent(1);
+  const hn = makeJob({ source: 'hn', id: 2, title: 'SEEKING FREELANCER Angular', url: 'https://news.ycombinator.com/item?id=2' });
+  const vn = makeJob({ source: 'vlance', id: 3, title: 'Thiết kế slide', url: 'https://www.vlance.vn/viec-freelance/b' });
+  const { deps, sent } = setup({ jobs: [fl, hn, vn] });
+  deps.fetchAll = async () => ({ jobs: [fl, hn, vn], errors: [], okSources: ['freelancer', 'hn', 'vlance'] });
+  saveState(deps.stateDir, { initialized: true, seeded: { freelancer: true, hn: true, vlance: true }, seen: {}, pending: [] });
+  let opts;
+  deps.scoreJobs = async (list, o) => {
+    opts = o;
+    return list.map((j) => ({
+      key: j.key,
+      score: 6,
+      reasonVi: 'Ổn',
+      proposalEn: j.source === 'hn' ? null : 'Hi, I can fix this.',
+      hours: 2,
+      bid: j.source === 'freelancer' ? { amountUsd: 40, unit: '', hours: 2, days: 1, netUsd: 35, wantUsd: 40, underpaid: false, discounted: false, capped: false } : null,
+      milestones: [],
+    }));
+  };
+  await run('poll', deps);
+  assert.equal(config.freelancerAlertScore, 6);
+  assert.equal(opts.draftMin, 7);
+  assert.equal(opts.freelancerDraftMin, 6);
+  assert.equal(opts.vnDraftMin, 6);
+  assert.equal(sent.length, 2);
+  assert.ok(sent.some((m) => m.text.includes('https://f/1') && m.text.includes('Hi, I can fix this.') && m.buttons.length > 0), 'Freelancer 6 alerts with proposal and bid button');
+  assert.ok(sent.some((m) => m.text.includes('vlance.vn')), 'VN 6 still alerts');
+  assert.ok(sent.every((m) => !m.text.includes('news.ycombinator.com')), 'HN 6 does not alert');
+
+  // Without freelancerAlertScore, Freelancer falls back to alertScore (7).
+  const noFlConfig = { ...config };
+  delete noFlConfig.freelancerAlertScore;
+  const fallback = setup({ jobs: [urgent(9)], scores: { 'freelancer:9': 6 } });
+  fallback.deps.config = noFlConfig;
+  let fbOpts;
+  const fbScore = fallback.deps.scoreJobs;
+  fallback.deps.scoreJobs = async (list, o) => { fbOpts = o; return fbScore(list, o); };
+  await run('poll', fallback.deps);
+  assert.equal(fbOpts.freelancerDraftMin, 7);
+  assert.equal(fallback.sent.length, 0);
 });
 
 test('Freelancer clients without verified payment are dropped; verified ones alert with the bid button, with or without reviews (RULES 3.18)', async () => {

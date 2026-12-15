@@ -212,12 +212,16 @@ test('Vietnamese boards: price in VND from the hours, rounded to 50k, and no Opu
   assert.equal(fl.priceVnd, null, 'only on the Vietnamese boards');
 });
 
-test('the draft rule names the lower Vietnamese-board threshold when given', async () => {
+test('the draft rule names the lower Freelancer and Vietnamese-board thresholds when given', async () => {
   let prompt = '';
   await scoreJobs(jobs, { draftMin: 7, vnDraftMin: 6 }, async (p) => { prompt = p; return JSON.stringify(good); });
   assert.match(prompt, /score >= 7 \(Vietnamese boards: score >= 6\)/);
+  await scoreJobs(jobs, { draftMin: 7, freelancerDraftMin: 6 }, async (p) => { prompt = p; return JSON.stringify(good); });
+  assert.match(prompt, /score >= 7 \(Freelancer\.com: score >= 6\)/);
+  await scoreJobs(jobs, { draftMin: 7, freelancerDraftMin: 6, vnDraftMin: 6 }, async (p) => { prompt = p; return JSON.stringify(good); });
+  assert.match(prompt, /score >= 7 \(Freelancer\.com: score >= 6; Vietnamese boards: score >= 6\)/);
   await scoreJobs(jobs, { draftMin: 7 }, async (p) => { prompt = p; return JSON.stringify(good); });
-  assert.doesNotMatch(prompt, /Vietnamese boards: score >=/);
+  assert.doesNotMatch(prompt, /Vietnamese boards: score >=|Freelancer\.com: score >=/);
 });
 
 test('sanitizeProposal rewrites leftover "help" framing', async () => {

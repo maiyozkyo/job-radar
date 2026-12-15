@@ -26,6 +26,7 @@ test('config holds the spec floors and thresholds', () => {
   assert.equal(c.minHourlyUsd, 15);
   assert.equal(c.maxBidCount, 15);
   assert.equal(c.alertScore, 7);
+  assert.equal(c.freelancerAlertScore, 6);
   assert.equal(c.digestDraftScore, 8);
 });
 

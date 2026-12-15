@@ -96,7 +96,7 @@ function setup({ jobs = [], agy = { enabled: true }, queue = null, scores = {}, 
   const deps = {
     stateDir, config: { ...loadConfig(), agyScoring: { ...AGY_DEFAULTS, ...agy } }, env: {}, now: NOW,
     fetchAll: async (...args) => { fetchCalls.push(args); return { jobs, errors: [], okSources: ['freelancer', 'hn'] }; },
-    scoreJobs: async (list, o) => { calls.push({ keys: list.map((j) => j.key), draftMin: o.draftMin }); return list.map((j) => ({ key: j.key, score: scores[j.key] ?? 8, reasonVi: 'ok', proposalEn: 'Hi there proposal' })); },
+    scoreJobs: async (list, o) => { calls.push({ keys: list.map((j) => j.key), draftMin: o.draftMin, freelancerDraftMin: o.freelancerDraftMin }); return list.map((j) => ({ key: j.key, score: scores[j.key] ?? 8, reasonVi: 'ok', proposalEn: 'Hi there proposal', bid: { amountUsd: 40, unit: '', hours: 2, days: 1, netUsd: 35, wantUsd: 40, underpaid: false, discounted: false, capped: false } })); },
     freelancerStatus: async (ids) => new Map(ids.map((id) => [String(id), status?.[id] ?? { open: true, bidCount: 2 }])),
     sendMessage: async (text) => { sent.push(text); },
   };
@@ -147,21 +147,22 @@ test('collect mode fetches Freelancer only and skips board scoring', async () =>
   assert.match(log(stateDir), /run collect agy=alive queued=1/);
 });
 
-test('scored mode: >= 6 re-scored by Claude with proposals, >= 7 alerted with the bid button; below 6 dropped; heartbeat saved', async () => {
-  const queue = { agyAliveAt: 0, jobs: [1, 2, 3].map((id) => ({ job: fl(id), queuedAt: NOW - 120 })) };
-  const { deps, calls, sent, stateDir } = setup({ queue, scores: { 'freelancer:2': 6 } });
-  deps.payload = JSON.stringify({ aliveAt: NOW - 5, scores: [{ k: 'freelancer:1', s: 7, h: 3 }, { k: 'freelancer:2', s: 6, h: 2 }, { k: 'freelancer:3', s: 4, h: 2 }] });
+test('scored mode: >= 5 re-scored by Claude with proposals, >= freelancerAlertScore (6) alerted with the bid button; below 6 dropped; heartbeat saved', async () => {
+  const queue = { agyAliveAt: 0, jobs: [1, 2, 3, 4].map((id) => ({ job: fl(id), queuedAt: NOW - 120 })) };
+  const { deps, calls, sent, stateDir } = setup({ queue, scores: { 'freelancer:2': 6, 'freelancer:4': 5 } });
+  deps.payload = JSON.stringify({ aliveAt: NOW - 5, scores: [{ k: 'freelancer:1', s: 7, h: 3 }, { k: 'freelancer:2', s: 6, h: 2 }, { k: 'freelancer:3', s: 4, h: 2 }, { k: 'freelancer:4', s: 5, h: 2 }] });
   await run('scored', deps);
-  assert.deepEqual(calls, [{ keys: ['freelancer:1', 'freelancer:2'], draftMin: deps.config.alertScore }]);
-  assert.equal(sent.length, 1);
+  assert.deepEqual(calls, [{ keys: ['freelancer:1', 'freelancer:2', 'freelancer:4'], draftMin: deps.config.alertScore, freelancerDraftMin: deps.config.freelancerAlertScore }]);
+  assert.equal(sent.length, 2);
   assert.match(sent[0].text, /https:\/\/f\/1/);
-  assert.ok(sent[0].buttons.length, 'the ✅ Bid button is unchanged');
+  assert.match(sent[1].text, /https:\/\/f\/2/);
+  assert.ok(sent[0].buttons.length && sent[1].buttons.length, 'both 7+ and 6 alerts have the ✅ Bid button');
   const q = loadQueue(stateDir);
   assert.equal(q.jobs.length, 0);
   assert.equal(q.agyAliveAt, NOW - 5);
   const l = log(stateDir);
   assert.match(l, /agyscore 4 2h freelancer:3/);
-  assert.match(l, /run scored scores=3 known=3 unknown=0 candidates=2 open=2 alerts=1/);
+  assert.match(l, /run scored scores=4 known=4 unknown=0 candidates=3 open=3 alerts=2/);
   assert.doesNotMatch(readFileSync(join(stateDir, 'pending.json'), 'utf8') + readFileSync(join(stateDir, 'state.json'), 'utf8'), /Hi there proposal/);
 });
 
