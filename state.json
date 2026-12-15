@@ -31798,10 +31798,8 @@
  "night": [],
  "nightAlerts": [],
  "clientDrops": {
-  "day": "2026-12-11",
-  "reasons": {
-   "no deposit, new account": 2
-  }
+  "day": "2026-12-15",
+  "reasons": {}
  },
  "lastFetch": {
   "remotive": 1796958042,
