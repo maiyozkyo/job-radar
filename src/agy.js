@@ -10,7 +10,7 @@ import { join } from 'node:path';
  * agy account acc3, no tools) reads that file, scores the jobs with the same
  * profile.md + prompts/score.md, and starts this workflow in mode `scored`
  * with `{ aliveAt, scores: [{ k, s, h }] }`. Jobs agy scored >= agyMinScore
- * are re-scored by Claude, who writes the proposal; >= alertScore alert as
+ * are re-scored by Claude, who writes the proposal; >= freelancerAlertScore (or alertScore) alert as
  * before. Jobs that wait longer than graceMin, or every job when the laptop's
  * heartbeat is older than heartbeatMin, are scored by Claude (fallback, at
  * most maxClaudeFallback a run). pending.json holds job data only (public, like

@@ -25,8 +25,12 @@ const claudeWarning = (err) => `Claude lỗi: ${err.message.slice(0, 120)}, chư
 const newestFirst = (a, b) => b.postedAt - a.postedAt;
 const bidOpts = (config) => ({ rate: config.hourlyRateUsd ?? 20, hoursPerDay: config.hoursPerDay ?? 2, discount: config.firstJobDiscount ?? 1, floorUsd: config.minFixedUsd ?? 0, lowballHourlyUsd: config.lowballHourlyUsd ?? 0, lowballFactorOfAvg: config.lowballFactorOfAvg ?? 0.9, vnHourlyVnd: config.vnHourlyVnd });
 // Urgent alerts only: their proposals go out on one tap.
-/** Vietnamese boards alert lower (`vnAlertScore`): cheap jobs, but many are worth taking. */
-const alertMin = (config, job) => (isVnBoard(job) ? config.vnAlertScore ?? config.alertScore : config.alertScore);
+/** Freelancer and Vietnamese boards can alert lower than the general `alertScore`. */
+const alertMin = (config, job) => {
+  if (isVnBoard(job)) return config.vnAlertScore ?? config.alertScore;
+  if (job.source === 'freelancer') return config.freelancerAlertScore ?? config.alertScore;
+  return config.alertScore;
+};
 const redraftOpts = (config) => ({ redraftMin: config.opusRedraftScore ?? null });
 
 const stamp = (now) => new Date(now * 1000).toISOString().slice(0, 16) + 'Z';
@@ -95,7 +99,12 @@ async function scoreUrgent(jobs, deps, log, opts = {}) {
   let warning = 'Claude bỏ sót, chưa chấm điểm';
   if (!jobs.length) return { alerts, byKey, unscored, warning };
   try {
-    const scored = (await deps.scoreJobs(jobs, { draftMin: config.alertScore, vnDraftMin: config.vnAlertScore ?? config.alertScore, ...bidOpts(config), ...redraftOpts(config), ...scoringOpts(config), ...opts }))
+    const scored = (await deps.scoreJobs(jobs, {
+      draftMin: config.alertScore,
+      vnDraftMin: config.vnAlertScore ?? config.alertScore,
+      freelancerDraftMin: config.freelancerAlertScore ?? config.alertScore,
+      ...bidOpts(config), ...redraftOpts(config), ...scoringOpts(config), ...opts,
+    }))
       .map((s, i) => (s ? { ...s, score: clientAdjustedScore(s.score, jobs[i].client) } : s));
     logScores(jobs, scored, log, now);
     jobs.forEach((job, i) => {
@@ -117,7 +126,7 @@ async function scoreUrgent(jobs, deps, log, opts = {}) {
  * state.night. Nothing is sent. Returns how many were scored.
  */
 async function holdNight(state, urgent, deps, log) {
-  const { alerts, unscored } = await scoreUrgent(urgent, deps, log, { draftMin: NO_DRAFT, vnDraftMin: NO_DRAFT, redraftMin: null });
+  const { alerts, unscored } = await scoreUrgent(urgent, deps, log, { draftMin: NO_DRAFT, vnDraftMin: NO_DRAFT, freelancerDraftMin: NO_DRAFT, redraftMin: null });
   state.nightAlerts = [...state.nightAlerts, ...alerts.map((a) => ({ job: a.job, score: a.scored.score }))].slice(-MAX_NIGHT);
   state.night = [...state.night, ...unscored].slice(-MAX_NIGHT);
   return urgent.length - unscored.length;
@@ -171,7 +180,7 @@ async function morningBatch(state, deps, log) {
 
   // draftMin 1: these passed at night, so each one gets a proposal now and is
   // sent whatever the new score; the alert shows the score and bid count now.
-  const drafted = await scoreUrgent(picks, deps, log, { draftMin: 1, vnDraftMin: 1 });
+  const drafted = await scoreUrgent(picks, deps, log, { draftMin: 1, vnDraftMin: 1, freelancerDraftMin: 1 });
   const sendable = picks.filter((j) => drafted.byKey.has(j.key));
   const late = await scoreUrgent(rawOpen, deps, log);
   late.alerts.sort((a, b) => b.scored.score - a.scored.score);
@@ -308,7 +317,7 @@ async function poll(state, deps, log, q = null, collect = false) {
  * Mode `scored`: agy's first-pass scores from the laptop (deps.payload). Every
  * scored job leaves the queue and is logged as an `agyscore` line; jobs at or
  * above agyMinScore that are still open and within the bid limit are scored
- * again by Claude, who writes the proposal, and alert at alertScore with the
+ * again by Claude, who writes the proposal, and alert at alertMin (freelancerAlertScore) with the
  * ✅ Bid button as in a poll (quiet hours: held for the morning). Shadow: logged only.
  */
 async function scoredMode(state, deps, log, q) {
