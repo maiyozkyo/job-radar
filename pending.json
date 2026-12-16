@@ -1,5 +1,55 @@
 {
  "note": "Freelancer jobs waiting for the agy first-pass score. Job data only.",
  "agyAliveAt": 1797400442,
- "jobs": []
+ "jobs": [
+  {
+   "job": {
+    "url": "https://www.freelancer.com/projects/seo/Resolve-Crawled-Currently-Not-Indexed",
+    "title": "Resolve Crawled - Currently Not Indexed issue on ASP.NET Core Website",
+    "description": "I am looking for an experienced Technical SEO Specialist / ASP.NET SEO Expert to diagnose and resolve serious Google indexing issues on my website:\n\nhttps://bluegrammar.com/\n\nMy website was previously built on WordPress but was migrated to **ASP.NET Core Razor Pages**. The website is now running on ASP.NET Core with a lightweight, custom-developed architecture.\n\nSince before and after the migration, I have been experiencing serious Google indexing problems. Despite having published content, submitted XML sitemaps, and made several SEO improvements, Google is not indexing my pages.\n\nCurrent Google Search Console Status\n\nAs of December 2026, Google Search Console reports:\n\n- Total known pages: 319\n- Indexed pages: 1\n- Not indexed pages: 318\n\nMain indexing issues:\n\n1. Crawled – currently not indexed: 105 pages\n2. Discovered – currently not indexed: 200 pages\n3. Excluded by 'noindex' tag: 7 pages\n4. Not found (404): 6 pages\n\nThe validation status for \"Crawled – currently not indexed\" is Failed.\n\nWhat I Need\n\nI need a thorough technical investigation to identify the actual reasons behind the indexing problem and implement appropriate solutions.\n\nAreas that need investigation include:\n\n1. ASP.NET Core Razor Pages SEO configuration and technical issues.\n2. Server-side rendering and HTML source accessibility for Googlebot.\n3. XML sitemap structure, URLs, and sitemap submission.\n4. Robots.txt configuration and crawl accessibility.\n5. Canonical tags and duplicate URL issues.\n6. Meta robots tags and accidental noindex directives.\n7. HTTP status codes, redirects, and URL handling.\n8. Internal linking and website architecture.\n9. Googlebot crawling, rendering, and indexing signals.\n10. Structured data and other relevant technical SEO factors.\n11. Possible issues resulting from the WordPress-to-ASP.NET migration.\n12. Content quality, duplication, and other potential reasons for Google choosing not to index pages.\n\nImportant Requirements\n\n- I need someone with proven experience in Google Search Console indexing problems.\n- Experience with ASP.NET Core / Razor Pages websites is highly preferred.\n- Please investigate the root cause rather than applying generic SEO fixes.\n- Do not recommend migrating the website back to WordPress.\n- Do not create backlinks or perform unrelated off-page SEO work.\n- Any changes to the website must be discussed and approved before implementation.\n- I want measurable improvements and a clear explanation of the work performed.\n\nExpected Delivera",
+    "budgetType": "fixed",
+    "budgetMinUsd": 10,
+    "budgetMaxUsd": 30,
+    "bidCount": 8,
+    "location": null,
+    "employmentType": null,
+    "postedAt": 1797400719,
+    "tags": [
+     "SEO",
+     "ASP.NET",
+     "Search Engine Marketing",
+     "SEO Auditing",
+     "Website Optimization"
+    ],
+    "source": "freelancer",
+    "id": "40869195",
+    "avgBid": 18.125,
+    "avgBidUsd": 18.13,
+    "escrow": false,
+    "upgrades": {
+     "pfOnly": false,
+     "qualified": false,
+     "nda": false,
+     "sealed": false,
+     "nonpublic": false,
+     "featured": false,
+     "recruiter": false,
+     "hireme": false
+    },
+    "currency": null,
+    "client": {
+     "paymentVerified": true,
+     "depositMade": true,
+     "identityVerified": false,
+     "registeredAt": 1563019200,
+     "reviews": 1,
+     "rating": 5,
+     "completed": 1,
+     "country": "Pakistan"
+    },
+    "key": "freelancer:40869195"
+   },
+   "queuedAt": 1797400807
+  }
+ ]
 }
