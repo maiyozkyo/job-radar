@@ -1,5 +1,54 @@
 {
  "note": "Freelancer jobs waiting for the agy first-pass score. Job data only.",
  "agyAliveAt": 1797430322,
- "jobs": []
+ "jobs": [
+  {
+   "job": {
+    "url": "https://www.freelancer.com/projects/testing-qa/Hamburg-Test-Center-Supervision-Audit",
+    "title": "Test Center Audit Personnel Required in Hamburg, Germany",
+    "description": "We are looking for someone to perform an in-person audit at a testing center in Hamburg.\n\nThis audit is being conducted to assess if the staff on site is following the rules and regulations and are monitoring test takers to ensure there is no cheating going on. This is a great opportunity to help improve standardized test administration.\n\nWe provide full training for this assignment.\n\n***PLEASE NOTE: Once you are booked the audit cannot be postponed or assigned to a different freelancer.***",
+    "budgetType": "hourly",
+    "budgetMinUsd": 20,
+    "budgetMaxUsd": 25,
+    "bidCount": 0,
+    "location": null,
+    "employmentType": null,
+    "postedAt": 1797430457,
+    "tags": [
+     "Testing / QA",
+     "English Grammar",
+     "Local Job",
+     "English Tutoring"
+    ],
+    "source": "freelancer",
+    "id": "40869881",
+    "avgBid": null,
+    "avgBidUsd": null,
+    "escrow": false,
+    "upgrades": {
+     "pfOnly": false,
+     "qualified": false,
+     "nda": false,
+     "sealed": false,
+     "nonpublic": false,
+     "featured": false,
+     "recruiter": false,
+     "hireme": false
+    },
+    "currency": null,
+    "client": {
+     "paymentVerified": true,
+     "depositMade": true,
+     "identityVerified": false,
+     "registeredAt": 1560340800,
+     "reviews": 143,
+     "rating": 4.975550589858973,
+     "completed": 167,
+     "country": "United States"
+    },
+    "key": "freelancer:40869881"
+   },
+   "queuedAt": 1797430435
+  }
+ ]
 }
