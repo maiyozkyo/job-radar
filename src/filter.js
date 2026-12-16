@@ -19,6 +19,24 @@ const FLEXIBLE = /contract|part[\s-]?time|freelance/i;
 const tooOld = (job, maxDays, now) => maxDays > 0 && job.postedAt > 0 && now - job.postedAt > maxDays * 86400;
 
 /**
+ * Freelancer bid-restriction checks based on official API docs:
+ * - `pf_only` (`UNLISTED_NOT_PREFERRED`): Preferred Freelancer only
+ * - `qualified` (`BIDDER_NOT_QUALIFIED`): requires passing a specific exam
+ * - `hireme` (`BIDDER_NOT_INVITED`): direct-hire offer for an invited freelancer
+ * NDA, sealed, nonpublic, featured and recruiter do not block regular bidders on their own.
+ * @param {import('./job.js').Job} job
+ * @returns {string|null}
+ */
+export function biddableDrop(job) {
+  const u = job.upgrades;
+  if (!u || typeof u !== 'object') return null;
+  if (u.pfOnly) return 'preferred only';
+  if (u.qualified) return 'exam required';
+  if (u.hireme) return 'hireme';
+  return null;
+}
+
+/**
  * @param {import('./job.js').Job} job
  * @param {import('./job.js').Config} config
  * @returns {{ keep: boolean, reason: string }}
@@ -50,6 +68,8 @@ export function filterJob(job, config, now = Date.now() / 1000) {
   if (!stack) return drop(flStack ? 'not in Freelancer stack' : 'no stack keyword');
 
   if (job.source === 'freelancer') {
+    const unbiddable = biddableDrop(job);
+    if (unbiddable) return drop(`not biddable: ${unbiddable}`);
     if (tooOld(job, config.maxAgeDaysFreelancer, now)) return drop('too old');
     // PDF re-typing/conversion, data entry, Excel, accounting, lead lists:
     // crowded on Freelancer and won by reviewed bidders, so blocked there only;

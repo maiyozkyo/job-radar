@@ -90,3 +90,26 @@ test('the average bid is read in project currency and USD (null when missing)', 
   assert.equal(b.avgBid, null);
   assert.equal(b.avgBidUsd, null);
 });
+
+test('upgrades and hireme are mapped when present, null when missing; queries ask for upgrade_details', async () => {
+  const base = fixture.result.projects[0];
+  const [withUpgrades, withHireme, plain] = parseFreelancer({
+    result: {
+      projects: [
+        { ...base, upgrades: { pf_only: true, qualified: false, NDA: true, sealed: true, nonpublic: false, featured: true, recruiter: false }, hireme: false },
+        { ...base, hireme: true },
+        base,
+      ],
+    },
+  });
+  assert.deepEqual(withUpgrades.upgrades, {
+    pfOnly: true, qualified: false, nda: true, sealed: true, nonpublic: false, featured: true, recruiter: false, hireme: false,
+  });
+  assert.equal(withHireme.upgrades?.hireme, true);
+  assert.equal(withHireme.upgrades?.pfOnly, false);
+  assert.equal(plain.upgrades, null);
+
+  let url;
+  await fetchFreelancer({ freelancerQueries: ['angular'] }, async (u) => { url = u; return okResponse(fixture); });
+  assert.match(url, /upgrade_details=true/);
+});

@@ -392,3 +392,12 @@ test('Freelancer title blocks: PDF conversion/re-typing, accounting, lead lists;
   assert.equal(keep(fl({ title: 'Retype PDF pages', tags: ['Shopify'] })), false);
   assert.equal(keep(gen({ title: 'Excel VBA Dual-View Dashboard' })), true, 'other sources unchanged');
 });
+
+test('Freelancer non-biddable jobs (pf_only, qualified, hireme) are dropped; NDA/sealed/featured/missing upgrades pass', () => {
+  assert.deepEqual(filterJob(fl({ upgrades: { pfOnly: true } }), config), { keep: false, reason: 'not biddable: preferred only' });
+  assert.deepEqual(filterJob(fl({ upgrades: { qualified: true } }), config), { keep: false, reason: 'not biddable: exam required' });
+  assert.deepEqual(filterJob(fl({ upgrades: { hireme: true } }), config), { keep: false, reason: 'not biddable: hireme' });
+  assert.equal(keep(fl({ upgrades: { nda: true, sealed: true, featured: true, nonpublic: true, recruiter: true } })), true);
+  assert.equal(keep(fl({ upgrades: null })), true);
+  assert.equal(keep(fl({})), true);
+});

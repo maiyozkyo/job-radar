@@ -32,6 +32,7 @@ export function ownerClient(p) {
 export function parseFreelancer(body) {
   return (body?.result?.projects ?? []).map((p) => {
     const rate = p.currency?.exchange_rate ?? null;
+    const u = p.upgrades && typeof p.upgrades === 'object' ? p.upgrades : null;
     return makeJob({
       source: 'freelancer',
       id: p.id,
@@ -49,6 +50,16 @@ export function parseFreelancer(body) {
       tags: (p.jobs ?? []).map((j) => j.name),
       // Bidding on these needs a linked Escrow.com account.
       escrow: p.is_escrow_project === true,
+      upgrades: u || p.hireme === true ? {
+        pfOnly: u?.pf_only === true,
+        qualified: u?.qualified === true,
+        nda: u?.NDA === true,
+        sealed: u?.sealed === true,
+        nonpublic: u?.nonpublic === true,
+        featured: u?.featured === true,
+        recruiter: u?.recruiter === true,
+        hireme: p.hireme === true,
+      } : null,
       // Bids are typed in the project's own currency, so keep it for non-USD jobs.
       currency: p.currency?.code && p.currency.code !== 'USD' && rate
         ? { code: p.currency.code, sign: p.currency.sign ?? p.currency.code, usdRate: rate, min: p.budget?.minimum ?? null, max: p.budget?.maximum ?? null }
@@ -70,7 +81,7 @@ export async function fetchFreelancer(config, fetchFn = fetch, { limit = 30, ful
   let lastError = null;
   let okCount = 0;
   for (const q of config.freelancerQueries) {
-    const url = `${API}?query=${encodeURIComponent(q)}&limit=${limit}&full_description=${full}&job_details=true&owner_info=true&sort_field=time_updated`;
+    const url = `${API}?query=${encodeURIComponent(q)}&limit=${limit}&full_description=${full}&job_details=true&upgrade_details=true&owner_info=true&sort_field=time_updated`;
     try {
       for (const job of parseFreelancer(await getJson(url, fetchFn))) byId.set(job.id, job);
       okCount++;
