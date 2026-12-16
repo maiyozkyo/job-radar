@@ -1,5 +1,214 @@
 {
  "note": "Freelancer jobs waiting for the agy first-pass score. Job data only.",
  "agyAliveAt": 1797392761,
- "jobs": []
+ "jobs": [
+  {
+   "job": {
+    "url": "https://www.freelancer.com/projects/local-job/Visiting-Instructor-for-Building-Agents",
+    "title": "Visiting Instructor for Building AI Agents & Multi-Agent Orchestration (In-Person, Weekly)",
+    "description": "We are hiring 2 hands-on AI engineers to teach a practical course on building AI agents, in person, to undergraduate students who already understand how LLMs work. The term is about 48 teaching hours over 3 months (around 4 hours a week), on campus.\n\nWhat you will do:\n- Design the curriculum, slides, lab notebooks, starter code, datasets and grading rubrics\n- Teach live with coding: build and debug agents in class, covering tool calling, RAG, memory, evaluation, guardrails, human approval, multi-agent patterns, graph-based orchestration and MCP-style integrations\n- Run hands-on labs so every student leaves with something that works\n- Grade assignments and projects, hold vivas and give written feedback\n\nMust have:\n- 3+ years in software or ML engineering, including at least one LLM-powered app or agent used by real users\n- Strong Python: writes clean code live and debugs quickly\n- Has built a tool-calling agent loop and at least one multi-agent system\n- Hands-on with LangGraph or a similar orchestration framework\n- Experience with evaluation (test cases, golden sets, traces) and safety (guardrails, permissions, prompt-injection risks)\n- B.Tech/M.Tech or higher in CS/AI or equivalent industry experience\n- Clear spoken English and enjoys teaching\n\nGood to have:\n- Built an MCP server or integrated agents with real external services\n- Experience with n8n or other low-code workflow tools\n- Shipped apps on Streamlit, Hugging Face Spaces or a cloud free tier\n- Prior teaching, mentoring or workshops; public work such as open source, talks or blogs\n\nDeliverable: the full term of in-person sessions and labs delivered, with course material and grading completed. Budget is a fixed fee per instructor for the full term.\n\nIn your bid, please share an agent or LLM app you have built and any teaching experience.\n\nSent from Freelancer Connector for Claude",
+    "budgetType": "fixed",
+    "budgetMinUsd": 2347.92,
+    "budgetMaxUsd": 3130.56,
+    "bidCount": 1,
+    "location": null,
+    "employmentType": null,
+    "postedAt": 1797349855,
+    "tags": [
+     "Local Job",
+     "Teaching/Lecturing",
+     "LangChain",
+     "AI Agents",
+     "Agentic AI"
+    ],
+    "source": "freelancer",
+    "id": "40868241",
+    "avgBid": 235000,
+    "avgBidUsd": 2554.45,
+    "escrow": false,
+    "currency": {
+     "code": "INR",
+     "sign": "₹",
+     "usdRate": 0.01087,
+     "min": 216000,
+     "max": 288000
+    },
+    "client": {
+     "paymentVerified": true,
+     "depositMade": true,
+     "identityVerified": true,
+     "registeredAt": 1589284800,
+     "reviews": 1,
+     "rating": 5,
+     "completed": 1,
+     "country": "India"
+    },
+    "key": "freelancer:40868241"
+   },
+   "queuedAt": 1797393168
+  },
+  {
+   "job": {
+    "url": "https://www.freelancer.com/projects/customer-service/English-Customer-Support-Agents-Needed",
+    "title": "English Customer Support Agents Needed/Pakistan only",
+    "description": "Customer Support Agent\n**Helpfold** | On-site, Rawalpindi | Full-time\n\nHelpfold is a growing customer support company serving international clients. We're hiring confident, English-speaking agents to join our on-site team.\n\nWhat you'll do\n- Handle inbound and outbound calls, live chat and emails from international customers\n- Answer questions about orders, shipments, deliveries and tracking\n- Resolve customer issues politely, quickly and accurately\n- Follow client processes (SOPs) and update records in the CRM\n- Escalate complex cases to your Team Lead with a clear summary\n\nWhat we're looking for\n- At least 1 year of experience in a call centre, BPO or customer support role\n- At least 2 years of college education\n- Fluent spoken and written English (B2 level or above)\n- Clear, professional phone manner and good listening skills\n- Comfortable with computers and quick to learn new tools\n- Experience with US customers or logistics support is a plus\n\nWhat we offer\n- Salary: PKR [70,000 – 85,000] per month (based on experience and English level)\n- Fixed monthly salary\n- Paid training\n- Growth opportunities to Senior Agent and Team Lead\n\n**How to apply**\nSend your CV to hello.helpfold @ g mail. com with the subject \"Support Agent – [Your Name]\".\n\nInterviews will be held on **[Wednesday 16 December]** at our Rawalpindi office. Shortlisted candidates will receive the time and address by email or WhatsApp. **Please reply to confirm your attendance**, as unconfirmed slots may be given to other candidates.",
+    "budgetType": "fixed",
+    "budgetMinUsd": 10,
+    "budgetMaxUsd": 30,
+    "bidCount": 3,
+    "location": null,
+    "employmentType": null,
+    "postedAt": 1797333442,
+    "tags": [
+     "Data Entry",
+     "Customer Support",
+     "Virtual Assistant",
+     "CRM",
+     "Technical Support",
+     "BPO",
+     "Customer Service",
+     "Call Center"
+    ],
+    "source": "freelancer",
+    "id": "40867783",
+    "avgBid": 20,
+    "avgBidUsd": 20,
+    "escrow": false,
+    "currency": null,
+    "client": {
+     "paymentVerified": true,
+     "depositMade": true,
+     "identityVerified": true,
+     "registeredAt": 1567252800,
+     "reviews": 7,
+     "rating": 4.999999999999999,
+     "completed": 7,
+     "country": "Pakistan"
+    },
+    "key": "freelancer:40867783"
+   },
+   "queuedAt": 1797393168
+  },
+  {
+   "job": {
+    "url": "https://www.freelancer.com/projects/website-design/Native-Brazilian-Portuguese-Call-Support-40867904",
+    "title": "Native Brazilian Portuguese Call Support(Only 15 minutes meeting) -- 2",
+    "description": "# Brazilian Portuguese Female Caller – Financial Workflow & ERP Project (15-Minute Call)\n\nI am looking for a native Brazilian Portuguese-speaking female caller to join a short 15-minute meeting with a Brazilian client.\n\nThe discussion will focus on a software project involving:\n\n- Purchase request and approval workflows.\n- Financial process automation.\n- Conta Azul or alternative ERP integration.\n- Accounts payable, payment tracking and auditing.\n- Telegram/Web-based workflow solutions.\n\nThe caller should help communicate with the client, understand their requirements, discuss the proposed workflow and accurately relay important technical details.\n\nBasic knowledge of software development, APIs and ERP systems is a plus.\n\nThis is a short-term communication task, not a development position. All communication and coordination must remain within Freelancer.com.",
+    "budgetType": "hourly",
+    "budgetMinUsd": 15,
+    "budgetMaxUsd": 25,
+    "bidCount": 13,
+    "location": null,
+    "employmentType": null,
+    "postedAt": 1797336832,
+    "tags": [
+     "Website Design",
+     "Audio Services",
+     "Data Entry",
+     "Customer Support",
+     "Voice Talent",
+     "Portuguese (Brazil) Translator",
+     "Portuguese Translator",
+     "Voice Over",
+     "Voice Acting"
+    ],
+    "source": "freelancer",
+    "id": "40867904",
+    "avgBid": 19.53846153846154,
+    "avgBidUsd": 19.54,
+    "escrow": false,
+    "currency": null,
+    "client": {
+     "paymentVerified": true,
+     "depositMade": true,
+     "identityVerified": false,
+     "registeredAt": 1794484800,
+     "reviews": 2,
+     "rating": 5,
+     "completed": 2,
+     "country": "Poland"
+    },
+    "key": "freelancer:40867904"
+   },
+   "queuedAt": 1797393168
+  },
+  {
+   "job": {
+    "url": "https://www.freelancer.com/projects/portuguese-translator/Native-Brazilian-Portuguese-Call-Support",
+    "title": "Native Brazilian Portuguese Call Support(Only 15 minutes meeting)",
+    "description": "# Brazilian Portuguese Female Caller – Financial Workflow & ERP Project (15-Minute Call)\n\nI am looking for a native Brazilian Portuguese-speaking female caller to join a short 15-minute meeting with a Brazilian client.\n\nThe discussion will focus on a software project involving:\n\n- Purchase request and approval workflows.\n- Financial process automation.\n- Conta Azul or alternative ERP integration.\n- Accounts payable, payment tracking and auditing.\n- Telegram/Web-based workflow solutions.\n\nThe caller should help communicate with the client, understand their requirements, discuss the proposed workflow and accurately relay important technical details.\n\nBasic knowledge of software development, APIs and ERP systems is a plus.\n\nThis is a short-term communication task, not a development position. All communication and coordination must remain within Freelancer.com.",
+    "budgetType": "hourly",
+    "budgetMinUsd": 15,
+    "budgetMaxUsd": 25,
+    "bidCount": 12,
+    "location": null,
+    "employmentType": null,
+    "postedAt": 1797298333,
+    "tags": [
+     "Website Design",
+     "Audio Services",
+     "Data Entry",
+     "Customer Support",
+     "Voice Talent",
+     "Portuguese (Brazil) Translator",
+     "Portuguese Translator",
+     "Voice Over",
+     "Voice Acting"
+    ],
+    "source": "freelancer",
+    "id": "40866931",
+    "avgBid": 17.333333333333332,
+    "avgBidUsd": 17.33,
+    "escrow": false,
+    "currency": null,
+    "client": {
+     "paymentVerified": true,
+     "depositMade": true,
+     "identityVerified": false,
+     "registeredAt": 1794484800,
+     "reviews": 2,
+     "rating": 5,
+     "completed": 2,
+     "country": "Poland"
+    },
+    "key": "freelancer:40866931"
+   },
+   "queuedAt": 1797393168
+  },
+  {
+   "job": {
+    "url": "https://www.freelancer.com/projects/website-testing/Store-analysis",
+    "title": "Store Analysis",
+    "description": "What’s Included in Your Full Shopify Analysis:• Conversion Rate Optimization (CRO) Audit: Complete walkthrough of your customer journey—from landing page to checkout—to pinpoint drop-off points and friction.• Homepage & Brand Positioning: Review of your above-the-fold hook, value proposition, visual hierarchy, navigation menu, and mobile responsiveness.• Product Page Deep-Dive: Evaluation of product titles, persuasive copywriting, image/video presentation, variant selectors, pricing psychology, and Add-to-Cart placement.• Cart & Checkout Friction Check: Analysis of cart drawer/page upsells, shipping transparency, payment options, and abandonment triggers.• Trust & Credibility Review: Inspection of customer reviews, social proof, FAQ placement, contact details, and essential legal policies (Refund, Shipping, Privacy).• On-Page SEO & Site Speed Check: Audit of meta titles, descriptions, heading structure, image optimization, and app bloat affecting load speed.• Competitor & Niche Benchmark: Quick comparison against top-performing stores in your niche to highlight missed opportunities.What You Will Receive:• Comprehensive Audit Report (PDF/Doc): A structured breakdown of strengths, critical issues, and quick wins, complete with annotated screenshots.• Prioritized Action Plan: A step-by-step checklist ranked by revenue impact so you know what to fix first.day.",
+    "budgetType": "fixed",
+    "budgetMinUsd": 30,
+    "budgetMaxUsd": 30,
+    "bidCount": 11,
+    "location": null,
+    "employmentType": null,
+    "postedAt": 1796924601,
+    "tags": [
+     "Website Testing"
+    ],
+    "source": "freelancer",
+    "id": "40860273",
+    "avgBid": 32.63636363636363,
+    "avgBidUsd": 32.64,
+    "escrow": false,
+    "currency": null,
+    "client": {
+     "paymentVerified": true,
+     "depositMade": true,
+     "identityVerified": false,
+     "registeredAt": 1785240000,
+     "reviews": 0,
+     "rating": 0,
+     "completed": 0,
+     "country": "United States"
+    },
+    "key": "freelancer:40860273"
+   },
+   "queuedAt": 1797393168
+  }
+ ]
 }
