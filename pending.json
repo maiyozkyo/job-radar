@@ -1,5 +1,60 @@
 {
  "note": "Freelancer jobs waiting for the agy first-pass score. Job data only.",
  "agyAliveAt": 1797402122,
- "jobs": []
+ "jobs": [
+  {
+   "job": {
+    "url": "https://www.freelancer.com/projects/proofreading/English-Audio-Transcription-with-Speaker",
+    "title": "English Audio Transcription with Speaker Labels - 3.5 Hours",
+    "description": "Looking for a freelancer to accurately transcribe 3 hours 30 minutes of low-quality English audio, identify speakers, and include timestamps. Deliver in Excel. Detailed guidelines will be provided.\n\nMaximum budget: $35 USD for the complete job. Please share your experience and turnaround time.",
+    "budgetType": "fixed",
+    "budgetMinUsd": 30,
+    "budgetMaxUsd": 250,
+    "bidCount": 2,
+    "location": null,
+    "employmentType": null,
+    "postedAt": 1797402497,
+    "tags": [
+     "Audio Services",
+     "Proofreading",
+     "Transcription",
+     "English (US) Translator",
+     "English Spelling",
+     "English Grammar",
+     "Audio Processing",
+     "Audio Editing",
+     "English Translation",
+     "Document Checking"
+    ],
+    "source": "freelancer",
+    "id": "40869236",
+    "avgBid": 146,
+    "avgBidUsd": 146,
+    "escrow": false,
+    "upgrades": {
+     "pfOnly": false,
+     "qualified": false,
+     "nda": false,
+     "sealed": false,
+     "nonpublic": false,
+     "featured": false,
+     "recruiter": false,
+     "hireme": false
+    },
+    "currency": null,
+    "client": {
+     "paymentVerified": true,
+     "depositMade": true,
+     "identityVerified": true,
+     "registeredAt": 1728648000,
+     "reviews": 1,
+     "rating": 4.4,
+     "completed": 1,
+     "country": "India"
+    },
+    "key": "freelancer:40869236"
+   },
+   "queuedAt": 1797402535
+  }
+ ]
 }
