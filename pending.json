@@ -1,5 +1,58 @@
 {
  "note": "Freelancer jobs waiting for the agy first-pass score. Job data only.",
  "agyAliveAt": 1797398881,
- "jobs": []
+ "jobs": [
+  {
+   "job": {
+    "url": "https://www.freelancer.com/projects/ai-agents/Find-Tutor-Requests-Promote-School",
+    "title": "Find Tutor Requests and Promote School",
+    "description": "I run an online English school and need help monitoring Facebook groups and other social platforms for posts from people asking for English tutors.\n\nWhen relevant opportunities are found, user accounts will respond with strong  reviews of my school to help generate student enquiries. The responses should be relevant to the original post, written naturally, and comply with each platform’s group rules and posting policies. You must have experience creating AI swarm bots. \n\nI will provide guidance on the school’s strengths, messaging, and any groups or platforms to prioritise. Please track suitable posts and coordinate timely, high-quality replies from the approved accounts.",
+    "budgetType": "hourly",
+    "budgetMinUsd": 8,
+    "budgetMaxUsd": 15,
+    "bidCount": 12,
+    "location": null,
+    "employmentType": null,
+    "postedAt": 1797399028,
+    "tags": [
+     "Internet Marketing",
+     "Research",
+     "Content Writing",
+     "Social Media Marketing",
+     "Search Engine Marketing",
+     "Social Media Management",
+     "AI Chatbot Development",
+     "AI Agents"
+    ],
+    "source": "freelancer",
+    "id": "40869156",
+    "avgBid": 12.833333333333334,
+    "avgBidUsd": 12.83,
+    "escrow": false,
+    "upgrades": {
+     "pfOnly": false,
+     "qualified": false,
+     "nda": false,
+     "sealed": false,
+     "nonpublic": false,
+     "featured": false,
+     "recruiter": false,
+     "hireme": false
+    },
+    "currency": null,
+    "client": {
+     "paymentVerified": true,
+     "depositMade": true,
+     "identityVerified": true,
+     "registeredAt": 1306756800,
+     "reviews": 71,
+     "rating": 4.954537478664519,
+     "completed": 73,
+     "country": "United States"
+    },
+    "key": "freelancer:40869156"
+   },
+   "queuedAt": 1797399056
+  }
+ ]
 }
