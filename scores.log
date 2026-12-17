@@ -17381,3 +17381,13 @@
 2026-12-17T12:14Z agyscore 1 - freelancer:40871494 wait=1m | Local Field Market Researcher (Nairobi Residents Only) – Bed Sheets & Towels | https://www.freelancer.com/projects/field-research/Local-Field-Market-Researcher-Nairobi
 2026-12-17T12:14Z run scored scores=1 known=1 unknown=0 candidates=0
 2026-12-17T12:15Z run digest pending=0 sent=0
+2026-12-17T12:20Z run poll agy=alive queued=0 fallback=0/0 waiting=0 fresh=9 kept=0 night=0 held=0 boards=0 scored=0 unscored=0 alerts=0 sent=0 dropped: not in Freelancer stack=6, block keyword=2, client=1 by source: freelancer[not in Freelancer stack=6, block keyword=2, client=1]
+2026-12-17T12:20Z drop freelancer:40871498 block keyword: pcb | ESP32 Industrial PCB Design Validation & optimization
+2026-12-17T12:20Z drop freelancer:40871504 not in Freelancer stack | Registered Nurses: Review NCLEX-RN Content
+2026-12-17T12:20Z drop freelancer:40871501 not in Freelancer stack | Local WordPress SEO & Google Maps
+2026-12-17T12:20Z drop freelancer:40871502 not in Freelancer stack | Internal Management Web Application
+2026-12-17T12:20Z drop freelancer:40871505 client: payment not verified | Tally Prime GST Data Entry
+2026-12-17T12:20Z drop freelancer:40871499 not in Freelancer stack | Practical Nutrition Blog Writer
+2026-12-17T12:20Z drop freelancer:40871496 not in Freelancer stack | Full Medical Research Article Writing
+2026-12-17T12:20Z drop freelancer:40871506 not in Freelancer stack | Local Field Market Researcher (Dar es Salaam Residents Only) – Bed Sheets & Towe
+2026-12-17T12:20Z drop freelancer:40871507 block keyword: pcb | Industrial ESP32 PCB Design Validation & optimization -- 2
