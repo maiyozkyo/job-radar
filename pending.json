@@ -1,5 +1,58 @@
 {
  "note": "Freelancer jobs waiting for the agy first-pass score. Job data only.",
  "agyAliveAt": 1797496681,
- "jobs": []
+ "jobs": [
+  {
+   "job": {
+    "url": "https://www.freelancer.com/projects/tiktok/TikTok-Shop-Bulk-Upload-Help",
+    "title": "TikTok Shop Bulk Upload Help",
+    "description": "any one help me to show  me how to upload products in bulk on tik tok shop?",
+    "budgetType": "fixed",
+    "budgetMinUsd": 10,
+    "budgetMaxUsd": 30,
+    "bidCount": 8,
+    "location": null,
+    "employmentType": null,
+    "postedAt": 1797496779,
+    "tags": [
+     "Data Entry",
+     "eCommerce",
+     "Inventory Management",
+     "Product Management",
+     "Social Media Marketing",
+     "Digital Marketing",
+     "TikTok",
+     "Marketplace Development"
+    ],
+    "source": "freelancer",
+    "id": "40871188",
+    "avgBid": 31.5,
+    "avgBidUsd": 31.5,
+    "escrow": false,
+    "upgrades": {
+     "pfOnly": false,
+     "qualified": false,
+     "nda": false,
+     "sealed": false,
+     "nonpublic": false,
+     "featured": false,
+     "recruiter": false,
+     "hireme": false
+    },
+    "currency": null,
+    "client": {
+     "paymentVerified": true,
+     "depositMade": true,
+     "identityVerified": true,
+     "registeredAt": 1537444800,
+     "reviews": 79,
+     "rating": 4.430608212469629,
+     "completed": 87,
+     "country": "United Kingdom"
+    },
+    "key": "freelancer:40871188"
+   },
+   "queuedAt": 1797496827
+  }
+ ]
 }
