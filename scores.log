@@ -17578,3 +17578,7 @@
 2026-12-17T16:02Z run scored scores=0 known=0 unknown=0 candidates=0
 2026-12-17T16:04Z agyscore 1 - freelancer:40871860 wait=3m | Indeed Job Posting Specialist – Must Have Active Indeed Employer Account ($10 Pe | https://www.freelancer.com/projects/account-management/Indeed-Job-Posting-Specialist-Must
 2026-12-17T16:04Z run scored scores=1 known=1 unknown=0 candidates=0
+2026-12-17T16:10Z run collect agy=alive queued=0 fallback=0/0 waiting=0 fresh=3 kept=0 night=0 held=0 boards=0 scored=0 unscored=0 alerts=0 sent=0 dropped: not in Freelancer stack=2, too many bids=1 by source: freelancer[not in Freelancer stack=2, too many bids=1]
+2026-12-17T16:10Z drop freelancer:40871868 not in Freelancer stack | Photorealistic Architectural Board Game Art -- 2
+2026-12-17T16:10Z drop freelancer:40871865 not in Freelancer stack | Fix AWS Service Errors
+2026-12-17T16:10Z drop freelancer:40871875 too many bids | Accurate Vegetarian Fat-Loss Meal Plan
