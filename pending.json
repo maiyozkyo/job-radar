@@ -1,5 +1,66 @@
 {
  "note": "Freelancer jobs waiting for the agy first-pass score. Job data only.",
  "agyAliveAt": 1797511441,
- "jobs": []
+ "jobs": [
+  {
+   "job": {
+    "url": "https://www.freelancer.com/projects/ai-automation/Testing-Trainer-for-Online-Program",
+    "title": "AI Testing Trainer for Online Program",
+    "description": "I need an experienced AI testing trainer to deliver online training through Techtutorialz.com for software testers and automation engineers.\n\nThe training should begin with Generative AI and AI agents, then cover Modern Automation, AI Testing, AI Automation, RAG Testing, MCP, Advanced AI, and framework development. I expect practical, industry-relevant sessions that help learners understand how AI technologies can be applied within testing and automation workflows.\nhttps://techtutorialz.com/\nPlease apply only if you have proven hands-on experience with these topics and can confidently teach them in an online training format.",
+    "budgetType": "fixed",
+    "budgetMinUsd": 135.4,
+    "budgetMaxUsd": 406.2,
+    "bidCount": 6,
+    "location": null,
+    "employmentType": null,
+    "postedAt": 1797512070,
+    "tags": [
+     "Graphic Design",
+     "Logo Design",
+     "Photoshop",
+     "Illustrator",
+     "Software Testing",
+     "Automation",
+     "Generative AI",
+     "AI Agents",
+     "MCP",
+     "AI Automation"
+    ],
+    "source": "freelancer",
+    "id": "40871564",
+    "avgBid": 22000,
+    "avgBidUsd": 238.3,
+    "escrow": false,
+    "upgrades": {
+     "pfOnly": false,
+     "qualified": false,
+     "nda": false,
+     "sealed": false,
+     "nonpublic": false,
+     "featured": false,
+     "recruiter": false,
+     "hireme": false
+    },
+    "currency": {
+     "code": "INR",
+     "sign": "₹",
+     "usdRate": 0.010832,
+     "min": 12500,
+     "max": 37500
+    },
+    "client": {
+     "paymentVerified": true,
+     "depositMade": true,
+     "identityVerified": false,
+     "registeredAt": 1519387200,
+     "reviews": 9,
+     "rating": 4.9638709677419355,
+     "completed": 12,
+     "country": "India"
+    },
+    "key": "freelancer:40871564"
+   },
+   "queuedAt": 1797512101
+  }
+ ]
 }
