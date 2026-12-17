@@ -1,5 +1,61 @@
 {
  "note": "Freelancer jobs waiting for the agy first-pass score. Job data only.",
  "agyAliveAt": 1797528241,
- "jobs": []
+ "jobs": [
+  {
+   "job": {
+    "url": "https://www.freelancer.com/projects/graphic-design/Powered-Photoshop-Plug-for-Automated",
+    "title": "AI-Powered Photoshop Plug-in for Automated Image Sourcing, Editing, and Layout",
+    "description": "We need a Photoshop plug-in that takes uploaded photos or sources reliable images from legitimate internet sources, then applies AI-driven editing based on our commands. It should automatically select the paper size and layout, polish the final output, and require minimal manual work beyond our review and final touches. The plug-in should be able to utilize the full range of Photoshop tools to produce the highest quality output. It should understand commands accurately and work offline when needed. Budget: ₹15,000 to ₹20,000 INR (fixed price).",
+    "budgetType": "fixed",
+    "budgetMinUsd": 108.34,
+    "budgetMaxUsd": 216.68,
+    "bidCount": 4,
+    "location": null,
+    "employmentType": null,
+    "postedAt": 1797528798,
+    "tags": [
+     "Graphic Design",
+     "Photoshop",
+     "Illustrator",
+     "Photo Editing",
+     "Photoshop Design"
+    ],
+    "source": "freelancer",
+    "id": "40872053",
+    "avgBid": 12970.25,
+    "avgBidUsd": 140.52,
+    "escrow": false,
+    "upgrades": {
+     "pfOnly": false,
+     "qualified": false,
+     "nda": false,
+     "sealed": false,
+     "nonpublic": false,
+     "featured": false,
+     "recruiter": false,
+     "hireme": false
+    },
+    "currency": {
+     "code": "INR",
+     "sign": "₹",
+     "usdRate": 0.010834,
+     "min": 10000,
+     "max": 20000
+    },
+    "client": {
+     "paymentVerified": true,
+     "depositMade": true,
+     "identityVerified": false,
+     "registeredAt": 1427371200,
+     "reviews": 6,
+     "rating": 5,
+     "completed": 6,
+     "country": "India"
+    },
+    "key": "freelancer:40872053"
+   },
+   "queuedAt": 1797528837
+  }
+ ]
 }
