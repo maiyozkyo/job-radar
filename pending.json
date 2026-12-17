@@ -1,5 +1,55 @@
 {
  "note": "Freelancer jobs waiting for the agy first-pass score. Job data only.",
  "agyAliveAt": 1797509522,
- "jobs": []
+ "jobs": [
+  {
+   "job": {
+    "url": "https://www.freelancer.com/projects/field-research/Local-Field-Market-Researcher-Nairobi",
+    "title": "Local Field Market Researcher (Nairobi Residents Only) – Bed Sheets & Towels",
+    "description": "We are an international home-textile export company looking for a detail-oriented researcher currently living in Nairobi to conduct local on-ground market research on bed sheets and bath/kitchen terry towels (for households, hotels, hospitals, and schools).\n\nBudget & Travel Note: This is a $80 USD fixed-price project total for local field research within Nairobi only (local commuter fare included). There is no intercity travel, overnight stay, or food/hotel allowance included. This is an in-person market check, not desk/Google research.\n\nKey Deliverables (Due within 10 Days):\n\nDay 1 Plan: Spend Day 1 mapping your route and share a quick visit list before starting store visits.\n\nStore & Supplier Visits: Physically visit 20 wholesale textile shops, bedding/towel traders, or local linen/institutional suppliers in Nairobi (such as Biashara Street, River Road, Gaborone Road, Eastleigh, or Industrial Area).\n\nStructured Data Sheet: Log at least 10 verified trader/buyer conversations in our Google Sheet with business name, contact person, WhatsApp/phone number, fastest-selling fabric types (100% cotton vs. poly-cotton/microfiber), popular sizes, and current wholesale prices (in KES).\n\nPhoto & Video Proof: Upload timestamped/geo-tagged photos of visited storefronts, business cards/price lists, and 8 SKUs showing packaging, care labels (fabric blend, GSM/thread count, origin), and price tags to a shared Google Drive folder.\n\nUpdates: Send brief daily progress notes/voice notes on WhatsApp or Upwork, plus a 20-minute wrap-up call at the end to walk through your top findings and buyer leads.\n\nIdeal Candidate:\n\nCurrently lives in Nairobi with easy access to commercial wholesale markets.\n\nFluent in English and Swahili and comfortable asking wholesale prices/product details politely.\n\nHas a smartphone with a clear camera and knows how to use Google Sheets and Google Drive.\n\nExperience in field sales, retail audits, market surveys, or textiles is a plus.",
+    "budgetType": "fixed",
+    "budgetMinUsd": 10,
+    "budgetMaxUsd": 80,
+    "bidCount": 0,
+    "location": null,
+    "employmentType": null,
+    "postedAt": 1797509553,
+    "tags": [
+     "Photography",
+     "Market Research",
+     "Google Sheets",
+     "Data Collection",
+     "Field Research"
+    ],
+    "source": "freelancer",
+    "id": "40871494",
+    "avgBid": null,
+    "avgBidUsd": null,
+    "escrow": false,
+    "upgrades": {
+     "pfOnly": false,
+     "qualified": false,
+     "nda": false,
+     "sealed": false,
+     "nonpublic": false,
+     "featured": false,
+     "recruiter": false,
+     "hireme": false
+    },
+    "currency": null,
+    "client": {
+     "paymentVerified": true,
+     "depositMade": false,
+     "identityVerified": false,
+     "registeredAt": 1796472000,
+     "reviews": 0,
+     "rating": 0,
+     "completed": 0,
+     "country": "India"
+    },
+    "key": "freelancer:40871494"
+   },
+   "queuedAt": 1797509593
+  }
+ ]
 }
