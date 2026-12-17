@@ -17426,3 +17426,7 @@
 2026-12-17T12:55Z run collect agy=alive queued=1 fallback=0/0 waiting=1 fresh=1 kept=1 night=0 held=0 boards=0 scored=0 unscored=0 alerts=0 sent=0
 2026-12-17T12:56Z agyscore 2 - freelancer:40871564 wait=2m | AI Testing Trainer for Online Program | https://www.freelancer.com/projects/ai-automation/Testing-Trainer-for-Online-Program
 2026-12-17T12:56Z run scored scores=1 known=1 unknown=0 candidates=0
+2026-12-17T13:00Z run poll agy=alive queued=0 fallback=0/0 waiting=0 fresh=4 kept=0 night=0 held=0 boards=0 scored=0 unscored=0 alerts=0 sent=0 dropped: not in Freelancer stack=3, block keyword=1 by source: freelancer[not in Freelancer stack=3] remoteok[block keyword=1]
+2026-12-17T13:00Z drop freelancer:40871546 not in Freelancer stack | Humanize AI Blog Introduction
+2026-12-17T13:00Z drop freelancer:40871571 not in Freelancer stack | Klaviyo Account Manager Needed
+2026-12-17T13:00Z drop freelancer:40871565 not in Freelancer stack | Illustrate a Heartwarming Fox Story
