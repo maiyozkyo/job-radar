@@ -17576,3 +17576,5 @@
 2026-12-17T16:02Z run collect agy=alive queued=1 fallback=0/0 waiting=1 fresh=2 kept=1 night=0 held=0 boards=0 scored=0 unscored=0 alerts=0 sent=0 dropped: hourly below floor=1 by source: freelancer[hourly below floor=1]
 2026-12-17T16:02Z drop freelancer:40871831 hourly below floor | Type Handwritten Notes to PDF
 2026-12-17T16:02Z run scored scores=0 known=0 unknown=0 candidates=0
+2026-12-17T16:04Z agyscore 1 - freelancer:40871860 wait=3m | Indeed Job Posting Specialist – Must Have Active Indeed Employer Account ($10 Pe | https://www.freelancer.com/projects/account-management/Indeed-Job-Posting-Specialist-Must
+2026-12-17T16:04Z run scored scores=1 known=1 unknown=0 candidates=0
