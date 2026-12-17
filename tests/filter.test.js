@@ -367,12 +367,14 @@ test('Freelancer gate: only the proven stack, read from the title and skill tags
     ['Dockerize our API for Cloud Run', []],
     ['Set Up n8n Cloud Automation', []], // Upwork keywords added 17/12 (đại ca)
     ['Website fix: broken checkout button', []],
+    ['WooCommerce Gift Booking Cart Setup', ['WordPress', 'WooCommerce']], // WordPress/Python added 17/12 (đại ca)
+    ['Fix WordPress PHP 8.3 Blank Page', []],
+    ['Python data analysis notebook', ['Python']],
   ]) assert.equal(keep(fl({ title, tags })), true, title);
   // A scraping job now passes the stack gate but a lead-list title is still blocked.
   assert.equal(keep(fl({ title: 'Python Scraper: Business Contacts', tags: ['Python', 'Web Scraping'] })), false);
   for (const [title, tags] of [
-    ['Python data analysis notebook', ['Python']],
-    ['WooCommerce Gift Booking Cart Setup', ['WordPress', 'WooCommerce']],
+    ['Logo animation for intro', ['After Effects']],
     ['Translate website into Spanish', ['Translation']],
     ['Rewrite my CV', ['Resume Writing']],
     ['Node.js Role-Based Access Control', ['Node.js']],
