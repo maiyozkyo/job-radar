@@ -1,5 +1,60 @@
 {
  "note": "Freelancer jobs waiting for the agy first-pass score. Job data only.",
  "agyAliveAt": 1797499561,
- "jobs": []
+ "jobs": [
+  {
+   "job": {
+    "url": "https://www.freelancer.com/projects/compliance/Verify-degree-Credentials",
+    "title": "Verify degree Credentials",
+    "description": "I need an educational document verification service for universities and colleges. The work will focus on university degrees and transcripts.\n\nRequirements\n\n1- site visit to the university\n2- get the verification form filled.\n3- taking 5 geotagged site visit pictures.",
+    "budgetType": "fixed",
+    "budgetMinUsd": 10,
+    "budgetMaxUsd": 50,
+    "bidCount": 0,
+    "location": null,
+    "employmentType": null,
+    "postedAt": 1797499537,
+    "tags": [
+     "Project Management",
+     "Data Entry",
+     "Research",
+     "Report Writing",
+     "Compliance",
+     "Customer Service",
+     "Local Job",
+     "Educational Research",
+     "Data Collection",
+     "Field Research"
+    ],
+    "source": "freelancer",
+    "id": "40871248",
+    "avgBid": null,
+    "avgBidUsd": null,
+    "escrow": false,
+    "upgrades": {
+     "pfOnly": false,
+     "qualified": false,
+     "nda": false,
+     "sealed": false,
+     "nonpublic": false,
+     "featured": false,
+     "recruiter": false,
+     "hireme": false
+    },
+    "currency": null,
+    "client": {
+     "paymentVerified": true,
+     "depositMade": true,
+     "identityVerified": false,
+     "registeredAt": 1707739200,
+     "reviews": 83,
+     "rating": 4.969051035048166,
+     "completed": 98,
+     "country": "Pakistan"
+    },
+    "key": "freelancer:40871248"
+   },
+   "queuedAt": 1797499809
+  }
+ ]
 }
