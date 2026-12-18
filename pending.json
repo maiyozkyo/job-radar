@@ -1,5 +1,58 @@
 {
  "note": "Freelancer jobs waiting for the agy first-pass score. Job data only.",
  "agyAliveAt": 1797611161,
- "jobs": []
+ "jobs": [
+  {
+   "job": {
+    "url": "https://www.freelancer.com/projects/administrative-support/Job-Opportunity-General-Assistant",
+    "title": "Job Opportunity: General Assistant (Brazilian Applicants Only) / Assistente Geral (Somente Brasileiros)",
+    "description": "Estamos procurando um brasileiro, do sexo masculino, responsável, proativo e organizado para trabalhar como Assistente Geral, oferecendo suporte em atividades administrativas e tarefas do dia a dia.\n\nPrincipais responsabilidades:\n-Auxiliar nas tarefas e atividades do dia a dia.\n-Dar suporte administrativo geral.\n-Ajudar na organização e coordenação de atividades.\n-Apoiar em diferentes tarefas conforme necessário.\n-Seguir orientações e manter uma boa comunicação.\n\nRequisitos:\n-Ser brasileiro.\n-Ser do sexo masculino.\n-Ser responsável, pontual e de confiança.\n-Ter boa comunicação e organização.\n-Ser proativo e ter vontade de aprender.\n\nWe are looking for a reliable, proactive, and well-organized Brazilian male assistant to provide general administrative and operational support.\n\nResponsibilities:\n-Assist with day-to-day tasks and general support.\n-Handle basic administrative duties.\n-Help coordinate and organize daily activities.\n-Support various tasks as needed.\n-Communicate effectively and follow instructions.\n\nRequirements:\n-Brazilian nationality.\n-Male applicant.\n-Good communication skills.\n-Responsible, trustworthy, and proactive.\n-Organized and willing to learn.",
+    "budgetType": "fixed",
+    "budgetMinUsd": 30,
+    "budgetMaxUsd": 250,
+    "bidCount": 6,
+    "location": null,
+    "employmentType": null,
+    "postedAt": 1797611410,
+    "tags": [
+     "Project Management",
+     "Data Entry",
+     "Customer Service",
+     "Time Management",
+     "Account Management",
+     "Administrative Support",
+     "Conflict Resolution",
+     "Event Coordination"
+    ],
+    "source": "freelancer",
+    "id": "40873844",
+    "avgBid": 79.16666666666667,
+    "avgBidUsd": 79.17,
+    "escrow": false,
+    "upgrades": {
+     "pfOnly": false,
+     "qualified": false,
+     "nda": false,
+     "sealed": false,
+     "nonpublic": false,
+     "featured": false,
+     "recruiter": false,
+     "hireme": false
+    },
+    "currency": null,
+    "client": {
+     "paymentVerified": true,
+     "depositMade": true,
+     "identityVerified": false,
+     "registeredAt": 1764763200,
+     "reviews": 0,
+     "rating": 0,
+     "completed": 0,
+     "country": "United States"
+    },
+    "key": "freelancer:40873844"
+   },
+   "queuedAt": 1797611645
+  }
+ ]
 }
