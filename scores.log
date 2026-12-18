@@ -18781,3 +18781,13 @@
 2026-12-18T22:00Z drop freelancer:40874128 block keyword: sales | Software Gestionale per Veterinari
 2026-12-18T22:04Z run scored scores=0 known=0 unknown=0 candidates=0
 2026-12-18T22:16Z run scored scores=0 known=0 unknown=0 candidates=0
+2026-12-18T22:20Z run poll quiet agy=alive queued=0 fallback=0/0 waiting=0 fresh=9 kept=0 night=0 held=0 boards=0 scored=0 unscored=0 alerts=0 sent=0 dropped: not in Freelancer stack=4, block keyword=3, not biddable=1, too many bids=1 by source: freelancer[not in Freelancer stack=4, block keyword=3, not biddable=1, too many bids=1]
+2026-12-18T22:20Z drop freelancer:40874134 not biddable: preferred only | Build Customer-Facing Generative AI Chatbot
+2026-12-18T22:20Z drop freelancer:40874147 block keyword: video editing | Video Producer for AI Startup – Kickstarter Campaign & Social Media Ads
+2026-12-18T22:20Z drop freelancer:40873926 block keyword: video editing | Complete True Crime Documentary Production
+2026-12-18T22:20Z drop freelancer:40874137 not in Freelancer stack | Business Management Web App
+2026-12-18T22:20Z drop freelancer:40874135 too many bids | Premium Shopify Handloom Store
+2026-12-18T22:20Z drop freelancer:40874145 block keyword: autocad | Car Wash Layout Plans
+2026-12-18T22:20Z drop freelancer:40874139 not in Freelancer stack | Foundation Inspection and Repair Guidance -- 2
+2026-12-18T22:20Z drop freelancer:40874138 not in Freelancer stack | Foundation Inspection and Repair Guidance
+2026-12-18T22:20Z drop freelancer:40874143 not in Freelancer stack | Identidad de Marca para Indumentaria
