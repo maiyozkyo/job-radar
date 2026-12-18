@@ -18673,3 +18673,5 @@
 2026-12-18T18:40Z drop freelancer:40873973 not in Freelancer stack | Modern Meal Combo Poster
 2026-12-18T18:42Z run collect quiet agy=alive queued=0 fallback=0/0 waiting=1 fresh=1 kept=0 night=0 held=0 boards=0 scored=0 unscored=0 alerts=0 sent=0 dropped: too many bids=1 by source: freelancer[too many bids=1]
 2026-12-18T18:42Z drop freelancer:40873999 too many bids | RacketEV Phase 2 UI Updates and SAG Integration
+2026-12-18T18:42Z agyscore 1 - freelancer:40873995 wait=2m | General Assistant (U.S. Citizens Only) | https://www.freelancer.com/projects/administrative-support/General-Assistant-Citizens-Only
+2026-12-18T18:42Z run scored scores=1 known=1 unknown=0 candidates=0
