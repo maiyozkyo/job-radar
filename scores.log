@@ -18716,3 +18716,6 @@
 2026-12-18T19:40Z drop freelancer:40874040 block keyword: video editing | Brand-Building Promotional Video Edit
 2026-12-18T19:40Z drop freelancer:40874046 not in Freelancer stack | Hispanic-Accented Female Vocalist for Parody
 2026-12-18T19:41Z run collect quiet agy=alive queued=0 fallback=0/0 waiting=0 fresh=0 kept=0 night=0 held=0 boards=0 scored=0 unscored=0 alerts=0 sent=0
+2026-12-18T19:42Z run poll quiet agy=alive queued=0 fallback=0/0 waiting=0 fresh=12 kept=0 night=0 held=0 boards=0 scored=0 unscored=0 alerts=0 sent=0 dropped: location=7, block keyword=3, not in Freelancer stack=1, budget below floor=1 by source: freelancer[not in Freelancer stack=1, budget below floor=1] jobicy[location=7, block keyword=3]
+2026-12-18T19:42Z drop freelancer:40874054 not in Freelancer stack | Simple Text-Based Logo for Neighborhood Book Club
+2026-12-18T19:42Z drop freelancer:40874058 budget below floor | Research: 30 Active B2B Groups & 20 Micro-Influencers in Nigeria (No Outreach)
