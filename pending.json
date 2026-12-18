@@ -1,5 +1,56 @@
 {
  "note": "Freelancer jobs waiting for the agy first-pass score. Job data only.",
  "agyAliveAt": 1797572401,
- "jobs": []
+ "jobs": [
+  {
+   "job": {
+    "url": "https://www.freelancer.com/projects/photography/Pre-Employment-Vetting-Project-40872915",
+    "title": "Pre-Employment Vetting Project - Casablanca, Morocco -- 3",
+    "description": "I need a reliable professional on the ground in Casablanca to verify a candidate’s past employment. Your task is to reach out directly to the employer(s) I will specify, confirm the person’s job title, dates of service, and any other standard details the HR department is willing to share, then compile everything into a concise verification report.\n\nI will supply:\n• Candidate-signed authorization form  \n• Employer contact information  \n• Any follow-up questions that must be addressed\n\nYou will:\n• Contact the employer promptly (phone or email preferred; site visit only if strictly required)  \n• Cross-check the information they provide against the résumé I send you  \n• Flag any discrepancies or red-flags  \n• Deliver a brief, factual report in PDF format, including date/time of contact, respondent name/role, and verified details\n\nFrench or Arabic fluency is essential; English for the written report is fine. I am looking to turn this around within three business days once you receive the documents.",
+    "budgetType": "fixed",
+    "budgetMinUsd": 10,
+    "budgetMaxUsd": 80,
+    "bidCount": 0,
+    "location": null,
+    "employmentType": null,
+    "postedAt": 1797572760,
+    "tags": [
+     "Photography",
+     "Data Entry",
+     "Human Resources",
+     "Phone Support",
+     "Customer Service",
+     "Administrative Support"
+    ],
+    "source": "freelancer",
+    "id": "40872915",
+    "avgBid": null,
+    "avgBidUsd": null,
+    "escrow": false,
+    "upgrades": {
+     "pfOnly": false,
+     "qualified": false,
+     "nda": false,
+     "sealed": false,
+     "nonpublic": false,
+     "featured": false,
+     "recruiter": false,
+     "hireme": false
+    },
+    "currency": null,
+    "client": {
+     "paymentVerified": true,
+     "depositMade": true,
+     "identityVerified": true,
+     "registeredAt": 1649246400,
+     "reviews": 64,
+     "rating": 4.947503201024328,
+     "completed": 70,
+     "country": "Pakistan"
+    },
+    "key": "freelancer:40872915"
+   },
+   "queuedAt": 1797572995
+  }
+ ]
 }
