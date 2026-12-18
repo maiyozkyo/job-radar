@@ -1,5 +1,60 @@
 {
  "note": "Freelancer jobs waiting for the agy first-pass score. Job data only.",
  "agyAliveAt": 1797636961,
- "jobs": []
+ "jobs": [
+  {
+   "job": {
+    "url": "https://www.freelancer.com/projects/shopify-site/Shopify-Technical-SEO-Google-Merchant",
+    "title": "Shopify Technical SEO & Google Merchant Center Specialist – Ongoing Monthly Work",
+    "description": "We are an established US-based e-commerce business specializing in professional two-way radio accessories, serving law enforcement, security, government and commercial customers.\n\nWe are seeking an experienced Shopify SEO specialist to improve our organic search visibility, recover lost search traffic and provide ongoing monthly technical SEO management.\n\nResponsibilities:\nTechnical SEO optimization of our Shopify website.\nGoogle Search Console monitoring and issue resolution.\nGoogle Merchant Center optimization and product feed management.\nIdentifying and correcting indexing and crawling issues.\nProduct structured data and schema optimization.\nBroken link and redirect management.\nKeyword research and ranking monitoring.\nCompetitor SEO research.\nInternal linking recommendations.\nImproving organic product visibility and Google free product listings.\nMonthly reporting detailing actual work completed and measurable results.\n\nImportant:\n\nAll product descriptions, collection descriptions, blog articles, SEO titles and meta descriptions are handled internally. We welcome recommendations, but content must not be rewritten or changed without our approval.\n\nWe are NOT interested in:\nGeneric or automated SEO reports without actionable work.\nAI-generated content or keyword stuffing.\nLow-quality backlinks or spam link-building techniques.\nGuaranteed first-page rankings.\nPaid advertising management at this time.\nWebsite redesigns or Shopify theme changes.\n\nRequirements:\nDemonstrated experience with Shopify SEO.\nStrong knowledge of Google Search Console and Google Merchant Center.\nExcellent English communication skills.\nProactive approach to identifying and resolving issues.\nTransparent reporting and reliable communication.\n\nBudget & Engagement:\nOur anticipated budget is $100–$150 USD per month for ongoing SEO management. We are open to considering slightly higher proposals from highly qualified candidates who can demonstrate exceptional value. But I am already stretching at this price for now.\n\nThis is intended to be a long-term, month-to-month relationship based on performance, communication and measurable results.\n\nWhen submitting your proposal, please include:\nExamples of Shopify websites you have worked on.\nSpecific services and deliverables included in your monthly fee.\nYour experience with Google Merchant Center.\nWhat you would prioritize during your first 30 days.\nYour proposed monthly fee. Keeping my budget in mind. \n\nWe are looking for a proactive, dependable ",
+    "budgetType": "fixed",
+    "budgetMinUsd": 30,
+    "budgetMaxUsd": 250,
+    "bidCount": 2,
+    "location": null,
+    "employmentType": null,
+    "postedAt": 1797637088,
+    "tags": [
+     "Internet Marketing",
+     "SEO",
+     "Link Building",
+     "Marketing",
+     "Analytics",
+     "Shopify",
+     "Content Strategy",
+     "Keyword Research",
+     "Website Optimization",
+     "Competitor Analysis"
+    ],
+    "source": "freelancer",
+    "id": "40874196",
+    "avgBid": 112.5,
+    "avgBidUsd": 112.5,
+    "escrow": false,
+    "upgrades": {
+     "pfOnly": false,
+     "qualified": false,
+     "nda": false,
+     "sealed": false,
+     "nonpublic": false,
+     "featured": false,
+     "recruiter": false,
+     "hireme": false
+    },
+    "currency": null,
+    "client": {
+     "paymentVerified": true,
+     "depositMade": true,
+     "identityVerified": false,
+     "registeredAt": 1472040000,
+     "reviews": 272,
+     "rating": 4.989250435793143,
+     "completed": 273,
+     "country": "United States"
+    },
+    "key": "freelancer:40874196"
+   },
+   "queuedAt": 1797637082
+  }
+ ]
 }
