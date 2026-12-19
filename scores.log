@@ -18853,3 +18853,11 @@
 2026-12-19T00:08Z agyscore 3 - freelancer:40874218 wait=3m | Senior Tech Job Application Specialist | https://www.freelancer.com/projects/career-coaching/Senior-Tech-Job-Application-Specialist
 2026-12-19T00:08Z run scored scores=1 known=1 unknown=0 candidates=0
 2026-12-19T00:20Z run scored scores=0 known=0 unknown=0 candidates=0
+2026-12-19T00:20Z score 1 - remoteok:1139117 | Prointegrate: Firearms and Ammunition Specialist | https://remoteOK.com/remote-jobs/remote-firearms-and-ammunition-specialist-prointegrate-1139117
+2026-12-19T00:20Z run poll agy=alive queued=0 fallback=0/0 waiting=0 fresh=8 kept=1 night=0 held=0 boards=1 scored=1 unscored=0 alerts=0 sent=0 dropped: block keyword=3, not in Freelancer stack=2, client=1, hourly below floor=1 by source: freelancer[block keyword=2, not in Freelancer stack=2, client=1, hourly below floor=1] remoteok[block keyword=1]
+2026-12-19T00:20Z drop freelancer:40874222 client: no deposit, new account | 3 testeurs Android au Québec avec voiture — application de registre kilométrique
+2026-12-19T00:20Z drop freelancer:40874225 block keyword: logo design | Bold Business Logo Design
+2026-12-19T00:20Z drop freelancer:40874223 hourly below floor | Multilingual WhatsApp Customer Assistant
+2026-12-19T00:20Z drop freelancer:40874219 not in Freelancer stack | Custom Faux Leather Garment Creation
+2026-12-19T00:20Z drop freelancer:40874221 not in Freelancer stack | NJ CEPA/NJLAD Retaliation and whistleblowerSettlement Letter
+2026-12-19T00:20Z drop freelancer:40874220 block keyword: video editing | Music Video Social Media Manager
