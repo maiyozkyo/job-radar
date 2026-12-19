@@ -18850,3 +18850,5 @@
 2026-12-19T00:00Z drop freelancer:40874199 block keyword: sales | Create Sales-Focused Design or Document
 2026-12-19T00:02Z run scored scores=0 known=0 unknown=0 candidates=0
 2026-12-19T00:06Z run collect agy=alive queued=1 fallback=0/0 waiting=1 fresh=1 kept=1 night=0 held=0 boards=0 scored=0 unscored=0 alerts=0 sent=0
+2026-12-19T00:08Z agyscore 3 - freelancer:40874218 wait=3m | Senior Tech Job Application Specialist | https://www.freelancer.com/projects/career-coaching/Senior-Tech-Job-Application-Specialist
+2026-12-19T00:08Z run scored scores=1 known=1 unknown=0 candidates=0
