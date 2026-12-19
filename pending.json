@@ -1,5 +1,64 @@
 {
  "note": "Freelancer jobs waiting for the agy first-pass score. Job data only.",
  "agyAliveAt": 1797699961,
- "jobs": []
+ "jobs": [
+  {
+   "job": {
+    "url": "https://www.freelancer.com/projects/training/CQV-Engineer-for-Practical-Training",
+    "title": "CQV Engineer for Practical Training",
+    "description": "Title: Seeking Experienced CQV Engineer for 1:1 Online Practical Training\n\nI am looking for an experienced Senior CQV / Commissioning Engineer with hands-on experience in pharmaceutical or biotech greenfield projects to provide one-on-one online training.\n\n* Kneat: FAT/SAT reviews, IV, Prep Com, Shakedown and OQ protocol development.\n-**Emerson DeltaV:** navigation, functional testing, alarms, interlocks, permissives, sequences and troubleshooting\\.\n* Turnover binder reviews: calibration certificates, loop checks, FAT/SAT reports and P&IDs.\n* CQ execution: commissioning, system walkdowns and mechanical completion.\n* DeltaV: functional testing, alarms, interlocks, sequences and troubleshooting.\n* IQ/OQ/PQ execution and documentation.\n* Deviations, change control and GMP documentation.\n* Greenfield project lifecycle, system handover and operations readiness.\nRequirements:\n* Strong hands-on pharmaceutical CQV experience.\n* Practical experience with Kneat and DeltaV.\n* Ability to teach using real-world scenarios, sample documents and mock exercises.",
+    "budgetType": "fixed",
+    "budgetMinUsd": 173.2,
+    "budgetMaxUsd": 519.59,
+    "bidCount": 8,
+    "location": null,
+    "employmentType": null,
+    "postedAt": 1797700163,
+    "tags": [
+     "Project Management",
+     "Engineering",
+     "Training",
+     "Testing / QA",
+     "Troubleshooting",
+     "Electrical Engineering",
+     "Test Automation",
+     "Documentation"
+    ],
+    "source": "freelancer",
+    "id": "40875215",
+    "avgBid": 450.75,
+    "avgBidUsd": 312.27,
+    "escrow": false,
+    "upgrades": {
+     "pfOnly": false,
+     "qualified": false,
+     "nda": false,
+     "sealed": false,
+     "nonpublic": false,
+     "featured": false,
+     "recruiter": false,
+     "hireme": false
+    },
+    "currency": {
+     "code": "CAD",
+     "sign": "$",
+     "usdRate": 0.692785,
+     "min": 250,
+     "max": 750
+    },
+    "client": {
+     "paymentVerified": true,
+     "depositMade": true,
+     "identityVerified": false,
+     "registeredAt": 1447156800,
+     "reviews": 2,
+     "rating": 4.999999999999999,
+     "completed": 3,
+     "country": "Canada"
+    },
+    "key": "freelancer:40875215"
+   },
+   "queuedAt": 1797700208
+  }
+ ]
 }
