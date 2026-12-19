@@ -1,5 +1,57 @@
 {
  "note": "Freelancer jobs waiting for the agy first-pass score. Job data only.",
  "agyAliveAt": 1797638521,
- "jobs": []
+ "jobs": [
+  {
+   "job": {
+    "url": "https://www.freelancer.com/projects/career-coaching/Senior-Tech-Job-Application-Specialist",
+    "title": "Senior Tech Job Application Specialist",
+    "description": "I am looking for an experienced and detail-oriented job application specialist to help manage my job search and submit targeted applications for senior-level technology and program management positions. Search LinkedIn, Indeed, company career pages, and other job portals for relevant opportunities.\n\nIdentify positions matching my experience, seniority, and career objectives.\n\nReview job descriptions and assess alignment with my resume.\n\nTailor my resume and cover letter for each relevant opportunity without inventing experience or qualifications.\n\nComplete application forms and prepare responses to employer screening questions.\n\nSubmit applications after obtaining my approval.\n\nMaintain a tracking spreadsheet with company, job title, application URL, date applied, status, and follow-up information.\n\nIdentify potential recruiters and hiring managers where appropriate.",
+    "budgetType": "fixed",
+    "budgetMinUsd": 30,
+    "budgetMaxUsd": 250,
+    "bidCount": 12,
+    "location": null,
+    "employmentType": null,
+    "postedAt": 1797638620,
+    "tags": [
+     "Copywriting",
+     "Data Entry",
+     "Excel",
+     "Recruitment",
+     "Resumes",
+     "Linkedin",
+     "Career Coaching"
+    ],
+    "source": "freelancer",
+    "id": "40874218",
+    "avgBid": 40,
+    "avgBidUsd": 40,
+    "escrow": false,
+    "upgrades": {
+     "pfOnly": false,
+     "qualified": false,
+     "nda": false,
+     "sealed": false,
+     "nonpublic": false,
+     "featured": false,
+     "recruiter": false,
+     "hireme": false
+    },
+    "currency": null,
+    "client": {
+     "paymentVerified": true,
+     "depositMade": false,
+     "identityVerified": false,
+     "registeredAt": 1654689600,
+     "reviews": 0,
+     "rating": 0,
+     "completed": 0,
+     "country": "United States"
+    },
+    "key": "freelancer:40874218"
+   },
+   "queuedAt": 1797638770
+  }
+ ]
 }
