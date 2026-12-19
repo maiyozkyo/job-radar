@@ -19714,3 +19714,5 @@
 2026-12-19T23:25Z run collect quiet agy=down queued=0 fallback=0/0 waiting=0 fresh=3 kept=1 night=0 held=0 boards=0 scored=1 unscored=0 alerts=0 sent=0 dropped: too many bids=1, not in Freelancer stack=1 by source: freelancer[too many bids=1, not in Freelancer stack=1]
 2026-12-19T23:25Z drop freelancer:40875539 too many bids | Accurate Document Copying Needed
 2026-12-19T23:25Z drop freelancer:40875538 not in Freelancer stack | Native Oromo speaker to record short Bible hope scripts
+2026-12-19T23:29Z score 1 - freelancer:40875542 | Native-level Farsi listener (outside Iran) — pronunciation check for short Bible | https://www.freelancer.com/projects/proofreading/Native-level-Farsi-listener-outside
+2026-12-19T23:29Z run collect quiet agy=down queued=0 fallback=0/0 waiting=0 fresh=1 kept=1 night=0 held=0 boards=0 scored=1 unscored=0 alerts=0 sent=0
