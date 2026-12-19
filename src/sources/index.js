@@ -5,6 +5,7 @@ import { fetchRemoteOk } from './remoteok.js';
 import { fetchHimalayas } from './himalayas.js';
 import { fetchRemotive } from './remotive.js';
 import { fetchJobicy } from './jobicy.js';
+import { fetchStorejobs } from './storejobs.js';
 import { fetchFreelancerViet, fetchVlance } from './vnboards.js';
 import { fetchReddit, hasRedditKeys } from './reddit.js';
 
@@ -14,8 +15,9 @@ import { fetchReddit, hasRedditKeys } from './reddit.js';
  * Remotive: "max. 4 times a day". Jobicy: "must not exceed once per hour";
  * 62 minutes, since `now` is taken at the start of a run and the call itself
  * can come a little later in one run than in the next.
+ * StoreJobs.dev: shopify.txt only, at most once every 3 hours.
  */
-export const RATE_LIMITS = { remotive: 6 * 3600, jobicy: 62 * 60 };
+export const RATE_LIMITS = { remotive: 6 * 3600, jobicy: 62 * 60, storejobs: 3 * 3600 };
 
 /**
  * Runs every source that is due; a failing source is reported in `errors`,
@@ -35,6 +37,7 @@ export async function fetchAll(config, fetchFn = fetch, now = Math.floor(Date.no
     himalayas: () => fetchHimalayas(fetchFn),
     remotive: () => fetchRemotive(fetchFn),
     jobicy: () => fetchJobicy(fetchFn),
+    storejobs: () => fetchStorejobs(fetchFn),
     freelancerviet: () => fetchFreelancerViet(fetchFn),
     vlance: () => fetchVlance(fetchFn),
   };

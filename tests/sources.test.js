@@ -7,6 +7,7 @@ import { parseRemoteOk } from '../src/sources/remoteok.js';
 import { parseHimalayas } from '../src/sources/himalayas.js';
 import { parseRemotive } from '../src/sources/remotive.js';
 import { parseJobicy } from '../src/sources/jobicy.js';
+import { parseStorejobs } from '../src/sources/storejobs.js';
 import { fetchAll } from '../src/sources/index.js';
 
 const read = (name) => readFileSync(new URL(`./fixtures/${name}`, import.meta.url), 'utf8');
@@ -68,6 +69,7 @@ const allFetch = (overrides = {}) => async (url) => {
   if (url.includes('remoteok.com')) return ok(json('remoteok.json'));
   if (url.includes('remotive.com')) return ok(json('remotive.json'));
   if (url.includes('jobicy.com')) return ok(json('jobicy.json'));
+  if (url.includes('storejobs.dev')) return ok(null, read('storejobs-shopify.txt'));
   if (url.includes('freelancerviet.vn')) return ok(null, read('freelancerviet.xml'));
   if (url.includes('vlance.vn')) return ok(null, read('vlance.xml'));
   return hnFetch(url);
@@ -78,7 +80,7 @@ test('fetchAll: one source down does not stop the others', async () => {
   const { jobs, errors } = await fetchAll({ freelancerQueries: ['angular'] }, allFetch({ 'remoteok.com': down }), NOW);
   assert.deepEqual(errors, ['remoteok: HTTP 403']);
   const sources = new Set(jobs.map((j) => j.source));
-  assert.deepEqual([...sources].sort(), ['freelancer', 'freelancerviet', 'himalayas', 'hn', 'jobicy', 'remotive', 'vlance', 'wwr']);
+  assert.deepEqual([...sources].sort(), ['freelancer', 'freelancerviet', 'himalayas', 'hn', 'jobicy', 'remotive', 'storejobs', 'vlance', 'wwr']);
 });
 
 test('Remotive: company in title, location and job type kept, link back to Remotive', () => {
@@ -168,4 +170,39 @@ test('vLance: parses the RSS feed with its numeric job id', async () => {
   assert.equal(a.url, 'https://www.vlance.vn/viec-freelance/thiet-ke-lap-trinh-website-tren-wordpress');
   assert.match(a.description, /Ngân sách: 5 triệu/);
   assert.equal(a.location, 'Việt Nam');
+});
+
+test('StoreJobs: parses shopify.txt, keeps Contract/Part-Time + Remote Worldwide, drops Full-Time and region-restricted', () => {
+  const jobs = parseStorejobs(read('storejobs-shopify.txt'));
+  assert.deepEqual(jobs.map((j) => j.key), [
+    'storejobs:sf-3205-webflow-and-shopify-developer-contract',
+    'storejobs:sf-3155-ecommerce-cro-strategist',
+    'storejobs:sf-3154-quality-assurance-tester',
+    'storejobs:sf-3144-ecommerce-project-manager',
+  ]);
+  const [first, , pact] = jobs;
+  assert.equal(first.url, 'https://storejobs.dev/jobs/sf-3205-webflow-and-shopify-developer-contract');
+  assert.equal(first.title, 'NativeCode: Webflow and Shopify Developer (Contract)');
+  assert.equal(first.company, 'NativeCode');
+  assert.equal(first.employmentType, 'Contract');
+  assert.equal(first.location, 'Remote (Worldwide)');
+  assert.equal(first.postedAt, 0);
+  assert.equal(first.description, '');
+  assert.equal(first.budgetType, 'unknown');
+  assert.deepEqual(first.tags, ['shopify']);
+
+  assert.equal(pact.employmentType, 'Part-Time');
+  assert.equal(pact.budgetType, 'salary');
+  assert.equal(pact.description, 'Salary: CA$30–CA$50/hr');
+});
+
+test('fetchAll: StoreJobs is rate-limited to once every 3 hours', async () => {
+  const ask = async (ago) => {
+    const calls = [];
+    const fetchFn = async (url) => { calls.push(url); return allFetch()(url); };
+    await fetchAll({ freelancerQueries: ['angular'] }, fetchFn, NOW, { remotive: NOW, jobicy: NOW, storejobs: NOW - ago });
+    return calls.some((u) => u.includes('storejobs.dev'));
+  };
+  assert.equal(await ask(3 * 3600 - 1), false, 'within 3 hours is too soon');
+  assert.equal(await ask(3 * 3600), true);
 });

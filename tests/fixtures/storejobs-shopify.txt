@@ -1,0 +1,23 @@
+# Shopify Jobs — StoreJobs.dev
+
+> 186 active Shopify listings on StoreJobs.dev. The dominant force in DTC commerce. Liquid templating, Hydrogen storefronts, and a mature app ecosystem powering 4M+ merchants.
+
+## Active Listings
+
+- [Shopify Developer (Liquid) at Fuel Made](https://storejobs.dev/jobs/sf-3003-shopify-developer-liquid.txt): Remote (North America) · Full-Time · #shopify
+- [Software Engineer (Shopify App Developer) at Atlas](https://storejobs.dev/jobs/sf-3005-software-engineer-shopify-app-developer.txt): Remote (Worldwide) · Full-Time · $70K–$120K · #shopify
+- [Webflow and Shopify Developer (Contract) at NativeCode](https://storejobs.dev/jobs/sf-3205-webflow-and-shopify-developer-contract.txt): Remote (Worldwide) · Contract · #shopify
+- [Integration Developer at Amplifirm](https://storejobs.dev/jobs/sf-3201-integration-developer.txt): Remote (United Kingdom, United States / GMT, EST) · Full-Time / Part-Time / Contract / Freelance · #shopify
+- [Freelance Senior UI/UX Designer at The Beyond Group](https://storejobs.dev/jobs/sf-3179-freelance-senior-ui-ux-designer.txt): Remote (United States, Canada) · Freelance · #shopify
+- [eCommerce CRO Strategist at DigitlHaus](https://storejobs.dev/jobs/sf-3155-ecommerce-cro-strategist.txt): Remote (Worldwide) · Contract · #shopify
+- [Quality Assurance Tester at Pact](https://storejobs.dev/jobs/sf-3154-quality-assurance-tester.txt): Remote (Worldwide) · Part-Time · CA$30–CA$50/hr · #shopify
+- [Senior Ecommerce & Digital Marketing Strategist at FJ Solutions](https://storejobs.dev/jobs/sf-3145-senior-ecommerce-digital-marketing-strategist.txt): Remote (EST, CST, MST, PST) · Part-Time · #shopify
+- [Ecommerce Project Manager at FJ Solutions](https://storejobs.dev/jobs/sf-3144-ecommerce-project-manager.txt): Remote (Worldwide) · Part-Time · #shopify
+- [Business Development Manager at FJ Solutions](https://storejobs.dev/jobs/sf-3143-business-development-manager.txt): Hybrid — Miami, United States · Contract · #shopify
+
+Average advertised salary: ~$121K. New roles this week: 28.
+
+---
+
+Full site index for AI agents: https://storejobs.dev/llms.txt
+Human-readable version of this page: https://storejobs.dev/platforms/shopify
