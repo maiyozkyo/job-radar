@@ -1,6 +1,3 @@
-2026-11-19T06:45Z run poll fresh=4 kept=0 scored=0 unscored=0 alerts=0 sent=0 dropped: block keyword=2, budget below floor=1, no stack keyword=1
-2026-11-19T06:49Z score 1 - freelancer:40825575 | Senior Islamabad Office Staff Recruitment | https://www.freelancer.com/projects/recruitment/Senior-Islamabad-Office-Staff
-2026-11-19T06:49Z run poll fresh=5 kept=1 scored=1 unscored=0 alerts=0 sent=0 dropped: no stack keyword=4
 2026-11-19T06:57Z run poll fresh=57 kept=0 scored=0 unscored=0 alerts=0 sent=0 dropped: location=25, block keyword=16, no stack keyword=11, too many bids=3, full-time only=1, risk=1
 2026-11-19T06:58Z score 2 - freelancer:40825584 | AI-Driven CRM Build -- 2 | https://www.freelancer.com/projects/crm/Driven-CRM-Build-40825584
 2026-11-19T06:58Z run poll fresh=1 kept=1 scored=1 unscored=0 alerts=0 sent=0
@@ -19998,3 +19995,6 @@
 2026-12-20T17:40Z drop freelancer:40876590 too many bids | IT Administrator: Hetzner Dedicated Server + Nextcloud Setup
 2026-12-20T17:40Z drop freelancer:40876592 not in Freelancer stack | Minimalist School Wall Design Concepts
 2026-12-20T17:40Z drop freelancer:40876591 block keyword: video editing | Clean Instagram Reel Editing
+2026-12-20T17:46Z run collect quiet agy=down queued=0 fallback=0/0 waiting=0 fresh=3 kept=1 night=3 held=0 boards=0 scored=0 unscored=0 alerts=0 sent=0 dropped: not in Freelancer stack=1, block keyword=1 by source: freelancer[not in Freelancer stack=1, block keyword=1]
+2026-12-20T17:46Z drop freelancer:40876594 not in Freelancer stack | Professional Resume or CV Editing
+2026-12-20T17:46Z drop freelancer:40876593 block keyword: video editing | Daily Short Vlog Editing
