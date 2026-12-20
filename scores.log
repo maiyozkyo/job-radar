@@ -1,9 +1,3 @@
-2026-11-18T20:19Z run poll fresh=5 kept=4 scored=1 unscored=0 alerts=0 sent=0 dropped: no stack keyword=1
-2026-11-18T20:27Z score 7 16h freelancer:40824954 | n8n + Claude/Gemini Automation | https://www.freelancer.com/projects/n8n/Claude-Gemini-Automation
-2026-11-18T20:27Z run poll fresh=2 kept=1 scored=1 unscored=0 alerts=1 sent=1 dropped: block keyword=1
-2026-11-18T20:30Z run poll fresh=2 kept=0 scored=0 unscored=0 alerts=0 sent=0 dropped: no stack keyword=2
-2026-11-18T20:32Z run poll fresh=10 kept=0 scored=0 unscored=0 alerts=0 sent=0 dropped: block keyword=6, location=2, too many bids=1, no stack keyword=1
-2026-11-18T20:37Z score 2 - himalayas:https://himalayas.app/companies/xperteez-technology/jobs/stem-expert-remote-contract | Xperteez Technology: 🌍 STEM Expert, Remote- Contract | https://himalayas.app/companies/xperteez-technology/jobs/stem-expert-remote-contract?utm_source=api
 2026-11-18T20:37Z score 1 - himalayas:https://himalayas.app/companies/micro1/jobs/computational-bioscience-expert-python | micro1: Computational Bioscience Expert (Python) | https://himalayas.app/companies/micro1/jobs/computational-bioscience-expert-python?utm_source=api
 2026-11-18T20:37Z score 1 - wwr:https://weworkremotely.com/remote-jobs/path-consultant-data-analysis-and-technical-writing-hiv-hepatitis-sti-hhs | PATH: Consultant – Data analysis and Technical writing, HIV-Hepatitis-STI (HHS) | https://weworkremotely.com/remote-jobs/path-consultant-data-analysis-and-technical-writing-hiv-hepatitis-sti-hhs
 2026-11-18T20:37Z score 1 - wwr:https://weworkremotely.com/remote-jobs/bitovi-backend-platform-developer-consultant-temporal-kubernetes | Bitovi: Backend / Platform Developer Consultant (Temporal & Kubernetes) | https://weworkremotely.com/remote-jobs/bitovi-backend-platform-developer-consultant-temporal-kubernetes
@@ -19998,3 +19992,9 @@
 2026-12-20T14:40Z drop freelancer:40876398 block keyword: video editing | Video Editor | Reels & YouTube Specialist | Graphic Designer
 2026-12-20T14:40Z drop freelancer:40876397 block keyword: blender | Short Story Animation in Blender
 2026-12-20T14:40Z drop freelancer:40876395 not in Freelancer stack | Custom Memorial Pendant Prototype and Small Reorders
+2026-12-20T14:45Z run collect agy=alive queued=2 fallback=0/0 waiting=2 fresh=7 kept=2 night=0 held=0 boards=0 scored=0 unscored=0 alerts=0 sent=0 dropped: block keyword=3, client=1, not in Freelancer stack=1 by source: freelancer[block keyword=3, client=1, not in Freelancer stack=1]
+2026-12-20T14:45Z drop freelancer:40876421 block keyword: lead generation | Paid Ads Lead Generation
+2026-12-20T14:45Z drop freelancer:40876419 client: payment not verified | Daftar Alat Tulis Pelajar SMP/SMA
+2026-12-20T14:45Z drop freelancer:40876415 block keyword: sales | Website Development Lead Referral Partners
+2026-12-20T14:45Z drop freelancer:40876418 not in Freelancer stack | Refresh Homepage User Experience
+2026-12-20T14:45Z drop freelancer:40876413 block keyword: sales | Field Recruiter for Workforce Hiring
