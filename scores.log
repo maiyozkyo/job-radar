@@ -1,14 +1,3 @@
-2026-11-19T07:31Z run poll fresh=2 kept=2 scored=1 unscored=0 alerts=0 sent=0
-2026-11-19T07:32Z score 2 - freelancer:40825636 | Yeni Başlayanlar üçün Əzələ Proqramı | https://www.freelancer.com/projects/fitness/Yeni-layanlar-Proqram
-2026-11-19T07:32Z run poll fresh=1 kept=1 scored=1 unscored=0 alerts=0 sent=0
-2026-11-19T07:35Z score 1 - freelancer:40825639 | Senior Robotics Engineer (Open-RMF) *Freelancer based in Malaysia | https://www.freelancer.com/projects/robotics/Senior-Robotics-Engineer-Open-RMF
-2026-11-19T07:35Z run poll fresh=3 kept=1 scored=1 unscored=0 alerts=0 sent=0 dropped: no stack keyword=1, block keyword=1
-2026-11-19T07:37Z score 3 - freelancer:40825644 | PhD Research on Asian Productivity | https://www.freelancer.com/projects/academic-writing/PhD-Research-Asian-Productivity
-2026-11-19T07:37Z run poll fresh=1 kept=1 scored=1 unscored=0 alerts=0 sent=0
-2026-11-19T07:45Z run poll fresh=2 kept=0 scored=0 unscored=0 alerts=0 sent=0 dropped: no stack keyword=2
-2026-11-19T07:54Z score 2 - freelancer:40825665 | Quick Marketing Guidance Needed | https://www.freelancer.com/projects/marketing/Quick-Marketing-Guidance-Needed
-2026-11-19T07:54Z run poll fresh=25 kept=1 scored=1 unscored=0 alerts=0 sent=0 dropped: no stack keyword=11, location=7, block keyword=4, too many bids=1, hourly below floor=1
-2026-11-19T08:00Z run poll fresh=1 kept=0 scored=0 unscored=0 alerts=0 sent=0 dropped: no stack keyword=1
 2026-11-19T08:05Z score 2 - freelancer:40825685 | Industrial B2B LinkedIn Growth Manager | https://www.freelancer.com/projects/b2b-marketing/Industrial-LinkedIn-Growth-Manager
 2026-11-19T08:05Z run poll fresh=2 kept=1 scored=1 unscored=0 alerts=0 sent=0 dropped: too many bids=1
 2026-11-19T08:15Z run poll fresh=6 kept=0 scored=0 unscored=0 alerts=0 sent=0 dropped: no stack keyword=4, block keyword=1, hourly below floor=1
@@ -19998,3 +19987,14 @@
 2026-12-20T18:20Z drop freelancer:40876621 not in Freelancer stack | Smart-Casual Wardrobe Design
 2026-12-20T18:20Z drop freelancer:40876619 not in Freelancer stack | Social Media Growth for 4 Brands
 2026-12-20T18:20Z drop freelancer:40876613 not in Freelancer stack | Informative Health Blog Articles
+2026-12-20T18:40Z run poll quiet agy=down queued=0 fallback=0/0 waiting=0 fresh=14 kept=0 night=3 held=0 boards=0 scored=0 unscored=0 alerts=0 sent=0 dropped: not in Freelancer stack=5, too old=4, block keyword=3, too many bids=2 by source: freelancer[not in Freelancer stack=5, block keyword=3, too many bids=2] wwr[too old=4]
+2026-12-20T18:40Z drop freelancer:40876637 too many bids | Executive Assistant for Wellness Expansion
+2026-12-20T18:40Z drop freelancer:40876636 block keyword: mobile app | Mobile App Store Manager — Early-Stage Growth (iOS & Android)
+2026-12-20T18:40Z drop freelancer:40876642 not in Freelancer stack | Luxury Hijab Promotional Poster Design
+2026-12-20T18:40Z drop freelancer:40876639 block keyword: mobile app | Color Matching Mobile App Development
+2026-12-20T18:40Z drop freelancer:40876645 too many bids | Electric Blue WooCommerce Design
+2026-12-20T18:40Z drop freelancer:40876643 not in Freelancer stack | 3D Pixel Music Video Creation
+2026-12-20T18:40Z drop freelancer:40876644 not in Freelancer stack | 3D Pixel Music Video Creation -- 2
+2026-12-20T18:40Z drop freelancer:40876640 not in Freelancer stack | Line Edit Indian Historical Novel
+2026-12-20T18:40Z drop freelancer:40876638 block keyword: video editing | Playful YouTube Intro Creation
+2026-12-20T18:40Z drop freelancer:40876635 not in Freelancer stack | Animal Adventure Book for Preschoolers
