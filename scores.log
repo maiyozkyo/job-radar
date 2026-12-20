@@ -19755,3 +19755,7 @@
 2026-12-20T00:46Z run collect agy=alive queued=0 fallback=0/0 waiting=0 fresh=1 kept=0 night=0 held=0 boards=0 scored=0 unscored=0 alerts=0 sent=0 dropped: block keyword=1 by source: freelancer[block keyword=1]
 2026-12-20T00:46Z drop freelancer:40875602 block keyword: solidworks | Design a Wearable, 3D Printable Multi-Part Helmet from Picture Reference (CAD)
 2026-12-20T00:52Z run scored scores=0 known=0 unknown=0 candidates=0
+2026-12-20T01:00Z run poll agy=alive queued=0 fallback=0/0 waiting=0 fresh=4 kept=0 night=0 held=0 boards=0 scored=0 unscored=0 alerts=0 sent=0 dropped: not in Freelancer stack=2, too many bids=1, location=1 by source: freelancer[not in Freelancer stack=2, too many bids=1] remoteok[location=1]
+2026-12-20T01:00Z drop freelancer:40875609 not in Freelancer stack | AI Educator for Saudi Schools -- 2
+2026-12-20T01:00Z drop freelancer:40875605 too many bids | Custom Excel Invoice Template
+2026-12-20T01:00Z drop freelancer:40875610 not in Freelancer stack | UK Used Car Profit Research
