@@ -1,8 +1,3 @@
-2026-11-19T12:18Z run poll fresh=1 kept=1 scored=1 unscored=0 alerts=0 sent=0
-2026-11-19T12:26Z run poll fresh=2 kept=0 scored=0 unscored=0 alerts=0 sent=0 dropped: too many bids=1, block keyword=1
-2026-11-19T12:27Z score 7 10h freelancer:40826048 | Excel VBA Dual-View Dashboard | https://www.freelancer.com/projects/data-visualization/Excel-VBA-Dual-View-Dashboard
-2026-11-19T12:27Z run poll fresh=1 kept=1 scored=1 unscored=0 alerts=1 sent=1
-2026-11-19T12:30Z run poll fresh=1 kept=0 scored=0 unscored=0 alerts=0 sent=0 dropped: no stack keyword=1
 2026-11-19T12:33Z run poll fresh=5 kept=0 scored=0 unscored=0 alerts=0 sent=0 dropped: too many bids=2, block keyword=1, budget below floor=1, no stack keyword=1
 2026-11-19T12:45Z run poll fresh=7 kept=0 scored=0 unscored=0 alerts=0 sent=0 dropped: block keyword=4, no stack keyword=3
 2026-11-19T13:00Z run poll fresh=34 kept=0 scored=0 unscored=0 alerts=0 sent=0 errors=wwr: The operation was aborted due to timeout dropped: location=16, no stack keyword=10, block keyword=8
@@ -19998,3 +19993,8 @@
 2026-12-20T22:00Z drop freelancer:40876787 not in Freelancer stack | Engineering Mechanics Educational TUTOR
 2026-12-20T22:06Z run scored scores=0 known=0 unknown=0 candidates=0
 2026-12-20T22:16Z run scored scores=0 known=0 unknown=0 candidates=0
+2026-12-20T22:19Z run poll quiet agy=alive queued=0 fallback=0/0 waiting=0 fresh=4 kept=0 night=4 held=0 boards=0 scored=0 unscored=0 alerts=0 sent=0 dropped: not in Freelancer stack=2, too many bids=1, hourly below floor=1 by source: freelancer[not in Freelancer stack=2, too many bids=1, hourly below floor=1]
+2026-12-20T22:19Z drop freelancer:40876797 too many bids | Build Luxury Shopify Streetwear Store
+2026-12-20T22:19Z drop freelancer:40876799 not in Freelancer stack | Professional Article Writer Needed for Online Publication
+2026-12-20T22:19Z drop freelancer:40876800 hourly below floor | Arabic Audio QA and Transcription
+2026-12-20T22:19Z drop freelancer:40876801 not in Freelancer stack | Social Media Reviews
