@@ -1,5 +1,58 @@
 {
  "note": "Freelancer jobs waiting for the agy first-pass score. Job data only.",
  "agyAliveAt": 1797739441,
- "jobs": []
+ "jobs": [
+  {
+   "job": {
+    "url": "https://www.freelancer.com/projects/content-writing/Prepare-Excel-Spreadsheet-from-Existing",
+    "title": "Prepare Excel Spreadsheet from Existing Document",
+    "description": "I am looking for someone to transfer information from an existing document into an Excel spreadsheet.\n\nThe document and a reference format will be provided. The task involves organizing the information, maintaining the existing structure, and making sure everything is properly aligned and presented in Excel.\n\nAccuracy and attention to detail are important. The completed Excel file should follow the provided format as closely as possible.",
+    "budgetType": "fixed",
+    "budgetMinUsd": 250,
+    "budgetMaxUsd": 750,
+    "bidCount": 9,
+    "location": null,
+    "employmentType": null,
+    "postedAt": 1797739752,
+    "tags": [
+     "Graphic Design",
+     "Copywriting",
+     "Editing",
+     "Resumes",
+     "Content Writing",
+     "Word Processing",
+     "Visual Design",
+     "CV Design"
+    ],
+    "source": "freelancer",
+    "id": "40875710",
+    "avgBid": 280.77777777777777,
+    "avgBidUsd": 280.78,
+    "escrow": false,
+    "upgrades": {
+     "pfOnly": false,
+     "qualified": false,
+     "nda": false,
+     "sealed": false,
+     "nonpublic": false,
+     "featured": false,
+     "recruiter": false,
+     "hireme": false
+    },
+    "currency": null,
+    "client": {
+     "paymentVerified": true,
+     "depositMade": true,
+     "identityVerified": true,
+     "registeredAt": 1426334400,
+     "reviews": 14,
+     "rating": 4.997556465373173,
+     "completed": 15,
+     "country": "Indonesia"
+    },
+    "key": "freelancer:40875710"
+   },
+   "queuedAt": 1797739799
+  }
+ ]
 }
