@@ -1,11 +1,3 @@
-2026-11-19T09:44Z run poll fresh=23 kept=3 scored=3 unscored=0 alerts=0 sent=0 dropped: location=15, no stack keyword=3, block keyword=2
-2026-11-19T09:44Z run poll fresh=1 kept=0 scored=0 unscored=0 alerts=0 sent=0 dropped: no stack keyword=1
-2026-11-19T09:45Z run poll fresh=1 kept=0 scored=0 unscored=0 alerts=0 sent=0 dropped: no stack keyword=1
-2026-11-19T09:54Z run poll fresh=3 kept=0 scored=0 unscored=0 alerts=0 sent=0 dropped: no stack keyword=2, too many bids=1
-2026-11-19T09:58Z run poll fresh=4 kept=0 scored=0 unscored=0 alerts=0 sent=0 dropped: no stack keyword=3, too many bids=1
-2026-11-19T10:00Z run poll fresh=1 kept=0 scored=0 unscored=0 alerts=0 sent=0 dropped: no stack keyword=1
-2026-11-19T10:02Z score 1 - freelancer:40825877 | Android APK EncryptionTelegram BOT Expert | https://www.freelancer.com/projects/android-sdk/Android-APK-EncryptionTelegram-BOT
-2026-11-19T10:02Z run poll fresh=2 kept=1 scored=1 unscored=0 alerts=0 sent=0 dropped: too many bids=1
 2026-11-19T10:09Z score 3 - freelancer:40825884 | Shopify Website Speed Optimization, Improvements & Annual Maintenance | https://www.freelancer.com/projects/website-management/Shopify-Website-Speed-Optimization
 2026-11-19T10:09Z run poll fresh=7 kept=1 scored=1 unscored=0 alerts=0 sent=0 dropped: no stack keyword=5, budget below floor=1
 2026-11-19T10:15Z run poll fresh=0 kept=0 scored=0 unscored=0 alerts=0 sent=0
@@ -19998,3 +19990,11 @@
 2026-12-20T19:40Z drop freelancer:40876684 block keyword: sales | Cold Calling VA for Appointments
 2026-12-20T19:40Z drop freelancer:40876680 block keyword: youtube | Hand-Drawn Animation for YouTube
 2026-12-20T19:40Z drop freelancer:40876695 block keyword: typing | Handwritten Notes Typing Project
+2026-12-20T20:00Z run poll quiet agy=down queued=0 fallback=0/0 waiting=0 fresh=7 kept=0 night=3 held=0 boards=0 scored=0 unscored=0 alerts=0 sent=0 dropped: not in Freelancer stack=5, block keyword=2 by source: freelancer[not in Freelancer stack=5, block keyword=2]
+2026-12-20T20:00Z drop freelancer:40876689 not in Freelancer stack | Polish Hebrew Academic Book Translation
+2026-12-20T20:00Z drop freelancer:40876710 block keyword: sales | US B2B Cold Caller Trial
+2026-12-20T20:00Z drop freelancer:40876699 block keyword: autocad | Villa Living & Dining Design
+2026-12-20T20:00Z drop freelancer:40876712 not in Freelancer stack | Online Business Idea Research
+2026-12-20T20:00Z drop freelancer:40876705 not in Freelancer stack | Modern Shared Study & Gaming Room Design
+2026-12-20T20:00Z drop freelancer:40876703 not in Freelancer stack | Horizontal Photo Collage Creation
+2026-12-20T20:00Z drop freelancer:40876700 not in Freelancer stack | Music Timing Enhancement
