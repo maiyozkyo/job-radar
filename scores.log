@@ -1,12 +1,3 @@
-2026-11-18T20:37Z score 1 - wwr:https://weworkremotely.com/remote-jobs/cambridge-information-group-inc-front-end-developer | Cambridge Information Group Inc: Front-End Developer | https://weworkremotely.com/remote-jobs/cambridge-information-group-inc-front-end-developer
-2026-11-18T20:37Z score 1 - wwr:https://weworkremotely.com/remote-jobs/simpletiger-web-developer-wordpress-hubspot-u-s-based-remote-contractor | SimpleTiger: Web Developer: WordPress & HubSpot (U.S. Based, Remote Contractor) | https://weworkremotely.com/remote-jobs/simpletiger-web-developer-wordpress-hubspot-u-s-based-remote-contractor
-2026-11-18T20:37Z score 1 - wwr:https://weworkremotely.com/remote-jobs/carrot-sr-data-engineer | Carrot: Sr. Data Engineer | https://weworkremotely.com/remote-jobs/carrot-sr-data-engineer
-2026-11-18T20:37Z score 1 - wwr:https://weworkremotely.com/remote-jobs/doximity-business-intelligence-analyst-contractor | Doximity: Business Intelligence Analyst (Contractor) | https://weworkremotely.com/remote-jobs/doximity-business-intelligence-analyst-contractor
-2026-11-18T20:37Z score 1 - wwr:https://weworkremotely.com/remote-jobs/coinbase-broker-dealer-operations-associate | Coinbase: Broker Dealer Operations, Associate | https://weworkremotely.com/remote-jobs/coinbase-broker-dealer-operations-associate
-2026-11-18T20:37Z score 1 - wwr:https://weworkremotely.com/remote-jobs/reddit-frontend-engineer-ads | Reddit: Frontend Engineer, Ads | https://weworkremotely.com/remote-jobs/reddit-frontend-engineer-ads
-2026-11-18T20:37Z score 1 - wwr:https://weworkremotely.com/remote-jobs/planetscale-software-engineer-planetscale-postgres | PlanetScale: Software Engineer - PlanetScale Postgres | https://weworkremotely.com/remote-jobs/planetscale-software-engineer-planetscale-postgres
-2026-11-18T20:37Z score 4 - wwr:https://weworkremotely.com/remote-jobs/storetasker-senior-shopify-developer-remote-flexible-3 | Storetasker: Senior Shopify Developer (Remote + Flexible) | https://weworkremotely.com/remote-jobs/storetasker-senior-shopify-developer-remote-flexible-3
-2026-11-18T20:37Z run digest pending=13 alerts=0 sent=0
 2026-11-18T20:37Z score 3 - freelancer:40824965 | Nitrogen Gas-to-Liquid Conversion | https://www.freelancer.com/projects/data-analysis/Nitrogen-Gas-Liquid-Conversion
 2026-11-18T20:37Z run poll fresh=4 kept=1 scored=1 unscored=0 alerts=0 sent=0 dropped: block keyword=2, no stack keyword=1
 2026-11-18T20:45Z run poll fresh=3 kept=0 scored=0 unscored=0 alerts=0 sent=0 dropped: no stack keyword=2, too many bids=1
@@ -19998,3 +19989,12 @@
 2026-12-20T14:46Z agyscore 1 - freelancer:40876417 wait=2m | Native Russian listener (diaspora preferred) - pronunciation check, short Bible  | https://www.freelancer.com/projects/audio-editing/Native-Russian-listener-diaspora
 2026-12-20T14:46Z run scored scores=2 known=2 unknown=0 candidates=0
 2026-12-20T14:58Z run scored scores=0 known=0 unknown=0 candidates=0
+2026-12-20T15:00Z run poll agy=alive queued=0 fallback=0/0 waiting=0 fresh=19 kept=0 night=0 held=0 boards=0 scored=0 unscored=0 alerts=0 sent=0 dropped: not in Freelancer stack=6, location=5, block keyword=4, no stack keyword=3, too many bids=1 by source: freelancer[not in Freelancer stack=6, too many bids=1, block keyword=1] remoteok[block keyword=1] jobicy[location=5, no stack keyword=3, block keyword=2]
+2026-12-20T15:00Z drop freelancer:40876424 not in Freelancer stack | Luxury Villa Digital Launch Management
+2026-12-20T15:00Z drop freelancer:40876428 not in Freelancer stack | Japanese Translation
+2026-12-20T15:00Z drop freelancer:40876433 too many bids | Urgent Registration Page Error Fix
+2026-12-20T15:00Z drop freelancer:40876429 not in Freelancer stack | Entry level blog writers and article writers needed
+2026-12-20T15:00Z drop freelancer:40876431 not in Freelancer stack | Beginner Content Writers Wanted
+2026-12-20T15:00Z drop freelancer:40876434 block keyword: video editing | Manila Camera Operator for Brand Video
+2026-12-20T15:00Z drop freelancer:40876430 not in Freelancer stack | Christmas Family Portrait Creation
+2026-12-20T15:00Z drop freelancer:40876407 not in Freelancer stack | Project Details Needed
