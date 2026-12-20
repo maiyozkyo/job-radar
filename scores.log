@@ -1,23 +1,3 @@
-2026-11-19T01:11Z run poll fresh=3 kept=1 scored=1 unscored=0 alerts=0 sent=0 dropped: no stack keyword=2
-2026-11-19T01:15Z run digest pending=0 sent=0
-2026-11-19T01:15Z run poll fresh=1 kept=0 scored=0 unscored=0 alerts=0 sent=0 dropped: no stack keyword=1
-2026-11-19T01:30Z run poll fresh=2 kept=0 scored=0 unscored=0 alerts=0 sent=0 dropped: no stack keyword=2
-2026-11-19T01:37Z run poll fresh=0 kept=0 scored=0 unscored=0 alerts=0 sent=0
-2026-11-19T01:41Z score 1 - freelancer:40825226 | Stealth VFS Appointment Monitoring Extension | https://www.freelancer.com/projects/web-scraping/Stealth-VFS-Appointment-Monitoring
-2026-11-19T01:41Z run poll fresh=2 kept=1 scored=1 unscored=0 alerts=0 sent=0 dropped: too many bids=1
-2026-11-19T01:41Z run poll fresh=0 kept=0 scored=0 unscored=0 alerts=0 sent=0
-2026-11-19T01:45Z score 2 - freelancer:40825228 | Executive AI Consulting Associate | https://www.freelancer.com/projects/ai-consulting/Executive-Consulting-Associate
-2026-11-19T01:45Z run poll fresh=1 kept=1 scored=1 unscored=0 alerts=0 sent=0
-2026-11-19T01:45Z run poll fresh=0 kept=0 scored=0 unscored=0 alerts=0 sent=0
-2026-11-19T02:00Z run poll fresh=1 kept=0 scored=0 unscored=0 alerts=0 sent=0 dropped: risk=1
-2026-11-19T02:07Z score 3 - freelancer:40825255 | Highly Skilled Software Developer for Social Media Automation -- 2 | https://www.freelancer.com/projects/php/Highly-Skilled-Software-Developer-for
-2026-11-19T02:07Z run poll fresh=5 kept=1 scored=1 unscored=0 alerts=0 sent=0 dropped: no stack keyword=3, block keyword=1
-2026-11-19T02:15Z run poll fresh=21 kept=0 scored=0 unscored=0 alerts=0 sent=0 dropped: no stack keyword=9, location=8, block keyword=4
-2026-11-19T02:27Z score 1 - freelancer:40825271 | MapleStoryWorld Memory Reader Development | https://www.freelancer.com/projects/c-sharp-programming/MapleStoryWorld-Memory-Reader
-2026-11-19T02:27Z run poll fresh=4 kept=1 scored=1 unscored=0 alerts=0 sent=0 dropped: no stack keyword=2, block keyword=1
-2026-11-19T02:30Z run poll fresh=1 kept=0 scored=0 unscored=0 alerts=0 sent=0 dropped: risk=1
-2026-11-19T02:45Z run poll fresh=6 kept=0 scored=0 unscored=0 alerts=0 sent=0 dropped: no stack keyword=5, hourly below floor=1
-2026-11-19T02:46Z run poll fresh=0 kept=0 scored=0 unscored=0 alerts=0 sent=0
 2026-11-19T02:49Z score 1 - freelancer:40825290 | WordPress website rebuild for a multi-location restaurant business, with full co | https://www.freelancer.com/projects/elementor/WordPress-website-rebuild-for-multi
 2026-11-19T02:49Z run poll fresh=1 kept=1 scored=1 unscored=0 alerts=0 sent=0
 2026-11-19T03:00Z run poll fresh=3 kept=0 scored=0 unscored=0 alerts=0 sent=0 dropped: no stack keyword=2, too many bids=1
@@ -19998,3 +19978,23 @@
 2026-12-20T16:06Z run scored scores=0 known=0 unknown=0 candidates=0
 2026-12-20T16:10Z run scored scores=0 known=0 unknown=0 candidates=0
 2026-12-20T16:10Z run scored scores=1 known=0 unknown=1 candidates=0
+2026-12-20T16:20Z run poll agy=alive queued=0 fallback=0/0 waiting=0 fresh=19 kept=0 night=0 held=0 boards=0 scored=0 unscored=0 alerts=0 sent=0 dropped: block keyword=12, not in Freelancer stack=6, not biddable=1 by source: freelancer[block keyword=12, not in Freelancer stack=6, not biddable=1]
+2026-12-20T16:20Z drop freelancer:40876515 block keyword: sales | B2B SaaS Sales Growth Partner
+2026-12-20T16:20Z drop freelancer:40876513 not biddable: preferred only | Windows GCS software for cubeorange+ UAVs
+2026-12-20T16:20Z drop freelancer:40876488 not in Freelancer stack | Kids’ Notebook Listing Images
+2026-12-20T16:20Z drop freelancer:40876506 block keyword: sales | US Recruitment Specialist – Applicant Sourcing, Screening & Interview Coordinati
+2026-12-20T16:20Z drop freelancer:40876507 not in Freelancer stack | Modern Logo for New Brand
+2026-12-20T16:20Z drop freelancer:40876514 block keyword: bookkeeping | Tally Bookkeeping Support Needed Within Month
+2026-12-20T16:20Z drop freelancer:40876510 not in Freelancer stack | Fix Windows Installation Folder Error
+2026-12-20T16:20Z drop freelancer:40876521 block keyword: convert pdf | Convert PDFs to Excel
+2026-12-20T16:20Z drop freelancer:40876519 not in Freelancer stack | Fun Music Brand and Website
+2026-12-20T16:20Z drop freelancer:40876518 block keyword: video editing | Engagement Proposal Capture
+2026-12-20T16:20Z drop freelancer:40876516 not in Freelancer stack | Productivity Article Editing and Formatting
+2026-12-20T16:20Z drop freelancer:40876517 block keyword: solidworks | Recruiting Skilled 3D Artists, CAD Designers, Product Designers & Architects for
+2026-12-20T16:20Z drop freelancer:40876512 not in Freelancer stack | Affiliate Marketing Specialists for Luxury Leather Jacket Brand
+2026-12-20T16:20Z drop freelancer:40876508 block keyword: video editing | Instagram Marketing & Brand Growth Specialist – Artisan Pizza Business
+2026-12-20T16:20Z drop freelancer:40876505 block keyword: sales | Expert Healthcare SaaS Sales Professional (US Remote)
+2026-12-20T16:20Z drop freelancer:40876504 block keyword: video editing | Cinematic Social Media Video Editor
+2026-12-20T16:20Z drop freelancer:40876502 block keyword: autocad | Raise Wooden Beam for Headroom
+2026-12-20T16:20Z drop freelancer:40876503 block keyword: autocad | Raise Wooden Beam for Headroom -- 2
+2026-12-20T16:20Z drop freelancer:40876490 block keyword: youtube | Funny Gaming YouTube Thumbnail - 20/12/2026 10:51 EST
