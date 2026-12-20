@@ -1,8 +1,3 @@
-2026-11-18T19:37Z score 3 - freelancer:40824904 | Highly Skilled Software Developer for Social Media Automation | https://www.freelancer.com/projects/software-development/Highly-Skilled-Software-Developer-for
-2026-11-18T19:37Z run poll fresh=1 kept=1 scored=1 unscored=0 alerts=0 sent=0
-2026-11-18T19:41Z score 1 - freelancer:40824909 | Foreign-Owned LLC Tax Compliance Review | https://www.freelancer.com/projects/tax-compliance/Foreign-Owned-LLC-Tax-Compliance
-2026-11-18T19:41Z run poll fresh=6 kept=2 scored=1 unscored=0 alerts=0 sent=0 dropped: no stack keyword=3, block keyword=1
-2026-11-18T19:45Z run poll fresh=2 kept=0 scored=0 unscored=0 alerts=0 sent=0 dropped: too many bids=1, no stack keyword=1
 2026-11-18T20:00Z run poll fresh=3 kept=0 scored=0 unscored=0 alerts=0 sent=0 dropped: no stack keyword=2, hourly below floor=1
 2026-11-18T20:06Z score 4 - freelancer:40824925 | Full-Stack Web App Build | https://www.freelancer.com/projects/full-stack-development/Full-Stack-Web-App-Build-40824925
 2026-11-18T20:06Z run poll fresh=2 kept=1 scored=1 unscored=0 alerts=0 sent=0 dropped: block keyword=1
@@ -19998,3 +19993,8 @@
 2026-12-20T14:20Z drop freelancer:40876379 not in Freelancer stack | Refresh Website for New Brand
 2026-12-20T14:20Z drop freelancer:40876372 block keyword: video editing | TikTok Creators for Promotional Campaigns
 2026-12-20T14:20Z drop freelancer:40876371 not in Freelancer stack | SEO Link Building Campaign
+2026-12-20T14:25Z run poll agy=alive queued=0 fallback=0/0 waiting=0 fresh=4 kept=0 night=0 held=0 boards=0 scored=0 unscored=0 alerts=0 sent=0 dropped: not in Freelancer stack=3, block keyword=1 by source: freelancer[not in Freelancer stack=3, block keyword=1]
+2026-12-20T14:25Z drop freelancer:40876391 not in Freelancer stack | Writing Needed
+2026-12-20T14:25Z drop freelancer:40876390 block keyword: video editing | TikTok Pest Control Video Editor
+2026-12-20T14:25Z drop freelancer:40876392 not in Freelancer stack | Recruit Adults for Free Counselling Service
+2026-12-20T14:25Z drop freelancer:40876386 not in Freelancer stack | Design or Website Project
