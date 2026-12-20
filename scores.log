@@ -19744,3 +19744,6 @@
 2026-12-20T00:36Z agyscore 1 - freelancer:40875587 wait=3m | Native-level Urdu listener — pronunciation check for short Bible films | https://www.freelancer.com/projects/transcription/Native-level-Urdu-listener-pronunciation
 2026-12-20T00:36Z score 4 - freelancer:40875592 | Native-level Vietnamese listener — pronunciation check for short Bible films | https://www.freelancer.com/projects/vietnamese-translator/Native-level-Vietnamese-listener
 2026-12-20T00:36Z run scored scores=4 known=4 unknown=0 candidates=1 open=1 alerts=0 unscored=0 sent=0
+2026-12-20T00:40Z run poll agy=alive queued=3 fallback=0/0 waiting=3 fresh=6 kept=3 night=0 held=0 boards=0 scored=0 unscored=0 alerts=0 sent=0 dropped: not in Freelancer stack=2, location=1 by source: freelancer[not in Freelancer stack=2] remoteok[location=1]
+2026-12-20T00:40Z drop freelancer:40875598 not in Freelancer stack | Executive Resume Expert Needed -- 2
+2026-12-20T00:40Z drop freelancer:40875597 not in Freelancer stack | Executive Resume Expert Needed
