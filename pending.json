@@ -1,5 +1,59 @@
 {
  "note": "Freelancer jobs waiting for the agy first-pass score. Job data only.",
  "agyAliveAt": 1797725766,
- "jobs": []
+ "jobs": [
+  {
+   "job": {
+    "url": "https://www.freelancer.com/projects/swahili-translator/Native-level-Swahili-listener",
+    "title": "Native-level Swahili listener — pronunciation check for short Bible films",
+    "description": "Native-level Swahili listener — pronunciation check for short Bible films\n\nWe are looking for a native-level Swahili listener to check pronunciation and naturalness in short Christian/Bible films. Please apply only if you are comfortable reviewing Christian/Bible content. No religious background is required; this is a language-listening task only. You will never be asked to distribute or promote the films, and you may remain anonymous.\n\nScope: Listen to the Hope Finds You flame film (about 5-6 minutes), 4 short spark films, and short verse films. The scripture text is locked: flag errors, but do not rewrite it.\n\nHow it works: We start with a paid trial first milestone ($10) containing planted errors, to check listening accuracy. If the trial goes well, the remaining work is a $20 milestone. Total budget is $30 fixed.\n\nDeliverable: Timestamped notes (mm:ss) for every place the audio differs from the script or sounds unnatural — wrong/missing word, wrong order, mispronunciation, or anything a native speaker would not say that way. Please note the heard word(s), the script word(s), and briefly why. If a line is correct, you do not need to list it; if unsure, say so with the timestamp. Notes are due within 48 hours of receiving each set.\n\nIn your bid, please confirm: (1) your native-level Swahili background and dialect/region, (2) that you are comfortable reviewing Christian/Bible content, and (3) that you can return timestamped notes within 48 hours.",
+    "budgetType": "fixed",
+    "budgetMinUsd": 10,
+    "budgetMaxUsd": 30,
+    "bidCount": 0,
+    "location": null,
+    "employmentType": null,
+    "postedAt": 1797726310,
+    "tags": [
+     "Translation",
+     "Audio Services",
+     "Proofreading",
+     "Transcription",
+     "Voice Talent",
+     "Audio Editing",
+     "Swahili Translator",
+     "Language Tutoring",
+     "Voice Over"
+    ],
+    "source": "freelancer",
+    "id": "40875584",
+    "avgBid": null,
+    "avgBidUsd": null,
+    "escrow": false,
+    "upgrades": {
+     "pfOnly": false,
+     "qualified": false,
+     "nda": false,
+     "sealed": false,
+     "nonpublic": false,
+     "featured": false,
+     "recruiter": false,
+     "hireme": false
+    },
+    "currency": null,
+    "client": {
+     "paymentVerified": true,
+     "depositMade": true,
+     "identityVerified": false,
+     "registeredAt": 1797508800,
+     "reviews": 0,
+     "rating": 0,
+     "completed": 0,
+     "country": "United States"
+    },
+    "key": "freelancer:40875584"
+   },
+   "queuedAt": 1797726359
+  }
+ ]
 }
