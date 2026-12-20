@@ -19807,3 +19807,8 @@
 2026-12-20T03:00Z run poll agy=alive queued=0 fallback=0/0 waiting=0 fresh=2 kept=0 night=0 held=0 boards=0 scored=0 unscored=0 alerts=0 sent=0 dropped: hourly below floor=1, block keyword=1 by source: freelancer[hourly below floor=1] remoteok[block keyword=1]
 2026-12-20T03:00Z drop freelancer:40875665 hourly below floor | USA AI Safety Content Evaluators
 2026-12-20T03:12Z run scored scores=0 known=0 unknown=0 candidates=0
+2026-12-20T03:20Z run poll agy=alive queued=0 fallback=0/0 waiting=0 fresh=25 kept=0 night=0 held=0 boards=0 scored=0 unscored=0 alerts=0 sent=0 dropped: location=13, block keyword=6, no stack keyword=5, unknown budget=1 by source: freelancer[block keyword=3, unknown budget=1] remoteok[location=1] himalayas[location=12, no stack keyword=5, block keyword=3]
+2026-12-20T03:20Z drop freelancer:40875678 unknown budget | Panduan Kerja Freelance Profesional
+2026-12-20T03:20Z drop freelancer:40875674 block keyword: sales | Cyber Security Sales Website -- 2
+2026-12-20T03:20Z drop freelancer:40875673 block keyword: sales | Cyber Security Sales Website
+2026-12-20T03:20Z drop freelancer:40875672 block keyword: mobile app | Build Customer Connection Mobile App
