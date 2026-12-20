@@ -1,7 +1,3 @@
-2026-11-19T06:23Z run poll fresh=2 kept=1 scored=1 unscored=0 alerts=0 sent=0 dropped: block keyword=1
-2026-11-19T06:30Z run poll fresh=4 kept=0 scored=0 unscored=0 alerts=0 sent=0 dropped: block keyword=2, budget below floor=1, no stack keyword=1
-2026-11-19T06:40Z score 4 - freelancer:40825558 | Import-Export Inventory & Finance Management | https://www.freelancer.com/projects/google-sheets/Import-Export-Inventory-Finance
-2026-11-19T06:40Z run poll fresh=7 kept=1 scored=1 unscored=0 alerts=0 sent=0 dropped: block keyword=4, no stack keyword=2
 2026-11-19T06:45Z run poll fresh=4 kept=0 scored=0 unscored=0 alerts=0 sent=0 dropped: block keyword=2, budget below floor=1, no stack keyword=1
 2026-11-19T06:49Z score 1 - freelancer:40825575 | Senior Islamabad Office Staff Recruitment | https://www.freelancer.com/projects/recruitment/Senior-Islamabad-Office-Staff
 2026-11-19T06:49Z run poll fresh=5 kept=1 scored=1 unscored=0 alerts=0 sent=0 dropped: no stack keyword=4
@@ -19998,3 +19994,7 @@
 2026-12-20T17:34Z drop freelancer:40876586 block keyword: youtube | YouTube Content Growth Strategy
 2026-12-20T17:34Z drop freelancer:40876585 not in Freelancer stack | 100-Year Company History Animation
 2026-12-20T17:34Z drop freelancer:40876580 not in Freelancer stack | Bold Graphic Streetwear Design
+2026-12-20T17:40Z run poll quiet agy=down queued=0 fallback=0/0 waiting=0 fresh=3 kept=0 night=2 held=0 boards=0 scored=0 unscored=0 alerts=0 sent=0 dropped: too many bids=1, not in Freelancer stack=1, block keyword=1 by source: freelancer[too many bids=1, not in Freelancer stack=1, block keyword=1]
+2026-12-20T17:40Z drop freelancer:40876590 too many bids | IT Administrator: Hetzner Dedicated Server + Nextcloud Setup
+2026-12-20T17:40Z drop freelancer:40876592 not in Freelancer stack | Minimalist School Wall Design Concepts
+2026-12-20T17:40Z drop freelancer:40876591 block keyword: video editing | Clean Instagram Reel Editing
