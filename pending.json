@@ -1,5 +1,64 @@
 {
  "note": "Freelancer jobs waiting for the agy first-pass score. Job data only.",
  "agyAliveAt": 1797768361,
- "jobs": []
+ "jobs": [
+  {
+   "job": {
+    "url": "https://www.freelancer.com/projects/regulatory-writing/Perfume-Compliance-Testing",
+    "title": "UK Perfume Compliance Testing",
+    "description": "I have an alcohol-based spray perfume with a complete formula that is ready for testing ahead of its first retail launch in the United Kingdom.\n\nI need an appropriately qualified chemist, pharmacist, or chemistry graduate with cosmetic safety competence to review the product for UK cosmetic compliance and retail sale readiness. This is an initial one-off project, with the potential for ongoing work as the product range develops.\n\nPlease provide a clear assessment of the formula, required safety and compliance considerations, and any actions or documentation needed before the perfume can be legally sold in the UK.",
+    "budgetType": "hourly",
+    "budgetMinUsd": 12.76,
+    "budgetMaxUsd": 19.14,
+    "bidCount": 2,
+    "location": null,
+    "employmentType": null,
+    "postedAt": 1797768612,
+    "tags": [
+     "Research",
+     "Testing / QA",
+     "Chemical Engineering",
+     "English (UK) Translator",
+     "English (US) Translator",
+     "Risk Assessment",
+     "Product Development",
+     "Regulatory Writing"
+    ],
+    "source": "freelancer",
+    "id": "40876223",
+    "avgBid": 24.5,
+    "avgBidUsd": 31.26,
+    "escrow": false,
+    "upgrades": {
+     "pfOnly": false,
+     "qualified": false,
+     "nda": false,
+     "sealed": false,
+     "nonpublic": false,
+     "featured": false,
+     "recruiter": false,
+     "hireme": false
+    },
+    "currency": {
+     "code": "GBP",
+     "sign": "£",
+     "usdRate": 1.27585,
+     "min": 10,
+     "max": 15
+    },
+    "client": {
+     "paymentVerified": true,
+     "depositMade": true,
+     "identityVerified": false,
+     "registeredAt": 1795521600,
+     "reviews": 0,
+     "rating": 0,
+     "completed": 0,
+     "country": "United Kingdom"
+    },
+    "key": "freelancer:40876223"
+   },
+   "queuedAt": 1797768666
+  }
+ ]
 }
