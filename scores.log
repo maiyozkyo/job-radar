@@ -1,5 +1,3 @@
-2026-11-18T16:36Z run poll fresh=2 kept=1 scored=1 unscored=0 alerts=0 sent=0 dropped: block keyword=1
-2026-11-18T16:45Z run poll fresh=3 kept=0 scored=0 unscored=0 alerts=0 sent=0 dropped: block keyword=2, no stack keyword=1
 2026-11-18T16:49Z score 1 - freelancer:40824710 | Comprehensive GSTR-9/9C Filing | https://www.freelancer.com/projects/tax-compliance/Comprehensive-GSTR-Filing
 2026-11-18T16:49Z run poll fresh=1 kept=1 scored=1 unscored=0 alerts=0 sent=0
 2026-11-18T16:56Z score 3 - freelancer:40824721 | Panduan Toko Online Digital | https://www.freelancer.com/projects/woocommerce/Panduan-Toko-Online-Digital
@@ -19998,3 +19996,5 @@
 2026-12-20T13:26Z drop freelancer:40876307 block keyword: convert pdf | Convert PDF to Plain DOCX
 2026-12-20T13:26Z drop freelancer:40876301 not in Freelancer stack | Professional Pest Control Business Card
 2026-12-20T13:26Z drop freelancer:40876285 block keyword: mobile app | Secure Mobile App Login
+2026-12-20T13:28Z agyscore 1 - freelancer:40876303 wait=2m | Native-level Urdu listener — pronunciation check for short Bible films -- 2 | https://www.freelancer.com/projects/audio-services/Native-level-Urdu-listener-pronunciation
+2026-12-20T13:28Z run scored scores=1 known=1 unknown=0 candidates=0
