@@ -1,16 +1,3 @@
-2026-11-18T08:35Z score 1 - wwr:https://weworkremotely.com/remote-jobs/oportun-sr-data-analytics-engineer-r14153 | Oportun: Sr. Data Analytics Engineer (R14153) | https://weworkremotely.com/remote-jobs/oportun-sr-data-analytics-engineer-r14153
-2026-11-18T08:35Z run digest pending=1 alerts=0 sent=0
-2026-11-18T08:40Z score 7 4h freelancer:40824021 | Transcribe Handwritten Python Code | https://www.freelancer.com/projects/english-us-translator/Transcribe-Handwritten-Python-Code
-2026-11-18T08:40Z run poll fresh=12 kept=1 scored=1 unscored=0 alerts=1 sent=1 dropped: no stack keyword=6, block keyword=2, hourly below floor=2, budget below floor=1
-2026-11-18T08:45Z run poll fresh=0 kept=0 scored=0 unscored=0 alerts=0 sent=0
-2026-11-18T08:52Z score 2 - freelancer:40824052 | Automated Sports Betting Bot – BetBurger Integration | https://www.freelancer.com/projects/software-development/Automated-Sports-Betting-Bot-BetBurger
-2026-11-18T08:52Z run poll fresh=3 kept=1 scored=1 unscored=0 alerts=0 sent=0 dropped: no stack keyword=2
-2026-11-18T09:00Z run poll fresh=4 kept=0 scored=0 unscored=0 alerts=0 sent=0 errors=wwr: The operation was aborted due to timeout dropped: block keyword=2, no stack keyword=2
-2026-11-18T09:01Z score 3 - freelancer:40824067 | Tutor Marketplace Chat & Inbox Development | https://www.freelancer.com/projects/web-development/Tutor-Marketplace-Chat-Inbox-Development
-2026-11-18T09:01Z run poll fresh=2 kept=1 scored=1 unscored=0 alerts=0 sent=0 dropped: block keyword=1
-2026-11-18T09:02Z score 6 28h freelancer:40824065 | Implementación IA OpenClaw Multicanal | https://www.freelancer.com/projects/ai-chatbot-development/Implementaci-OpenClaw-Multicanal
-2026-11-18T09:02Z run poll fresh=1 kept=1 scored=1 unscored=0 alerts=0 sent=0
-2026-11-18T09:06Z score 2 - freelancer:40824070 | Complete Petroleum Research Package | https://www.freelancer.com/projects/matlab/Complete-Petroleum-Research-Package
 2026-11-18T09:06Z run poll fresh=2 kept=1 scored=1 unscored=0 alerts=0 sent=0 dropped: no stack keyword=1
 2026-11-18T09:15Z run poll fresh=3 kept=0 scored=0 unscored=0 alerts=0 sent=0 dropped: block keyword=2, no stack keyword=1
 2026-11-18T09:17Z score 3 - freelancer:40824086 | Petroleum or geology Engineering  | https://www.freelancer.com/projects/data-science/Petroleum-geology-Engineering
@@ -19998,3 +19985,16 @@
 2026-12-20T09:40Z drop freelancer:40876047 hourly below floor | Proofread Word Document for PDF
 2026-12-20T09:40Z drop freelancer:40876044 not in Freelancer stack | Cinematic Aviation Sample Edit
 2026-12-20T09:50Z run scored scores=0 known=0 unknown=0 candidates=0
+2026-12-20T10:00Z run poll agy=alive queued=0 fallback=0/0 waiting=0 fresh=13 kept=0 night=0 held=0 boards=0 scored=0 unscored=0 alerts=0 sent=0 dropped: not in Freelancer stack=7, block keyword=4, client=1, location=1 by source: freelancer[not in Freelancer stack=7, block keyword=4, client=1] remoteok[location=1]
+2026-12-20T10:00Z drop freelancer:40876084 client: no deposit, new account | Real Celtic Fiddle Accompanist Needed NO AI or MIDI . Scots ot Irish style playe
+2026-12-20T10:00Z drop freelancer:40876063 not in Freelancer stack | Content Writing and Editing
+2026-12-20T10:00Z drop freelancer:40876061 not in Freelancer stack | Luxury Brand Story Copy
+2026-12-20T10:00Z drop freelancer:40876082 not in Freelancer stack | Brand Awareness Social Media Ad
+2026-12-20T10:00Z drop freelancer:40876080 block keyword: video editing | High-Retention YouTube Shorts Editing
+2026-12-20T10:00Z drop freelancer:40876062 block keyword: lead generation | Manual Cold Outreach Specialist—Real Travel & Visa Blogs (No Lists / Ongoing Wor
+2026-12-20T10:00Z drop freelancer:40876066 not in Freelancer stack | We are looking for skilled English content writers Urgently needed
+2026-12-20T10:00Z drop freelancer:40876068 not in Freelancer stack | Edit Engaging Short-Form Videos
+2026-12-20T10:00Z drop freelancer:40876067 not in Freelancer stack | Plan Events That Drive Foot Traffic
+2026-12-20T10:00Z drop freelancer:40876065 not in Freelancer stack | JioMart Flipkart Promotion Articles
+2026-12-20T10:00Z drop freelancer:40876064 block keyword: sales | Recruit Creators for Clipping Campaigns
+2026-12-20T10:00Z drop freelancer:40876076 block keyword: typing | Page Typing at Rs.10 INR
