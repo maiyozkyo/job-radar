@@ -1,5 +1,57 @@
 {
  "note": "Freelancer jobs waiting for the agy first-pass score. Job data only.",
  "agyAliveAt": 1797746282,
- "jobs": []
+ "jobs": [
+  {
+   "job": {
+    "url": "https://www.freelancer.com/projects/arabic-translator/Saudi-Arabic-Market-Research-Assistant",
+    "title": "Saudi Arabic Market Research Assistant",
+    "description": "Paid short project for a native Arabic speaker living in Saudi Arabia. About 10 in total, done in short sessions at times that suit you, over late December and early January.\n\nYou will write short questions in Arabic the way people in Saudi Arabia really ask them, ask them to AI assistants, and check the answers against a simple rule sheet. No research background needed, just careful Arabic and good English.\n\nTo apply: in your bid, write this sentence in Arabic, the way you would ask a friend:\n\"Which neighbourhood in Riyadh is best for a family with young children?\"\n\nAlso tell us:\n\nWill you be in Saudi Arabia between 23 December 2026 and 10 January 2027?\nAre there any days in that period when you can't work?\n\nWe only read bids that include the Arabic sentence. Shortlisted people get the full brief.",
+    "budgetType": "fixed",
+    "budgetMinUsd": 30,
+    "budgetMaxUsd": 80,
+    "bidCount": 3,
+    "location": null,
+    "employmentType": null,
+    "postedAt": 1797746313,
+    "tags": [
+     "Data Entry",
+     "Research",
+     "Proofreading",
+     "Arabic Translator",
+     "Content Writing",
+     "ChatGPT",
+     "Gemini"
+    ],
+    "source": "freelancer",
+    "id": "40875818",
+    "avgBid": 54.083333333333336,
+    "avgBidUsd": 54.08,
+    "escrow": false,
+    "upgrades": {
+     "pfOnly": false,
+     "qualified": false,
+     "nda": false,
+     "sealed": false,
+     "nonpublic": false,
+     "featured": false,
+     "recruiter": false,
+     "hireme": false
+    },
+    "currency": null,
+    "client": {
+     "paymentVerified": true,
+     "depositMade": true,
+     "identityVerified": true,
+     "registeredAt": 1101643200,
+     "reviews": 82,
+     "rating": 4.892569143618794,
+     "completed": 109,
+     "country": "Pakistan"
+    },
+    "key": "freelancer:40875818"
+   },
+   "queuedAt": 1797746440
+  }
+ ]
 }
