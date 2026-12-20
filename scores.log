@@ -1,17 +1,3 @@
-2026-11-18T04:00Z run poll fresh=4 kept=0 scored=0 unscored=0 alerts=0 sent=0 dropped: hourly below floor=2, block keyword=1, no stack keyword=1
-2026-11-18T04:15Z score 2 - freelancer:40823661 | AI Search Visibility Boost | https://www.freelancer.com/projects/seo/Search-Visibility-Boost
-2026-11-18T04:15Z score 2 - freelancer:40823655 |  GEO / AI Search Visibility Specialist Required | https://www.freelancer.com/projects/generative-ai/GEO-Search-Visibility-Specialist
-2026-11-18T04:15Z run poll fresh=25 kept=2 scored=2 unscored=0 alerts=0 sent=0 dropped: block keyword=12, no stack keyword=7, location=4
-2026-11-18T04:30Z run poll fresh=25 kept=0 scored=0 unscored=0 alerts=0 sent=0 dropped: no stack keyword=15, location=6, block keyword=2, too many bids=1, budget below floor=1
-2026-11-18T04:45Z score 1 - freelancer:40823690 | ISO 9001 Certification Preparation | https://www.freelancer.com/projects/documentation/ISO-Certification-Preparation
-2026-11-18T04:45Z run poll fresh=6 kept=1 scored=1 unscored=0 alerts=0 sent=0 dropped: no stack keyword=2, block keyword=2, budget below floor=1
-2026-11-18T05:00Z score 2 - freelancer:40823706 | Café Website With Online Ordering | https://www.freelancer.com/projects/html/Caf-Website-With-Online-Ordering
-2026-11-18T05:00Z run poll fresh=24 kept=1 scored=1 unscored=0 alerts=0 sent=0 dropped: no stack keyword=11, block keyword=6, location=4, budget below floor=1, full-time only=1
-2026-11-18T05:15Z run poll fresh=2 kept=0 scored=0 unscored=0 alerts=0 sent=0 dropped: no stack keyword=2
-2026-11-18T05:30Z score 1 - freelancer:40823741 | SAP CPI Interview Prep Coaching -- 2 | https://www.freelancer.com/projects/sap/SAP-CPI-Interview-Prep-Coaching
-2026-11-18T05:30Z run poll fresh=29 kept=1 scored=1 unscored=0 alerts=0 sent=0 dropped: no stack keyword=11, location=11, block keyword=4, hourly below floor=1, too many bids=1
-2026-11-18T05:45Z run poll fresh=3 kept=0 scored=0 unscored=0 alerts=0 sent=0 dropped: too many bids=1, budget below floor=1, block keyword=1
-2026-11-18T06:00Z score 7 22h freelancer:40823797 | Excel VBA Dual-View Spreadsheet | https://www.freelancer.com/projects/data-visualization/Excel-VBA-Dual-View-Spreadsheet
 2026-11-18T06:00Z score 3 - freelancer:40823796 | App接口安全自动化测试 | https://www.freelancer.com/projects/api-testing/App
 2026-11-18T06:00Z run poll fresh=4 kept=2 scored=2 unscored=0 alerts=1 sent=1 dropped: no stack keyword=2
 2026-11-18T06:15Z score 1 - freelancer:40823799 | Remote Software Job Application Assistant | https://www.freelancer.com/projects/virtual-assistant/Remote-Software-Job-Application
@@ -19998,3 +19984,17 @@
 2026-12-20T08:20Z drop freelancer:40875954 too many bids | Transform Scanned Documents Professionally
 2026-12-20T08:22Z run scored scores=0 known=0 unknown=0 candidates=0
 2026-12-20T08:32Z run scored scores=0 known=0 unknown=0 candidates=0
+2026-12-20T08:40Z run poll agy=alive queued=0 fallback=0/0 waiting=0 fresh=13 kept=0 night=0 held=0 boards=0 scored=0 unscored=0 alerts=0 sent=0 dropped: not in Freelancer stack=6, block keyword=4, client=2, not biddable=1 by source: freelancer[not in Freelancer stack=6, block keyword=4, client=2, not biddable=1]
+2026-12-20T08:40Z drop freelancer:40875994 not in Freelancer stack | Dutch Ghostwriter for Management Book Series
+2026-12-20T08:40Z drop freelancer:40875985 not in Freelancer stack | India CSR Fundraising Partnership Consultant
+2026-12-20T08:40Z drop freelancer:40875997 not in Freelancer stack | Cloud-based Jewellery ERP SaaS Platform Development
+2026-12-20T08:40Z drop freelancer:40875999 block keyword: lead generation | B!l_ac@!k Hat SEO Expert want
+2026-12-20T08:40Z drop freelancer:40875982 not in Freelancer stack | Japanese Conversation Partner Needed
+2026-12-20T08:40Z drop freelancer:40875987 not in Freelancer stack | Beginner-Friendly English Article Writing
+2026-12-20T08:40Z drop freelancer:40875995 not in Freelancer stack | Detailed Modern Home Interior Model
+2026-12-20T08:40Z drop freelancer:40875996 block keyword: video editing | High-Energy Aviation Video Editor
+2026-12-20T08:40Z drop freelancer:40875989 client: no deposit, new account | Celtic Fiddle Accompanist Needed -- 2
+2026-12-20T08:40Z drop freelancer:40875988 client: no deposit, new account | Celtic Fiddle Accompanist Needed
+2026-12-20T08:40Z drop freelancer:40875980 not biddable: preferred only | Urgent Manual Testing Support
+2026-12-20T08:40Z drop freelancer:40875979 block keyword: logo design | Modern Minimalist Logo Design
+2026-12-20T08:40Z drop freelancer:40875957 block keyword: solidworks | 3D Birthday Mold Creation
