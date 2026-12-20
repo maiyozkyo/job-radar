@@ -1,14 +1,3 @@
-2026-11-18T11:33Z score 1 - freelancer:40824287 |  Project Schedule Management Plan | https://www.freelancer.com/projects/project-planning/Project-Schedule-Management-Plan
-2026-11-18T11:33Z run poll fresh=3 kept=1 scored=1 unscored=0 alerts=0 sent=0 dropped: no stack keyword=2
-2026-11-18T11:37Z score 2 - freelancer:40824293 | Panduan Praktis Raih Penghasilan Tambahan | https://www.freelancer.com/projects/business-consultant/Panduan-Praktis-Raih-Penghasilan
-2026-11-18T11:37Z run poll fresh=4 kept=1 scored=1 unscored=0 alerts=0 sent=0 dropped: no stack keyword=3
-2026-11-18T11:40Z run poll fresh=3 kept=0 scored=0 unscored=0 alerts=0 sent=0 dropped: budget below floor=1, too many bids=1, no stack keyword=1
-2026-11-18T11:45Z run poll fresh=6 kept=0 scored=0 unscored=0 alerts=0 sent=0 dropped: block keyword=6
-2026-11-18T11:51Z score 3 - freelancer:40824321 | Multi-Accounting Integrator Browser Extension | https://www.freelancer.com/projects/api-integration/Multi-Accounting-Integrator-Browser
-2026-11-18T11:51Z run poll fresh=5 kept=1 scored=1 unscored=0 alerts=0 sent=0 dropped: no stack keyword=2, unknown budget=1, block keyword=1
-2026-11-18T11:57Z score 6 - freelancer:40824327 | n8n Workflow Automation & Multi-Model AI Agents (Claude & Gemini) | https://www.freelancer.com/projects/php/Workflow-Automation-Multi-Model-Agents-40824327
-2026-11-18T11:57Z score 2 - freelancer:40824312 | Daily Zoho Books Finance Support | https://www.freelancer.com/projects/accounting/Daily-Zoho-Books-Finance-Support
-2026-11-18T11:57Z score 5 - freelancer:38197146 | PHP Developer Needed for Payment Gateway API | https://www.freelancer.com/projects/php/PHP-Developer-Needed-for-Payment-38197146
 2026-11-18T11:57Z score 1 - freelancer:38128492 | Android App Development with API | https://www.freelancer.com/projects/android/Android-App-Development-with-API-38128492
 2026-11-18T11:57Z run poll fresh=6 kept=4 scored=4 unscored=0 alerts=0 sent=0 dropped: no stack keyword=2
 2026-11-18T12:00Z run poll fresh=0 kept=0 scored=0 unscored=0 alerts=0 sent=0 errors=wwr: The operation was aborted due to timeout
@@ -19998,3 +19987,14 @@
 2026-12-20T11:00Z drop freelancer:40876131 block keyword: video editing | YouTube Shorts Video Editor
 2026-12-20T11:00Z drop freelancer:40876130 not in Freelancer stack | New Employee Task Guide
 2026-12-20T11:10Z run scored scores=0 known=0 unknown=0 candidates=0
+2026-12-20T11:20Z run poll agy=alive queued=0 fallback=0/0 waiting=0 fresh=11 kept=1 night=0 held=0 boards=1 scored=0 unscored=1 alerts=0 sent=0 dropped: too many bids=4, not in Freelancer stack=3, block keyword=2, hourly below floor=1 by source: freelancer[too many bids=4, not in Freelancer stack=3, block keyword=2, hourly below floor=1]
+2026-12-20T11:20Z drop freelancer:40876162 block keyword: video editing | 3D Educational Videos for Kids
+2026-12-20T11:20Z drop freelancer:40876163 hourly below floor | Convert Excel Files to PDFs
+2026-12-20T11:20Z drop freelancer:40876169 block keyword: sales | Setter remoto B2B para soluciones IA
+2026-12-20T11:20Z drop freelancer:40876164 too many bids | Urgent 150 Pages - Blog Writing
+2026-12-20T11:20Z drop freelancer:40876159 not in Freelancer stack | Performance Marketing Specialist – Saudi Market | Meta, Google, TikTok & Snapcha
+2026-12-20T11:20Z drop freelancer:40876157 too many bids | web store designing on shopify
+2026-12-20T11:20Z drop freelancer:40876167 not in Freelancer stack | Secure My First Freelancer Projects
+2026-12-20T11:20Z drop freelancer:40876165 not in Freelancer stack | Write Beginner Lecture Note Stories
+2026-12-20T11:20Z drop freelancer:40876156 too many bids | Type Scanned Documents Accurately
+2026-12-20T11:20Z drop freelancer:40876161 too many bids | Fast Online Micro Task Support
