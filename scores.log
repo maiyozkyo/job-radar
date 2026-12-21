@@ -1,13 +1,3 @@
-2026-11-22T14:12Z run poll fresh=7 kept=1 night=0 scored=1 unscored=0 alerts=0 sent=0 dropped: no stack keyword=2, client=2, too many bids=1, hourly below floor=1
-2026-11-22T14:15Z run poll fresh=0 kept=0 night=0 scored=0 unscored=0 alerts=0 sent=0
-2026-11-22T14:30Z run poll fresh=10 kept=0 night=0 scored=0 unscored=0 alerts=0 sent=0 dropped: no stack keyword=7, too many bids=1, client=1, block keyword=1
-2026-11-22T14:45Z run poll fresh=7 kept=0 night=0 scored=0 unscored=0 alerts=0 sent=0 dropped: no stack keyword=4, client=2, block keyword=1
-2026-11-22T15:00Z run poll fresh=12 kept=0 night=0 scored=0 unscored=0 alerts=0 sent=0 dropped: no stack keyword=8, block keyword=2, too many bids=1, client=1
-2026-11-22T15:15Z run poll fresh=30 kept=0 night=0 scored=0 unscored=0 alerts=0 sent=0 dropped: location=12, no stack keyword=11, block keyword=3, hourly below floor=2, budget below floor=1, too many bids=1
-2026-11-22T15:30Z run poll fresh=8 kept=0 night=0 scored=0 unscored=0 alerts=0 sent=0 dropped: no stack keyword=6, risk=1, too many bids=1
-2026-11-22T15:40Z score 1 - freelancer:40830342 | Sustainable Agriculture  | https://www.freelancer.com/projects/3d-modelling/Sustainable-Agriculture
-2026-11-22T15:40Z run poll fresh=3 kept=1 night=0 scored=1 unscored=0 alerts=0 sent=0 dropped: block keyword=1, no stack keyword=1
-2026-11-22T15:43Z score 1 - freelancer:40830348 | Mechanical & Industrial Product Designer for Kinetic/Electromechanical Products  | https://www.freelancer.com/projects/industrial-design/Mechanical-Industrial-Product-Designer-40830348
 2026-11-22T15:43Z run poll fresh=7 kept=1 night=0 scored=1 unscored=0 alerts=0 sent=0 dropped: block keyword=3, client=2, no stack keyword=1
 2026-11-22T15:45Z run poll fresh=1 kept=0 night=0 scored=0 unscored=0 alerts=0 sent=0 dropped: no stack keyword=1
 2026-11-22T16:00Z run poll fresh=5 kept=0 night=0 scored=0 unscored=0 alerts=0 sent=0 dropped: no stack keyword=2, block keyword=2, budget below floor=1
@@ -19998,3 +19988,13 @@
 2026-12-21T22:00Z drop freelancer:40878248 not in Freelancer stack | Website Copy for Business Promotion
 2026-12-21T22:00Z drop freelancer:40878250 not in Freelancer stack | U.S. Remote Compliance Manager Trainee
 2026-12-21T22:00Z drop freelancer:40878249 not in Freelancer stack | Outdoor Power Box Modification
+2026-12-21T22:20Z run poll quiet agy=down queued=0 fallback=0/0 waiting=0 fresh=9 kept=0 night=0 held=0 boards=0 scored=0 unscored=0 alerts=0 sent=0 dropped: not in Freelancer stack=6, block keyword=2, too many bids=1 by source: freelancer[not in Freelancer stack=6, block keyword=2, too many bids=1]
+2026-12-21T22:20Z drop freelancer:40878274 not in Freelancer stack | Test Travel App With Your Trip
+2026-12-21T22:20Z drop freelancer:40878279 not in Freelancer stack | Custom Tire and Auto Service Website Development
+2026-12-21T22:20Z drop freelancer:40878269 too many bids | Finding frontend developer to join us in our team.
+2026-12-21T22:20Z drop freelancer:40878278 block keyword: verification | Somali SMS Verification help
+2026-12-21T22:20Z drop freelancer:40878268 not in Freelancer stack | Trend-Led Raffle Video Creator
+2026-12-21T22:20Z drop freelancer:40878272 block keyword: video editing | Home Show Video Creation
+2026-12-21T22:20Z drop freelancer:40877678 not in Freelancer stack | Translate Family Letter to Angolan Portuguese
+2026-12-21T22:20Z drop freelancer:40878256 not in Freelancer stack | Practical Autism Routine Guide
+2026-12-21T22:20Z drop freelancer:40878282 not in Freelancer stack | अनुभवी ऑल-राउंडर मोबाइल टेक्नीशियन चाहिए
