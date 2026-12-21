@@ -1,24 +1,3 @@
-2026-11-20T10:05Z score 1 - freelancer:40827497 | Burkina Faso Litigation Research Researcher | https://www.freelancer.com/projects/litigation-expert/Burkina-Faso-Litigation-Research
-2026-11-20T10:05Z run poll fresh=6 kept=1 night=0 scored=1 unscored=0 alerts=0 sent=0 dropped: no stack keyword=3, block keyword=2
-2026-11-20T10:08Z score 2 - freelancer:40827500 | Transcribe Handwritten Forms to Excel | https://www.freelancer.com/projects/pdf/Transcribe-Handwritten-Forms-Excel
-2026-11-20T10:08Z run poll fresh=2 kept=1 night=0 scored=1 unscored=0 alerts=0 sent=0 dropped: no stack keyword=1
-2026-11-20T10:15Z run poll fresh=4 kept=0 night=0 scored=0 unscored=0 alerts=0 sent=0 dropped: budget below floor=1, block keyword=1, no stack keyword=1, location=1
-2026-11-20T10:20Z score 1 - freelancer:40827519 | 3D Animated Children’s Bible Series | https://www.freelancer.com/projects/ai-animation/Animated-Children-Bible-Series
-2026-11-20T10:20Z run poll fresh=4 kept=1 night=0 scored=1 unscored=0 alerts=0 sent=0 dropped: block keyword=2, hourly below floor=1
-2026-11-20T10:30Z run poll fresh=3 kept=0 night=0 scored=0 unscored=0 alerts=0 sent=0 dropped: no stack keyword=2, location=1
-2026-11-20T10:38Z score 2 - freelancer:40827541 | Complete E-Commerce Brand Launch | https://www.freelancer.com/projects/shopify-development/Complete-Commerce-Brand-Launch
-2026-11-20T10:38Z run poll fresh=5 kept=1 night=0 scored=1 unscored=0 alerts=0 sent=0 dropped: hourly below floor=1, no stack keyword=1, too many bids=1, block keyword=1
-2026-11-20T10:41Z score 2 - freelancer:40827543 | Digital Assets Marketplace Development | https://www.freelancer.com/projects/full-stack-development/Digital-Assets-Marketplace-Development
-2026-11-20T10:41Z score 1 - freelancer:40827544 | Indian Product Promo Article Writer | https://www.freelancer.com/projects/seo/Indian-Product-Promo-Article-Writer
-2026-11-20T10:41Z run poll fresh=3 kept=2 night=0 scored=2 unscored=0 alerts=0 sent=0 dropped: block keyword=1
-2026-11-20T10:41Z run poll fresh=2 kept=0 night=0 scored=0 unscored=0 alerts=0 sent=0 dropped: block keyword=2
-2026-11-20T10:43Z score 3 - freelancer:40827549 | Build Secure Citizen Complaint PWA | https://www.freelancer.com/projects/web-development/Build-Secure-Citizen-Complaint-PWA
-2026-11-20T10:43Z score 1 - freelancer:40827546 | GTA VI Japanese PSN Purchase | https://www.freelancer.com/projects/payment-processing/GTA-Japanese-PSN-Purchase
-2026-11-20T10:43Z run poll fresh=2 kept=2 night=0 scored=2 unscored=0 alerts=0 sent=0
-2026-11-20T10:45Z run poll fresh=4 kept=1 night=0 scored=0 unscored=0 alerts=0 sent=0 dropped: budget below floor=1, block keyword=1, no stack keyword=1
-2026-11-20T10:49Z score 2 - freelancer:40827556 | Experience and Beginners level Content writing task | https://www.freelancer.com/projects/seo-writing/Experience-Beginners-level-Content
-2026-11-20T10:49Z run poll fresh=6 kept=1 night=0 scored=1 unscored=0 alerts=0 sent=0 dropped: no stack keyword=3, block keyword=2
-2026-11-20T10:51Z score 5 25h freelancer:40827562 | WhatsApp Shop AI Chatbot -- 2 | https://www.freelancer.com/projects/ai-chatbot/WhatsApp-Shop-Chatbot
 2026-11-20T10:51Z run poll fresh=1 kept=1 night=0 scored=1 unscored=0 alerts=0 sent=0
 2026-11-20T11:00Z run poll fresh=7 kept=1 night=0 scored=0 unscored=0 alerts=0 sent=0 dropped: block keyword=4, no stack keyword=2
 2026-11-20T11:08Z score 5 50h freelancer:40827580 | Clinic Queue and WhatsApp Feedback | https://www.freelancer.com/projects/web-development/Clinic-Queue-WhatsApp-Feedback
@@ -19998,3 +19977,24 @@
 2026-12-21T10:40Z drop freelancer:40877568 not in Freelancer stack | Custom BJD Doll Clothing Tailor
 2026-12-21T10:48Z run scored scores=0 known=0 unknown=0 candidates=0
 2026-12-21T10:58Z run scored scores=0 known=0 unknown=0 candidates=0
+2026-12-21T11:00Z run poll agy=alive queued=0 fallback=0/0 waiting=0 fresh=20 kept=0 night=0 held=0 boards=0 scored=0 unscored=0 alerts=0 sent=0 dropped: block keyword=11, not in Freelancer stack=5, client=3, too many bids=1 by source: freelancer[block keyword=11, not in Freelancer stack=5, client=3, too many bids=1]
+2026-12-21T11:00Z drop freelancer:40877590 block keyword: lead generation | BDM - ERP & Software Development Projects
+2026-12-21T11:00Z drop freelancer:40877608 client: payment not verified | Marketing Engineer, martech and marketing automation, India based
+2026-12-21T11:00Z drop freelancer:40877604 not in Freelancer stack | Social Media Strategist, India based, remote
+2026-12-21T11:00Z drop freelancer:40877609 block keyword: sales | Microsoft Certified: Dynamics 365 Sales AI Consultant Associate AB-210 -- 4
+2026-12-21T11:00Z drop freelancer:40877476 not in Freelancer stack | Build TravelMate Itinerary Management
+2026-12-21T11:00Z drop freelancer:40877607 block keyword: sales | Sales Engineer, pre sales and solution consulting, India based
+2026-12-21T11:00Z drop freelancer:40877606 block keyword: sales | Sales Development Representative, B2B outbound, India based
+2026-12-21T11:00Z drop freelancer:40877605 block keyword: google ads | Performance Marketer, Apple Search Ads, Google Ads and Meta Ads, India based
+2026-12-21T11:00Z drop freelancer:40877600 client: payment not verified | Rapikan Data Pelanggan dan Produk
+2026-12-21T11:00Z drop freelancer:40877610 block keyword: video editing | Scandinavian Brand Design & 3D Content
+2026-12-21T11:00Z drop freelancer:40877613 block keyword: power bi | Microsoft Certified: Power BI Data Analyst Associate PL-300 - Learning profile a
+2026-12-21T11:00Z drop freelancer:40877611 not in Freelancer stack | UX Portfolio on Readymag
+2026-12-21T11:00Z drop freelancer:40877612 client: payment not verified | Japanese-English Executive Assistant KL
+2026-12-21T11:00Z drop freelancer:40877603 block keyword: video editing | Clean YouTube Video Editing
+2026-12-21T11:00Z drop freelancer:40877601 not in Freelancer stack | Design a Professional NGO Annual Report
+2026-12-21T11:00Z drop freelancer:40877598 block keyword: video editing | Engaging Story Videos for Social Media
+2026-12-21T11:00Z drop freelancer:40877597 block keyword: solidworks | Minimalist Pokémon Deck Box Design
+2026-12-21T11:00Z drop freelancer:40877591 not in Freelancer stack | Classic Oil-Painting Family Portrait
+2026-12-21T11:00Z drop freelancer:40877589 block keyword: video editing | Freelance Videographer / Video Producer – Canary Islands & Tenerife
+2026-12-21T11:00Z drop freelancer:40877602 too many bids | Build Django Talent Agency Platform
