@@ -1,13 +1,3 @@
-2026-11-22T09:13Z score 1 - freelancer:40829924 | Microsoft 365 and AI Services Administrator Associate Certified Associate for Pa | https://www.freelancer.com/projects/microsoft-365/Microsoft-Services-Administrator
-2026-11-22T09:13Z run poll fresh=5 kept=1 night=0 scored=1 unscored=0 alerts=0 sent=0 dropped: client=2, too many bids=1, no stack keyword=1
-2026-11-22T09:15Z run poll fresh=1 kept=0 night=0 scored=0 unscored=0 alerts=0 sent=0 dropped: no stack keyword=1
-2026-11-22T09:30Z run poll fresh=33 kept=1 night=0 scored=0 unscored=0 alerts=0 sent=0 dropped: location=14, no stack keyword=9, block keyword=5, client=3, budget below floor=1
-2026-11-22T09:45Z run poll fresh=6 kept=0 night=0 scored=0 unscored=0 alerts=0 sent=0 dropped: no stack keyword=2, budget below floor=1, block keyword=1, location=1, risk=1
-2026-11-22T09:48Z score 2 - freelancer:40829969 | GenAI Mobile app and backend developers | https://www.freelancer.com/projects/ai-app-development/GenAI-Mobile-app-backend-developers
-2026-11-22T09:48Z run poll fresh=2 kept=1 night=0 scored=1 unscored=0 alerts=0 sent=0 dropped: block keyword=1
-2026-11-22T10:00Z run poll fresh=12 kept=0 night=0 scored=0 unscored=0 alerts=0 sent=0 dropped: no stack keyword=5, client=3, hourly below floor=1, block keyword=1, location=1, risk=1
-2026-11-22T10:09Z run poll fresh=38 kept=1 night=0 scored=0 unscored=0 alerts=0 sent=0 dropped: location=13, block keyword=12, no stack keyword=11, too many bids=1
-2026-11-22T10:15Z run poll fresh=3 kept=0 night=0 scored=0 unscored=0 alerts=0 sent=0 dropped: no stack keyword=2, block keyword=1
 2026-11-22T10:17Z score 1 - freelancer:40830012 | International AI Collaboration Opportunity | potentially earn $1,000 per month. | https://www.freelancer.com/projects/ai-automation/International-Collaboration-Opportunity
 2026-11-22T10:17Z run poll fresh=1 kept=1 night=0 scored=1 unscored=0 alerts=0 sent=0
 2026-11-22T10:26Z score 1 - freelancer:40830017 | DataAnnotation Account Partnership Opportunity |  potentially earn more than $1, | https://www.freelancer.com/projects/data-annotation/DataAnnotation-Account-Partnership
@@ -19998,3 +19988,13 @@
 2026-12-21T20:00Z drop freelancer:40878181 not in Freelancer stack | Professional Voice-Over for Short Video
 2026-12-21T20:02Z run scored scores=0 known=0 unknown=0 candidates=0
 2026-12-21T20:12Z run scored scores=0 known=0 unknown=0 candidates=0
+2026-12-21T20:20Z run poll quiet agy=alive queued=0 fallback=0/0 waiting=0 fresh=9 kept=0 night=0 held=0 boards=0 scored=0 unscored=0 alerts=0 sent=0 dropped: block keyword=6, not in Freelancer stack=3 by source: freelancer[block keyword=6, not in Freelancer stack=3]
+2026-12-21T20:20Z drop freelancer:40878195 not in Freelancer stack | Privacy Policy and Terms Legal Review
+2026-12-21T20:20Z drop freelancer:40878193 block keyword: video editing | Build India’s Herbal Tea Brand
+2026-12-21T20:20Z drop freelancer:40878194 not in Freelancer stack | Neat Secondary School Handwritten Notes
+2026-12-21T20:20Z drop freelancer:40878197 block keyword: sales | Need a Marketing and Promotion Assistant
+2026-12-21T20:20Z drop freelancer:40878191 block keyword: illustration | Children's Book Illustrations
+2026-12-21T20:20Z drop freelancer:40878190 block keyword: pcb | Design 230VAC Static Stabilizer
+2026-12-21T20:20Z drop freelancer:40878189 block keyword: video editing | Cinematic Full-Day Wedding Film
+2026-12-21T20:20Z drop freelancer:40878188 block keyword: video editing | Cricket Tournament Instagram Reels
+2026-12-21T20:20Z drop freelancer:40878185 not in Freelancer stack | Beginner needed for logos design job online task
