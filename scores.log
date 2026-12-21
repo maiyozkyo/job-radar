@@ -1,16 +1,3 @@
-2026-11-21T21:34Z run poll quiet fresh=1 kept=1 night=7 scored=0 unscored=0 alerts=0 sent=0
-2026-11-21T21:45Z run poll quiet fresh=4 kept=0 night=7 scored=0 unscored=0 alerts=0 sent=0 dropped: block keyword=2, no stack keyword=2
-2026-11-21T22:00Z run poll quiet fresh=22 kept=0 night=7 scored=0 unscored=0 alerts=0 sent=0 dropped: location=14, no stack keyword=4, block keyword=3, hourly below floor=1
-2026-11-21T22:15Z run poll quiet fresh=3 kept=0 night=7 scored=0 unscored=0 alerts=0 sent=0 dropped: no stack keyword=2, block keyword=1
-2026-11-21T22:20Z run poll quiet fresh=6 kept=0 night=7 scored=0 unscored=0 alerts=0 sent=0 dropped: too many bids=2, no stack keyword=2, block keyword=1, client=1
-2026-11-21T22:30Z run poll quiet fresh=3 kept=1 night=8 scored=0 unscored=0 alerts=0 sent=0 dropped: no stack keyword=2
-2026-11-21T22:31Z run poll quiet fresh=1 kept=0 night=8 scored=0 unscored=0 alerts=0 sent=0 dropped: no stack keyword=1
-2026-11-21T22:45Z run poll quiet fresh=2 kept=0 night=8 scored=0 unscored=0 alerts=0 sent=0 dropped: block keyword=1, no stack keyword=1
-2026-11-21T23:00Z run poll quiet fresh=24 kept=0 night=8 scored=0 unscored=0 alerts=0 sent=0 dropped: location=14, no stack keyword=6, block keyword=3, too many bids=1
-2026-11-21T23:15Z run poll quiet fresh=26 kept=0 night=8 scored=0 unscored=0 alerts=0 sent=0 dropped: location=10, no stack keyword=9, block keyword=4, client=1, too many bids=1, risk=1
-2026-11-21T23:21Z run poll quiet fresh=22 kept=0 night=8 scored=0 unscored=0 alerts=0 sent=0 dropped: location=11, no stack keyword=7, block keyword=2, too many bids=1, full-time only=1
-2026-11-21T23:30Z run poll quiet fresh=4 kept=0 night=8 scored=0 unscored=0 alerts=0 sent=0 dropped: block keyword=1, too many bids=1, no stack keyword=1, client=1
-2026-11-21T23:45Z run poll quiet fresh=2 kept=0 night=8 scored=0 unscored=0 alerts=0 sent=0 dropped: no stack keyword=2
 2026-11-22T00:00Z score 1 - freelancer:40829184 | PIR-Activated SAMD21 LED Control | https://www.freelancer.com/projects/embedded-systems/PIR-Activated-SAMD-LED-Control
 2026-11-22T00:00Z score 2 - freelancer:40829289 | Source Branded Household Items Wholesale | https://www.freelancer.com/projects/amazon-fba/Source-Branded-Household-Items-Wholesale
 2026-11-22T00:00Z score 2 - freelancer:40829355 | AI Research Writing Training | https://www.freelancer.com/projects/ai-chatbot/Research-Writing-Training
@@ -19998,3 +19985,16 @@
 2026-12-21T18:20Z drop freelancer:40878081 not in Freelancer stack | Natural Jumper Patch Photo Retouch
 2026-12-21T18:26Z run scored scores=0 known=0 unknown=0 candidates=0
 2026-12-21T18:38Z run scored scores=0 known=0 unknown=0 candidates=0
+2026-12-21T18:40Z run poll quiet agy=alive queued=0 fallback=0/0 waiting=0 fresh=20 kept=0 night=0 held=0 boards=0 scored=0 unscored=0 alerts=0 sent=0 dropped: too old=8, not in Freelancer stack=7, block keyword=3, hourly below floor=1, client=1 by source: freelancer[not in Freelancer stack=7, block keyword=3, hourly below floor=1, client=1] wwr[too old=8]
+2026-12-21T18:40Z drop freelancer:40878111 block keyword: logo design | Premium Flower Farm Logo Design
+2026-12-21T18:40Z drop freelancer:40878108 hourly below floor | Excel Stock Tracking Setup
+2026-12-21T18:40Z drop freelancer:40878088 not in Freelancer stack | Laser Engraver Setup Assistance
+2026-12-21T18:40Z drop freelancer:40878087 not in Freelancer stack | Beginner-Friendly Educational Blog Articles
+2026-12-21T18:40Z drop freelancer:40878109 block keyword: sales | Sell CRM to Local Businesses
+2026-12-21T18:40Z drop freelancer:40878106 not in Freelancer stack | 3D Dancing Dino & Bunny Animation
+2026-12-21T18:40Z drop freelancer:40878104 not in Freelancer stack | Cartoon-Style Kids Book Art
+2026-12-21T18:40Z drop freelancer:40878105 not in Freelancer stack | Cartoon-Style Kids Book Art -- 2
+2026-12-21T18:40Z drop freelancer:40878107 client: rated below 4 | Research Tulsa Massacre Family History
+2026-12-21T18:40Z drop freelancer:40878099 not in Freelancer stack | Ask Creator About Similar Work
+2026-12-21T18:40Z drop freelancer:40878094 block keyword: sales | TikTok Live Sales Host
+2026-12-21T18:40Z drop freelancer:40878090 not in Freelancer stack | Menswear Design: Natural Fiber Jackets
