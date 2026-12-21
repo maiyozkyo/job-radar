@@ -1,5 +1,64 @@
 {
  "note": "Freelancer jobs waiting for the agy first-pass score. Job data only.",
  "agyAliveAt": 1797831241,
- "jobs": []
+ "jobs": [
+  {
+   "job": {
+    "url": "https://www.freelancer.com/projects/php/Need-Fresh-Scraped-Data-Provider",
+    "title": "Need Fresh Scraped B2B Data Provider -- 2",
+    "description": "Here’s a clear Freelancer post focused on buying fresh scraped data, not hiring someone to build a scraper:\n\nLooking for B2B Data Provider — Payment Only for New Records\n\nI am looking for an experienced data provider / web scraping professional who can supply fresh, high-quality B2B business data.\n\nImportant: I am NOT looking for someone to build a scraper or scraping software. I am looking to purchase the already scraped and cleaned data from you.\n\nCurrent Database\n\nI already have approximately 4.7 million records.\n\nBecause of this, I will pay only for genuinely new records that are not already present in my database.\n\nPayment\n\n$1,000 per 1 million new records\n\nPayment is based on the number of unique, usable records delivered after deduplication against my existing 4.7M database.\n\nRequirements\n\n* B2B/company data\n* Fresh records only\n* Must come from legitimate/publicly available sources\n* Good data quality and accuracy\n* No excessive duplicates\n* Data should be properly structured\n* Source transparency is required\n* You should be able to consistently provide large volumes of data\n\nData Fields\n\nDepending on the source/category, records may include:\n\n* Company name\n* Website\n* Business email\n* Phone number\n* Address\n* Postal code\n* City\n* Industry/category\n* Other available business information\n\nHow It Works\n\n1. You provide a sample of your data.\n2. I compare it against my existing 4.7M records.\n3. We determine the percentage/volume of genuinely new records.\n4. Payment is made based on new usable records, not total records submitted.\n\nFor example:\n\n1,000,000 records submitted → 750,000 are genuinely new → payment is based on 750,000 new records.\n\nLooking For\n\nI am interested in long-term suppliers who can consistently deliver millions of new B2B records.\n\nPlease include in your proposal:\n\n* What country/countries you can provide\n* Approximate number of records you can deliver\n* Available data fields\n* Data sources\n* How frequently you can provide fresh data\n* A small sample for evaluation\n\nIf you already have large datasets available, mention the approximate volume and coverage in your proposal.",
+    "budgetType": "fixed",
+    "budgetMinUsd": 135.25,
+    "budgetMaxUsd": 405.75,
+    "bidCount": 0,
+    "location": null,
+    "employmentType": null,
+    "postedAt": 1797831658,
+    "tags": [
+     "PHP",
+     "Web Scraping",
+     "Software Architecture",
+     "Data Mining",
+     "Data Scraping",
+     "Data Analysis",
+     "B2B Marketing",
+     "Data Management"
+    ],
+    "source": "freelancer",
+    "id": "40877212",
+    "avgBid": null,
+    "avgBidUsd": null,
+    "escrow": false,
+    "upgrades": {
+     "pfOnly": false,
+     "qualified": false,
+     "nda": false,
+     "sealed": false,
+     "nonpublic": false,
+     "featured": false,
+     "recruiter": true,
+     "hireme": false
+    },
+    "currency": {
+     "code": "INR",
+     "sign": "₹",
+     "usdRate": 0.01082,
+     "min": 12500,
+     "max": 37500
+    },
+    "client": {
+     "paymentVerified": true,
+     "depositMade": true,
+     "identityVerified": true,
+     "registeredAt": 1751630400,
+     "reviews": 13,
+     "rating": 5.000000000000002,
+     "completed": 14,
+     "country": "India"
+    },
+    "key": "freelancer:40877212"
+   },
+   "queuedAt": 1797831647
+  }
+ ]
 }
