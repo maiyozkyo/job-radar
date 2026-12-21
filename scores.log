@@ -1,20 +1,3 @@
-2026-11-21T07:30Z run poll fresh=3 kept=0 night=0 scored=0 unscored=0 alerts=0 sent=0 dropped: client=1, no stack keyword=1, block keyword=1
-2026-11-21T07:45Z run poll fresh=11 kept=1 night=0 scored=0 unscored=0 alerts=0 sent=0 dropped: no stack keyword=4, location=3, too many bids=1, hourly below floor=1, full-time only=1
-2026-11-21T07:54Z score 3 - freelancer:40828622 | Body Image Proposal & Dataset Creation | https://www.freelancer.com/projects/data-analysis/Body-Image-Proposal-Dataset-Creation
-2026-11-21T07:54Z run poll fresh=7 kept=1 night=0 scored=1 unscored=0 alerts=0 sent=0 dropped: block keyword=4, no stack keyword=1, client=1
-2026-11-21T08:00Z run poll fresh=7 kept=0 night=0 scored=0 unscored=0 alerts=0 sent=0 dropped: no stack keyword=4, block keyword=1, hourly below floor=1, location=1
-2026-11-21T08:15Z run poll fresh=11 kept=0 night=0 scored=0 unscored=0 alerts=0 sent=0 dropped: client=4, no stack keyword=4, hourly below floor=1, budget below floor=1, block keyword=1
-2026-11-21T08:20Z score 1 - remoteok:1137895 | Talkspace: Virtual IOP Clinician â Florida & Texas | https://remoteOK.com/remote-jobs/remote-virtual-iop-clinician-florida-texas-talkspace-1137895
-2026-11-21T08:20Z score 1 - remoteok:1137888 | Talkspace: Intake and Discharge Clinician | https://remoteOK.com/remote-jobs/remote-intake-and-discharge-clinician-talkspace-1137888
-2026-11-21T08:20Z score 2 - remoteok:1137887 | Storyblok: Senior DevOps Engineer II - Europe | https://remoteOK.com/remote-jobs/remote-senior-devops-engineer-ii-europe-storyblok-1137887
-2026-11-21T08:20Z score 1 - remoteok:1137880 | Bybit: Compliance Officer/MLRO | https://remoteOK.com/remote-jobs/remote-compliance-officer-mlro-bybit-1137880
-2026-11-21T08:20Z score 1 - wwr:https://weworkremotely.com/remote-jobs/welcomehome-software-senior-software-engineer | WelcomeHome Software: Senior Software Engineer | https://weworkremotely.com/remote-jobs/welcomehome-software-senior-software-engineer
-2026-11-21T08:20Z run digest pending=5 alerts=0 sent=0
-2026-11-21T08:30Z run poll fresh=10 kept=0 night=0 scored=0 unscored=0 alerts=0 sent=0 dropped: block keyword=3, hourly below floor=2, client=2, no stack keyword=1, budget below floor=1, location=1
-2026-11-21T08:45Z run poll fresh=10 kept=0 night=0 scored=0 unscored=0 alerts=0 sent=0 dropped: no stack keyword=6, client=2, too many bids=1, location=1
-2026-11-21T09:00Z run poll fresh=11 kept=0 night=0 scored=0 unscored=0 alerts=0 sent=0 errors=wwr: The operation was aborted due to timeout dropped: no stack keyword=4, block keyword=3, client=3, too many bids=1
-2026-11-21T09:15Z run poll fresh=28 kept=0 night=0 scored=0 unscored=0 alerts=0 sent=0 dropped: no stack keyword=14, location=8, block keyword=3, hourly below floor=2, risk=1
-2026-11-21T09:30Z run poll fresh=12 kept=0 night=0 scored=0 unscored=0 alerts=0 sent=0 dropped: no stack keyword=4, block keyword=2, hourly below floor=2, client=2, budget below floor=1, location=1
 2026-11-21T09:45Z score 1 - freelancer:40828742 | IP Attorney for Content Misuse | https://www.freelancer.com/projects/copyright/Attorney-for-Content-Misuse
 2026-11-21T09:45Z run poll fresh=20 kept=1 night=0 scored=1 unscored=0 alerts=0 sent=0 dropped: no stack keyword=9, block keyword=7, hourly below floor=1, too many bids=1, location=1
 2026-11-21T09:46Z run poll fresh=0 kept=0 night=0 scored=0 unscored=0 alerts=0 sent=0
@@ -19998,3 +19981,20 @@
 2026-12-21T15:40Z drop freelancer:40877901 client: no deposit, new account | Convert Selected Excel Sheets to PDF
 2026-12-21T15:48Z run scored scores=0 known=0 unknown=0 candidates=0
 2026-12-21T15:58Z run scored scores=0 known=0 unknown=0 candidates=0
+2026-12-21T16:01Z run poll agy=alive queued=0 fallback=0/1 waiting=0 fresh=17 kept=0 night=0 held=0 boards=0 scored=0 unscored=0 alerts=0 sent=0 dropped: block keyword=8, not in Freelancer stack=6, hourly below floor=3 by source: freelancer[block keyword=7, not in Freelancer stack=6, hourly below floor=3] remoteok[block keyword=1]
+2026-12-21T16:01Z drop freelancer:40877922 block keyword: video editing | AI Product Video for Sign-Ups
+2026-12-21T16:01Z drop freelancer:40877927 hourly below floor | Data Entry & Website Copywriting
+2026-12-21T16:01Z drop freelancer:40877921 hourly below floor | Research Assistant for Business Finance Providers
+2026-12-21T16:01Z drop freelancer:40877925 not in Freelancer stack | Boost Google Website Traffic
+2026-12-21T16:01Z drop freelancer:40877911 block keyword: video editing | Development and System Integration of a "Daily Member Task-Based Passive Income"
+2026-12-21T16:01Z drop freelancer:40877903 block keyword: video editing | Photographing malls and shopping centers in Poland, Hungary, and throughout Euro
+2026-12-21T16:01Z drop freelancer:40877904 not in Freelancer stack | Polish and Format School Document
+2026-12-21T16:01Z drop freelancer:40877923 not in Freelancer stack | Energetic Radio Intro/Outro
+2026-12-21T16:01Z drop freelancer:40877926 not in Freelancer stack | Deepen Characters and Fiction Story
+2026-12-21T16:01Z drop freelancer:40877916 block keyword: typing | Urgent Document Typing Required
+2026-12-21T16:01Z drop freelancer:40877920 not in Freelancer stack | Resolve Apple Developer Enrollment Issue
+2026-12-21T16:01Z drop freelancer:40877918 not in Freelancer stack | Large In-Store Brand Banners
+2026-12-21T16:01Z drop freelancer:40877910 block keyword: sales | Realistic Sales Call Training Video
+2026-12-21T16:01Z drop freelancer:40877908 block keyword: meta ads | Looking for an Experienced Meta Ads Expert for Practical E-commerce Training I a
+2026-12-21T16:01Z drop freelancer:40877929 hourly below floor | Data Entry & Website Copywriting -- 2
+2026-12-21T16:01Z drop freelancer:40877281 block keyword: 3d model | Update 3D Models and Assemblies
