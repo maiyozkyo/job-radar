@@ -1,5 +1,58 @@
 {
  "note": "Freelancer jobs waiting for the agy first-pass score. Job data only.",
  "agyAliveAt": 1797873361,
- "jobs": []
+ "jobs": [
+  {
+   "job": {
+    "url": "https://www.freelancer.com/projects/google-website-optimizer/Fix-Website-Speed-Errors",
+    "title": "Fix Website Speed and Errors",
+    "description": "I need the issue causing my website to run slowly or display an error message to be diagnosed and fixed. Please identify the root cause, apply the necessary changes, and ensure the website performs reliably without recurring errors.",
+    "budgetType": "fixed",
+    "budgetMinUsd": 10,
+    "budgetMaxUsd": 30,
+    "bidCount": 12,
+    "location": null,
+    "employmentType": null,
+    "postedAt": 1797873621,
+    "tags": [
+     "PHP",
+     "JavaScript",
+     "Web Security",
+     "WordPress",
+     "HTML",
+     "Web Development",
+     "Website Optimization",
+     "Web Testing"
+    ],
+    "source": "freelancer",
+    "id": "40878011",
+    "avgBid": 18.75,
+    "avgBidUsd": 18.75,
+    "escrow": false,
+    "upgrades": {
+     "pfOnly": false,
+     "qualified": false,
+     "nda": false,
+     "sealed": false,
+     "nonpublic": false,
+     "featured": false,
+     "recruiter": false,
+     "hireme": false
+    },
+    "currency": null,
+    "client": {
+     "paymentVerified": true,
+     "depositMade": true,
+     "identityVerified": true,
+     "registeredAt": 1789041600,
+     "reviews": 4,
+     "rating": 5,
+     "completed": 4,
+     "country": "Indonesia"
+    },
+    "key": "freelancer:40878011"
+   },
+   "queuedAt": 1797873633
+  }
+ ]
 }
