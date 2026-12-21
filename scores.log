@@ -1,16 +1,3 @@
-2026-11-20T08:37Z score 1 - wwr:https://weworkremotely.com/remote-jobs/zoominfo-technologies-llc-principal-product-management-growth | ZoomInfo Technologies LLC: Principal Product Management, Growth | https://weworkremotely.com/remote-jobs/zoominfo-technologies-llc-principal-product-management-growth
-2026-11-20T08:37Z score 1 - wwr:https://weworkremotely.com/remote-jobs/oportun-senior-ml-engineer-r14284 | Oportun: Senior ML Engineer (R14284) | https://weworkremotely.com/remote-jobs/oportun-senior-ml-engineer-r14284
-2026-11-20T08:37Z run digest pending=5 alerts=0 sent=0
-2026-11-20T08:45Z run poll fresh=4 kept=0 night=0 scored=0 unscored=0 alerts=0 sent=0 dropped: no stack keyword=2, block keyword=2
-2026-11-20T08:49Z score 6 - freelancer:40827422 | PDFs to Editable Word | https://www.freelancer.com/projects/data-entry/PDFs-Editable-Word
-2026-11-20T08:49Z run poll fresh=2 kept=1 night=0 scored=1 unscored=0 alerts=0 sent=0 dropped: no stack keyword=1
-2026-11-20T08:59Z score 8 9h freelancer:40827426 | Migrate Contacts & Auto-Fill PDFs | https://www.freelancer.com/projects/data-extraction/Migrate-Contacts-Auto-Fill-PDFs
-2026-11-20T08:59Z run poll fresh=4 kept=1 night=0 scored=1 unscored=0 alerts=1 sent=1 dropped: no stack keyword=2, block keyword=1
-2026-11-20T09:00Z run poll fresh=1 kept=0 night=0 scored=0 unscored=0 alerts=0 sent=0 dropped: no stack keyword=1
-2026-11-20T09:06Z run poll fresh=2 kept=0 night=0 scored=0 unscored=0 alerts=0 sent=0 dropped: block keyword=2
-2026-11-20T09:08Z run poll fresh=2 kept=0 night=0 scored=0 unscored=0 alerts=0 sent=0 dropped: too many bids=1, no stack keyword=1
-2026-11-20T09:15Z run poll fresh=24 kept=0 night=0 scored=0 unscored=0 alerts=0 sent=0 dropped: location=12, no stack keyword=6, block keyword=6
-2026-11-20T09:17Z score 5 - freelancer:40827444 | Beginner level content writer needed, hiring freshers | https://www.freelancer.com/projects/blog-writing/Beginner-level-content-writer-needed-40827444
 2026-11-20T09:17Z run poll fresh=3 kept=1 night=0 scored=1 unscored=0 alerts=0 sent=0 dropped: hourly below floor=1, block keyword=1
 2026-11-20T09:21Z score 1 - freelancer:40827450 | Experienced Software Engineer / Full-Stack Developer Needed PLEASE BID ONLY MUSL | https://www.freelancer.com/projects/full-stack-development/Experienced-Software-Engineer-Full-Stack
 2026-11-20T09:21Z run poll fresh=4 kept=1 night=0 scored=1 unscored=0 alerts=0 sent=0 dropped: no stack keyword=3
@@ -19998,3 +19985,16 @@
 2026-12-21T10:00Z drop freelancer:40877537 not in Freelancer stack | Healthcare Appointment and Chat Website
 2026-12-21T10:06Z run scored scores=0 known=0 unknown=0 candidates=0
 2026-12-21T10:16Z run scored scores=0 known=0 unknown=0 candidates=0
+2026-12-21T10:20Z run poll agy=alive queued=0 fallback=0/0 waiting=0 fresh=12 kept=0 night=0 held=0 boards=0 scored=0 unscored=0 alerts=0 sent=0 dropped: not in Freelancer stack=6, block keyword=4, too many bids=2 by source: freelancer[not in Freelancer stack=6, block keyword=4, too many bids=2]
+2026-12-21T10:20Z drop freelancer:40877559 block keyword: commission | Urgent Cold Caller / Appointment Setter (Own Calling Line Required) — Trial + 15
+2026-12-21T10:20Z drop freelancer:40877539 too many bids | Excel File Synchronization
+2026-12-21T10:20Z drop freelancer:40877553 too many bids | Plataforma web a medida con SEO
+2026-12-21T10:20Z drop freelancer:40877554 block keyword: verification | Site Verification in Causway Bay, Hong Kong
+2026-12-21T10:20Z drop freelancer:40877538 not in Freelancer stack | Plant Engineering Project Manager Needed
+2026-12-21T10:20Z drop freelancer:40877560 not in Freelancer stack | Photo Editing Website and Marketing
+2026-12-21T10:20Z drop freelancer:40877558 block keyword: video editing | Medical Reels Video Editor Needed
+2026-12-21T10:20Z drop freelancer:40877552 block keyword: lead generation | LinkedIn Profile and Content Management
+2026-12-21T10:20Z drop freelancer:40877550 not in Freelancer stack | Professional Business Website Design
+2026-12-21T10:20Z drop freelancer:40877547 not in Freelancer stack | Beginner level content writer and blog writers needed
+2026-12-21T10:20Z drop freelancer:40877534 not in Freelancer stack | Entry Level content writers and blog writers needed
+2026-12-21T10:20Z drop freelancer:40877546 not in Freelancer stack | Strategi Jual Pakaian Online
