@@ -1,8 +1,3 @@
-2026-11-19T16:49Z run poll fresh=1 kept=1 scored=1 unscored=0 alerts=1 sent=1
-2026-11-19T16:56Z run poll fresh=5 kept=0 scored=0 unscored=0 alerts=0 sent=0 dropped: block keyword=2, too many bids=1, no stack keyword=1, budget below floor=1
-2026-11-19T16:57Z score 4 - freelancer:40826406 | QA Engineer: Email Parsing API | https://www.freelancer.com/projects/api-testing/Engineer-Email-Parsing-API
-2026-11-19T16:57Z run poll fresh=2 kept=1 scored=1 unscored=0 alerts=0 sent=0 dropped: no stack keyword=1
-2026-11-19T17:00Z run poll fresh=2 kept=0 scored=0 unscored=0 alerts=0 sent=0 dropped: no stack keyword=2
 2026-11-19T17:03Z score 7 3h freelancer:40826411 | PDF-to-Word Merge | https://www.freelancer.com/projects/microsoft-office/PDF-Word-Merge
 2026-11-19T17:03Z run poll fresh=11 kept=1 scored=1 unscored=0 alerts=1 sent=1 dropped: location=5, block keyword=3, no stack keyword=2
 2026-11-19T17:04Z score 3 - freelancer:40826414 | Premium Shopify Store Design & Build | https://www.freelancer.com/projects/web-design/Premium-Shopify-Store-Design-Build
@@ -19998,3 +19993,8 @@
 2026-12-21T01:20Z drop freelancer:40876926 block keyword: sales | Annual GSTR-1 Sales Reconciliation
 2026-12-21T01:20Z drop freelancer:40876938 not in Freelancer stack | Photo Hair and Color Edit
 2026-12-21T01:24Z run scored scores=0 known=0 unknown=0 candidates=0
+2026-12-21T01:32Z run poll agy=alive queued=0 fallback=0/0 waiting=0 fresh=4 kept=0 night=0 held=0 boards=0 scored=0 unscored=0 alerts=0 sent=0 dropped: not in Freelancer stack=3, block keyword=1 by source: freelancer[not in Freelancer stack=3, block keyword=1]
+2026-12-21T01:32Z drop freelancer:40876957 block keyword: sales | Create 50,000 Fictional IT Resumes
+2026-12-21T01:32Z drop freelancer:40876956 not in Freelancer stack | HVAC, using AI to make 3Dx Max file models for rendering
+2026-12-21T01:32Z drop freelancer:40876959 not in Freelancer stack | Halo Cinematic Animation -- 2
+2026-12-21T01:32Z drop freelancer:40876958 not in Freelancer stack | Halo Cinematic Animation
