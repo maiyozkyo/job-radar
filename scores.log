@@ -1,15 +1,3 @@
-2026-11-21T01:16Z run digest pending=1 alerts=0 sent=0
-2026-11-21T01:20Z score 4 - freelancer:40828319 | FreeTCF Practice Tests GitHub Transfer | https://www.freelancer.com/projects/github/FreeTCF-Practice-Tests-GitHub-Transfer
-2026-11-21T01:20Z run poll fresh=2 kept=1 night=0 scored=1 unscored=0 alerts=0 sent=0 dropped: no stack keyword=1
-2026-11-21T01:25Z score 2 - freelancer:40828322 | Targeted Online Survey Outreach | https://www.freelancer.com/projects/data-collection/Targeted-Online-Survey-Outreach
-2026-11-21T01:25Z run poll fresh=3 kept=1 night=0 scored=1 unscored=0 alerts=0 sent=0 dropped: too many bids=1, block keyword=1
-2026-11-21T01:30Z run poll fresh=2 kept=0 night=0 scored=0 unscored=0 alerts=0 sent=0 dropped: no stack keyword=1, location=1
-2026-11-21T01:45Z run poll fresh=3 kept=0 night=0 scored=0 unscored=0 alerts=0 sent=0 dropped: too many bids=1, budget below floor=1, location=1
-2026-11-21T02:00Z run poll fresh=23 kept=0 night=0 scored=0 unscored=0 alerts=0 sent=0 dropped: location=9, no stack keyword=8, block keyword=6
-2026-11-21T02:15Z run poll fresh=7 kept=0 night=0 scored=0 unscored=0 alerts=0 sent=0 dropped: no stack keyword=6, location=1
-2026-11-21T02:19Z run poll fresh=1 kept=0 night=0 scored=0 unscored=0 alerts=0 sent=0 errors=wwr: The operation was aborted due to timeout dropped: too many bids=1
-2026-11-21T02:30Z run poll fresh=3 kept=0 night=0 scored=0 unscored=0 alerts=0 sent=0 dropped: no stack keyword=2, location=1
-2026-11-21T02:36Z score 1 - freelancer:40828363 | Build NEVIE LAB SaaS Marketplace | https://www.freelancer.com/projects/github/Build-NEVIE-LAB-SaaS-Marketplace
 2026-11-21T02:36Z run poll fresh=22 kept=1 night=0 scored=1 unscored=0 alerts=0 sent=0 dropped: location=10, no stack keyword=7, block keyword=4
 2026-11-21T02:45Z run poll fresh=2 kept=0 night=0 scored=0 unscored=0 alerts=0 sent=0 dropped: block keyword=1, no stack keyword=1
 2026-11-21T03:00Z run poll fresh=22 kept=0 night=0 scored=0 unscored=0 alerts=0 sent=0 dropped: no stack keyword=9, location=8, block keyword=5
@@ -19998,3 +19986,15 @@
 2026-12-21T14:40Z drop freelancer:40877824 not in Freelancer stack | Transform Business Notes Into Stories
 2026-12-21T14:40Z drop freelancer:40877816 block keyword: video editing | Kannada Documentary Video Sample Edit
 2026-12-21T14:51Z run scored scores=0 known=0 unknown=0 candidates=0
+2026-12-21T15:00Z run poll agy=down queued=0 fallback=0/0 waiting=0 fresh=12 kept=0 night=0 held=0 boards=0 scored=0 unscored=0 alerts=0 sent=0 dropped: block keyword=8, not in Freelancer stack=3, no stack keyword=1 by source: freelancer[block keyword=8, not in Freelancer stack=3] remoteok[no stack keyword=1]
+2026-12-21T15:00Z drop freelancer:40877842 block keyword: sales | Asesor Comercial Remoto para México -- 2
+2026-12-21T15:00Z drop freelancer:40877846 block keyword: sales | Claimant Follow-Up & Conversion Specialist -- 2
+2026-12-21T15:00Z drop freelancer:40877841 block keyword: commission | Drive B2B White-Label Software Sales with: Commission-Based B2B Sales Partner fo
+2026-12-21T15:00Z drop freelancer:40877838 not in Freelancer stack | Daily Xero Bookkeeping and Reports
+2026-12-21T15:00Z drop freelancer:40877850 block keyword: commission | Sales Closer | US, UK, EU, Australia, Middle East | 10% Commission -- 2
+2026-12-21T15:00Z drop freelancer:40877843 block keyword: commission | Sales Partners for Industrial & Construction Software - Commission
+2026-12-21T15:00Z drop freelancer:40877840 block keyword: pcb | USA Technology Business Partnership
+2026-12-21T15:00Z drop freelancer:40877845 block keyword: video editing | Build a Public Photo Sharing App
+2026-12-21T15:00Z drop freelancer:40877835 block keyword: video editing | Clean Instagram Photo & Video Editing
+2026-12-21T15:00Z drop freelancer:40877834 not in Freelancer stack | Project Requirements Needed
+2026-12-21T15:00Z drop freelancer:40877828 not in Freelancer stack | Pakistan Payment Partner for Subscriptions
