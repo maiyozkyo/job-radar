@@ -1,17 +1,3 @@
-2026-11-20T14:03Z run poll fresh=2 kept=1 night=0 scored=1 unscored=0 alerts=0 sent=0 dropped: block keyword=1
-2026-11-20T14:05Z score 2 - freelancer:40827765 | Création appli Android complète | https://www.freelancer.com/projects/android-app-development/ation-appli-Android-compl
-2026-11-20T14:05Z run poll fresh=1 kept=1 night=0 scored=1 unscored=0 alerts=0 sent=0
-2026-11-20T14:15Z run poll fresh=3 kept=0 night=0 scored=0 unscored=0 alerts=0 sent=0 dropped: block keyword=2, no stack keyword=1
-2026-11-20T14:30Z run poll fresh=12 kept=0 night=0 scored=0 unscored=0 alerts=0 sent=0 dropped: no stack keyword=10, block keyword=1, client=1
-2026-11-20T14:45Z run poll fresh=8 kept=0 night=0 scored=0 unscored=0 alerts=0 sent=0 dropped: block keyword=4, too many bids=2, no stack keyword=1, client=1
-2026-11-20T15:00Z run poll fresh=9 kept=0 night=0 scored=0 unscored=0 alerts=0 sent=0 dropped: no stack keyword=5, block keyword=2, client=1, too many bids=1
-2026-11-20T15:15Z run poll fresh=27 kept=1 night=0 scored=0 unscored=0 alerts=0 sent=0 dropped: no stack keyword=11, location=9, block keyword=3, client=2, hourly below floor=1
-2026-11-20T15:29Z score 2 - freelancer:40827842 | Healthcare Teleconsult & Home Visit App | https://www.freelancer.com/projects/flutter/Healthcare-Teleconsult-Home-Visit-App
-2026-11-20T15:29Z run poll fresh=15 kept=1 night=0 scored=1 unscored=0 alerts=0 sent=0 dropped: no stack keyword=11, unknown budget=2, block keyword=1
-2026-11-20T15:30Z run poll fresh=1 kept=0 night=0 scored=0 unscored=0 alerts=0 sent=0 dropped: location=1
-2026-11-20T15:45Z score 4 - freelancer:40827868 | Edit PDFs With Financial Updates | https://www.freelancer.com/projects/adobe-acrobat/Edit-PDFs-With-Financial-Updates
-2026-11-20T15:45Z run poll fresh=13 kept=1 night=0 scored=1 unscored=0 alerts=0 sent=0 dropped: no stack keyword=6, block keyword=4, client=2
-2026-11-20T15:46Z run poll fresh=1 kept=0 night=0 scored=0 unscored=0 alerts=0 sent=0 dropped: client=1
 2026-11-20T16:00Z run poll fresh=14 kept=3 night=0 scored=0 unscored=0 alerts=0 sent=0 dropped: no stack keyword=6, client=3, block keyword=2
 2026-11-20T16:05Z score 1 - freelancer:40827890 | Project 533: Wake word audio recording | https://www.freelancer.com/projects/voice-acting/Project-Wake-word-audio-recording
 2026-11-20T16:05Z run poll fresh=6 kept=1 night=0 scored=1 unscored=0 alerts=0 sent=0 dropped: no stack keyword=3, block keyword=2
@@ -19998,3 +19984,17 @@
 2026-12-21T12:20Z drop freelancer:40877681 block keyword: verification | Indonesia Employment Certificate Verification
 2026-12-21T12:20Z drop freelancer:40877680 block keyword: blender | Prepare Mannequin STL for Printing
 2026-12-21T12:24Z run scored scores=0 known=0 unknown=0 candidates=0
+2026-12-21T12:40Z run poll agy=down queued=0 fallback=0/0 waiting=0 fresh=14 kept=0 night=0 held=0 boards=0 scored=0 unscored=0 alerts=0 sent=0 dropped: not in Freelancer stack=7, block keyword=5, too many bids=1, location=1 by source: freelancer[not in Freelancer stack=7, block keyword=5, too many bids=1] remoteok[location=1]
+2026-12-21T12:40Z drop freelancer:40877714 not in Freelancer stack | Monetize AI Video Content
+2026-12-21T12:40Z drop freelancer:40877711 not in Freelancer stack | Long-Term Digital Project Collaboration
+2026-12-21T12:40Z drop freelancer:40877704 block keyword: sales | Build AI B2B Sales Intelligence SaaS
+2026-12-21T12:40Z drop freelancer:40877719 block keyword: verification | Site Verification in Prague, Czech Republic
+2026-12-21T12:40Z drop freelancer:40877698 too many bids | Part-Time Operations Coordinator | Extra income | Growing Startup
+2026-12-21T12:40Z drop freelancer:40877720 not in Freelancer stack | Dubai Nepali Chef Reel Script
+2026-12-21T12:40Z drop freelancer:40877702 block keyword: sales | Manage Orthotic Brand Marketplaces
+2026-12-21T12:40Z drop freelancer:40877721 not in Freelancer stack | Maharashtra District Event Coordinators
+2026-12-21T12:40Z drop freelancer:40877716 block keyword: sales | Manage Meta Ads for Product Sales
+2026-12-21T12:40Z drop freelancer:40877712 not in Freelancer stack | Kenya & Nigeria Affiliate Marketing -- 2
+2026-12-21T12:40Z drop freelancer:40877710 not in Freelancer stack | Manage 245D Home Care Operations
+2026-12-21T12:40Z drop freelancer:40877709 not in Freelancer stack | Kenya & Nigeria Affiliate Marketing
+2026-12-21T12:40Z drop freelancer:40877695 block keyword: video editing | Engaging Instagram Reels Editing
