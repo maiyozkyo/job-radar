@@ -1,19 +1,3 @@
-2026-11-20T12:06Z score 3 - freelancer:40827649 | Precise Image-to-Text Transcription | https://www.freelancer.com/projects/optical-character-recognition/Precise-Image-Text-Transcription
-2026-11-20T12:06Z run poll fresh=5 kept=1 night=0 scored=1 unscored=0 alerts=0 sent=0 dropped: no stack keyword=2, too many bids=1, block keyword=1
-2026-11-20T12:07Z run poll fresh=1 kept=0 night=0 scored=0 unscored=0 alerts=0 sent=0 dropped: too many bids=1
-2026-11-20T12:10Z run poll fresh=2 kept=0 night=0 scored=0 unscored=0 alerts=0 sent=0 dropped: block keyword=1, too many bids=1
-2026-11-20T12:16Z run poll fresh=1 kept=0 night=0 scored=0 unscored=0 alerts=0 sent=0 dropped: location=1
-2026-11-20T12:16Z score 2 - remoteok:1137815 | GitLab: Customer Success Engineer, India | https://remoteOK.com/remote-jobs/remote-customer-success-engineer-india-gitlab-1137815
-2026-11-20T12:16Z score 2 - remoteok:1137814 | GitLab: Customer Success Engineer, Singapore | https://remoteOK.com/remote-jobs/remote-customer-success-engineer-singapore-gitlab-1137814
-2026-11-20T12:16Z run digest pending=2 alerts=0 sent=0
-2026-11-20T12:30Z score 1 - freelancer:40827663 | English to Turkish Transcreation | https://www.freelancer.com/projects/content-writing/English-Turkish-Transcreation
-2026-11-20T12:30Z run poll fresh=5 kept=1 night=0 scored=1 unscored=0 alerts=0 sent=0 dropped: no stack keyword=2, budget below floor=1, location=1
-2026-11-20T12:31Z run poll fresh=0 kept=0 night=0 scored=0 unscored=0 alerts=0 sent=0
-2026-11-20T12:32Z score 4 - freelancer:40827659 | Full PDF Translation to English | https://www.freelancer.com/projects/adobe-acrobat/Full-PDF-Translation-English
-2026-11-20T12:32Z run poll fresh=2 kept=1 night=0 scored=1 unscored=0 alerts=0 sent=0 dropped: no stack keyword=1
-2026-11-20T12:41Z score 1 - freelancer:40827673 | Virtual Assistant (Account Management, Recruiting & People Ops) | https://www.freelancer.com/projects/account-management/Virtual-Assistant-Account-Management-40827673
-2026-11-20T12:41Z run poll fresh=1 kept=1 night=0 scored=1 unscored=0 alerts=0 sent=0
-2026-11-20T12:45Z run poll fresh=3 kept=0 night=0 scored=0 unscored=0 alerts=0 sent=0 dropped: no stack keyword=3
 2026-11-20T12:47Z score 7 5h freelancer:40827679 | Native Freelance Proofreaders and Translators - English to Multiple Languages | https://www.freelancer.com/projects/language-tutoring/Native-Freelance-Proofreaders
 2026-11-20T12:47Z run poll fresh=1 kept=1 night=0 scored=1 unscored=0 alerts=1 sent=1
 2026-11-20T12:49Z score 2 - freelancer:40827671 | Email & Chat Support Specialist | https://www.freelancer.com/projects/conflict-resolution/Email-Chat-Support-Specialist
@@ -19998,3 +19982,19 @@
 2026-12-21T11:20Z drop freelancer:40877624 not in Freelancer stack | Local Customer Acquisition Specialist
 2026-12-21T11:28Z run scored scores=0 known=0 unknown=0 candidates=0
 2026-12-21T11:40Z run scored scores=0 known=0 unknown=0 candidates=0
+2026-12-21T11:41Z run poll agy=alive queued=0 fallback=0/0 waiting=0 fresh=15 kept=0 night=0 held=0 boards=0 scored=0 unscored=0 alerts=0 sent=0 dropped: block keyword=7, not in Freelancer stack=5, hourly below floor=2, too many bids=1 by source: freelancer[block keyword=7, not in Freelancer stack=5, hourly below floor=2, too many bids=1]
+2026-12-21T11:41Z drop freelancer:40877637 too many bids | Browser Game Automation Bot Development
+2026-12-21T11:41Z drop freelancer:40877662 block keyword: lead generation | Build AI B2B Lead Generation SaaS
+2026-12-21T11:41Z drop freelancer:40877650 not in Freelancer stack | Rewrite and Expand to a 80K-Word Fiction Novel
+2026-12-21T11:41Z drop freelancer:40877644 not in Freelancer stack | Rebuild Vintage Seasoning Label Artwork
+2026-12-21T11:41Z drop freelancer:40877654 block keyword: sales | Nationwide Google Ads Lead Generation in USA , Good Campaign Generator
+2026-12-21T11:41Z drop freelancer:40877651 hourly below floor | Madhu Bank Simulation App
+2026-12-21T11:41Z drop freelancer:40877660 hourly below floor | Mobile Data Entry App
+2026-12-21T11:41Z drop freelancer:40877657 block keyword: sales | Part-Time Social Media Promotion Assistant
+2026-12-21T11:41Z drop freelancer:40877653 block keyword: video editing | Elegant Cinematic Birthday Video
+2026-12-21T11:41Z drop freelancer:40877648 not in Freelancer stack | Digital NGO Impact Report Design
+2026-12-21T11:41Z drop freelancer:40877647 not in Freelancer stack | Write Trust-Building Website Content
+2026-12-21T11:41Z drop freelancer:40877645 not in Freelancer stack | Pembuatan Surat dan Dokumen Resmi
+2026-12-21T11:41Z drop freelancer:40877643 block keyword: sales | Remote Travel Sales Conversion Executive
+2026-12-21T11:41Z drop freelancer:40877638 block keyword: video editing | YouTube Video Editor Needed
+2026-12-21T11:41Z drop freelancer:40877639 block keyword: video editing | YouTube Video Editor Needed -- 2
