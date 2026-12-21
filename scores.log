@@ -1,18 +1,3 @@
-2026-11-21T15:06Z run poll fresh=5 kept=1 night=0 scored=1 unscored=0 alerts=0 sent=0 dropped: block keyword=2, no stack keyword=1, too many bids=1
-2026-11-21T15:15Z run poll fresh=43 kept=1 night=0 scored=0 unscored=0 alerts=0 sent=0 dropped: location=28, no stack keyword=7, block keyword=6, client=1
-2026-11-21T15:16Z run poll fresh=0 kept=0 night=0 scored=0 unscored=0 alerts=0 sent=0
-2026-11-21T15:30Z run poll fresh=9 kept=0 night=0 scored=0 unscored=0 alerts=0 sent=0 dropped: too many bids=3, no stack keyword=3, block keyword=2, client=1
-2026-11-21T15:45Z run poll fresh=14 kept=0 night=0 scored=0 unscored=0 alerts=0 sent=0 dropped: no stack keyword=6, client=5, risk=1, hourly below floor=1, too many bids=1
-2026-11-21T15:53Z score 2 - freelancer:40829111 | 500-Page Word-to-LaTeX Conversion | https://www.freelancer.com/projects/word-processing/Page-Word-LaTeX-Conversion
-2026-11-21T15:53Z run poll fresh=2 kept=1 night=0 scored=1 unscored=0 alerts=0 sent=0 dropped: client=1
-2026-11-21T16:00Z run poll fresh=3 kept=0 night=0 scored=0 unscored=0 alerts=0 sent=0 dropped: block keyword=1, location=1, no stack keyword=1
-2026-11-21T16:13Z score 1 - freelancer:40829123 | Presupuesto Eléctrico Presto y Cype | https://www.freelancer.com/projects/autocad/Presupuesto-ctrico-Presto-Cype
-2026-11-21T16:13Z run poll fresh=10 kept=1 night=0 scored=1 unscored=0 alerts=0 sent=0 dropped: client=3, block keyword=3, no stack keyword=2, too many bids=1
-2026-11-21T16:15Z run poll fresh=1 kept=0 night=0 scored=0 unscored=0 alerts=0 sent=0 dropped: block keyword=1
-2026-11-21T16:24Z score 1 - freelancer:40829138 | Estate Executor Challenge Assistance | https://www.freelancer.com/projects/contracts/Estate-Executor-Challenge-Assistance
-2026-11-21T16:24Z run poll fresh=6 kept=1 night=0 scored=1 unscored=0 alerts=0 sent=0 dropped: block keyword=2, client=1, too many bids=1, no stack keyword=1
-2026-11-21T16:27Z score 1 - freelancer:40829144 | E-Commerce Mobile App Build | https://www.freelancer.com/projects/payment-gateway-integration/Commerce-Mobile-App-Build
-2026-11-21T16:27Z run poll fresh=6 kept=1 night=0 scored=1 unscored=0 alerts=0 sent=0 dropped: no stack keyword=4, client=1
 2026-11-21T16:30Z run poll quiet fresh=3 kept=0 night=0 scored=0 unscored=0 alerts=0 sent=0 dropped: block keyword=2, no stack keyword=1
 2026-11-21T16:45Z run poll quiet fresh=3 kept=0 night=0 scored=0 unscored=0 alerts=0 sent=0 dropped: too many bids=1, block keyword=1, no stack keyword=1
 2026-11-21T17:00Z run poll quiet fresh=4 kept=0 night=0 scored=0 unscored=0 alerts=0 sent=0 dropped: too many bids=2, block keyword=1, no stack keyword=1
@@ -19998,3 +19983,18 @@
 2026-12-21T17:21Z run collect quiet agy=alive queued=0 fallback=0/0 waiting=1 fresh=0 kept=0 night=0 held=0 boards=0 scored=0 unscored=0 alerts=0 sent=0
 2026-12-21T17:26Z run scored scores=0 known=0 unknown=0 candidates=0
 2026-12-21T17:36Z run scored scores=0 known=0 unknown=0 candidates=0
+2026-12-21T17:40Z run poll quiet agy=alive queued=0 fallback=0/1 waiting=0 fresh=14 kept=0 night=0 held=0 boards=0 scored=0 unscored=0 alerts=0 sent=0 dropped: not in Freelancer stack=6, block keyword=6, too many bids=2 by source: freelancer[not in Freelancer stack=6, block keyword=6, too many bids=2]
+2026-12-21T17:40Z drop freelancer:40878009 too many bids | Fitness Platform AI Integration & Microservices
+2026-12-21T17:40Z drop freelancer:40878031 not in Freelancer stack | AI-Generated Moody Boudoir Art
+2026-12-21T17:40Z drop freelancer:40878027 block keyword: flutter | Experienced Flutter Developer – AI-Powered Voice & Personalized Audio App
+2026-12-21T17:40Z drop freelancer:40878014 not in Freelancer stack | Time-Travel FPS Game Development
+2026-12-21T17:40Z drop freelancer:40878013 block keyword: video editing | Cinematic AI Video Creation
+2026-12-21T17:40Z drop freelancer:40878016 block keyword: solidworks | SolidWorks CAD Designer for Quadruped Robot Body and Mechanical Integration -- 2
+2026-12-21T17:40Z drop freelancer:40878035 too many bids | Sistema Web de Estoque e Vendas
+2026-12-21T17:40Z drop freelancer:40878036 not in Freelancer stack | Photo Editing: Item Removal
+2026-12-21T17:40Z drop freelancer:40878037 block keyword: ppc | Optimize Amazon Listing and PPC
+2026-12-21T17:40Z drop freelancer:40878033 not in Freelancer stack | Secure Instagram Brand Sponsorships | Instagram Brand Deal & Sponsorship Acquisi
+2026-12-21T17:40Z drop freelancer:40878022 not in Freelancer stack | Load Bearing Wall Assessment
+2026-12-21T17:40Z drop freelancer:40878021 not in Freelancer stack | SketchUp Office Shop Interior Model
+2026-12-21T17:40Z drop freelancer:40878019 block keyword: video editing | Jainism Shorts Video Editing
+2026-12-21T17:40Z drop freelancer:40878017 block keyword: autocad | Half Bath to Full Bath Conversion
