@@ -1,8 +1,3 @@
-2026-11-22T15:43Z run poll fresh=7 kept=1 night=0 scored=1 unscored=0 alerts=0 sent=0 dropped: block keyword=3, client=2, no stack keyword=1
-2026-11-22T15:45Z run poll fresh=1 kept=0 night=0 scored=0 unscored=0 alerts=0 sent=0 dropped: no stack keyword=1
-2026-11-22T16:00Z run poll fresh=5 kept=0 night=0 scored=0 unscored=0 alerts=0 sent=0 dropped: no stack keyword=2, block keyword=2, budget below floor=1
-2026-11-22T16:15Z run poll fresh=5 kept=0 night=0 scored=0 unscored=0 alerts=0 sent=0 dropped: no stack keyword=4, block keyword=1
-2026-11-22T16:17Z score 1 - freelancer:40830374 | Toronto Laneway Permit Drawings | https://www.freelancer.com/projects/autocad/Toronto-Laneway-Permit-Drawings
 2026-11-22T16:17Z run poll fresh=23 kept=1 night=0 scored=1 unscored=0 alerts=0 sent=0 dropped: location=10, no stack keyword=6, block keyword=5, risk=1
 2026-11-22T16:21Z score 2 - freelancer:40830382 | Start-to-Finish Inventory Animation | https://www.freelancer.com/projects/operations-management/Start-Finish-Inventory-Animation
 2026-11-22T16:21Z run poll fresh=3 kept=1 night=0 scored=1 unscored=0 alerts=0 sent=0 dropped: no stack keyword=2
@@ -19998,3 +19993,8 @@
 2026-12-21T22:20Z drop freelancer:40877678 not in Freelancer stack | Translate Family Letter to Angolan Portuguese
 2026-12-21T22:20Z drop freelancer:40878256 not in Freelancer stack | Practical Autism Routine Guide
 2026-12-21T22:20Z drop freelancer:40878282 not in Freelancer stack | अनुभवी ऑल-राउंडर मोबाइल टेक्नीशियन चाहिए
+2026-12-21T22:40Z run poll quiet agy=down queued=0 fallback=0/0 waiting=0 fresh=4 kept=0 night=0 held=0 boards=0 scored=0 unscored=0 alerts=0 sent=0 dropped: block keyword=2, not in Freelancer stack=1, client=1 by source: freelancer[block keyword=2, not in Freelancer stack=1, client=1]
+2026-12-21T22:40Z drop freelancer:40878287 not in Freelancer stack | Realistic 3D Game Character Model
+2026-12-21T22:40Z drop freelancer:40878293 client: no deposit, new account | Rock/Indie Vocal Melody & Lyrics
+2026-12-21T22:40Z drop freelancer:40878286 block keyword: lead generation | Virtual Assistant for Referral Outreach -- 4
+2026-12-21T22:40Z drop freelancer:40878284 block keyword: sales | Mumbai FEMALE Sales and Customer Support Staff
