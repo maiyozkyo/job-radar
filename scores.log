@@ -1,14 +1,3 @@
-2026-11-20T03:51Z run poll fresh=2 kept=1 night=0 scored=1 unscored=0 alerts=0 sent=0 dropped: no stack keyword=1
-2026-11-20T03:59Z score 3 - freelancer:40827064 | Pengembangan Web Aplikasi Chat Lengkap -- 2 | https://www.freelancer.com/projects/web-application/Pengembangan-Web-Aplikasi-Chat-Lengkap
-2026-11-20T03:59Z run poll fresh=4 kept=1 night=0 scored=1 unscored=0 alerts=0 sent=0 dropped: block keyword=2, no stack keyword=1
-2026-11-20T04:00Z run poll fresh=0 kept=0 night=0 scored=0 unscored=0 alerts=0 sent=0
-2026-11-20T04:15Z run poll fresh=3 kept=0 night=0 scored=0 unscored=0 alerts=0 sent=0 dropped: no stack keyword=1, too many bids=1, block keyword=1
-2026-11-20T04:30Z run poll fresh=1 kept=0 night=0 scored=0 unscored=0 alerts=0 sent=0 dropped: block keyword=1
-2026-11-20T04:34Z score 5 - freelancer:40827082 | Polished Business Translation Needed | https://www.freelancer.com/projects/business-writing/Polished-Business-Translation-Needed
-2026-11-20T04:34Z run poll fresh=5 kept=1 night=0 scored=1 unscored=0 alerts=0 sent=0 dropped: no stack keyword=2, block keyword=2
-2026-11-20T04:38Z score 1 - freelancer:40827103 | Japanese Gmail Interaction Testers | https://www.freelancer.com/projects/user-experience-research/Japanese-Gmail-Interaction-Testers
-2026-11-20T04:38Z run poll fresh=7 kept=1 night=0 scored=1 unscored=0 alerts=0 sent=0 dropped: no stack keyword=3, block keyword=2, too many bids=1
-2026-11-20T04:40Z score 2 - freelancer:40827107 | Jalore Eye Surgery Information Assistance | https://www.freelancer.com/projects/software-architecture/Jalore-Eye-Surgery-Information
 2026-11-20T04:40Z run poll fresh=3 kept=1 night=0 scored=1 unscored=0 alerts=0 sent=0 dropped: no stack keyword=1, block keyword=1
 2026-11-20T04:45Z run poll fresh=1 kept=0 night=0 scored=0 unscored=0 alerts=0 sent=0 dropped: block keyword=1
 2026-11-20T04:46Z score 1 - freelancer:40827114 | Single-Family Home Plan & 3D | https://www.freelancer.com/projects/2d-drafting/Single-Family-Home-Plan
@@ -19998,3 +19987,14 @@
 2026-12-21T07:20Z drop freelancer:40877325 block keyword: video editing | Cinematic Luxury Fashion Film Grading
 2026-12-21T07:26Z run scored scores=0 known=0 unknown=0 candidates=0
 2026-12-21T07:36Z run scored scores=0 known=0 unknown=0 candidates=0
+2026-12-21T07:40Z run poll agy=alive queued=0 fallback=0/0 waiting=0 fresh=11 kept=0 night=0 held=0 boards=0 scored=0 unscored=0 alerts=0 sent=0 dropped: not in Freelancer stack=5, block keyword=3, too many bids=2, location=1 by source: freelancer[not in Freelancer stack=5, block keyword=3, too many bids=2] remoteok[location=1]
+2026-12-21T07:40Z drop freelancer:40877355 too many bids | AI Document Text Editing Web App
+2026-12-21T07:40Z drop freelancer:40877360 too many bids | Create Excel-Filled PDF Form
+2026-12-21T07:40Z drop freelancer:40877344 block keyword: autocad | Motor Control Panel Electrical Design
+2026-12-21T07:40Z drop freelancer:40877367 not in Freelancer stack | Interactive Window Configurator Kiosk
+2026-12-21T07:40Z drop freelancer:40877365 not in Freelancer stack | Comprehensive Proofreading and Formatting -- 2
+2026-12-21T07:40Z drop freelancer:40877364 not in Freelancer stack | Comprehensive Proofreading and Formatting
+2026-12-21T07:40Z drop freelancer:40877363 not in Freelancer stack | OASIS Branding and LinkedIn Creatives
+2026-12-21T07:40Z drop freelancer:40877362 block keyword: elementor | Women Empowerment NGO Website Development
+2026-12-21T07:40Z drop freelancer:40877361 block keyword: verification | Pune and Delhi Address Verification
+2026-12-21T07:40Z drop freelancer:40877356 not in Freelancer stack | Pattern and Cutting Masters Needed
