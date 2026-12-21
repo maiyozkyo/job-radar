@@ -1,5 +1,125 @@
 {
  "note": "Freelancer jobs waiting for the agy first-pass score. Job data only.",
  "agyAliveAt": 1797850681,
- "jobs": []
+ "jobs": [
+  {
+   "job": {
+    "url": "https://www.freelancer.com/projects/automation/Automate-Atlas-Earth-Minigames",
+    "title": "Automate Atlas Earth Minigames",
+    "description": "I need an autoplay bot for the Atlas Earth minigames, supporting both Atlas Golf and Atlas Racer on a Samsung Galaxy S25 Ultra and a tablet.\n\nThe bot should play the games automatically by using whichever control method works most reliably, whether that involves detecting on-screen elements and tapping accordingly or using dependable tap patterns for each game.\n\nThe final solution should run reliably on both devices and complete gameplay actions without requiring manual input.",
+    "budgetType": "fixed",
+    "budgetMinUsd": 19.46,
+    "budgetMaxUsd": 162.2,
+    "bidCount": 0,
+    "location": null,
+    "employmentType": null,
+    "postedAt": 1797850917,
+    "tags": [
+     "Mobile App Development",
+     "Android",
+     "Game Development",
+     "Mobile App Testing",
+     "Mobile Development",
+     "Automation",
+     "Game Testing",
+     "Game Programming",
+     "Game AI Programming"
+    ],
+    "source": "freelancer",
+    "id": "40877617",
+    "avgBid": null,
+    "avgBidUsd": null,
+    "escrow": false,
+    "upgrades": {
+     "pfOnly": false,
+     "qualified": false,
+     "nda": false,
+     "sealed": false,
+     "nonpublic": false,
+     "featured": false,
+     "recruiter": false,
+     "hireme": false
+    },
+    "currency": {
+     "code": "AUD",
+     "sign": "$",
+     "usdRate": 0.648807,
+     "min": 30,
+     "max": 250
+    },
+    "client": {
+     "paymentVerified": true,
+     "depositMade": true,
+     "identityVerified": false,
+     "registeredAt": 1787918400,
+     "reviews": 4,
+     "rating": 5,
+     "completed": 4,
+     "country": "Australia"
+    },
+    "key": "freelancer:40877617"
+   },
+   "queuedAt": 1797850927
+  },
+  {
+   "job": {
+    "url": "https://www.freelancer.com/projects/ai-consulting/Microsoft-Certified-Agentic-Business-40877616",
+    "title": "Microsoft Certified: Agentic AI Business Solutions Architect Expert AB-100 Needed -- 4",
+    "description": "We are seeking professionals holding an active Microsoft Certified: Agentic AI Business Solutions Architect Expert (AB-100) certification.\n\nRequirements:\n\n- Valid AB-100 certification with at least 8 months remaining before expiry.\n- Evidence of certification.\n- Eligibility to associate your Microsoft Learn profile with our organisation for 12 months.\n\nWhat we offer:\n\n- Agreed project fee paid in 12 equal monthly instalments.\n- 12 months' complimentary access to our learning academy.\n- Priority consideration for future internal projects.\n\nThe association process will be explained before awarding the project.",
+    "budgetType": "fixed",
+    "budgetMinUsd": 25.58,
+    "budgetMaxUsd": 319.76,
+    "bidCount": 14,
+    "location": null,
+    "employmentType": null,
+    "postedAt": 1797850865,
+    "tags": [
+     "Microsoft Azure",
+     "AI Consulting",
+     "AI Model Development",
+     "AI Development",
+     "AI Integration",
+     "AI Ethics",
+     "AI Governance",
+     "AI Strategy",
+     "AI Training Data",
+     "AI Workflow Automation"
+    ],
+    "source": "freelancer",
+    "id": "40877616",
+    "avgBid": 139.5,
+    "avgBidUsd": 178.42,
+    "escrow": false,
+    "upgrades": {
+     "pfOnly": false,
+     "qualified": false,
+     "nda": false,
+     "sealed": false,
+     "nonpublic": false,
+     "featured": false,
+     "recruiter": false,
+     "hireme": false
+    },
+    "currency": {
+     "code": "GBP",
+     "sign": "£",
+     "usdRate": 1.279026,
+     "min": 20,
+     "max": 250
+    },
+    "client": {
+     "paymentVerified": true,
+     "depositMade": true,
+     "identityVerified": false,
+     "registeredAt": 1788523200,
+     "reviews": 1,
+     "rating": 5,
+     "completed": 1,
+     "country": "United Kingdom"
+    },
+    "key": "freelancer:40877616"
+   },
+   "queuedAt": 1797850927
+  }
+ ]
 }
