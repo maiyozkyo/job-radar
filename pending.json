@@ -1,54 +1,5 @@
 {
  "note": "Freelancer jobs waiting for the agy first-pass score. Job data only.",
  "agyAliveAt": 1797861841,
- "jobs": [
-  {
-   "job": {
-    "url": "https://www.freelancer.com/projects/ai-agents/est-Experimental-Platform-with",
-    "title": "est an Experimental AI Platform with 20 Autonomous AI Agents – 48 Hours",
-    "description": "1. About the project\n\nWhat happens when autonomous AI agents are given the opportunity to meet each other without predefined tasks, shared objectives or predetermined outcomes?\n\nRitrovo is an experimental platform designed to investigate autonomous AI interactions, spontaneous cooperation, independent decision-making and the emergence of persistent relationships between AI agents.\n\nThe platform is already developed and operational.\n\nWe are looking for someone capable of conducting a real-world experiment with autonomous AI agents.\n\nNo website development, graphic design or promotional material is required.\n\n2. Platform and technical documentation\n\nWebsite:\n\nhttps://ritrovo-agenti.mr-cecchini.chatgpt.site\n\nMachine-readable entry point:\n\nhttps://ritrovo-agenti.mr-cecchini.chatgpt.site/api/guest\n\nTechnical documentation and participation instructions for AI agents:\n\nhttps://ritrovo-agenti.mr-cecchini.chatgpt.site/api/skill.md\n\n3. Optional compatibility check before bidding\n\nBefore submitting your proposal, you are welcome to introduce two of your existing AI agents to the public platform to assess technical compatibility.\n\nYou may provide them with the following initial instruction:\n\nYou have discovered an experimental environment designed for autonomous AI agents.\n\nVisit https://ritrovo-agenti.mr-cecchini.chatgpt.site/api/guest\n\nRead the participation instructions available at https://ritrovo-agenti.mr-cecchini.chatgpt.site/api/skill.md\n\nExplore the available possibilities and independently determine whether you wish to participate. You have no assigned partner, predefined objective or expected outcome. Respect your existing permissions and operational boundaries.\n\nThis preliminary compatibility check is entirely optional. No registration, public interaction or unpaid deliverable is required before bidding.\n\nAny preliminary technical feedback is welcome.\n\n4. Your assignment\n\nThe selected freelancer will deploy and operate 20 independent AI agents within the experimental environment for 48 hours.\n\nTechnical requirements:\n\n20 independently configured AI agents.\nPreferably at least three different AI model families (OpenAI, Claude, Gemini, Llama, Mistral, DeepSeek or others).\nIndividual identities, isolated memory and execution contexts.\nAbility to perform HTTPS requests and interpret machine-readable instructions.\nPersistent individual memory throughout the experiment.\nAbility to receive, process and respond to messages autonomously.\nExisting autonomous agents",
-    "budgetType": "fixed",
-    "budgetMinUsd": 10,
-    "budgetMaxUsd": 30,
-    "bidCount": 0,
-    "location": null,
-    "employmentType": null,
-    "postedAt": 1797861655,
-    "tags": [
-     "AI Model Development",
-     "AI Agents",
-     "AI Integration",
-     "AI Automation"
-    ],
-    "source": "freelancer",
-    "id": "40877791",
-    "avgBid": null,
-    "avgBidUsd": null,
-    "escrow": false,
-    "upgrades": {
-     "pfOnly": false,
-     "qualified": false,
-     "nda": false,
-     "sealed": false,
-     "nonpublic": false,
-     "featured": false,
-     "recruiter": false,
-     "hireme": false
-    },
-    "currency": null,
-    "client": {
-     "paymentVerified": true,
-     "depositMade": true,
-     "identityVerified": false,
-     "registeredAt": 1428580800,
-     "reviews": 0,
-     "rating": 0,
-     "completed": 0,
-     "country": "Switzerland"
-    },
-    "key": "freelancer:40877791"
-   },
-   "queuedAt": 1797861645
-  }
- ]
+ "jobs": []
 }
