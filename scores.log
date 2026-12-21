@@ -1,15 +1,3 @@
-2026-11-20T16:00Z run poll fresh=14 kept=3 night=0 scored=0 unscored=0 alerts=0 sent=0 dropped: no stack keyword=6, client=3, block keyword=2
-2026-11-20T16:05Z score 1 - freelancer:40827890 | Project 533: Wake word audio recording | https://www.freelancer.com/projects/voice-acting/Project-Wake-word-audio-recording
-2026-11-20T16:05Z run poll fresh=6 kept=1 night=0 scored=1 unscored=0 alerts=0 sent=0 dropped: no stack keyword=3, block keyword=2
-2026-11-20T16:07Z score 3 - freelancer:40827889 | SMHUB Zigbee2MQTT IR Setup | https://www.freelancer.com/projects/automation/SMHUB-Zigbee-MQTT-Setup
-2026-11-20T16:07Z run poll fresh=5 kept=1 night=0 scored=1 unscored=0 alerts=0 sent=0 dropped: block keyword=3, no stack keyword=1
-2026-11-20T16:11Z score 1 - freelancer:40827896 |  Create & Qualify Transcription Platform Accounts | https://www.freelancer.com/projects/account-management/Create-Qualify-Transcription-Platform
-2026-11-20T16:11Z run poll fresh=2 kept=1 night=0 scored=1 unscored=0 alerts=0 sent=0 dropped: client=1
-2026-11-20T16:15Z run poll fresh=4 kept=0 night=0 scored=0 unscored=0 alerts=0 sent=0 dropped: no stack keyword=2, too many bids=1, block keyword=1
-2026-11-20T16:18Z score 3 - freelancer:40827905 | AI Tutoring: Maths to Models | https://www.freelancer.com/projects/deep-learning/Tutoring-Maths-Models
-2026-11-20T16:18Z run poll fresh=1 kept=1 night=0 scored=1 unscored=0 alerts=0 sent=0
-2026-11-20T16:30Z run poll quiet fresh=4 kept=0 night=0 scored=0 unscored=0 alerts=0 sent=0 dropped: no stack keyword=2, block keyword=2
-2026-11-20T16:45Z run poll quiet fresh=9 kept=1 night=1 scored=0 unscored=0 alerts=0 sent=0 dropped: block keyword=3, too many bids=2, no stack keyword=2, hourly below floor=1
 2026-11-20T16:46Z run poll quiet fresh=1 kept=0 night=1 scored=0 unscored=0 alerts=0 sent=0 dropped: block keyword=1
 2026-11-20T16:59Z run poll quiet fresh=7 kept=0 night=1 scored=0 unscored=0 alerts=0 sent=0 dropped: no stack keyword=6, too many bids=1
 2026-11-20T17:00Z run poll quiet fresh=2 kept=0 night=1 scored=0 unscored=0 alerts=0 sent=0 dropped: block keyword=1, no stack keyword=1
@@ -19998,3 +19986,15 @@
 2026-12-21T12:40Z drop freelancer:40877710 not in Freelancer stack | Manage 245D Home Care Operations
 2026-12-21T12:40Z drop freelancer:40877709 not in Freelancer stack | Kenya & Nigeria Affiliate Marketing
 2026-12-21T12:40Z drop freelancer:40877695 block keyword: video editing | Engaging Instagram Reels Editing
+2026-12-21T13:00Z run poll agy=down queued=0 fallback=0/0 waiting=0 fresh=11 kept=0 night=0 held=0 boards=0 scored=0 unscored=0 alerts=0 sent=0 dropped: block keyword=8, not in Freelancer stack=3 by source: freelancer[block keyword=8, not in Freelancer stack=3]
+2026-12-21T13:00Z drop freelancer:40877732 not in Freelancer stack | Setup of Automated Off-Site Server Backups and Disaster Recovery Solution
+2026-12-21T13:00Z drop freelancer:40877726 block keyword: lead generation | Experienced GreenRope CRM Specialist Needed to Finalize Email Workflow & Opt-In 
+2026-12-21T13:00Z drop freelancer:40875928 not in Freelancer stack | Education Psychology Mixed-Methods Analysis
+2026-12-21T13:00Z drop freelancer:40877722 block keyword: video editing | Hindi Indian Mythology Shorts
+2026-12-21T13:00Z drop freelancer:40877742 not in Freelancer stack | Redraw Electrical Interconnection Diagram
+2026-12-21T13:00Z drop freelancer:40877739 block keyword: video editing | Real Estate Brand
+2026-12-21T13:00Z drop freelancer:40877730 block keyword: lead generation | Drive Website Signups Through Affiliate Marketing
+2026-12-21T13:00Z drop freelancer:40877717 block keyword: typing | Accurate PDF to Word Typing
+2026-12-21T13:00Z drop freelancer:40877728 block keyword: 3d model | Convert 3D Files to FDM G-Code
+2026-12-21T13:00Z drop freelancer:40877706 block keyword: video editing | High-Energy Car Modification Video
+2026-12-21T13:00Z drop freelancer:40877725 block keyword: video editing | Video Editing -- 7
