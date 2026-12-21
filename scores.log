@@ -1,10 +1,3 @@
-2026-11-20T04:45Z run poll fresh=1 kept=0 night=0 scored=0 unscored=0 alerts=0 sent=0 dropped: block keyword=1
-2026-11-20T04:46Z score 1 - freelancer:40827114 | Single-Family Home Plan & 3D | https://www.freelancer.com/projects/2d-drafting/Single-Family-Home-Plan
-2026-11-20T04:46Z run poll fresh=1 kept=1 night=0 scored=1 unscored=0 alerts=0 sent=0
-2026-11-20T04:48Z score 1 - freelancer:40827115 | Online product - Full-Service Marketing Boost | https://www.freelancer.com/projects/digital-marketing/Online-product-Full-Service-Marketing
-2026-11-20T04:48Z run poll fresh=2 kept=1 night=0 scored=1 unscored=0 alerts=0 sent=0 dropped: block keyword=1
-2026-11-20T04:49Z score 4 15h freelancer:40827118 | Industrial Supplier Research & Sourcing | https://www.freelancer.com/projects/supplier-sourcing/Industrial-Supplier-Research-Sourcing
-2026-11-20T04:49Z run poll fresh=1 kept=1 night=0 scored=1 unscored=0 alerts=0 sent=0
 2026-11-20T04:59Z score 1 - freelancer:40827124 | Platform Jaringan Profesional Global | https://www.freelancer.com/projects/ui-design/Platform-Jaringan-Profesional-Global
 2026-11-20T04:59Z run poll fresh=2 kept=1 night=0 scored=1 unscored=0 alerts=0 sent=0 dropped: no stack keyword=1
 2026-11-20T05:00Z run poll fresh=0 kept=0 night=0 scored=0 unscored=0 alerts=0 sent=0
@@ -19998,3 +19991,10 @@
 2026-12-21T07:40Z drop freelancer:40877361 block keyword: verification | Pune and Delhi Address Verification
 2026-12-21T07:40Z drop freelancer:40877356 not in Freelancer stack | Pattern and Cutting Masters Needed
 2026-12-21T07:46Z run scored scores=0 known=0 unknown=0 candidates=0
+2026-12-21T07:51Z run poll agy=alive queued=0 fallback=0/0 waiting=0 fresh=6 kept=0 night=0 held=0 boards=0 scored=0 unscored=0 alerts=0 sent=0 dropped: not in Freelancer stack=3, block keyword=2, budget below floor=1 by source: freelancer[not in Freelancer stack=3, block keyword=2, budget below floor=1]
+2026-12-21T07:51Z drop freelancer:40877381 budget below floor | Test Face Scan on Foldables iphone Duo and Samsung Flip and Fold Phones
+2026-12-21T07:51Z drop freelancer:40877377 not in Freelancer stack | Cybersecurity Expert, AI Red Teaming
+2026-12-21T07:51Z drop freelancer:40877369 not in Freelancer stack | HR & Talent Acquisition Specialist (Remote, Full-Time) —
+2026-12-21T07:51Z drop freelancer:40877374 block keyword: power bi | Power BI Salesforce Reporting Dashboard
+2026-12-21T07:51Z drop freelancer:40877373 not in Freelancer stack | Mechanical Engineering CDR Preparation
+2026-12-21T07:51Z drop freelancer:40877376 block keyword: youtube | YouTube Channel Growth Strategy
