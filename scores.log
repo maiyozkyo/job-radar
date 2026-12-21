@@ -1,8 +1,3 @@
-2026-11-20T05:27Z score 2 - freelancer:40827151 | Dedicated Email Support Assistants | https://www.freelancer.com/projects/customer-service/Dedicated-Email-Support-Assistants
-2026-11-20T05:27Z run poll fresh=1 kept=1 night=0 scored=1 unscored=0 alerts=0 sent=0
-2026-11-20T05:28Z score 3 - freelancer:40827142 | Transcribe Contacts to Excel | https://www.freelancer.com/projects/data-analysis/Transcribe-Contacts-Excel
-2026-11-20T05:28Z run poll fresh=1 kept=1 night=0 scored=1 unscored=0 alerts=0 sent=0
-2026-11-20T05:30Z run poll fresh=0 kept=0 night=0 scored=0 unscored=0 alerts=0 sent=0
 2026-11-20T05:34Z score 1 - freelancer:40827156 | Bulk 1,000 Gmail Account Setup | https://www.freelancer.com/projects/account-management/Bulk-Gmail-Account-Setup-40827156
 2026-11-20T05:34Z run poll fresh=1 kept=1 night=0 scored=1 unscored=0 alerts=0 sent=0
 2026-11-20T05:45Z run poll fresh=4 kept=0 night=0 scored=0 unscored=0 alerts=0 sent=0 dropped: block keyword=2, no stack keyword=1, too many bids=1
@@ -19998,3 +19993,8 @@
 2026-12-21T08:10Z drop freelancer:40877400 not biddable: preferred only | Improve Anchoram Website Speed
 2026-12-21T08:10Z drop freelancer:40877394 not in Freelancer stack | Optimize Insurtech Quote Journey
 2026-12-21T08:18Z run scored scores=0 known=0 unknown=0 candidates=0
+2026-12-21T08:20Z run poll agy=alive queued=0 fallback=0/0 waiting=0 fresh=6 kept=1 night=0 held=0 boards=0 scored=0 unscored=1 alerts=0 sent=1 dropped: block keyword=2, too many bids=1, not in Freelancer stack=1, no stack keyword=1 by source: freelancer[block keyword=2, too many bids=1, not in Freelancer stack=1] remoteok[no stack keyword=1]
+2026-12-21T08:20Z drop freelancer:40877302 too many bids | Daily Excel Data Updates
+2026-12-21T08:20Z drop freelancer:40877401 block keyword: blender | 3D Character Development for an Original Children's Animated Series
+2026-12-21T08:20Z drop freelancer:40877409 block keyword: video editing | Haunted Horror Story Scripts
+2026-12-21T08:20Z drop freelancer:40877408 not in Freelancer stack | Modify Aluminium Window for AC
