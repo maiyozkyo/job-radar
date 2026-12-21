@@ -1,16 +1,3 @@
-2026-11-20T23:55Z run poll quiet fresh=10 kept=0 night=10 scored=0 unscored=0 alerts=0 sent=0 dropped: location=5, block keyword=2, no stack keyword=2, too many bids=1
-2026-11-20T23:56Z run poll quiet fresh=0 kept=0 night=10 scored=0 unscored=0 alerts=0 sent=0
-2026-11-21T00:00Z score 1 - freelancer:40827957 | Kazakhstan Heavy Truck CAN Data Capture | https://www.freelancer.com/projects/can-bus/Kazakhstan-Heavy-Truck-CAN-Data
-2026-11-21T00:00Z score 2 - freelancer:40828074 | Build Compliant Real-Money Casino Platform | https://www.freelancer.com/projects/web-development/Build-Compliant-Real-Money-Casino
-2026-11-21T00:00Z score 1 - freelancer:40828151 | electronic PCB | https://www.freelancer.com/projects/signal-processing/electronic-PCB
-2026-11-21T00:00Z run morning night=10 open=3 alerts=0 sent=0
-2026-11-21T00:00Z run poll fresh=11 kept=0 night=0 scored=0 unscored=0 alerts=0 sent=2 dropped: location=6, no stack keyword=3, block keyword=2
-2026-11-21T00:15Z run poll fresh=10 kept=1 night=0 scored=0 unscored=0 alerts=0 sent=0 dropped: no stack keyword=4, block keyword=2, location=2, budget below floor=1
-2026-11-21T00:30Z run poll fresh=17 kept=0 night=0 scored=0 unscored=0 alerts=0 sent=0 dropped: block keyword=6, location=5, no stack keyword=4, too many bids=1, client=1
-2026-11-21T00:45Z run poll fresh=7 kept=0 night=0 scored=0 unscored=0 alerts=0 sent=0 dropped: no stack keyword=5, block keyword=2
-2026-11-21T01:00Z run poll fresh=5 kept=0 night=0 scored=0 unscored=0 alerts=0 sent=0 dropped: no stack keyword=3, block keyword=2
-2026-11-21T01:05Z run poll fresh=6 kept=0 night=0 scored=0 unscored=0 alerts=0 sent=0 dropped: block keyword=3, client=1, too many bids=1, no stack keyword=1
-2026-11-21T01:15Z run poll fresh=5 kept=0 night=0 scored=0 unscored=0 alerts=0 sent=0 dropped: no stack keyword=4, block keyword=1
 2026-11-21T01:16Z score 1 - remoteok:1137865 | Arbor Education: Senior Product Engineer | https://remoteOK.com/remote-jobs/remote-senior-product-engineer-arbor-education-1137865
 2026-11-21T01:16Z run digest pending=1 alerts=0 sent=0
 2026-11-21T01:20Z score 4 - freelancer:40828319 | FreeTCF Practice Tests GitHub Transfer | https://www.freelancer.com/projects/github/FreeTCF-Practice-Tests-GitHub-Transfer
@@ -19998,3 +19985,16 @@
 2026-12-21T14:20Z drop freelancer:40877795 not in Freelancer stack | Bold Streetwear Premium T-shirt Design -- 2
 2026-12-21T14:20Z drop freelancer:40877794 not in Freelancer stack | Bold Streetwear Premium T-shirt Design
 2026-12-21T14:40Z run scored scores=0 known=0 unknown=0 candidates=0
+2026-12-21T14:40Z run poll agy=down queued=0 fallback=0/0 waiting=0 fresh=13 kept=1 night=0 held=0 boards=1 scored=0 unscored=1 alerts=0 sent=0 dropped: not in Freelancer stack=7, block keyword=4, too many bids=1 by source: freelancer[not in Freelancer stack=7, block keyword=4, too many bids=1]
+2026-12-21T14:40Z drop freelancer:40877825 too many bids | Improve WordPress Page Layouts
+2026-12-21T14:40Z drop freelancer:40877821 not in Freelancer stack | Distill a 3D body/hand/foot pose model to run at 30 fps on phones
+2026-12-21T14:40Z drop freelancer:40877813 block keyword: video editing | Create High-Converting Budget Tracker Video Ad
+2026-12-21T14:40Z drop freelancer:40877818 not in Freelancer stack | Grow AIRBNB Bookings Globally
+2026-12-21T14:40Z drop freelancer:40877819 block keyword: youtube | Male Voice Over for YouTube Videos
+2026-12-21T14:40Z drop freelancer:40877817 block keyword: apk | Add API Automation to LSPosed APK
+2026-12-21T14:40Z drop freelancer:40877829 not in Freelancer stack | Japanese Business Document Translation
+2026-12-21T14:40Z drop freelancer:40877827 not in Freelancer stack | Confirmis Site Verifier in Paphos, Cyprus -- 3
+2026-12-21T14:40Z drop freelancer:40877809 not in Freelancer stack | Marketing Document Content Writing - 21/12/2026 09:18 EST
+2026-12-21T14:40Z drop freelancer:40877815 not in Freelancer stack | Polish My Office Resume
+2026-12-21T14:40Z drop freelancer:40877824 not in Freelancer stack | Transform Business Notes Into Stories
+2026-12-21T14:40Z drop freelancer:40877816 block keyword: video editing | Kannada Documentary Video Sample Edit
