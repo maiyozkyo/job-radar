@@ -1,14 +1,3 @@
-2026-11-20T13:25Z score 4 - freelancer:40827719 | Aplicación Fichaje Laboral con GPS | https://www.freelancer.com/projects/web-development/Aplicaci-Fichaje-Laboral-con-GPS
-2026-11-20T13:25Z run poll fresh=7 kept=1 night=0 scored=1 unscored=0 alerts=0 sent=0 dropped: no stack keyword=5, block keyword=1
-2026-11-20T13:30Z score 1 - freelancer:40827726 | Modern Fashion Jewelry Design Set | https://www.freelancer.com/projects/product-design/Modern-Fashion-Jewelry-Design-Set
-2026-11-20T13:30Z run poll fresh=5 kept=1 night=0 scored=1 unscored=0 alerts=0 sent=0 dropped: no stack keyword=2, block keyword=1, budget below floor=1
-2026-11-20T13:30Z run poll fresh=51 kept=0 night=0 scored=0 unscored=0 alerts=0 sent=0 dropped: location=26, block keyword=18, no stack keyword=6, full-time only=1
-2026-11-20T13:38Z run poll fresh=5 kept=0 night=0 scored=0 unscored=0 alerts=0 sent=0 dropped: no stack keyword=3, too many bids=1, hourly below floor=1
-2026-11-20T13:45Z run poll fresh=6 kept=0 night=0 scored=0 unscored=0 alerts=0 sent=0 dropped: no stack keyword=5, block keyword=1
-2026-11-20T13:46Z score 1 - freelancer:40827744 | Kroma Scale -- 2 | https://www.freelancer.com/projects/industrial-design/Kroma-Scale
-2026-11-20T13:46Z run poll fresh=1 kept=1 night=0 scored=1 unscored=0 alerts=0 sent=0
-2026-11-20T13:52Z run poll fresh=3 kept=0 night=0 scored=0 unscored=0 alerts=0 sent=0 dropped: too many bids=1, block keyword=1, no stack keyword=1
-2026-11-20T14:00Z run poll fresh=9 kept=0 night=0 scored=0 unscored=0 alerts=0 sent=0 errors=wwr: The operation was aborted due to timeout dropped: block keyword=6, no stack keyword=3
 2026-11-20T14:03Z score 1 - freelancer:40827761 | Rédaction ou Traduction de Contenu -- 2 | https://www.freelancer.com/projects/copywriting/daction-Traduction-Contenu
 2026-11-20T14:03Z run poll fresh=2 kept=1 night=0 scored=1 unscored=0 alerts=0 sent=0 dropped: block keyword=1
 2026-11-20T14:05Z score 2 - freelancer:40827765 | Création appli Android complète | https://www.freelancer.com/projects/android-app-development/ation-appli-Android-compl
@@ -19998,3 +19987,14 @@
 2026-12-21T12:02Z run scored scores=0 known=0 unknown=0 candidates=0
 2026-12-21T12:12Z run scored scores=0 known=0 unknown=0 candidates=0
 2026-12-21T12:15Z run digest pending=3 claude error, kept for next digest
+2026-12-21T12:20Z run poll agy=alive queued=0 fallback=0/0 waiting=0 fresh=10 kept=0 night=0 held=0 boards=0 scored=0 unscored=0 alerts=0 sent=0 dropped: block keyword=5, not in Freelancer stack=5 by source: freelancer[block keyword=5, not in Freelancer stack=5]
+2026-12-21T12:20Z drop freelancer:40877687 block keyword: sales | Agent of Insurance
+2026-12-21T12:20Z drop freelancer:40877691 block keyword: sales | USA Google Ads Lead Generation
+2026-12-21T12:20Z drop freelancer:40877686 block keyword: sales | Online Sales Data Reconciliation Specialist
+2026-12-21T12:20Z drop freelancer:40877694 not in Freelancer stack | Hindi Comedy Scripts for Social Videos
+2026-12-21T12:20Z drop freelancer:40877693 not in Freelancer stack | Mechanical and Industrial Product Design – Innovative Desktop Catalog
+2026-12-21T12:20Z drop freelancer:40877682 not in Freelancer stack | Professional Content Writer Needed for Website Content Development
+2026-12-21T12:20Z drop freelancer:40877684 not in Freelancer stack | Fun Adventure Children’s Book
+2026-12-21T12:20Z drop freelancer:40877679 not in Freelancer stack | Write Practical How-To Blog Articles
+2026-12-21T12:20Z drop freelancer:40877681 block keyword: verification | Indonesia Employment Certificate Verification
+2026-12-21T12:20Z drop freelancer:40877680 block keyword: blender | Prepare Mannequin STL for Printing
