@@ -1,13 +1,3 @@
-2026-11-19T17:07Z run poll fresh=3 kept=1 scored=1 unscored=0 alerts=0 sent=0 dropped: block keyword=1, no stack keyword=1
-2026-11-19T17:14Z score 2 - freelancer:40826424 | Cloud Kitchen Site & App | https://www.freelancer.com/projects/web-development/Cloud-Kitchen-Site-App
-2026-11-19T17:14Z run poll fresh=26 kept=1 scored=1 unscored=0 alerts=0 sent=0 dropped: location=10, no stack keyword=9, block keyword=6
-2026-11-19T17:15Z run poll fresh=1 kept=0 scored=0 unscored=0 alerts=0 sent=0 dropped: block keyword=1
-2026-11-19T17:20Z score 4 - freelancer:40826432 | Beginner level content writer needed, hiring freshers | https://www.freelancer.com/projects/blog-writing/Beginner-level-content-writer-needed-40826432
-2026-11-19T17:20Z run poll fresh=6 kept=1 scored=1 unscored=0 alerts=0 sent=0 dropped: block keyword=3, no stack keyword=2
-2026-11-19T17:23Z score 8 1h freelancer:40826435 | Rumus Gaji Harian Freelancer | https://www.freelancer.com/projects/google-sheets/Rumus-Gaji-Harian-Freelancer
-2026-11-19T17:23Z run poll fresh=2 kept=1 scored=1 unscored=0 alerts=1 sent=1 dropped: hourly below floor=1
-2026-11-19T17:28Z score 2 - freelancer:40826442 | Hỗ trợ tìm việc lập trình web -- 2 | https://www.freelancer.com/projects/web-development/web-40826442
-2026-11-19T17:28Z run poll fresh=5 kept=1 scored=1 unscored=0 alerts=0 sent=0 dropped: no stack keyword=2, block keyword=1, hourly below floor=1
 2026-11-19T17:30Z run poll fresh=0 kept=0 scored=0 unscored=0 alerts=0 sent=0
 2026-11-19T17:36Z run poll fresh=6 kept=0 scored=0 unscored=0 alerts=0 sent=0 dropped: no stack keyword=3, block keyword=2, too many bids=1
 2026-11-19T17:36Z score 1 - freelancer:40826452 | KYC App Testers Across 11 Countries | https://www.freelancer.com/projects/mobile-app-testing/KYC-App-Testers-Across-Countries
@@ -19998,3 +19988,13 @@
 2026-12-21T01:40Z drop freelancer:40876968 block keyword: pcb | Senior Electronics Engineer – Circuit Design, PCB Development & Hardware Enginee
 2026-12-21T01:46Z run scored scores=0 known=0 unknown=0 candidates=0
 2026-12-21T01:56Z run scored scores=0 known=0 unknown=0 candidates=0
+2026-12-21T02:00Z run poll agy=alive queued=0 fallback=0/0 waiting=0 fresh=10 kept=0 night=0 held=0 boards=0 scored=0 unscored=0 alerts=0 sent=0 dropped: block keyword=4, not in Freelancer stack=3, too many bids=2, risk=1 by source: freelancer[block keyword=4, not in Freelancer stack=3, too many bids=2] remoteok[risk=1]
+2026-12-21T02:00Z drop freelancer:40876985 block keyword: video editing | Premium Documentary Video Editor Needed
+2026-12-21T02:00Z drop freelancer:40876328 too many bids | WhatsApp Setup - WhatsApp Integration Expert Needed – Kommo CRM, Meta Business A
+2026-12-21T02:00Z drop freelancer:40876982 too many bids | Screen Detection Automation Integration
+2026-12-21T02:00Z drop freelancer:40876979 block keyword: verification | Fix Registration and Add OTP Verification
+2026-12-21T02:00Z drop freelancer:40876981 block keyword: autocad | Salon Remodel Plans for Permits
+2026-12-21T02:00Z drop freelancer:40876973 not in Freelancer stack | US English Word Document Proofreading
+2026-12-21T02:00Z drop freelancer:40876976 not in Freelancer stack | Microsoft FinOps and Manufacturing Implementation Plan Refinement
+2026-12-21T02:00Z drop freelancer:40876975 block keyword: logo design | Modern Logo Design with Symbol
+2026-12-21T02:00Z drop freelancer:40876974 not in Freelancer stack | Azure Files Storage Configuration & Migration Specialist Needed
