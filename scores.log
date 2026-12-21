@@ -1,12 +1,3 @@
-2026-11-21T04:30Z run poll fresh=10 kept=0 night=0 scored=0 unscored=0 alerts=0 sent=0 dropped: no stack keyword=7, block keyword=1, hourly below floor=1, location=1
-2026-11-21T04:45Z run poll fresh=11 kept=0 night=0 scored=0 unscored=0 alerts=0 sent=0 dropped: block keyword=4, no stack keyword=3, too many bids=2, hourly below floor=1, client=1
-2026-11-21T05:00Z run poll fresh=7 kept=0 night=0 scored=0 unscored=0 alerts=0 sent=0 dropped: block keyword=3, no stack keyword=1, hourly below floor=1, too many bids=1, location=1
-2026-11-21T05:15Z run poll fresh=8 kept=0 night=0 scored=0 unscored=0 alerts=0 sent=0 dropped: no stack keyword=5, block keyword=2, location=1
-2026-11-21T05:30Z run poll fresh=4 kept=1 night=0 scored=0 unscored=0 alerts=0 sent=0 dropped: no stack keyword=2, budget below floor=1
-2026-11-21T05:45Z run poll fresh=8 kept=1 night=0 scored=0 unscored=0 alerts=0 sent=0 dropped: client=3, no stack keyword=3, block keyword=1
-2026-11-21T06:00Z run poll fresh=6 kept=0 night=0 scored=0 unscored=0 alerts=0 sent=0 dropped: block keyword=2, too many bids=1, no stack keyword=1, client=1, location=1
-2026-11-21T06:15Z run poll fresh=6 kept=0 night=0 scored=0 unscored=0 alerts=0 sent=0 dropped: budget below floor=1, block keyword=1, no stack keyword=1, client=1, hourly below floor=1, location=1
-2026-11-21T06:30Z run poll fresh=9 kept=0 night=0 scored=0 unscored=0 alerts=0 sent=0 dropped: no stack keyword=5, too many bids=1, hourly below floor=1, client=1, block keyword=1
 2026-11-21T06:45Z run poll fresh=75 kept=0 night=0 scored=0 unscored=0 alerts=0 sent=0 dropped: location=33, block keyword=30, no stack keyword=10, full-time only=1, risk=1
 2026-11-21T06:54Z run poll fresh=2 kept=0 night=0 scored=0 unscored=0 alerts=0 sent=0 dropped: no stack keyword=1, block keyword=1
 2026-11-21T07:00Z run poll fresh=5 kept=0 night=0 scored=0 unscored=0 alerts=0 sent=0 dropped: no stack keyword=2, location=2, client=1
@@ -19998,3 +19989,12 @@
 2026-12-21T15:20Z drop freelancer:40877877 block keyword: virtual assistant | Virtual Assistant for Email Scheduling -- 8
 2026-12-21T15:20Z drop freelancer:40877873 too many bids | Live Travel Booking Website Integration
 2026-12-21T15:26Z run scored scores=0 known=0 unknown=0 candidates=0
+2026-12-21T15:36Z run collect agy=alive queued=1 fallback=0/0 waiting=1 fresh=9 kept=1 night=0 held=0 boards=0 scored=0 unscored=0 alerts=0 sent=0 dropped: block keyword=4, not in Freelancer stack=2, hourly below floor=1, too many bids=1 by source: freelancer[block keyword=4, not in Freelancer stack=2, hourly below floor=1, too many bids=1]
+2026-12-21T15:36Z drop freelancer:40877885 hourly below floor | Senior ASP.NET MVC Developer Available
+2026-12-21T15:36Z drop freelancer:40877881 too many bids | Organize Accounts and Monthly Reports
+2026-12-21T15:36Z drop freelancer:40877880 block keyword: sales | IT Job Acquisition Cold Caller
+2026-12-21T15:36Z drop freelancer:40877889 not in Freelancer stack | Excavator Control System Development
+2026-12-21T15:36Z drop freelancer:40877892 block keyword: video editing | Short-Form Video Editor Needed for Fitness Brand – 35 Locations
+2026-12-21T15:36Z drop freelancer:40877891 block keyword: video editing | Clean Instagram Photo & Video Editing -- 2
+2026-12-21T15:36Z drop freelancer:40877886 not in Freelancer stack | Full-Service Airbnb Property Manager
+2026-12-21T15:36Z drop freelancer:40877884 block keyword: verification | Bangun Toko Fashion Online
