@@ -1,7 +1,3 @@
-2026-11-19T19:19Z run poll fresh=3 kept=1 scored=1 unscored=0 alerts=0 sent=0 dropped: block keyword=1, no stack keyword=1
-2026-11-19T19:30Z score 7 4h freelancer:40826586 | n8n Telegram AI Chatbot Build | https://www.freelancer.com/projects/n8n/Telegram-Chatbot-Build
-2026-11-19T19:30Z score 1 - freelancer:40826587 | Recruit 20 Guaranteed Affiliates Fast | https://www.freelancer.com/projects/affiliate-marketing/Recruit-Guaranteed-Affiliates-Fast
-2026-11-19T19:30Z score 1 - freelancer:40825623 | Collect Indonesian Traditional Alcohol Samples | https://www.freelancer.com/projects/photography/Collect-Indonesian-Traditional-Alcohol
 2026-11-19T19:30Z run poll fresh=7 kept=3 scored=3 unscored=0 alerts=1 sent=1 dropped: no stack keyword=2, budget below floor=1, block keyword=1
 2026-11-19T19:31Z score 2 - freelancer:40826588 | Build Fitness Test Module Fast | https://www.freelancer.com/projects/nextjs/Build-Fitness-Test-Module-Fast
 2026-11-19T19:31Z run poll fresh=1 kept=1 scored=1 unscored=0 alerts=0 sent=0
@@ -19998,3 +19994,7 @@
 2026-12-21T04:00Z drop freelancer:40877065 not in Freelancer stack | Freelance Apparel Production Merchandiser & Quality Inspector – Delhi NCR, India
 2026-12-21T04:08Z run scored scores=0 known=0 unknown=0 candidates=0
 2026-12-21T04:18Z run scored scores=0 known=0 unknown=0 candidates=0
+2026-12-21T04:20Z run poll agy=alive queued=0 fallback=0/0 waiting=0 fresh=3 kept=0 night=0 held=0 boards=0 scored=0 unscored=0 alerts=0 sent=0 dropped: block keyword=2, not in Freelancer stack=1 by source: freelancer[block keyword=2, not in Freelancer stack=1]
+2026-12-21T04:20Z drop freelancer:40877071 block keyword: on-site | UiTM On-Site Identity Verification
+2026-12-21T04:20Z drop freelancer:40877080 block keyword: video editing | YouTube Video Editor for Cycling Content
+2026-12-21T04:20Z drop freelancer:40877075 not in Freelancer stack | Buat CV Admin Toko
