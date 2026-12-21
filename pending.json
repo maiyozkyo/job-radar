@@ -1,5 +1,56 @@
 {
  "note": "Freelancer jobs waiting for the agy first-pass score. Job data only.",
  "agyAliveAt": 1797835322,
- "jobs": []
+ "jobs": [
+  {
+   "job": {
+    "url": "https://www.freelancer.com/projects/research/Find-Verified-Remote-Jobs",
+    "title": "Find 3 Verified Remote Jobs",
+    "description": "I'm looking for a freelancer to research and identify 3 legitimate job opportunities that match my requirements.\n\nRequirements:\n\nFully remote, work-from-home positions.\nNo previous experience required.\nOpen to applicants living in Malaysia.\nJobs can be offered by companies worldwide.\nProvide direct links to individual job application pages, not general job-search pages.\nAll 3 vacancies must be open for applications when verified.\nExclude commission-only jobs, scams and unpaid opportunities.\n\nDeliverables: For each job, provide:\n\nJob title and company\nDirect application link\nSalary or compensation, if advertised\nWorking hours, if available\nRequired qualifications\nConfirmation that Malaysian applicants are eligible\nDate the listing was checked\n\nI will review the 3 opportunities against these requirements before approving the completed work.\n\nPlease quote your total price for delivering 3 verified job opportunities.",
+    "budgetType": "fixed",
+    "budgetMinUsd": 10,
+    "budgetMaxUsd": 30,
+    "bidCount": 7,
+    "location": null,
+    "employmentType": null,
+    "postedAt": 1797835923,
+    "tags": [
+     "Data Entry",
+     "Research",
+     "Web Search",
+     "Recruitment",
+     "Internet Research",
+     "Data Collection"
+    ],
+    "source": "freelancer",
+    "id": "40877301",
+    "avgBid": 14.428571428571429,
+    "avgBidUsd": 14.43,
+    "escrow": false,
+    "upgrades": {
+     "pfOnly": false,
+     "qualified": false,
+     "nda": false,
+     "sealed": false,
+     "nonpublic": false,
+     "featured": false,
+     "recruiter": false,
+     "hireme": false
+    },
+    "currency": null,
+    "client": {
+     "paymentVerified": true,
+     "depositMade": false,
+     "identityVerified": false,
+     "registeredAt": 1776945600,
+     "reviews": 0,
+     "rating": 0,
+     "completed": 0,
+     "country": "Malaysia"
+    },
+    "key": "freelancer:40877301"
+   },
+   "queuedAt": 1797836057
+  }
+ ]
 }
