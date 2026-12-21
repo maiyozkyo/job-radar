@@ -1,11 +1,3 @@
-2026-11-19T18:08Z run poll fresh=1 kept=1 scored=1 unscored=0 alerts=0 sent=0
-2026-11-19T18:15Z score 1 - freelancer:40826493 | PLC Program Transfer | https://www.freelancer.com/projects/plc/PLC-Program-Transfer-40826493
-2026-11-19T18:15Z run poll fresh=5 kept=2 scored=1 unscored=0 alerts=0 sent=0 dropped: no stack keyword=2, block keyword=1
-2026-11-19T18:15Z score 7 28h freelancer:40234941 | Manager User Management Dashboard - 16/02/2026 09:39 EST | https://www.freelancer.com/projects/angular/Manager-User-Management-Dashboard-EST-40234941
-2026-11-19T18:15Z score 7 28h freelancer:40234781 | Manager User Management Dashboard - 16/02/2026 08:21 EST | https://www.freelancer.com/projects/angular/Manager-User-Management-Dashboard-EST
-2026-11-19T18:15Z score 7 28h freelancer:40234775 | Manager User Management Dashboard -- 2 | https://www.freelancer.com/projects/web-development/Manager-User-Management-Dashboard
-2026-11-19T18:15Z score 7 28h freelancer:40234300 | Manager User Management Dashboard | https://www.freelancer.com/projects/angular/Manager-User-Management-Dashboard
-2026-11-19T18:15Z score 7 28h freelancer:40237237 | Manager User Management Dashboard - 17/02/2026 05:42 EST | https://www.freelancer.com/projects/angular/Manager-User-Management-Dashboard-EST-40237237
 2026-11-19T18:15Z run poll fresh=5 kept=5 scored=5 unscored=0 alerts=5 sent=5
 2026-11-19T18:17Z run poll fresh=1 kept=0 scored=0 unscored=0 alerts=0 sent=0 dropped: no stack keyword=1
 2026-11-19T18:27Z score 3 - freelancer:40826511 | Migrate Sheets to Monday.com Automation | https://www.freelancer.com/projects/monday-com/Migrate-Sheets-Monday-com-Automation
@@ -19998,3 +19990,11 @@
 2026-12-21T02:40Z drop freelancer:40877000 not in Freelancer stack | Redesign Fact Sheet for Readability
 2026-12-21T02:48Z run scored scores=0 known=0 unknown=0 candidates=0
 2026-12-21T02:58Z run scored scores=0 known=0 unknown=0 candidates=0
+2026-12-21T03:01Z run poll agy=alive queued=0 fallback=0/0 waiting=0 fresh=8 kept=0 night=0 held=0 boards=0 scored=0 unscored=0 alerts=0 sent=0 dropped: block keyword=8 by source: freelancer[block keyword=7] remoteok[block keyword=1]
+2026-12-21T03:01Z drop freelancer:40877026 block keyword: meta ads | Meta Ads Growth Expert Needed
+2026-12-21T03:01Z drop freelancer:40877020 block keyword: data annotation | Data Entry Specialist for Ongoing Data Entry Projects
+2026-12-21T03:01Z drop freelancer:40877018 block keyword: video editing | Educational Painting Script for Homeowners
+2026-12-21T03:01Z drop freelancer:40877028 block keyword: squarespace | Luxury Squarespace Website Refresh
+2026-12-21T03:01Z drop freelancer:40877027 block keyword: video editing | YouTube Video Creation
+2026-12-21T03:01Z drop freelancer:40877024 block keyword: autocad | Building Permit Specialist Needed
+2026-12-21T03:01Z drop freelancer:40877016 block keyword: lead generation | Strategi Pemasaran Pelanggan Baru
