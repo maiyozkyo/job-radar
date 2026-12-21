@@ -1,9 +1,3 @@
-2026-11-19T16:45Z score 2 - freelancer:40826387 | Indeed-Integrated Job Search Application | https://www.freelancer.com/projects/app-development/Indeed-Integrated-Job-Search-Application
-2026-11-19T16:45Z run poll fresh=8 kept=2 scored=2 unscored=0 alerts=1 sent=1 dropped: block keyword=2, budget below floor=2, no stack keyword=1, too many bids=1
-2026-11-19T16:45Z run poll fresh=1 kept=0 scored=0 unscored=0 alerts=0 sent=0 dropped: block keyword=1
-2026-11-19T16:47Z run poll fresh=3 kept=0 scored=0 unscored=0 alerts=0 sent=0 dropped: block keyword=1, too many bids=1, no stack keyword=1
-2026-11-19T16:48Z score 4 - freelancer:40826379 | Kite Connect API program to automate trading | https://www.freelancer.com/projects/api-developmet/Kite-Connect-API-program-automate
-2026-11-19T16:48Z run poll fresh=2 kept=1 scored=1 unscored=0 alerts=0 sent=0 dropped: block keyword=1
 2026-11-19T16:49Z score 7 3h freelancer:40826393 | Format School Worksheet in Word | https://www.freelancer.com/projects/microsoft-word/Format-School-Worksheet-Word
 2026-11-19T16:49Z run poll fresh=1 kept=1 scored=1 unscored=0 alerts=1 sent=1
 2026-11-19T16:56Z run poll fresh=5 kept=0 scored=0 unscored=0 alerts=0 sent=0 dropped: block keyword=2, too many bids=1, no stack keyword=1, budget below floor=1
@@ -19998,3 +19992,9 @@
 2026-12-21T01:09Z drop freelancer:40876925 not in Freelancer stack | Viral Funny Stickman Shorts
 2026-12-21T01:14Z run scored scores=0 known=0 unknown=0 candidates=0
 2026-12-21T01:15Z run digest pending=1 claude error, kept for next digest
+2026-12-21T01:20Z run poll agy=alive queued=0 fallback=0/0 waiting=0 fresh=26 kept=0 night=0 held=0 boards=0 scored=0 unscored=0 alerts=0 sent=0 dropped: location=15, not in Freelancer stack=4, no stack keyword=4, block keyword=3 by source: freelancer[not in Freelancer stack=4, block keyword=1] remoteok[location=1] himalayas[location=14, no stack keyword=4, block keyword=2]
+2026-12-21T01:20Z drop freelancer:40876944 not in Freelancer stack | Confidential Personal Data Removal Consultation -- 3
+2026-12-21T01:20Z drop freelancer:40876952 not in Freelancer stack | Realistic Cat Photo Integration for Christmas Card
+2026-12-21T01:20Z drop freelancer:40876953 not in Freelancer stack | Proofread and Format My Memoir
+2026-12-21T01:20Z drop freelancer:40876926 block keyword: sales | Annual GSTR-1 Sales Reconciliation
+2026-12-21T01:20Z drop freelancer:40876938 not in Freelancer stack | Photo Hair and Color Edit
