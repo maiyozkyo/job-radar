@@ -4,30 +4,30 @@
  "jobs": [
   {
    "job": {
-    "url": "https://www.freelancer.com/projects/php/Need-Fresh-Scraped-Data-Provider",
-    "title": "Need Fresh Scraped B2B Data Provider -- 2",
-    "description": "Here’s a clear Freelancer post focused on buying fresh scraped data, not hiring someone to build a scraper:\n\nLooking for B2B Data Provider — Payment Only for New Records\n\nI am looking for an experienced data provider / web scraping professional who can supply fresh, high-quality B2B business data.\n\nImportant: I am NOT looking for someone to build a scraper or scraping software. I am looking to purchase the already scraped and cleaned data from you.\n\nCurrent Database\n\nI already have approximately 4.7 million records.\n\nBecause of this, I will pay only for genuinely new records that are not already present in my database.\n\nPayment\n\n$1,000 per 1 million new records\n\nPayment is based on the number of unique, usable records delivered after deduplication against my existing 4.7M database.\n\nRequirements\n\n* B2B/company data\n* Fresh records only\n* Must come from legitimate/publicly available sources\n* Good data quality and accuracy\n* No excessive duplicates\n* Data should be properly structured\n* Source transparency is required\n* You should be able to consistently provide large volumes of data\n\nData Fields\n\nDepending on the source/category, records may include:\n\n* Company name\n* Website\n* Business email\n* Phone number\n* Address\n* Postal code\n* City\n* Industry/category\n* Other available business information\n\nHow It Works\n\n1. You provide a sample of your data.\n2. I compare it against my existing 4.7M records.\n3. We determine the percentage/volume of genuinely new records.\n4. Payment is made based on new usable records, not total records submitted.\n\nFor example:\n\n1,000,000 records submitted → 750,000 are genuinely new → payment is based on 750,000 new records.\n\nLooking For\n\nI am interested in long-term suppliers who can consistently deliver millions of new B2B records.\n\nPlease include in your proposal:\n\n* What country/countries you can provide\n* Approximate number of records you can deliver\n* Available data fields\n* Data sources\n* How frequently you can provide fresh data\n* A small sample for evaluation\n\nIf you already have large datasets available, mention the approximate volume and coverage in your proposal.",
+    "url": "https://www.freelancer.com/projects/automation/Eurotherm-PAC-SCADA-Automation",
+    "title": "Eurotherm PAC SCADA Automation Development",
+    "description": "We are looking for an experienced Industrial Automation Developer / Company for the development of a complete automation system based on a Eurotherm PAC Controller.\n\nWe require complete PLC programming, control logic development, SCADA software development and integration with the Eurotherm PAC Controller.\n\nScope of Development:\n\n1. Eurotherm PAC Controller configuration and programming.\n2. Complete PLC logic development.\n3. Digital and Analog I/O configuration.\n4. PID control and process logic development.\n5. Industrial SCADA software development.\n6. Communication integration between Eurotherm PAC Controller and SCADA.\n7. Real-time parameter monitoring and control.\n8. HMI graphics, alarm management and historical data logging.\n9. Complete system integration, testing and commissioning.\n\nExpected Deliverables:\n\n- Complete working PLC/PAC program.\n- Fully developed SCADA application.\n- PLC and SCADA source files.\n- Communication configuration and tag mapping.\n- Technical documentation.\n- Complete testing and commissioning.\n\nWe are interested in working with a developer who has practical experience in Eurotherm PAC Controllers, PLC programming and industrial SCADA development.\n\nKindly share the following details:\n\n1. Your experience in Eurotherm PAC Controller development.\n2. Similar projects completed by your company.\n3. Proposed technical solution and software platform.\n4. Estimated project development cost.\n5. Project completion timeline.\n6. Availability for online and on-site commissioning.\n\nPlease share your technical proposal and commercial quotation for this project.",
     "budgetType": "fixed",
-    "budgetMinUsd": 135.25,
-    "budgetMaxUsd": 405.75,
-    "bidCount": 0,
+    "budgetMinUsd": 135.24,
+    "budgetMaxUsd": 405.71,
+    "bidCount": 7,
     "location": null,
     "employmentType": null,
-    "postedAt": 1797831658,
+    "postedAt": 1797831936,
     "tags": [
-     "PHP",
-     "Web Scraping",
-     "Software Architecture",
-     "Data Mining",
-     "Data Scraping",
-     "Data Analysis",
-     "B2B Marketing",
-     "Data Management"
+     "PLC & SCADA",
+     "Electrical Engineering",
+     "Process Automation",
+     "Embedded Systems",
+     "Technical Documentation",
+     "Alarm Management",
+     "Automation",
+     "Panel Layout & Composition"
     ],
     "source": "freelancer",
-    "id": "40877212",
-    "avgBid": null,
-    "avgBidUsd": null,
+    "id": "40877221",
+    "avgBid": 14285.714285714286,
+    "avgBidUsd": 154.56,
     "escrow": false,
     "upgrades": {
      "pfOnly": false,
@@ -36,29 +36,29 @@
      "sealed": false,
      "nonpublic": false,
      "featured": false,
-     "recruiter": true,
+     "recruiter": false,
      "hireme": false
     },
     "currency": {
      "code": "INR",
      "sign": "₹",
-     "usdRate": 0.01082,
+     "usdRate": 0.010819,
      "min": 12500,
      "max": 37500
     },
     "client": {
      "paymentVerified": true,
-     "depositMade": true,
-     "identityVerified": true,
-     "registeredAt": 1751630400,
-     "reviews": 13,
-     "rating": 5.000000000000002,
-     "completed": 14,
+     "depositMade": false,
+     "identityVerified": false,
+     "registeredAt": 1541332800,
+     "reviews": 0,
+     "rating": 0,
+     "completed": 0,
      "country": "India"
     },
-    "key": "freelancer:40877212"
+    "key": "freelancer:40877221"
    },
-   "queuedAt": 1797831647
+   "queuedAt": 1797832844
   }
  ]
 }
