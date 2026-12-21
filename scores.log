@@ -1,12 +1,3 @@
-2026-11-20T20:15Z run poll quiet fresh=17 kept=0 night=7 scored=0 unscored=0 alerts=0 sent=0 dropped: location=7, no stack keyword=6, client=2, block keyword=2
-2026-11-20T20:27Z score 3 - himalayas:https://himalayas.app/companies/transperfect/jobs/freelance-linguist-english-into-vietnamese-patent-linguists | TransPerfect: Freelance Linguist | English into VIetnamese | Patent Linguists | https://himalayas.app/companies/transperfect/jobs/freelance-linguist-english-into-vietnamese-patent-linguists?utm_source=api
-2026-11-20T20:27Z score 1 - remoteok:1137844 | Netlify: Staff Software Engineer (Interfaces) | https://remoteOK.com/remote-jobs/remote-staff-software-engineer-interfaces-netlify-1137844
-2026-11-20T20:27Z score 1 - remoteok:1137839 | NIKI Digital Engineering: Engineer Software Defined Vehicle Simulation and Devel | https://remoteOK.com/remote-jobs/remote-engineer-software-defined-vehicle-simulation-and-development-niki-digital-engineering-1137839
-2026-11-20T20:27Z score 1 - remoteok:1137837 | NIKI Digital Engineering: Postdoc PhD PhD cand. Physics Computer Science | https://remoteOK.com/remote-jobs/remote-postdoc-phd-phd-cand-physics-computer-science-niki-digital-engineering-1137837
-2026-11-20T20:27Z score 1 - remoteok:1137835 | Norm: Technical Lead Norm Compliance | https://remoteOK.com/remote-jobs/remote-technical-lead-norm-compliance-norm-1137835
-2026-11-20T20:27Z run digest pending=5 alerts=0 sent=0
-2026-11-20T20:30Z run poll quiet fresh=8 kept=0 night=7 scored=0 unscored=0 alerts=0 sent=0 dropped: no stack keyword=4, block keyword=3, location=1
-2026-11-20T20:45Z run poll quiet fresh=4 kept=0 night=7 scored=0 unscored=0 alerts=0 sent=0 dropped: no stack keyword=4
 2026-11-20T20:49Z run poll quiet fresh=3 kept=1 night=8 scored=0 unscored=0 alerts=0 sent=0 dropped: no stack keyword=1, location=1
 2026-11-20T21:00Z run poll quiet fresh=3 kept=0 night=8 scored=0 unscored=0 alerts=0 sent=0 dropped: block keyword=2, location=1
 2026-11-20T21:15Z run poll quiet fresh=27 kept=0 night=8 scored=0 unscored=0 alerts=0 sent=0 dropped: location=13, no stack keyword=10, block keyword=3, client=1
@@ -19998,3 +19989,12 @@
 2026-12-21T13:40Z drop freelancer:40877761 block keyword: video editing | YouTube Subscriber Growth Video
 2026-12-21T13:40Z drop freelancer:40877758 block keyword: video editing | Engaging YouTube & Reel Edits
 2026-12-21T13:52Z run scored scores=0 known=0 unknown=0 candidates=0
+2026-12-21T14:00Z run poll agy=alive queued=1 fallback=0/0 waiting=1 fresh=10 kept=1 night=0 held=0 boards=0 scored=0 unscored=0 alerts=0 sent=0 dropped: block keyword=4, not in Freelancer stack=3, too many bids=1, location=1 by source: freelancer[block keyword=4, not in Freelancer stack=3, too many bids=1] remoteok[location=1]
+2026-12-21T14:00Z drop freelancer:40877777 block keyword: flutter | Build VoiceGrid Flutter Voice Rooms
+2026-12-21T14:00Z drop freelancer:40877787 block keyword: youtube | Hinglish YouTube Documentary Scriptwriter Needed
+2026-12-21T14:00Z drop freelancer:40877780 block keyword: youtube | Experienced YouTube Documentary Scriptwriter Needed – Research-Based, Storytelli
+2026-12-21T14:00Z drop freelancer:40877785 block keyword: autocad | Photorealistic 2BHK Interior Renders
+2026-12-21T14:00Z drop freelancer:40877783 not in Freelancer stack | Fashion Online Store Development
+2026-12-21T14:00Z drop freelancer:40877779 not in Freelancer stack | 3D Animator for Cinematic Animated Series
+2026-12-21T14:00Z drop freelancer:40877778 not in Freelancer stack | Florida Garage Plan Sealing
+2026-12-21T14:00Z drop freelancer:40877775 too many bids | Create Business Tracking Spreadsheets
