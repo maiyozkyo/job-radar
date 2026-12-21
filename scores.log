@@ -1,16 +1,3 @@
-2026-11-20T12:47Z run poll fresh=1 kept=1 night=0 scored=1 unscored=0 alerts=1 sent=1
-2026-11-20T12:49Z score 2 - freelancer:40827671 | Email & Chat Support Specialist | https://www.freelancer.com/projects/conflict-resolution/Email-Chat-Support-Specialist
-2026-11-20T12:49Z run poll fresh=1 kept=1 night=0 scored=1 unscored=0 alerts=0 sent=0
-2026-11-20T13:00Z score 3 - freelancer:40827691 | Secure Personal Data, No Payment | https://www.freelancer.com/projects/microsoft-office/Secure-Personal-Data-Payment
-2026-11-20T13:00Z score 1 - freelancer:40827689 | Page de vente IA performante | https://www.freelancer.com/projects/web-design/Page-vente-performante
-2026-11-20T13:00Z score 1 - freelancer:40827692 | Forgiveness & Peace Awareness Campaign | https://www.freelancer.com/projects/social-media-marketing/Forgiveness-Peace-Awareness-Campaign
-2026-11-20T13:00Z run poll fresh=9 kept=3 night=0 scored=3 unscored=0 alerts=0 sent=0 dropped: no stack keyword=4, hourly below floor=2
-2026-11-20T13:01Z run poll fresh=0 kept=0 night=0 scored=0 unscored=0 alerts=0 sent=0
-2026-11-20T13:05Z score 2 - freelancer:40827628 | Live Checkout Payment Testing | https://www.freelancer.com/projects/payment-processing/Live-Checkout-Payment-Testing
-2026-11-20T13:05Z run poll fresh=3 kept=1 night=0 scored=1 unscored=0 alerts=0 sent=0 dropped: too many bids=1, budget below floor=1
-2026-11-20T13:05Z run poll fresh=1 kept=0 night=0 scored=0 unscored=0 alerts=0 sent=0 dropped: too many bids=1
-2026-11-20T13:13Z score 1 - freelancer:40827704 | Native Spanish speaker needed for translation tasks | https://www.freelancer.com/projects/english-translation/Native-Spanish-speaker-needed-for
-2026-11-20T13:13Z score 2 - freelancer:40827705 | iOS & Android Companion Apps | https://www.freelancer.com/projects/ios/iOS-Android-Companion-Apps
 2026-11-20T13:13Z run poll fresh=24 kept=2 night=0 scored=2 unscored=0 alerts=0 sent=0 dropped: location=10, no stack keyword=7, block keyword=4, hourly below floor=1
 2026-11-20T13:13Z run poll fresh=0 kept=0 night=0 scored=0 unscored=0 alerts=0 sent=0
 2026-11-20T13:15Z run poll fresh=1 kept=0 night=0 scored=0 unscored=0 alerts=0 sent=0 dropped: block keyword=1
@@ -19998,3 +19985,16 @@
 2026-12-21T11:41Z drop freelancer:40877638 block keyword: video editing | YouTube Video Editor Needed
 2026-12-21T11:41Z drop freelancer:40877639 block keyword: video editing | YouTube Video Editor Needed -- 2
 2026-12-21T11:50Z run scored scores=0 known=0 unknown=0 candidates=0
+2026-12-21T12:00Z run poll agy=alive queued=0 fallback=0/0 waiting=0 fresh=12 kept=0 night=0 held=0 boards=0 scored=0 unscored=0 alerts=0 sent=0 dropped: block keyword=8, not in Freelancer stack=3, unknown budget=1 by source: freelancer[block keyword=8, not in Freelancer stack=3, unknown budget=1]
+2026-12-21T12:00Z drop freelancer:40877670 block keyword: video editing | Hyderabad Cloud Kitchen Content Shoot
+2026-12-21T12:00Z drop freelancer:40877673 block keyword: convert pdf | Convert PDF Tables to Excel
+2026-12-21T12:00Z drop freelancer:40877671 not in Freelancer stack | Social Media Management for Coaching
+2026-12-21T12:00Z drop freelancer:40877668 block keyword: verification | Site Verification in Hanoi, Vietnam -- 3
+2026-12-21T12:00Z drop freelancer:40877665 block keyword: verification | Site Verification in Taipei, Taiwan -- 6
+2026-12-21T12:00Z drop freelancer:40877676 block keyword: autocad | Pool Drain Code Compliance Detail
+2026-12-21T12:00Z drop freelancer:40877675 not in Freelancer stack | PHP Full-Stack Developer needed for ongoing project
+2026-12-21T12:00Z drop freelancer:40877667 not in Freelancer stack | Monthly Bookkeeping and Software Setup
+2026-12-21T12:00Z drop freelancer:40877666 block keyword: verification | Bishkek Employment Verification Site Visit
+2026-12-21T12:00Z drop freelancer:40877664 block keyword: sales | Freelance Real Estate consultant
+2026-12-21T12:00Z drop freelancer:40877658 block keyword: video editing | Luxury Hair Campaign Video Editor
+2026-12-21T12:00Z drop freelancer:40877669 unknown budget | Template WhatsApp Toko Online
