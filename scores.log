@@ -1,12 +1,3 @@
-2026-11-25T16:15Z score 2 - freelancer:40835555 | Turkish Document Sourcing for AI Training | https://www.freelancer.com/projects/ai-training-data/Turkish-Document-Sourcing-for-Training
-2026-11-25T16:15Z run poll fresh=1 kept=1 night=0 scored=1 unscored=0 alerts=0 sent=0
-2026-11-25T16:16Z run poll fresh=0 kept=0 night=0 scored=0 unscored=0 alerts=0 sent=0
-2026-11-25T16:19Z score 1 - freelancer:40835559 | Turkmen Document Sourcing for AI Training | https://www.freelancer.com/projects/ai-training-data/Turkmen-Document-Sourcing-for-Training
-2026-11-25T16:19Z run poll fresh=31 kept=1 night=0 scored=1 unscored=0 alerts=0 sent=0 dropped: location=18, block keyword=7, no stack keyword=5
-2026-11-25T16:24Z score 2 - freelancer:40835571 | Hindi Document Sourcing for AI Training | https://www.freelancer.com/projects/ai-training-data/Hindi-Document-Sourcing-for-Training
-2026-11-25T16:24Z run poll fresh=7 kept=1 night=0 scored=1 unscored=0 alerts=0 sent=0 dropped: block keyword=3, no stack keyword=2, client=1
-2026-11-25T16:26Z score 2 - freelancer:40835572 | Japanese Document Sourcing for AI Training | https://www.freelancer.com/projects/ai-training-data/Japanese-Document-Sourcing-for-Training
-2026-11-25T16:26Z run poll fresh=1 kept=1 night=0 scored=1 unscored=0 alerts=0 sent=0
 2026-11-25T16:27Z score 1 - freelancer:40835574 | Korean Document Sourcing for AI Training | https://www.freelancer.com/projects/ai-training-data/Korean-Document-Sourcing-for-Training
 2026-11-25T16:27Z run poll fresh=4 kept=1 night=0 scored=1 unscored=0 alerts=0 sent=0 dropped: no stack keyword=3
 2026-11-25T16:28Z score 1 - freelancer:40835578 | Simplified Chinese Document Sourcing for AI Training | https://www.freelancer.com/projects/ai-training-data/Simplified-Chinese-Document-Sourcing-for
@@ -19998,3 +19989,12 @@
 2026-12-22T19:00Z drop freelancer:40879650 not in Freelancer stack | West Point Spice Logo Redesign
 2026-12-22T19:00Z drop freelancer:40879644 not in Freelancer stack | Historical Fiction Copy Editing
 2026-12-22T19:20Z run digest pending=0 sent=0
+2026-12-22T19:20Z run poll quiet agy=down queued=0 fallback=0/0 waiting=0 fresh=29 kept=0 night=0 held=0 boards=0 scored=0 unscored=0 alerts=0 sent=0 dropped: location=16, block keyword=7, not in Freelancer stack=3, no stack keyword=2, too many bids=1 by source: freelancer[block keyword=4, not in Freelancer stack=3, too many bids=1] remoteok[location=1] himalayas[location=15, block keyword=3, no stack keyword=2]
+2026-12-22T19:20Z drop freelancer:40879680 block keyword: commission | Commission Sales for Contractor Websites 2
+2026-12-22T19:20Z drop freelancer:40879672 block keyword: sales | Comercial autónomo a comisión (20 % recurrente) - servicios digitales
+2026-12-22T19:20Z drop freelancer:40879669 not in Freelancer stack | USA Recruiter-Candidate Agreement
+2026-12-22T19:20Z drop freelancer:40879682 not in Freelancer stack | Family Caricature Creation
+2026-12-22T19:20Z drop freelancer:40879664 not in Freelancer stack | Bespoke Bronze Memorial Sculpture
+2026-12-22T19:20Z drop freelancer:40879671 too many bids | Improve Existing Project
+2026-12-22T19:20Z drop freelancer:40879685 block keyword: lead generation | Drive Organic B2B Leads India for School ERP software
+2026-12-22T19:20Z drop freelancer:40879678 block keyword: sales | SDR B2B Freelance – Captación de clientes para empresa tecnológica española
