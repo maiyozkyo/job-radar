@@ -1,7 +1,3 @@
-2026-11-25T14:53Z score 1 - freelancer:40835419 | Macedonian Document Sourcing for AI Training | https://www.freelancer.com/projects/ai-hw-sw/Macedonian-Document-Sourcing-for
-2026-11-25T14:53Z run poll fresh=2 kept=1 night=0 scored=1 unscored=0 alerts=0 sent=0 dropped: too many bids=1
-2026-11-25T14:55Z score 2 - freelancer:40835421 | Malay Document Sourcing for AI Training | https://www.freelancer.com/projects/malay-translator/Malay-Document-Sourcing-for-Training
-2026-11-25T14:55Z score 5 - freelancer:40835423 | Nhập và định dạng Excel | https://www.freelancer.com/projects/google-sheets/Excel-40835423
 2026-11-25T14:55Z run poll fresh=4 kept=2 night=0 scored=2 unscored=0 alerts=0 sent=0 dropped: hourly below floor=1, no stack keyword=1
 2026-11-25T14:57Z score 1 - freelancer:40835427 | Manx Document Sourcing for AI Training | https://www.freelancer.com/projects/ai-hw-sw/Manx-Document-Sourcing-for-Training
 2026-11-25T14:57Z run poll fresh=1 kept=1 night=0 scored=1 unscored=0 alerts=0 sent=0
@@ -19998,3 +19994,7 @@
 2026-12-22T17:57Z drop freelancer:40879597 block keyword: lead generation | Real Estate Call Handling Assistant
 2026-12-22T17:57Z drop freelancer:40879594 block keyword: video editing | JioHotstar IPL Account Setup
 2026-12-22T17:57Z drop freelancer:40879582 block keyword: sales | CO2 Air Pistol Sales Website
+2026-12-22T18:01Z run poll quiet agy=down queued=0 fallback=0/0 waiting=0 fresh=3 kept=0 night=0 held=0 boards=0 scored=0 unscored=0 alerts=0 sent=0 errors=hn: The operation was aborted due to timeout dropped: not in Freelancer stack=2, too many bids=1 by source: freelancer[not in Freelancer stack=2, too many bids=1]
+2026-12-22T18:01Z drop freelancer:40879598 too many bids | Agent IA Claude sur mesure
+2026-12-22T18:01Z drop freelancer:40879601 not in Freelancer stack | Real-Time Communication System Development
+2026-12-22T18:01Z drop freelancer:40879599 not in Freelancer stack | Collect Sortlist Reviews for LatAIm
