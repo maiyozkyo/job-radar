@@ -1,6 +1,3 @@
-2026-11-25T15:45Z run poll fresh=6 kept=0 night=0 scored=0 unscored=0 alerts=0 sent=0 dropped: no stack keyword=3, too many bids=2, block keyword=1
-2026-11-25T15:50Z score 2 - freelancer:40835503 | Website Dashboard Page Addition | https://www.freelancer.com/projects/web-development/Website-Dashboard-Page-Addition
-2026-11-25T15:50Z run poll fresh=3 kept=1 night=0 scored=1 unscored=0 alerts=0 sent=0 dropped: too many bids=1, client=1
 2026-11-25T15:54Z score 1 - freelancer:40835509 | Real-World Human Activity Videos from Latin America for AI Training (Existing or | https://www.freelancer.com/projects/videography/Real-World-Human-Activity-Videos-40835509
 2026-11-25T15:54Z score 1 - freelancer:40835508 | Real-World Human Activity Videos from the Philippines for AI Training (Existing  | https://www.freelancer.com/projects/videography/Real-World-Human-Activity-Videos-40835508
 2026-11-25T15:54Z score 1 - freelancer:40835507 | Real-World Human Activity Videos from India for AI Training (Existing Footage or | https://www.freelancer.com/projects/videography/Real-World-Human-Activity-Videos
@@ -19998,3 +19995,6 @@
 2026-12-22T18:40Z drop freelancer:40879631 not in Freelancer stack | Canva Children’s Book PDF Layout
 2026-12-22T18:41Z score 1 - freelancer:40879640 | Native-level Tagalog listener — pronunciation check for short Bible films (secon | https://www.freelancer.com/projects/proofreading/Native-level-Tagalog-listener
 2026-12-22T18:41Z run collect quiet agy=down queued=0 fallback=0/0 waiting=0 fresh=1 kept=1 night=0 held=0 boards=0 scored=1 unscored=0 alerts=0 sent=0
+2026-12-22T18:46Z run collect quiet agy=down queued=0 fallback=0/0 waiting=0 fresh=2 kept=0 night=0 held=0 boards=0 scored=0 unscored=0 alerts=0 sent=0 dropped: too many bids=1, block keyword=1 by source: freelancer[too many bids=1, block keyword=1]
+2026-12-22T18:46Z drop freelancer:40879645 too many bids | PowerApps QR Delivery Tracking Integration -- 2
+2026-12-22T18:46Z drop freelancer:40879643 block keyword: video editing | Animate Black-and-White Storyboard Scenes
