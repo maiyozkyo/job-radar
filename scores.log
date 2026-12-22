@@ -1,17 +1,3 @@
-2026-11-25T01:15Z run digest pending=0 sent=0
-2026-11-25T01:16Z run poll fresh=3 kept=0 night=0 scored=0 unscored=0 alerts=0 sent=0 dropped: no stack keyword=2, budget below floor=1
-2026-11-25T01:25Z run poll fresh=26 kept=0 night=0 scored=0 unscored=0 alerts=0 sent=0 dropped: no stack keyword=13, location=6, too many bids=3, block keyword=3, hourly below floor=1
-2026-11-25T01:30Z run poll fresh=2 kept=0 night=0 scored=0 unscored=0 alerts=0 sent=0 dropped: no stack keyword=1, block keyword=1
-2026-11-25T01:45Z run poll fresh=2 kept=0 night=0 scored=0 unscored=0 alerts=0 sent=0 dropped: no stack keyword=1, block keyword=1
-2026-11-25T02:00Z score 4 - vlance:94920 | Tuyển Freelancer Viết Content Và Thiết Kế Hình Ảnh Cho Fanpage Bán Hàng | https://www.vlance.vn/viec-freelance/content-18
-2026-11-25T02:00Z score 1 - vlance:94919 | Completing KYC on Claude using Vietnamese documents | https://www.vlance.vn/viec-freelance/completing-kyc-on-claude-using-vietnamese-documents
-2026-11-25T02:00Z score 1 - vlance:94918 | Thiết kế giao diện web bằng figma | https://www.vlance.vn/viec-freelance/thiet-ke-giao-dien-web-bang-figma-1
-2026-11-25T02:00Z score 1 - vlance:94914 | Quay video và edit | https://www.vlance.vn/viec-freelance/quay-video-va-edit
-2026-11-25T02:00Z run poll fresh=7 kept=4 night=0 scored=4 unscored=0 alerts=0 sent=0 dropped: block keyword=1, too many bids=1, no stack keyword=1
-2026-11-25T02:15Z score 6 - vlance:94915 | TUYỂN CỘNG TÁC VIÊN VIẾT TIN TỨC, BÀI VIẾT BÁO CHÍ VÀ TẠP CHÍ | https://www.vlance.vn/viec-freelance/viet-bao-tap-chi-6
-2026-11-25T02:15Z run poll fresh=9 kept=1 night=0 scored=1 unscored=0 alerts=1 sent=1 dropped: no stack keyword=5, client=1, too many bids=1, hourly below floor=1
-2026-11-25T02:30Z run poll fresh=1 kept=0 night=0 scored=0 unscored=0 alerts=0 sent=0 dropped: no stack keyword=1
-2026-11-25T02:33Z score 1 - freelancer:40834304 | African-Styled Kurta/Sherwani Design | https://www.freelancer.com/projects/textile-design/African-Styled-Kurta-Sherwani-Design
 2026-11-25T02:33Z run poll fresh=1 kept=1 night=0 scored=1 unscored=0 alerts=0 sent=0
 2026-11-25T02:45Z run poll fresh=5 kept=0 night=0 scored=0 unscored=0 alerts=0 sent=0 dropped: no stack keyword=3, block keyword=2
 2026-11-25T03:00Z run poll fresh=5 kept=0 night=0 scored=0 unscored=0 alerts=0 sent=0 errors=wwr: The operation was aborted due to timeout dropped: no stack keyword=4, block keyword=1
@@ -19998,3 +19984,17 @@
 2026-12-22T13:40Z drop freelancer:40879246 block keyword: autocad | Warehouse Door Installation Plan
 2026-12-22T13:40Z drop freelancer:40879241 not in Freelancer stack | Minimalist Logo Label Design
 2026-12-22T13:40Z drop freelancer:40879237 not in Freelancer stack | Source and Forward Four US Blackberry Bare-Root Plants to England
+2026-12-22T14:00Z score 1 - freelancer:40879281 | Measure height, weight & body composition of 50–200 adults + take photos in our  | https://www.freelancer.com/projects/data-collection/Measure-height-weight-body-composition
+2026-12-22T14:00Z run collect agy=down queued=0 fallback=0/0 waiting=0 fresh=13 kept=1 night=0 held=0 boards=0 scored=1 unscored=0 alerts=0 sent=0 dropped: not in Freelancer stack=6, block keyword=4, too many bids=1, client=1 by source: freelancer[not in Freelancer stack=6, block keyword=4, too many bids=1, client=1]
+2026-12-22T14:00Z drop freelancer:40879259 block keyword: social media manager | Social media manager and Meta ads for a new family organiser app
+2026-12-22T14:00Z drop freelancer:40879257 too many bids | Python & Machine Learning Developer Needed – Build Complete Prompt Injection Det
+2026-12-22T14:00Z drop freelancer:40879268 block keyword: video editing | Eight Personalized AI Videos
+2026-12-22T14:00Z drop freelancer:40879253 block keyword: commission | B2B Lead Generation & Sales Partner for Gangajal - Paid Trial + Commission
+2026-12-22T14:00Z drop freelancer:40879255 not in Freelancer stack | Custom Spice Brand Website Development
+2026-12-22T14:00Z drop freelancer:40879270 not in Freelancer stack | Writing Task
+2026-12-22T14:00Z drop freelancer:40879273 block keyword: logo design | Minimalist Brand Logo Design
+2026-12-22T14:00Z drop freelancer:40879282 not in Freelancer stack | Animated Film Scriptwriting Project
+2026-12-22T14:00Z drop freelancer:40879277 not in Freelancer stack | COMSOL Battery Charging Analysis
+2026-12-22T14:00Z drop freelancer:40879272 not in Freelancer stack | Professional Website Design
+2026-12-22T14:00Z drop freelancer:40879269 client: payment not verified | Remote Job Application Assistant Needed
+2026-12-22T14:00Z drop freelancer:40879265 not in Freelancer stack | Industrial HVAC System Design
