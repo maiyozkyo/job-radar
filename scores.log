@@ -1,8 +1,3 @@
-2026-11-23T07:41Z run poll fresh=8 kept=1 night=0 scored=1 unscored=0 alerts=0 sent=0 dropped: no stack keyword=4, location=3
-2026-11-23T07:45Z run poll fresh=2 kept=0 night=0 scored=0 unscored=0 alerts=0 sent=0 dropped: client=2
-2026-11-23T07:52Z score 2 - freelancer:40831412 | Remove 82 Negative Google Reviews | https://www.freelancer.com/projects/customer-service/Remove-Negative-Google-Reviews-40831412
-2026-11-23T07:52Z run poll fresh=7 kept=1 night=0 scored=1 unscored=0 alerts=0 sent=0 dropped: block keyword=3, budget below floor=1, client=1, no stack keyword=1
-2026-11-23T08:00Z score 4 - freelancer:40831418 | Indian Export Records Retrieval | https://www.freelancer.com/projects/data-extraction/Indian-Export-Records-Retrieval
 2026-11-23T08:00Z run poll fresh=4 kept=1 night=0 scored=1 unscored=0 alerts=0 sent=0 dropped: too many bids=1, client=1, no stack keyword=1
 2026-11-23T08:00Z run poll fresh=1 kept=0 night=0 scored=0 unscored=0 alerts=0 sent=0 dropped: no stack keyword=1
 2026-11-23T08:01Z score 1 - freelancer:40831421 | Refine My Afrobeat Track | https://www.freelancer.com/projects/audio-editing/Refine-Afrobeat-Track
@@ -19998,3 +19993,8 @@
 2026-12-22T03:49Z drop freelancer:40878507 block keyword: mobile app | Bilingual Condo Management Mobile App
 2026-12-22T03:49Z drop freelancer:40878504 block keyword: video editing | iBaen Creative Social Media Templates
 2026-12-22T03:49Z drop freelancer:40878505 block keyword: sales | Find Qualified Business Leads
+2026-12-22T04:00Z run poll agy=down queued=0 fallback=0/0 waiting=0 fresh=5 kept=0 night=0 held=0 boards=0 scored=0 unscored=0 alerts=0 sent=0 dropped: block keyword=3, not in Freelancer stack=1, client=1 by source: freelancer[block keyword=2, not in Freelancer stack=1, client=1] remoteok[block keyword=1]
+2026-12-22T04:00Z drop freelancer:40878512 block keyword: verification | AI Training Partner based in North America - Long-Term Collaboration
+2026-12-22T04:00Z drop freelancer:40878510 block keyword: data annotation | Accurate Multi-Format Data Entry
+2026-12-22T04:00Z drop freelancer:40878520 not in Freelancer stack | Complete Business Website Development
+2026-12-22T04:00Z drop freelancer:40878519 client: payment not verified | PPT Sekolah untuk Presentasi Kelas
