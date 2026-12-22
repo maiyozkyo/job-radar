@@ -1,5 +1,60 @@
 {
  "note": "Freelancer jobs waiting for the agy first-pass score. Job data only.",
  "agyAliveAt": 1797961201,
- "jobs": []
+ "jobs": [
+  {
+   "job": {
+    "url": "https://www.freelancer.com/projects/administrative-support/Flexible-Texas-Based-Admin-Ops",
+    "title": "Flexible Texas-Based Admin Ops & Marketing Assistant",
+    "description": "I need a flexible part-time administrative assistant on an as-needed basis, preferably based in Texas, US. The highest priority will be handling forms, data collection, mailings, and presentations, while also supporting ongoing email, calendar, and communication tasks.\r\n\r\nYour work will include completing benefit applications and change forms, data harvesting, mail merge, snail mail coordination, and creating PowerPoint presentations. You will also organize emails, flag important messages, schedule meetings and manage appointments, and write and send routine replies.\r\n\r\nAdditional support may include designing and facilitating marketing efforts, social media assistance, webinar support, and monitoring inbound wall notifications and responding as needed.\r\n\r\nI need someone organized, responsive, detail-oriented, and comfortable managing confidential information accurately.",
+    "budgetType": "hourly",
+    "budgetMinUsd": 15,
+    "budgetMaxUsd": 25,
+    "bidCount": 3,
+    "location": null,
+    "employmentType": null,
+    "postedAt": 1797961440,
+    "tags": [
+     "Data Entry",
+     "Event Planning",
+     "Email Marketing",
+     "Communications",
+     "Email Handling",
+     "Marketing Strategy",
+     "Social Media Management",
+     "Local Job",
+     "Administrative Support",
+     "Data Collection"
+    ],
+    "source": "freelancer",
+    "id": "40879588",
+    "avgBid": 19,
+    "avgBidUsd": 19,
+    "escrow": false,
+    "upgrades": {
+     "pfOnly": false,
+     "qualified": false,
+     "nda": false,
+     "sealed": false,
+     "nonpublic": false,
+     "featured": false,
+     "recruiter": true,
+     "hireme": false
+    },
+    "currency": null,
+    "client": {
+     "paymentVerified": true,
+     "depositMade": true,
+     "identityVerified": false,
+     "registeredAt": 1664280000,
+     "reviews": 1,
+     "rating": 5,
+     "completed": 1,
+     "country": "United States"
+    },
+    "key": "freelancer:40879588"
+   },
+   "queuedAt": 1797961504
+  }
+ ]
 }
