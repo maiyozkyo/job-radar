@@ -1,22 +1,3 @@
-2026-11-25T09:30Z run poll fresh=15 kept=1 night=0 scored=0 unscored=0 alerts=0 sent=0 errors=wwr: The operation was aborted due to timeout dropped: no stack keyword=6, block keyword=4, budget below floor=1, hourly below floor=1, client=1, location=1
-2026-11-25T09:32Z run poll fresh=2 kept=0 night=0 scored=0 unscored=0 alerts=0 sent=0 dropped: too many bids=1, no stack keyword=1
-2026-11-25T09:37Z score 5 20h freelancer:40834984 | Multi-Store Management Software Build | https://www.freelancer.com/projects/web-development/Multi-Store-Management-Software-Build
-2026-11-25T09:37Z run poll fresh=5 kept=1 night=0 scored=1 unscored=0 alerts=0 sent=0 dropped: no stack keyword=3, block keyword=1
-2026-11-25T09:43Z score 1 - freelancer:40834991 | Freelance Tech Trainers Needed Urgently | https://www.freelancer.com/projects/cloud-computing/Freelance-Tech-Trainers-Needed-Urgently
-2026-11-25T09:43Z run poll fresh=2 kept=1 night=0 scored=1 unscored=0 alerts=0 sent=0 dropped: location=1
-2026-11-25T09:45Z run poll fresh=1 kept=0 night=0 scored=0 unscored=0 alerts=0 sent=0 dropped: client=1
-2026-11-25T09:53Z score 1 - himalayas:https://himalayas.app/companies/micro1/jobs/tripit-specialist | micro1: TripIt Specialist | https://himalayas.app/companies/micro1/jobs/tripit-specialist?utm_source=api
-2026-11-25T09:53Z score 2 - himalayas:https://himalayas.app/companies/micro1/jobs/aws-console-specialist | micro1: AWS Console Specialist | https://himalayas.app/companies/micro1/jobs/aws-console-specialist?utm_source=api
-2026-11-25T09:53Z score 1 - himalayas:https://himalayas.app/companies/micro1/jobs/member-of-technical-staff-legal-research-8395509627 | micro1: Member of Technical Staff, Legal Research | https://himalayas.app/companies/micro1/jobs/member-of-technical-staff-legal-research-8395509627?utm_source=api
-2026-11-25T09:53Z score 1 - remoteok:1138082 | Dropbox: Region Head, Asia | https://remoteOK.com/remote-jobs/remote-region-head-asia-dropbox-1138082
-2026-11-25T09:53Z score 1 - wwr:https://weworkremotely.com/remote-jobs/epam-systems-senior-web-application-security-engineer | EPAM Systems: Senior Web Application Security Engineer | https://weworkremotely.com/remote-jobs/epam-systems-senior-web-application-security-engineer
-2026-11-25T09:53Z run digest pending=5 alerts=0 sent=0
-2026-11-25T10:00Z run poll fresh=28 kept=4 night=0 scored=0 unscored=0 alerts=0 sent=0 dropped: location=9, no stack keyword=6, block keyword=5, client=3, hourly below floor=1
-2026-11-25T10:09Z score 6 8h freelancer:40835028 | Comprehensive Asia Market Research | https://www.freelancer.com/projects/data-analysis/Comprehensive-Asia-Market-Research
-2026-11-25T10:09Z run poll fresh=11 kept=1 night=0 scored=1 unscored=0 alerts=0 sent=0 dropped: no stack keyword=4, block keyword=3, client=2, too many bids=1
-2026-11-25T10:15Z score 1 - freelancer:40835034 | Oga Coffee Branding & Website | https://www.freelancer.com/projects/branding/Oga-Coffee-Branding-Website
-2026-11-25T10:15Z run poll fresh=3 kept=1 night=0 scored=1 unscored=0 alerts=0 sent=0 dropped: client=1, block keyword=1
-2026-11-25T10:16Z run poll fresh=0 kept=0 night=0 scored=0 unscored=0 alerts=0 sent=0
 2026-11-25T10:29Z score 6 3h freelancer:40835059 | Scanned PDF Tables to Excel | https://www.freelancer.com/projects/optical-character-recognition/Scanned-PDF-Tables-Excel
 2026-11-25T10:29Z run poll fresh=16 kept=1 night=0 scored=1 unscored=0 alerts=0 sent=0 dropped: no stack keyword=7, block keyword=5, hourly below floor=1, client=1, risk=1
 2026-11-25T10:31Z run poll fresh=0 kept=0 night=0 scored=0 unscored=0 alerts=0 sent=0
@@ -19998,3 +19979,22 @@
 2026-12-22T15:40Z drop freelancer:40879394 block keyword: illustration | Recreate and Repair Plate Illustration
 2026-12-22T15:44Z run scored scores=0 known=0 unknown=0 candidates=0
 2026-12-22T15:54Z run scored scores=0 known=0 unknown=0 candidates=0
+2026-12-22T16:00Z score 1 - remoteok:1139364 | Pavago: Loan Coordinator | https://remoteOK.com/remote-jobs/remote-loan-coordinator-pavago-1139364
+2026-12-22T16:00Z run poll agy=alive queued=0 fallback=0/0 waiting=0 fresh=18 kept=1 night=0 held=0 boards=1 scored=1 unscored=0 alerts=0 sent=0 dropped: block keyword=6, not in Freelancer stack=6, too many bids=3, budget below floor=2 by source: freelancer[block keyword=6, not in Freelancer stack=6, too many bids=3, budget below floor=2]
+2026-12-22T16:00Z drop freelancer:40879437 block keyword: sales | AI Sales Strategy Partner
+2026-12-22T16:00Z drop freelancer:40879436 too many bids | Automate WordPress and Social Scheduling
+2026-12-22T16:00Z drop freelancer:40879420 budget below floor | Translate Urdu Mutation Document
+2026-12-22T16:00Z drop freelancer:40879418 block keyword: autocad | 2BHK Carpentry Working Drawings
+2026-12-22T16:00Z drop freelancer:40879427 not in Freelancer stack | E-Commerce App and Website
+2026-12-22T16:00Z drop freelancer:40879438 too many bids | Refinitiv Data Collection by Date
+2026-12-22T16:00Z drop freelancer:40879446 not in Freelancer stack | Connect HP 2600 Printer to Network
+2026-12-22T16:00Z drop freelancer:40879443 block keyword: virtual assistant | Virtual Assistant for a New Project | Flexible Schedule
+2026-12-22T16:00Z drop freelancer:40879439 not in Freelancer stack | Manage Zoom Classes and Recordings
+2026-12-22T16:00Z drop freelancer:40879426 block keyword: video editing | 360 Aviation Video Editor
+2026-12-22T16:00Z drop freelancer:40879421 block keyword: video editing | Cinematic Meme Gaming Video
+2026-12-22T16:00Z drop freelancer:40879441 too many bids | Python crypto trading bot development
+2026-12-22T16:00Z drop freelancer:40879423 budget below floor | 5-page WordPress site in Spanish for a fictional vet clinic (concept)
+2026-12-22T16:00Z drop freelancer:40879425 block keyword: video editing | High-Paced Documentary Video Sample
+2026-12-22T16:00Z drop freelancer:40879434 not in Freelancer stack | Roof Safety Load Calculation
+2026-12-22T16:00Z drop freelancer:40879424 not in Freelancer stack | Job Interview Preparation Support
+2026-12-22T16:00Z drop freelancer:40879416 not in Freelancer stack | Architect Job Application Portfolio
