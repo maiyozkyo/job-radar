@@ -1,11 +1,3 @@
-2026-11-23T01:15Z run digest pending=4 alerts=0 sent=0
-2026-11-23T01:15Z run poll fresh=4 kept=0 night=0 scored=0 unscored=0 alerts=0 sent=0 dropped: no stack keyword=3, client=1
-2026-11-23T01:30Z run poll fresh=7 kept=0 night=0 scored=0 unscored=0 alerts=0 sent=0 dropped: no stack keyword=4, location=2, block keyword=1
-2026-11-23T01:45Z run poll fresh=8 kept=0 night=0 scored=0 unscored=0 alerts=0 sent=0 dropped: no stack keyword=3, location=2, client=1, block keyword=1, too many bids=1
-2026-11-23T02:00Z run poll fresh=19 kept=1 night=0 scored=0 unscored=0 alerts=0 sent=0 dropped: location=10, no stack keyword=6, block keyword=2
-2026-11-23T02:11Z score 7 1.5h freelancer:40830927 | Polish Technical Project Listing | https://www.freelancer.com/projects/technical-writing/Polish-Technical-Project-Listing
-2026-11-23T02:11Z run poll fresh=9 kept=1 night=0 scored=1 unscored=0 alerts=1 sent=1 dropped: no stack keyword=4, block keyword=2, too many bids=1, client=1
-2026-11-23T02:13Z run poll fresh=2 kept=0 night=0 scored=0 unscored=0 alerts=0 sent=0 dropped: client=1, no stack keyword=1
 2026-11-23T02:15Z run poll fresh=1 kept=0 night=0 scored=0 unscored=0 alerts=0 sent=0 dropped: block keyword=1
 2026-11-23T02:22Z score 1 - freelancer:40830942 | 2517 | joinery drawings | https://www.freelancer.com/projects/drafting/joinery-drawings
 2026-11-23T02:22Z run poll fresh=5 kept=1 night=0 scored=1 unscored=0 alerts=0 sent=0 dropped: block keyword=2, too many bids=1, no stack keyword=1
@@ -19998,3 +19990,11 @@
 2026-12-22T01:20Z drop freelancer:40878393 block keyword: lead generation | Local Lead Generation Marketing Project
 2026-12-22T01:22Z run scored scores=0 known=0 unknown=0 candidates=0
 2026-12-22T01:32Z run scored scores=0 known=0 unknown=0 candidates=0
+2026-12-22T01:40Z run poll agy=alive queued=0 fallback=0/0 waiting=0 fresh=9 kept=0 night=0 held=0 boards=0 scored=0 unscored=0 alerts=0 sent=0 dropped: block keyword=5, not in Freelancer stack=3, client=1 by source: freelancer[not in Freelancer stack=3, block keyword=3, client=1] remoteok[block keyword=1] vlance[block keyword=1]
+2026-12-22T01:40Z drop freelancer:40878389 not in Freelancer stack | U.S.-Based Client Communication Assistant – Software Development Team
+2026-12-22T01:40Z drop freelancer:40878413 not in Freelancer stack | Dark Fantasy VRM VTuber Avatar
+2026-12-22T01:40Z drop freelancer:40878401 not in Freelancer stack | Datadog Dashboard Setup
+2026-12-22T01:40Z drop freelancer:40878414 block keyword: autocad | Home Wiring Plans for Renovation
+2026-12-22T01:40Z drop freelancer:40878405 block keyword: lead generation | Verified US Wealth Manager CFO Leads
+2026-12-22T01:40Z drop freelancer:40878404 block keyword: sales | Sales-Driven E-Commerce Partnership -- 2
+2026-12-22T01:40Z drop freelancer:40878402 client: no deposit, new account | Virtual Recruiter for hiring support
