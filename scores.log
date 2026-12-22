@@ -1,20 +1,3 @@
-2026-11-24T10:21Z run poll fresh=6 kept=1 night=0 scored=1 unscored=0 alerts=0 sent=0 dropped: client=2, no stack keyword=2, too many bids=1
-2026-11-24T10:22Z run poll fresh=0 kept=0 night=0 scored=0 unscored=0 alerts=0 sent=0
-2026-11-24T10:30Z run poll fresh=5 kept=0 night=0 scored=0 unscored=0 alerts=0 sent=0 dropped: no stack keyword=2, unknown budget=1, client=1, block keyword=1
-2026-11-24T10:33Z score 2 - freelancer:40833323 | Automated Index Futures Arbitrage Bot | https://www.freelancer.com/projects/algorithmic-trading/Automated-Index-Futures-Arbitrage-Bot
-2026-11-24T10:33Z run poll fresh=24 kept=1 night=0 scored=1 unscored=0 alerts=0 sent=0 dropped: location=10, no stack keyword=8, block keyword=4, too many bids=1
-2026-11-24T10:37Z score 1 - freelancer:40833330 | Certified Italian to English Translation | https://www.freelancer.com/projects/certified-translation/Certified-Italian-English-Translation
-2026-11-24T10:37Z run poll fresh=4 kept=1 night=0 scored=1 unscored=0 alerts=0 sent=0 dropped: no stack keyword=2, client=1
-2026-11-24T10:45Z run poll fresh=4 kept=0 night=0 scored=0 unscored=0 alerts=0 sent=0 dropped: no stack keyword=2, client=2
-2026-11-24T10:59Z score 2 - himalayas:https://himalayas.app/companies/xperteez-technology/jobs/mathematics-expert-remote-contract | Xperteez Technology: 🌍 Mathematics Expert, Remote- Contract | https://himalayas.app/companies/xperteez-technology/jobs/mathematics-expert-remote-contract?utm_source=api
-2026-11-24T10:59Z score 1 - wwr:https://weworkremotely.com/remote-jobs/vertican-senior-applied-ai-engineer-document-intelligence | Vertican: Senior Applied AI Engineer, Document Intelligence | https://weworkremotely.com/remote-jobs/vertican-senior-applied-ai-engineer-document-intelligence
-2026-11-24T10:59Z run digest pending=2 alerts=0 sent=0
-2026-11-24T11:00Z run poll fresh=9 kept=0 night=0 scored=0 unscored=0 alerts=0 sent=0 dropped: block keyword=4, no stack keyword=4, hourly below floor=1
-2026-11-24T11:12Z run poll fresh=14 kept=0 night=0 scored=0 unscored=0 alerts=0 sent=0 dropped: no stack keyword=7, too many bids=3, block keyword=2, client=1, budget below floor=1
-2026-11-24T11:15Z run poll fresh=2 kept=0 night=0 scored=0 unscored=0 alerts=0 sent=0 dropped: block keyword=1, budget below floor=1
-2026-11-24T11:30Z run poll fresh=5 kept=0 night=0 scored=0 unscored=0 alerts=0 sent=0 dropped: no stack keyword=2, too many bids=1, hourly below floor=1, block keyword=1
-2026-11-24T11:34Z score 2 - freelancer:40833390 | Optimize INVESTOOR.CH Mobile Performance | https://www.freelancer.com/projects/mobile-app-development/Optimize-INVESTOOR-Mobile-Performance
-2026-11-24T11:34Z run poll fresh=4 kept=1 night=0 scored=1 unscored=0 alerts=0 sent=0 dropped: too many bids=1, block keyword=1, client=1
 2026-11-24T11:36Z run poll fresh=3 kept=0 night=0 scored=0 unscored=0 alerts=0 sent=0 dropped: no stack keyword=1, client=1, too many bids=1
 2026-11-24T11:41Z score 4 - freelancer:40833405 | GCP/Azure Cloud Server Setup | https://www.freelancer.com/projects/google-cloud-platform/GCP-Azure-Cloud-Server-Setup
 2026-11-24T11:41Z run poll fresh=5 kept=1 night=0 scored=1 unscored=0 alerts=0 sent=0 dropped: no stack keyword=2, budget below floor=1, block keyword=1
@@ -19998,3 +19981,20 @@
 2026-12-22T10:20Z drop freelancer:40878964 not in Freelancer stack | Horse Riding Trouser Jeans Design -- 2
 2026-12-22T10:20Z drop freelancer:40878963 not in Freelancer stack | Horse Riding Trouser Jeans Design
 2026-12-22T10:20Z drop freelancer:40878959 block keyword: sales | Sales Partners Needed
+2026-12-22T10:40Z run poll agy=down queued=0 fallback=0/0 waiting=0 fresh=16 kept=0 night=0 held=0 boards=0 scored=0 unscored=0 alerts=0 sent=0 dropped: block keyword=8, not in Freelancer stack=4, too many bids=2, client=1, budget below floor=1 by source: freelancer[block keyword=8, not in Freelancer stack=4, too many bids=2, client=1, budget below floor=1]
+2026-12-22T10:40Z drop freelancer:40879002 block keyword: pcb | Revise ESP32 IR Controller PCB
+2026-12-22T10:40Z drop freelancer:40879000 block keyword: arduino | Arduino Nano Timer with dwin display
+2026-12-22T10:40Z drop freelancer:40878960 not in Freelancer stack | Responsive Service Website Development
+2026-12-22T10:40Z drop freelancer:40878992 client: payment not verified | Accurate Data Entry Into Spreadsheets
+2026-12-22T10:40Z drop freelancer:40878989 budget below floor | Google Play Closed Testers Needed
+2026-12-22T10:40Z drop freelancer:40878986 block keyword: data annotation | Accurate Contact Data Entry
+2026-12-22T10:40Z drop freelancer:40878968 not in Freelancer stack | Malaysia E-Book Market Research Assistant
+2026-12-22T10:40Z drop freelancer:40878987 not in Freelancer stack | Cross-Platform Web3 Wallet Management Platform
+2026-12-22T10:40Z drop freelancer:40878995 block keyword: pdf to word | Scanned PDF to Word Conversion
+2026-12-22T10:40Z drop freelancer:40878993 block keyword: video editing | Full Event Photo and Video Coverage
+2026-12-22T10:40Z drop freelancer:40878976 too many bids | Transcribe Notes Into PDF
+2026-12-22T10:40Z drop freelancer:40878988 block keyword: graphic design | Promotional Graphic Design Needed
+2026-12-22T10:40Z drop freelancer:40878984 too many bids | Trucking Website and Customer Dashboard
+2026-12-22T10:40Z drop freelancer:40878985 block keyword: video editing | Modern Video Editor Portfolio Website
+2026-12-22T10:40Z drop freelancer:40878982 block keyword: typing | Numeric Captcha Typing Job
+2026-12-22T10:40Z drop freelancer:40878999 not in Freelancer stack | Qnom Affiliate Rewards Announcement
