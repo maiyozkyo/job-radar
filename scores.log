@@ -1,9 +1,3 @@
-2026-11-26T01:00Z run poll fresh=1 kept=0 night=0 scored=0 unscored=0 alerts=0 sent=0 errors=wwr: The operation was aborted due to timeout dropped: block keyword=1
-2026-11-26T01:15Z score 1 - himalayas:https://himalayas.app/companies/micro1/jobs/radiation-oncologist | micro1: Radiation Oncologist | https://himalayas.app/companies/micro1/jobs/radiation-oncologist?utm_source=api
-2026-11-26T01:15Z run digest pending=1 alerts=0 sent=0
-2026-11-26T01:15Z score 1 - freelancer:40836141 | Single-Storey Floor-Plan Design | https://www.freelancer.com/projects/revit/Single-Storey-Floor-Plan-Design
-2026-11-26T01:15Z run poll fresh=11 kept=1 night=0 scored=1 unscored=0 alerts=0 sent=0 dropped: no stack keyword=5, too many bids=2, client=2, block keyword=1
-2026-11-26T01:16Z run poll fresh=21 kept=0 night=0 scored=0 unscored=0 alerts=0 sent=0 dropped: location=12, no stack keyword=4, block keyword=4, risk=1
 2026-11-26T01:24Z run poll fresh=2 kept=0 night=0 scored=0 unscored=0 alerts=0 sent=0 dropped: too many bids=1, no stack keyword=1
 2026-11-26T01:30Z run poll fresh=0 kept=0 night=0 scored=0 unscored=0 alerts=0 sent=0
 2026-11-26T01:45Z run poll fresh=22 kept=0 night=0 scored=0 unscored=0 alerts=0 sent=0 dropped: no stack keyword=8, location=8, block keyword=6
@@ -19998,3 +19992,9 @@
 2026-12-22T22:08Z run collect quiet agy=down queued=0 fallback=0/0 waiting=0 fresh=2 kept=0 night=0 held=0 boards=0 scored=0 unscored=0 alerts=0 sent=0 dropped: too many bids=1, not in Freelancer stack=1 by source: freelancer[too many bids=1, not in Freelancer stack=1]
 2026-12-22T22:08Z drop freelancer:40879837 too many bids | Build Premium Islamic App Platform
 2026-12-22T22:08Z drop freelancer:40879834 not in Freelancer stack | Rank My Business Higher on Google
+2026-12-22T22:20Z run poll quiet agy=down queued=0 fallback=0/0 waiting=0 fresh=6 kept=0 night=0 held=0 boards=0 scored=0 unscored=0 alerts=0 sent=0 dropped: block keyword=3, not in Freelancer stack=2, location=1 by source: freelancer[block keyword=3, not in Freelancer stack=2] remoteok[location=1]
+2026-12-22T22:20Z drop freelancer:40879840 not in Freelancer stack | Vidéos IA Cinématiques Ultra-Réalistes
+2026-12-22T22:20Z drop freelancer:40879844 block keyword: lead generation | Luxury Real Estate Lead Generation Platform
+2026-12-22T22:20Z drop freelancer:40879845 block keyword: autocad | Construction-Ready Retail Revit BIM Model
+2026-12-22T22:20Z drop freelancer:40879843 not in Freelancer stack | Long Formal Coat Tech Pack
+2026-12-22T22:20Z drop freelancer:40879842 block keyword: virtual assistant | Europe-Based English Persian Virtual Assistant
