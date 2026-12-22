@@ -1,7 +1,3 @@
-2026-11-25T14:55Z run poll fresh=4 kept=2 night=0 scored=2 unscored=0 alerts=0 sent=0 dropped: hourly below floor=1, no stack keyword=1
-2026-11-25T14:57Z score 1 - freelancer:40835427 | Manx Document Sourcing for AI Training | https://www.freelancer.com/projects/ai-hw-sw/Manx-Document-Sourcing-for-Training
-2026-11-25T14:57Z run poll fresh=1 kept=1 night=0 scored=1 unscored=0 alerts=0 sent=0
-2026-11-25T14:58Z score 1 - freelancer:40835430 | Urgent Print Collateral Design | https://www.freelancer.com/projects/adobe-illustrator/Urgent-Print-Collateral-Design
 2026-11-25T14:58Z run poll fresh=1 kept=1 night=0 scored=1 unscored=0 alerts=0 sent=0
 2026-11-25T14:58Z score 2 - freelancer:40835431 | Norwegian Document Sourcing for AI Training | https://www.freelancer.com/projects/ai-training-data/Norwegian-Document-Sourcing-for-Training
 2026-11-25T14:58Z run poll fresh=1 kept=1 night=0 scored=1 unscored=0 alerts=0 sent=0
@@ -19998,3 +19994,7 @@
 2026-12-22T18:01Z drop freelancer:40879598 too many bids | Agent IA Claude sur mesure
 2026-12-22T18:01Z drop freelancer:40879601 not in Freelancer stack | Real-Time Communication System Development
 2026-12-22T18:01Z drop freelancer:40879599 not in Freelancer stack | Collect Sortlist Reviews for LatAIm
+2026-12-22T18:06Z score 1 - freelancer:40879604 | Bridal Zaffa of “Champagne Coast” | https://www.freelancer.com/projects/music-production/Bridal-Zaffa-Champagne-Coast
+2026-12-22T18:06Z run collect quiet agy=down queued=0 fallback=0/0 waiting=0 fresh=3 kept=1 night=0 held=0 boards=0 scored=1 unscored=0 alerts=0 sent=0 dropped: block keyword=1, not in Freelancer stack=1 by source: freelancer[block keyword=1, not in Freelancer stack=1]
+2026-12-22T18:06Z drop freelancer:40879603 block keyword: mobile app | Optimize Mobile App Battery Usage
+2026-12-22T18:06Z drop freelancer:40879602 not in Freelancer stack | File Chapter 7 Stay Relief Motion and Appear at Hearing
