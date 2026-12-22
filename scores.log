@@ -1,14 +1,3 @@
-2026-11-25T16:27Z score 1 - freelancer:40835574 | Korean Document Sourcing for AI Training | https://www.freelancer.com/projects/ai-training-data/Korean-Document-Sourcing-for-Training
-2026-11-25T16:27Z run poll fresh=4 kept=1 night=0 scored=1 unscored=0 alerts=0 sent=0 dropped: no stack keyword=3
-2026-11-25T16:28Z score 1 - freelancer:40835578 | Simplified Chinese Document Sourcing for AI Training | https://www.freelancer.com/projects/ai-training-data/Simplified-Chinese-Document-Sourcing-for
-2026-11-25T16:28Z run poll fresh=2 kept=1 night=0 scored=1 unscored=0 alerts=0 sent=0 dropped: client=1
-2026-11-25T16:30Z run poll quiet fresh=1 kept=0 night=0 scored=0 unscored=0 alerts=0 sent=0 dropped: block keyword=1
-2026-11-25T16:45Z run poll quiet fresh=8 kept=0 night=0 scored=0 unscored=0 alerts=0 sent=0 dropped: no stack keyword=3, block keyword=3, client=2
-2026-11-25T17:00Z run poll quiet fresh=14 kept=0 night=0 scored=0 unscored=0 alerts=0 sent=0 dropped: no stack keyword=7, block keyword=5, too many bids=1, budget below floor=1
-2026-11-25T17:08Z run poll quiet fresh=26 kept=3 night=3 scored=0 unscored=0 alerts=0 sent=0 dropped: location=13, no stack keyword=6, block keyword=2, client=1, too many bids=1
-2026-11-25T17:10Z run poll quiet fresh=0 kept=0 night=3 scored=0 unscored=0 alerts=0 sent=0
-2026-11-25T17:15Z run poll quiet fresh=4 kept=1 night=4 scored=0 unscored=0 alerts=0 sent=0 dropped: too many bids=2, block keyword=1
-2026-11-25T17:16Z run poll quiet fresh=3 kept=0 night=4 scored=0 unscored=0 alerts=0 sent=0 dropped: client=2, no stack keyword=1
 2026-11-25T17:29Z run poll quiet fresh=12 kept=1 night=5 scored=0 unscored=0 alerts=0 sent=0 dropped: no stack keyword=4, block keyword=3, client=2, budget below floor=1, too many bids=1
 2026-11-25T17:30Z run poll quiet fresh=1 kept=0 night=5 scored=0 unscored=0 alerts=0 sent=0 dropped: no stack keyword=1
 2026-11-25T17:38Z run poll quiet fresh=8 kept=0 night=5 scored=0 unscored=0 alerts=0 sent=0 dropped: no stack keyword=6, too many bids=2
@@ -19998,3 +19987,14 @@
 2026-12-22T19:20Z drop freelancer:40879671 too many bids | Improve Existing Project
 2026-12-22T19:20Z drop freelancer:40879685 block keyword: lead generation | Drive Organic B2B Leads India for School ERP software
 2026-12-22T19:20Z drop freelancer:40879678 block keyword: sales | SDR B2B Freelance – Captación de clientes para empresa tecnológica española
+2026-12-22T19:40Z run poll quiet agy=down queued=0 fallback=0/0 waiting=0 fresh=10 kept=0 night=0 held=0 boards=0 scored=0 unscored=0 alerts=0 sent=0 dropped: not in Freelancer stack=6, too many bids=3, block keyword=1 by source: freelancer[not in Freelancer stack=6, too many bids=3, block keyword=1]
+2026-12-22T19:40Z drop freelancer:40879704 too many bids | Build AI Financial Analytics Engine
+2026-12-22T19:40Z drop freelancer:40879695 too many bids | Website AI Customer FAQ Form
+2026-12-22T19:40Z drop freelancer:40879693 too many bids | Looking for a Frontend Developer
+2026-12-22T19:40Z drop freelancer:40879702 not in Freelancer stack | Fun Friendship Story for Preschoolers
+2026-12-22T19:40Z drop freelancer:40879703 not in Freelancer stack | Connecticut Superior Court Legal Filings
+2026-12-22T19:40Z drop freelancer:40879697 not in Freelancer stack | Beginner-Friendly How-To Blog Writer
+2026-12-22T19:40Z drop freelancer:40879699 not in Freelancer stack | Freelance Retail Mystery Auditors Needed
+2026-12-22T19:40Z drop freelancer:40879692 not in Freelancer stack | Anniversary Caricature Visual Story
+2026-12-22T19:40Z drop freelancer:40879689 not in Freelancer stack | Entry level content writer and blog writers needed
+2026-12-22T19:40Z drop freelancer:40879687 block keyword: convert pdf | Convert PDFs to Editable Word
