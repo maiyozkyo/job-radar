@@ -1,14 +1,3 @@
-2026-11-25T10:59Z run poll fresh=2 kept=1 night=0 scored=1 unscored=0 alerts=0 sent=0 dropped: no stack keyword=1
-2026-11-25T11:00Z run poll fresh=3 kept=0 night=0 scored=0 unscored=0 alerts=0 sent=0 dropped: block keyword=1, no stack keyword=1, location=1
-2026-11-25T11:15Z run poll fresh=12 kept=0 night=0 scored=0 unscored=0 alerts=0 sent=0 dropped: no stack keyword=8, block keyword=3, hourly below floor=1
-2026-11-25T11:23Z score 4 5h freelancer:40835106 | Gender in Sports Media Seminar - 25/11/2026 06:01 EST | https://www.freelancer.com/projects/academic-writing/Gender-Sports-Media-Seminar-EST
-2026-11-25T11:23Z run poll fresh=7 kept=1 night=0 scored=1 unscored=0 alerts=0 sent=0 dropped: no stack keyword=3, location=2, block keyword=1
-2026-11-25T11:30Z run poll fresh=5 kept=0 night=0 scored=0 unscored=0 alerts=0 sent=0 dropped: no stack keyword=2, block keyword=2, too many bids=1
-2026-11-25T11:37Z run poll fresh=6 kept=0 night=0 scored=0 unscored=0 alerts=0 sent=0 dropped: block keyword=4, too many bids=1, no stack keyword=1
-2026-11-25T11:45Z run poll fresh=8 kept=1 night=0 scored=0 unscored=0 alerts=0 sent=0 dropped: too many bids=2, block keyword=2, no stack keyword=2, budget below floor=1
-2026-11-25T12:00Z run poll fresh=31 kept=0 night=0 scored=0 unscored=0 alerts=0 sent=0 dropped: no stack keyword=12, location=12, block keyword=6, hourly below floor=1
-2026-11-25T12:07Z score 6 7h freelancer:40835192 | Competitor & Marketing Research (London and Dubai) | https://www.freelancer.com/projects/digital-marketing/Competitor-Marketing-Research-London
-2026-11-25T12:07Z run poll fresh=6 kept=1 night=0 scored=1 unscored=0 alerts=0 sent=0 dropped: no stack keyword=3, too many bids=1, block keyword=1
 2026-11-25T12:15Z score 1 - himalayas:https://himalayas.app/companies/zabota-llc/jobs/senior-creative-strategist | Zabota LLC: Senior Creative Strategist | https://himalayas.app/companies/zabota-llc/jobs/senior-creative-strategist?utm_source=api
 2026-11-25T12:15Z score 1 - himalayas:https://himalayas.app/companies/micro1/jobs/lowe-s-specialist | micro1: Lowe’s Specialist | https://himalayas.app/companies/micro1/jobs/lowe-s-specialist?utm_source=api
 2026-11-25T12:15Z score 1 - himalayas:https://himalayas.app/companies/micro1/jobs/teladoc-specialist | micro1: Teladoc Specialist | https://himalayas.app/companies/micro1/jobs/teladoc-specialist?utm_source=api
@@ -19998,3 +19987,14 @@
 2026-12-22T16:25Z run collect agy=down queued=0 fallback=0/0 waiting=0 fresh=2 kept=0 night=0 held=0 boards=0 scored=0 unscored=0 alerts=0 sent=0 dropped: too many bids=1, not in Freelancer stack=1 by source: freelancer[too many bids=1, not in Freelancer stack=1]
 2026-12-22T16:25Z drop freelancer:40879479 too many bids | White-Label Certification Platform Development
 2026-12-22T16:25Z drop freelancer:40879483 not in Freelancer stack | Rider Recruitment Team Leader
+2026-12-22T16:40Z run poll quiet agy=down queued=0 fallback=0/0 waiting=0 fresh=10 kept=0 night=0 held=0 boards=0 scored=0 unscored=0 alerts=0 sent=0 dropped: not in Freelancer stack=4, block keyword=4, hourly below floor=1, client=1 by source: freelancer[not in Freelancer stack=4, block keyword=4, hourly below floor=1, client=1]
+2026-12-22T16:40Z drop freelancer:40879485 hourly below floor | 寻找官方AI模型合作渠道
+2026-12-22T16:40Z drop freelancer:40879498 not in Freelancer stack | Article Writing Needed
+2026-12-22T16:40Z drop freelancer:40879493 not in Freelancer stack | Publish Healthcare Articles on Reddit
+2026-12-22T16:40Z drop freelancer:40879492 block keyword: sales | Sell Premium Four-Domain Bundle
+2026-12-22T16:40Z drop freelancer:40879490 not in Freelancer stack | Mail Wyoming Trade Name Registration
+2026-12-22T16:40Z drop freelancer:40879488 block keyword: video editing | Edit Engaging Social Media Videos
+2026-12-22T16:40Z drop freelancer:40879486 block keyword: video editing | Promotional Reels and Ad Video Editing
+2026-12-22T16:40Z drop freelancer:40879501 client: payment not verified | Data Entry and Website Copyright
+2026-12-22T16:40Z drop freelancer:40879497 not in Freelancer stack | Website Profil Profesional Pribadi
+2026-12-22T16:40Z drop freelancer:40879495 block keyword: data annotation | Canadian Class 8 Trucking Database
