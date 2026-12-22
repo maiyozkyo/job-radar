@@ -1,13 +1,3 @@
-2026-11-24T09:26Z score 6 9h freelancer:40833230 | Claude 风险报告 工具 开发 | https://www.freelancer.com/projects/api-developmet/Claude
-2026-11-24T09:26Z run poll fresh=4 kept=1 night=0 scored=1 unscored=0 alerts=0 sent=0 dropped: too many bids=1, no stack keyword=1, block keyword=1
-2026-11-24T09:30Z run poll fresh=1 kept=0 night=0 scored=0 unscored=0 alerts=0 sent=0 dropped: block keyword=1
-2026-11-24T09:37Z run poll fresh=6 kept=0 night=0 scored=0 unscored=0 alerts=0 sent=0 dropped: client=2, no stack keyword=2, too many bids=1, block keyword=1
-2026-11-24T09:45Z run poll fresh=6 kept=0 night=0 scored=0 unscored=0 alerts=0 sent=0 dropped: block keyword=2, no stack keyword=2, client=1, location=1
-2026-11-24T10:00Z run poll fresh=9 kept=0 night=0 scored=0 unscored=0 alerts=0 sent=0 dropped: no stack keyword=4, block keyword=2, too many bids=1, budget below floor=1, client=1
-2026-11-24T10:12Z score 2 - freelancer:40833298 | Senior C++ Developer for Scalable Software | https://www.freelancer.com/projects/software-development/Senior-Developer-for-Scalable-Software
-2026-11-24T10:12Z run poll fresh=11 kept=1 night=0 scored=1 unscored=0 alerts=0 sent=0 dropped: no stack keyword=3, client=3, too many bids=2, block keyword=2
-2026-11-24T10:15Z run poll fresh=4 kept=0 night=0 scored=0 unscored=0 alerts=0 sent=0 dropped: budget below floor=2, no stack keyword=1, block keyword=1
-2026-11-24T10:21Z score 3 - freelancer:40833310 | Laravel + Android/iOS app: deploy ready-made fixes, AWS CloudFront CDN, store re | https://www.freelancer.com/projects/laravel/Laravel-Android-iOS-app-deploy
 2026-11-24T10:21Z run poll fresh=6 kept=1 night=0 scored=1 unscored=0 alerts=0 sent=0 dropped: client=2, no stack keyword=2, too many bids=1
 2026-11-24T10:22Z run poll fresh=0 kept=0 night=0 scored=0 unscored=0 alerts=0 sent=0
 2026-11-24T10:30Z run poll fresh=5 kept=0 night=0 scored=0 unscored=0 alerts=0 sent=0 dropped: no stack keyword=2, unknown budget=1, client=1, block keyword=1
@@ -19998,3 +19988,13 @@
 2026-12-22T10:00Z drop freelancer:40878941 budget below floor | Looking for app testers for our new dating app.
 2026-12-22T10:00Z drop freelancer:40878931 not in Freelancer stack | Enhance Photo Colors and Lighting
 2026-12-22T10:00Z drop freelancer:40878940 not in Freelancer stack | Email Customer Support Assistant
+2026-12-22T10:20Z run poll agy=down queued=0 fallback=0/0 waiting=0 fresh=39 kept=0 night=0 held=0 boards=0 scored=0 unscored=0 alerts=0 sent=0 dropped: location=16, block keyword=13, not in Freelancer stack=7, no stack keyword=2, too many bids=1 by source: freelancer[not in Freelancer stack=7, too many bids=1, block keyword=1] jobicy[location=16, block keyword=12, no stack keyword=2]
+2026-12-22T10:20Z drop freelancer:40878974 too many bids | Google Document Copywriting & Editing
+2026-12-22T10:20Z drop freelancer:40877854 not in Freelancer stack | Dubai Real Estate Team Presence
+2026-12-22T10:20Z drop freelancer:40878971 not in Freelancer stack | Entry-Level Content Writers Wanted
+2026-12-22T10:20Z drop freelancer:40878958 not in Freelancer stack | Biostatistics Review and Proofreading
+2026-12-22T10:20Z drop freelancer:40878973 not in Freelancer stack | German Conversation Practice Partner
+2026-12-22T10:20Z drop freelancer:40878966 not in Freelancer stack | Natural Photo Color Correction
+2026-12-22T10:20Z drop freelancer:40878964 not in Freelancer stack | Horse Riding Trouser Jeans Design -- 2
+2026-12-22T10:20Z drop freelancer:40878963 not in Freelancer stack | Horse Riding Trouser Jeans Design
+2026-12-22T10:20Z drop freelancer:40878959 block keyword: sales | Sales Partners Needed
