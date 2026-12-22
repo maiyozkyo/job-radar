@@ -1,6 +1,3 @@
-2026-11-25T03:22Z score 2 - freelancer:40834423 | China App Launch and Dual Backend | https://www.freelancer.com/projects/ios/China-App-Launch-Dual-Backend
-2026-11-25T03:22Z run poll fresh=2 kept=1 night=0 scored=1 unscored=0 alerts=0 sent=0 dropped: block keyword=1
-2026-11-25T03:30Z run poll fresh=4 kept=0 night=0 scored=0 unscored=0 alerts=0 sent=0 dropped: no stack keyword=4
 2026-11-25T03:41Z score 5 8h freelancer:40834440 | Customer Activity Dashboard & Analysis | https://www.freelancer.com/projects/data-analysis/Customer-Activity-Dashboard-Analysis
 2026-11-25T03:41Z run poll fresh=3 kept=1 night=0 scored=1 unscored=0 alerts=0 sent=0 dropped: too many bids=1, block keyword=1
 2026-11-25T03:45Z run poll fresh=4 kept=0 night=0 scored=0 unscored=0 alerts=0 sent=0 dropped: client=2, budget below floor=1, block keyword=1
@@ -19998,3 +19995,6 @@
 2026-12-22T14:00Z run poll agy=down queued=0 fallback=0/0 waiting=0 fresh=2 kept=1 night=0 held=0 boards=0 scored=1 unscored=0 alerts=0 sent=0 dropped: not in Freelancer stack=1 by source: freelancer[not in Freelancer stack=1]
 2026-12-22T14:00Z drop freelancer:40879283 not in Freelancer stack | Affiliate Partners for Digital Products
 2026-12-22T14:04Z run scored scores=0 known=0 unknown=0 candidates=0
+2026-12-22T14:05Z run collect agy=alive queued=0 fallback=0/0 waiting=0 fresh=2 kept=0 night=0 held=0 boards=0 scored=0 unscored=0 alerts=0 sent=0 dropped: block keyword=2 by source: freelancer[block keyword=2]
+2026-12-22T14:05Z drop freelancer:40879291 block keyword: gambling | Meta Gambling Ads Launch Namibia Zambia
+2026-12-22T14:05Z drop freelancer:40879289 block keyword: autocad | Production Part Shop Drawing
