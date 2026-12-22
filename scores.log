@@ -1,25 +1,3 @@
-2026-11-25T06:40Z score 7 1.5h freelancer:40834693 | Remove Duplicates from Product CSV | https://www.freelancer.com/projects/data-analysis/Remove-Duplicates-from-Product-CSV
-2026-11-25T06:40Z run poll fresh=5 kept=1 night=0 scored=1 unscored=0 alerts=1 sent=1 dropped: block keyword=2, no stack keyword=1, hourly below floor=1
-2026-11-25T06:45Z run poll fresh=2 kept=0 night=0 scored=0 unscored=0 alerts=0 sent=0 dropped: no stack keyword=1, block keyword=1
-2026-11-25T07:00Z score 1 - freelancerviet:cong-tac-vien-kinh-doanh-chuong-trinh-tieng-anh-3 | CỘNG TÁC VIÊN KINH DOANH CHƯƠNG TRÌNH TIẾNG ANH | https://freelancerviet.vn/thong-tin-viec-freelance/cong-tac-vien-kinh-doanh-chuong-trinh-tieng-anh-3.html
-2026-11-25T07:00Z score 1 - freelancerviet:cong-tac-vien-dang-ky-tai-khoan-claude-va-mua-goi-pro | Cộng tác viên đăng ký tài khoản Claude và mua gói Pro | https://freelancerviet.vn/thong-tin-viec-freelance/cong-tac-vien-dang-ky-tai-khoan-claude-va-mua-goi-pro.html
-2026-11-25T07:00Z run poll fresh=36 kept=2 night=0 scored=2 unscored=0 alerts=0 sent=0 dropped: no stack keyword=16, location=9, block keyword=4, hourly below floor=2, client=2, too many bids=1
-2026-11-25T07:07Z score 7 5h freelancer:40834743 | Business Contact Info Scraper | https://www.freelancer.com/projects/scrapy/Business-Contact-Info-Scraper
-2026-11-25T07:07Z run poll fresh=5 kept=1 night=0 scored=1 unscored=0 alerts=1 sent=1 dropped: no stack keyword=2, block keyword=1, client=1
-2026-11-25T07:15Z run poll fresh=10 kept=0 night=0 scored=0 unscored=0 alerts=0 sent=0 dropped: no stack keyword=9, block keyword=1
-2026-11-25T07:24Z run poll fresh=11 kept=0 night=0 scored=0 unscored=0 alerts=0 sent=0 dropped: no stack keyword=7, block keyword=2, too many bids=2
-2026-11-25T07:25Z score 2 - freelancer:40834751 | ₹10/Page Handwritten Notes Typing | https://www.freelancer.com/projects/data-entry/Page-Handwritten-Notes-Typing-40834751
-2026-11-25T07:25Z run poll fresh=1 kept=1 night=0 scored=1 unscored=0 alerts=0 sent=0
-2026-11-25T07:27Z score 1 - freelancer:40834783 | Verify educational Credentials  | https://www.freelancer.com/projects/academic-research/Verify-educational-Credentials
-2026-11-25T07:27Z run poll fresh=1 kept=1 night=0 scored=1 unscored=0 alerts=0 sent=0
-2026-11-25T07:30Z run poll fresh=5 kept=0 night=0 scored=0 unscored=0 alerts=0 sent=0 dropped: no stack keyword=3, hourly below floor=1, client=1
-2026-11-25T07:37Z score 5 12h freelancer:40834794 | Forex AI Analysis Agent | https://www.freelancer.com/projects/forex-trading/Forex-Analysis-Agent
-2026-11-25T07:37Z run poll fresh=6 kept=2 night=0 scored=1 unscored=0 alerts=0 sent=0 dropped: no stack keyword=2, block keyword=1, too many bids=1
-2026-11-25T07:39Z score 1 - freelancer:40834795 | Business Research & Presentation Design  | https://www.freelancer.com/projects/academic-writing/Business-Research-Presentation-Design
-2026-11-25T07:39Z run poll fresh=2 kept=1 night=0 scored=1 unscored=0 alerts=0 sent=0 dropped: no stack keyword=1
-2026-11-25T07:45Z run poll fresh=7 kept=0 night=0 scored=0 unscored=0 alerts=0 sent=0 dropped: no stack keyword=4, block keyword=2, hourly below floor=1
-2026-11-25T07:56Z score 1 - freelancer:40834825 | Pre-Employment Vetting Project in Vielha - Spain. | https://www.freelancer.com/projects/background-research/Pre-Employment-Vetting-Project-Vielha
-2026-11-25T07:56Z run poll fresh=6 kept=1 night=0 scored=1 unscored=0 alerts=0 sent=0 dropped: client=2, too many bids=1, block keyword=1, no stack keyword=1
 2026-11-25T08:00Z run poll fresh=56 kept=0 night=0 scored=0 unscored=0 alerts=0 sent=0 dropped: block keyword=20, location=19, no stack keyword=8, full-time only=7, client=1, risk=1
 2026-11-25T08:15Z run poll fresh=11 kept=0 night=0 scored=0 unscored=0 alerts=0 sent=0 dropped: no stack keyword=8, unknown budget=1, too many bids=1, client=1
 2026-11-25T08:22Z score 1 - freelancer:40834867 | Build B2B Trade Workflow Platform | https://www.freelancer.com/projects/full-stack-development/Build-Trade-Workflow-Platform
@@ -19998,3 +19976,25 @@
 2026-12-22T14:57Z drop freelancer:40879358 not in Freelancer stack | Professional Fitness Membership Presentatio
 2026-12-22T14:57Z drop freelancer:40879360 not in Freelancer stack | Object and Texture Removal
 2026-12-22T15:00Z run poll agy=down queued=0 fallback=0/0 waiting=0 fresh=0 kept=0 night=0 held=0 boards=0 scored=0 unscored=0 alerts=0 sent=0
+2026-12-22T15:20Z run poll agy=down queued=0 fallback=0/0 waiting=0 fresh=41 kept=0 night=0 held=0 boards=0 scored=0 unscored=0 alerts=0 sent=0 dropped: not in Freelancer stack=13, location=13, block keyword=9, no stack keyword=5, risk=1 by source: freelancer[not in Freelancer stack=13, block keyword=8] himalayas[location=13, no stack keyword=5, block keyword=1, risk=1]
+2026-12-22T15:20Z drop freelancer:40879387 not in Freelancer stack | Drive Test Engineers Needed: United Kingdom and Greece
+2026-12-22T15:20Z drop freelancer:40879383 block keyword: react native | Launch React Native AI App Team
+2026-12-22T15:20Z drop freelancer:40879388 not in Freelancer stack | Licensed Auto Insurance Content Reviewer - US License Required
+2026-12-22T15:20Z drop freelancer:40879374 not in Freelancer stack | Indonesian AI Content Translation
+2026-12-22T15:20Z drop freelancer:40879372 not in Freelancer stack | PHP Stock & Invoicing Module Integration
+2026-12-22T15:20Z drop freelancer:40879378 not in Freelancer stack | Eliminar Fotos Ofensivas de Google
+2026-12-22T15:20Z drop freelancer:40879384 not in Freelancer stack | LinkedIn Profile Overhaul for Client Attraction
+2026-12-22T15:20Z drop freelancer:40879380 block keyword: virtual assistant | US Virtual Assistant for Technical Support
+2026-12-22T15:20Z drop freelancer:40879379 not in Freelancer stack | Revamp Notes with Modern Layout -- 2
+2026-12-22T15:20Z drop freelancer:40879367 not in Freelancer stack | Revamp Notes with Modern Layout
+2026-12-22T15:20Z drop freelancer:40879385 block keyword: autocad | Precision CAD Assembly Adjustments
+2026-12-22T15:20Z drop freelancer:40879369 block keyword: video editing | Cinematic Reels and Shorts Editing
+2026-12-22T15:20Z drop freelancer:40879381 block keyword: sales | Recruit North American Franchise Partners
+2026-12-22T15:20Z drop freelancer:40879363 not in Freelancer stack | Personal Greeting Assistance
+2026-12-22T15:20Z drop freelancer:40879375 block keyword: video editing | Business Video and Photo Promotion
+2026-12-22T15:20Z drop freelancer:40879377 not in Freelancer stack | Redesign Travel Websites for Bookings
+2026-12-22T15:20Z drop freelancer:40879371 block keyword: video editing | Promotional Video Editing for Social Media
+2026-12-22T15:20Z drop freelancer:40879373 block keyword: video editing | Crime Story Video Editor Needed
+2026-12-22T15:20Z drop freelancer:40879365 not in Freelancer stack | PowerPoint for Training Lessons
+2026-12-22T15:20Z drop freelancer:40879364 not in Freelancer stack | Launch Growth for E-Commerce/Service Platform
+2026-12-22T15:20Z drop freelancer:40879391 not in Freelancer stack | Global Website Traffic Boost
