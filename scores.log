@@ -1,15 +1,3 @@
-2026-11-25T15:54Z score 1 - freelancer:40835509 | Real-World Human Activity Videos from Latin America for AI Training (Existing or | https://www.freelancer.com/projects/videography/Real-World-Human-Activity-Videos-40835509
-2026-11-25T15:54Z score 1 - freelancer:40835508 | Real-World Human Activity Videos from the Philippines for AI Training (Existing  | https://www.freelancer.com/projects/videography/Real-World-Human-Activity-Videos-40835508
-2026-11-25T15:54Z score 1 - freelancer:40835507 | Real-World Human Activity Videos from India for AI Training (Existing Footage or | https://www.freelancer.com/projects/videography/Real-World-Human-Activity-Videos
-2026-11-25T15:54Z score 2 - freelancer:40835506 | Long-Term Virtual Operations Assistant | https://www.freelancer.com/projects/administrative-support/Long-Term-Virtual-Operations-Assistant
-2026-11-25T15:54Z run poll fresh=7 kept=4 night=0 scored=4 unscored=0 alerts=0 sent=0 dropped: block keyword=2, no stack keyword=1
-2026-11-25T16:10Z score 1 - freelancer:40835537 | Swahili Document Sourcing for AI Training | https://www.freelancer.com/projects/research/Swahili-Document-Sourcing-for-Training
-2026-11-25T16:10Z run poll fresh=12 kept=1 night=0 scored=1 unscored=0 alerts=0 sent=0 dropped: no stack keyword=7, too many bids=2, client=1, block keyword=1
-2026-11-25T16:11Z score 2 - freelancer:40835542 | Swedish Document Sourcing for AI Training | https://www.freelancer.com/projects/ai-hw-sw/Swedish-Document-Sourcing-for-Training
-2026-11-25T16:11Z run poll fresh=5 kept=1 night=0 scored=1 unscored=0 alerts=0 sent=0 dropped: no stack keyword=3, hourly below floor=1
-2026-11-25T16:15Z score 2 - freelancer:40835550 | Thai Document Sourcing for AI Training | https://www.freelancer.com/projects/ai-training-data/Thai-Document-Sourcing-for-Training
-2026-11-25T16:15Z score 2 - freelancer:40835548 | Tagalog Document Sourcing for AI Training | https://www.freelancer.com/projects/data-annotation/Tagalog-Document-Sourcing-for-Training
-2026-11-25T16:15Z score 1 - freelancer:40835552 | Plastic Part Manufacturing Drawings for eTriBike | https://www.freelancer.com/projects/3d-cad/Plastic-Part-Manufacturing-Drawings-for
 2026-11-25T16:15Z run poll fresh=4 kept=3 night=0 scored=3 unscored=0 alerts=0 sent=0 dropped: no stack keyword=1
 2026-11-25T16:15Z score 2 - freelancer:40835555 | Turkish Document Sourcing for AI Training | https://www.freelancer.com/projects/ai-training-data/Turkish-Document-Sourcing-for-Training
 2026-11-25T16:15Z run poll fresh=1 kept=1 night=0 scored=1 unscored=0 alerts=0 sent=0
@@ -19998,3 +19986,15 @@
 2026-12-22T18:46Z run collect quiet agy=down queued=0 fallback=0/0 waiting=0 fresh=2 kept=0 night=0 held=0 boards=0 scored=0 unscored=0 alerts=0 sent=0 dropped: too many bids=1, block keyword=1 by source: freelancer[too many bids=1, block keyword=1]
 2026-12-22T18:46Z drop freelancer:40879645 too many bids | PowerApps QR Delivery Tracking Integration -- 2
 2026-12-22T18:46Z drop freelancer:40879643 block keyword: video editing | Animate Black-and-White Storyboard Scenes
+2026-12-22T19:00Z run poll quiet agy=down queued=0 fallback=0/0 waiting=0 fresh=12 kept=0 night=0 held=0 boards=0 scored=0 unscored=0 alerts=0 sent=0 dropped: block keyword=6, not in Freelancer stack=3, budget below floor=1, client=1, location=1 by source: freelancer[block keyword=6, not in Freelancer stack=3, budget below floor=1, client=1] remoteok[location=1]
+2026-12-22T19:00Z drop freelancer:40879658 block keyword: video editing | AI Marathi News Channel Promo Video -- 2
+2026-12-22T19:00Z drop freelancer:40879649 block keyword: video editing | Short-Form Video Editor for Banking Channel
+2026-12-22T19:00Z drop freelancer:40879655 budget below floor | Excel Automation and Reporting Specialist
+2026-12-22T19:00Z drop freelancer:40879646 not in Freelancer stack | Create Interactive Christmas Wishes
+2026-12-22T19:00Z drop freelancer:40879653 block keyword: data annotation | Automated Food Product Image Dataset
+2026-12-22T19:00Z drop freelancer:40879659 block keyword: sales | International BPO Sales Partner Needed
+2026-12-22T19:00Z drop freelancer:40879648 block keyword: video editing | Personalized Travel Reels Creation
+2026-12-22T19:00Z drop freelancer:40879660 client: no deposit, new account | Part-Time Business Administrative Assistant, <--US Only-->
+2026-12-22T19:00Z drop freelancer:40879652 block keyword: pcb | Set Up ESP32 Small-Series Production
+2026-12-22T19:00Z drop freelancer:40879650 not in Freelancer stack | West Point Spice Logo Redesign
+2026-12-22T19:00Z drop freelancer:40879644 not in Freelancer stack | Historical Fiction Copy Editing
