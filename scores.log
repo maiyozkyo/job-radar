@@ -1,10 +1,3 @@
-2026-11-24T00:30Z run poll fresh=7 kept=0 night=0 scored=0 unscored=0 alerts=0 sent=0 dropped: no stack keyword=4, too many bids=1, block keyword=1, location=1
-2026-11-24T00:45Z run poll fresh=7 kept=0 night=0 scored=0 unscored=0 alerts=0 sent=0 dropped: client=4, no stack keyword=2, block keyword=1
-2026-11-24T00:55Z run poll fresh=4 kept=0 night=0 scored=0 unscored=0 alerts=0 sent=0 dropped: no stack keyword=2, client=1, block keyword=1
-2026-11-24T01:00Z run poll fresh=1 kept=0 night=0 scored=0 unscored=0 alerts=0 sent=0 dropped: no stack keyword=1
-2026-11-24T01:14Z score 2 - freelancer:40832627 | QuickBooks Credit Card Categorization Setup | https://www.freelancer.com/projects/accounting/QuickBooks-Credit-Card-Categorization
-2026-11-24T01:14Z run poll fresh=2 kept=1 night=0 scored=1 unscored=0 alerts=0 sent=0 dropped: no stack keyword=1
-2026-11-24T01:15Z run poll fresh=0 kept=0 night=0 scored=0 unscored=0 alerts=0 sent=0
 2026-11-24T01:30Z run poll fresh=1 kept=0 night=0 scored=0 unscored=0 alerts=0 sent=0 dropped: no stack keyword=1
 2026-11-24T01:36Z run poll fresh=1 kept=0 night=0 scored=0 unscored=0 alerts=0 sent=0 dropped: too many bids=1
 2026-11-24T01:45Z run poll fresh=3 kept=0 night=0 scored=0 unscored=0 alerts=0 sent=0 dropped: block keyword=2, no stack keyword=1
@@ -19998,3 +19991,10 @@
 2026-12-22T08:22Z drop freelancer:40878838 not in Freelancer stack | Finishing E-Learning Website and Archeticting future plans.
 2026-12-22T08:22Z drop freelancer:40878841 not in Freelancer stack | Social Marketing Agency for AI SaaS Product -- 2
 2026-12-22T08:22Z drop freelancer:40878837 not in Freelancer stack | Writing and Editing Support
+2026-12-22T08:30Z score 1 - freelancer:40878847 | Glasgow Employment Vetting | https://www.freelancer.com/projects/background-research/Glasgow-Employment-Vetting
+2026-12-22T08:30Z run collect agy=down queued=0 fallback=0/0 waiting=0 fresh=6 kept=1 night=0 held=0 boards=0 scored=1 unscored=0 alerts=0 sent=0 dropped: not in Freelancer stack=2, block keyword=2, too many bids=1 by source: freelancer[not in Freelancer stack=2, block keyword=2, too many bids=1]
+2026-12-22T08:30Z drop freelancer:40878850 too many bids | AI, Python and Data Solutions Expert
+2026-12-22T08:30Z drop freelancer:40878849 not in Freelancer stack | Entry-Level Content Writers Needed
+2026-12-22T08:30Z drop freelancer:40878856 block keyword: video editing | Polished Podcast Editing and Social Clips
+2026-12-22T08:30Z drop freelancer:40878854 not in Freelancer stack | Personal Birth Chart Website
+2026-12-22T08:30Z drop freelancer:40878843 block keyword: verification | Pre-vetting employment verification, Germany
