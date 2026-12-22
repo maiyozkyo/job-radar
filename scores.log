@@ -1,15 +1,3 @@
-2026-11-25T10:29Z score 6 3h freelancer:40835059 | Scanned PDF Tables to Excel | https://www.freelancer.com/projects/optical-character-recognition/Scanned-PDF-Tables-Excel
-2026-11-25T10:29Z run poll fresh=16 kept=1 night=0 scored=1 unscored=0 alerts=0 sent=0 dropped: no stack keyword=7, block keyword=5, hourly below floor=1, client=1, risk=1
-2026-11-25T10:31Z run poll fresh=0 kept=0 night=0 scored=0 unscored=0 alerts=0 sent=0
-2026-11-25T10:37Z score 4 10h freelancer:40835073 | Shiprocket API Integration Laravel -- 2 | https://www.freelancer.com/projects/api-integration/Shiprocket-API-Integration-Laravel-40835073
-2026-11-25T10:37Z run poll fresh=4 kept=1 night=0 scored=1 unscored=0 alerts=0 sent=0 dropped: block keyword=2, client=1
-2026-11-25T10:40Z score 1 - freelancer:40835060 | Build Engineering Workspace SaaS MVP | https://www.freelancer.com/projects/notion/Build-Engineering-Workspace-SaaS-MVP
-2026-11-25T10:40Z run poll fresh=5 kept=2 night=0 scored=1 unscored=0 alerts=0 sent=0 dropped: too many bids=1, block keyword=1, risk=1
-2026-11-25T10:45Z score 2 - freelancer:40835083 | Liechtenstein Website QA Testing | https://www.freelancer.com/projects/regression-testing/Liechtenstein-Website-Testing
-2026-11-25T10:45Z run poll fresh=5 kept=1 night=0 scored=1 unscored=0 alerts=0 sent=0 dropped: no stack keyword=2, block keyword=1, client=1
-2026-11-25T10:46Z run poll fresh=0 kept=0 night=0 scored=0 unscored=0 alerts=0 sent=0
-2026-11-25T10:49Z score 1 - freelancer:40835087 | Russian Translation & SEO Boost | https://www.freelancer.com/projects/keyword-research/Russian-Translation-SEO-Boost
-2026-11-25T10:49Z run poll fresh=3 kept=1 night=0 scored=1 unscored=0 alerts=0 sent=0 dropped: no stack keyword=2
 2026-11-25T10:58Z score 1 - freelancer:40835095 | Modern 4-BHK Duplex Plan | https://www.freelancer.com/projects/3d-architecture/Modern-BHK-Duplex-Plan
 2026-11-25T10:58Z run poll fresh=8 kept=1 night=0 scored=1 unscored=0 alerts=0 sent=0 dropped: location=3, no stack keyword=2, block keyword=1, hourly below floor=1
 2026-11-25T10:59Z score 3 - freelancer:40835101 | Self-Hosted WhatsApp CRM Deployment | https://www.freelancer.com/projects/ai-chatbot-development/Self-Hosted-WhatsApp-CRM-Deployment
@@ -19998,3 +19986,15 @@
 2026-12-22T16:00Z drop freelancer:40879434 not in Freelancer stack | Roof Safety Load Calculation
 2026-12-22T16:00Z drop freelancer:40879424 not in Freelancer stack | Job Interview Preparation Support
 2026-12-22T16:00Z drop freelancer:40879416 not in Freelancer stack | Architect Job Application Portfolio
+2026-12-22T16:20Z run poll agy=down queued=0 fallback=0/0 waiting=0 fresh=12 kept=0 night=0 held=0 boards=0 scored=0 unscored=0 alerts=0 sent=0 dropped: block keyword=6, not in Freelancer stack=2, too many bids=1, budget below floor=1, risk=1, location=1 by source: freelancer[block keyword=6, not in Freelancer stack=2, too many bids=1, budget below floor=1, risk=1] remoteok[location=1]
+2026-12-22T16:20Z drop freelancer:40879464 too many bids | GPU Cloud Architect for GPUaaS Platform
+2026-12-22T16:20Z drop freelancer:40879473 block keyword: solidworks | Automotive Aftermarket Product Design Engineer
+2026-12-22T16:20Z drop freelancer:40879461 budget below floor | Configure cPanel, WHM and WHMCSs
+2026-12-22T16:20Z drop freelancer:40879449 block keyword: video editing | YouTube Strategy for Movie Channel
+2026-12-22T16:20Z drop freelancer:40879462 not in Freelancer stack | Audio Enhancement for Video Recording
+2026-12-22T16:20Z drop freelancer:40879463 block keyword: autocad | A-Frame House Two-Story Addition
+2026-12-22T16:20Z drop freelancer:40879459 risk: Đòi seed phrase, private key, mật khẩu hoặc mã xác minh | Find a Huawei ADS Advanced Technician for Fangchengbao Leopard 8
+2026-12-22T16:20Z drop freelancer:40879456 block keyword: youtube | YouTube Channel Growth Strategy
+2026-12-22T16:20Z drop freelancer:40879453 not in Freelancer stack | Roof Snow Load Assessment Needed
+2026-12-22T16:20Z drop freelancer:40879452 block keyword: unpaid | Fast-Paced Documentary Unpaid Sample Edit
+2026-12-22T16:20Z drop freelancer:40879447 block keyword: lead generation | WordPress Lead Generation Website
