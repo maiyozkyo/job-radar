@@ -1,10 +1,3 @@
-2026-11-26T01:24Z run poll fresh=2 kept=0 night=0 scored=0 unscored=0 alerts=0 sent=0 dropped: too many bids=1, no stack keyword=1
-2026-11-26T01:30Z run poll fresh=0 kept=0 night=0 scored=0 unscored=0 alerts=0 sent=0
-2026-11-26T01:45Z run poll fresh=22 kept=0 night=0 scored=0 unscored=0 alerts=0 sent=0 dropped: no stack keyword=8, location=8, block keyword=6
-2026-11-26T02:00Z run poll fresh=25 kept=0 night=0 scored=0 unscored=0 alerts=0 sent=0 dropped: location=14, no stack keyword=5, block keyword=4, budget below floor=1, risk=1
-2026-11-26T02:15Z run poll fresh=8 kept=0 night=0 scored=0 unscored=0 alerts=0 sent=0 dropped: no stack keyword=6, unknown budget=1, too many bids=1
-2026-11-26T02:25Z score 1 - freelancer:40836205 | Complete Kotlin Train App & Publish | https://www.freelancer.com/projects/android-studio/Complete-Kotlin-Train-App-Publish
-2026-11-26T02:25Z run poll fresh=5 kept=1 night=0 scored=1 unscored=0 alerts=0 sent=0 dropped: block keyword=2, no stack keyword=2
 2026-11-26T02:30Z run poll fresh=3 kept=0 night=0 scored=0 unscored=0 alerts=0 sent=0 errors=wwr: The operation was aborted due to timeout dropped: no stack keyword=2, block keyword=1
 2026-11-26T02:45Z run poll fresh=4 kept=0 night=0 scored=0 unscored=0 alerts=0 sent=0 dropped: block keyword=2, too many bids=1, hourly below floor=1
 2026-11-26T02:58Z score 1 - freelancer:40836228 | My Chip Server | https://www.freelancer.com/projects/full-stack-development/Chip-Server
@@ -19998,3 +19991,10 @@
 2026-12-22T22:20Z drop freelancer:40879845 block keyword: autocad | Construction-Ready Retail Revit BIM Model
 2026-12-22T22:20Z drop freelancer:40879843 not in Freelancer stack | Long Formal Coat Tech Pack
 2026-12-22T22:20Z drop freelancer:40879842 block keyword: virtual assistant | Europe-Based English Persian Virtual Assistant
+2026-12-22T22:40Z run poll quiet agy=down queued=0 fallback=0/0 waiting=0 fresh=7 kept=0 night=0 held=0 boards=0 scored=0 unscored=0 alerts=0 sent=0 dropped: block keyword=3, too many bids=2, not biddable=1, location=1 by source: freelancer[block keyword=3, too many bids=2, not biddable=1] remoteok[location=1]
+2026-12-22T22:40Z drop freelancer:40879864 not biddable: preferred only | Hipcamp Advertising and WordPress Booking Setup
+2026-12-22T22:40Z drop freelancer:40879859 block keyword: telemarketing | Collection Agency Rep
+2026-12-22T22:40Z drop freelancer:40879866 too many bids | SMS Communications Platform
+2026-12-22T22:40Z drop freelancer:40879869 block keyword: video editing | UK UGC Creator for Giveaways
+2026-12-22T22:40Z drop freelancer:40879862 block keyword: sales | Increase Digital Product Sales
+2026-12-22T22:40Z drop freelancer:40879854 too many bids | Recreate Scans in Editable Word
