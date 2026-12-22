@@ -1,10 +1,3 @@
-2026-11-23T09:10Z score 1 - himalayas:https://himalayas.app/companies/micro1/jobs/mathlib-contributor | micro1: Mathlib Contributor | https://himalayas.app/companies/micro1/jobs/mathlib-contributor?utm_source=api
-2026-11-23T09:10Z score 1 - himalayas:https://himalayas.app/companies/micro1/jobs/math-programmer-lean-4 | micro1: Math Programmer (Lean 4) | https://himalayas.app/companies/micro1/jobs/math-programmer-lean-4?utm_source=api
-2026-11-23T09:10Z score 2 - himalayas:https://himalayas.app/companies/g2i-inc/jobs/senior-software-engineer-ai-training-7373703440 | G2i Inc.: Senior Software Engineer, AI Training | https://himalayas.app/companies/g2i-inc/jobs/senior-software-engineer-ai-training-7373703440?utm_source=api
-2026-11-23T09:10Z score 1 - himalayas:https://himalayas.app/companies/micro1/jobs/inpatient-facility-coder | micro1: Inpatient facility coder | https://himalayas.app/companies/micro1/jobs/inpatient-facility-coder?utm_source=api
-2026-11-23T09:10Z score 4 - wwr:https://weworkremotely.com/remote-jobs/secure-privacy-senior-full-stack-web-developer-net-c-mongodb-angular-redux-ai-first-with-gdpr-experience | Secure Privacy: Senior Full-Stack Web Developer (.NET/C#/MongoDB/Angular/Redux)  | https://weworkremotely.com/remote-jobs/secure-privacy-senior-full-stack-web-developer-net-c-mongodb-angular-redux-ai-first-with-gdpr-experience
-2026-11-23T09:10Z score 1 - wwr:https://weworkremotely.com/remote-jobs/toptal-ml-inference-engineer-terminal-bench-task-designer | Toptal: ML Inference Engineer – Terminal-Bench Task Designer | https://weworkremotely.com/remote-jobs/toptal-ml-inference-engineer-terminal-bench-task-designer
-2026-11-23T09:10Z run digest pending=6 alerts=0 sent=0
 2026-11-23T09:15Z run poll fresh=5 kept=0 night=0 scored=0 unscored=0 alerts=0 sent=0 dropped: no stack keyword=2, budget below floor=1, block keyword=1, risk=1
 2026-11-23T09:30Z run poll fresh=9 kept=0 night=0 scored=0 unscored=0 alerts=0 sent=0 dropped: no stack keyword=4, block keyword=2, hourly below floor=1, budget below floor=1, client=1
 2026-11-23T09:45Z run poll fresh=6 kept=0 night=0 scored=0 unscored=0 alerts=0 sent=0 dropped: no stack keyword=4, too many bids=1, block keyword=1
@@ -19998,3 +19991,10 @@
 2026-12-22T05:00Z drop freelancer:40874467 block keyword: video editing | Fast-Paced Cinematic Car Edit for Reels and Shorts
 2026-12-22T05:00Z drop freelancer:40878570 not in Freelancer stack | Create a Children’s Crossword
 2026-12-22T05:00Z drop freelancer:40878554 too many bids | Conversion-Focused WooCommerce Product Copy
+2026-12-22T05:20Z run poll agy=down queued=0 fallback=0/0 waiting=0 fresh=6 kept=0 night=0 held=0 boards=0 scored=0 unscored=0 alerts=0 sent=0 dropped: not in Freelancer stack=2, hourly below floor=2, block keyword=1, too many bids=1 by source: freelancer[not in Freelancer stack=2, hourly below floor=2, block keyword=1, too many bids=1]
+2026-12-22T05:20Z drop freelancer:40878590 not in Freelancer stack | Debt Management and Capital Financing – Financial Research & Analysis Project
+2026-12-22T05:20Z drop freelancer:40878584 block keyword: android app | Android App Update and Refinement - 22/12/2026 00:02 EST
+2026-12-22T05:20Z drop freelancer:40878586 too many bids | Create a Payment Cryptocurrency Token
+2026-12-22T05:20Z drop freelancer:40878595 hourly below floor | WordPress Theme Setup and Launch
+2026-12-22T05:20Z drop freelancer:40878591 not in Freelancer stack | Modern Food Cart Branding Design
+2026-12-22T05:20Z drop freelancer:40878582 hourly below floor | Test Parenting App on Android
