@@ -1,7 +1,3 @@
-2026-11-23T09:15Z run poll fresh=5 kept=0 night=0 scored=0 unscored=0 alerts=0 sent=0 dropped: no stack keyword=2, budget below floor=1, block keyword=1, risk=1
-2026-11-23T09:30Z run poll fresh=9 kept=0 night=0 scored=0 unscored=0 alerts=0 sent=0 dropped: no stack keyword=4, block keyword=2, hourly below floor=1, budget below floor=1, client=1
-2026-11-23T09:45Z run poll fresh=6 kept=0 night=0 scored=0 unscored=0 alerts=0 sent=0 dropped: no stack keyword=4, too many bids=1, block keyword=1
-2026-11-23T10:00Z run poll fresh=13 kept=0 night=0 scored=0 unscored=0 alerts=0 sent=0 dropped: block keyword=5, no stack keyword=5, client=2, too many bids=1
 2026-11-23T10:08Z score 2 - freelancer:40831573 | RateperSQFT - AI-Powered Real Estate CRM Overhaul | https://www.freelancer.com/projects/ai-automation/RateperSQFT-Powered-Real-Estate-CRM
 2026-11-23T10:08Z score 5 - freelancer:40831587 | Creating Chatbot for Doctor Office | https://www.freelancer.com/projects/chatbot/Creating-Chatbot-for-Doctor-Office
 2026-11-23T10:08Z run poll fresh=10 kept=2 night=0 scored=2 unscored=0 alerts=0 sent=0 dropped: no stack keyword=3, client=2, block keyword=2, hourly below floor=1
@@ -19998,3 +19994,7 @@
 2026-12-22T05:20Z drop freelancer:40878595 hourly below floor | WordPress Theme Setup and Launch
 2026-12-22T05:20Z drop freelancer:40878591 not in Freelancer stack | Modern Food Cart Branding Design
 2026-12-22T05:20Z drop freelancer:40878582 hourly below floor | Test Parenting App on Android
+2026-12-22T05:26Z score 1 - freelancer:40878603 | Verify Recent Employment in Badalgama Sri Lanka | https://www.freelancer.com/projects/report-writing/Verify-Recent-Employment-Badalgama-Sri
+2026-12-22T05:26Z run collect agy=down queued=0 fallback=0/0 waiting=0 fresh=3 kept=1 night=0 held=0 boards=0 scored=1 unscored=0 alerts=0 sent=0 dropped: block keyword=1, not in Freelancer stack=1 by source: freelancer[block keyword=1, not in Freelancer stack=1]
+2026-12-22T05:26Z drop freelancer:40878601 block keyword: video editing | AI Video Automation Platform Development
+2026-12-22T05:26Z drop freelancer:40878602 not in Freelancer stack | Complete Marketplace and Booking Backend
