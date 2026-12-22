@@ -1,13 +1,3 @@
-2026-11-25T18:03Z run poll quiet fresh=2 kept=1 night=11 scored=0 unscored=0 alerts=0 sent=0 dropped: no stack keyword=1
-2026-11-25T18:15Z run poll quiet fresh=7 kept=0 night=11 scored=0 unscored=0 alerts=0 sent=0 dropped: no stack keyword=4, block keyword=2, too many bids=1
-2026-11-25T18:19Z run poll quiet fresh=32 kept=1 night=12 scored=0 unscored=0 alerts=0 sent=0 dropped: location=20, block keyword=7, no stack keyword=4
-2026-11-25T18:30Z run poll quiet fresh=3 kept=0 night=12 scored=0 unscored=0 alerts=0 sent=0 dropped: too many bids=2, no stack keyword=1
-2026-11-25T18:45Z run poll quiet fresh=9 kept=0 night=12 scored=0 unscored=0 alerts=0 sent=0 dropped: hourly below floor=3, too many bids=2, no stack keyword=2, block keyword=2
-2026-11-25T18:52Z run poll quiet fresh=4 kept=0 night=12 scored=0 unscored=0 alerts=0 sent=0 dropped: too many bids=2, block keyword=2
-2026-11-25T19:00Z run poll quiet fresh=7 kept=0 night=12 scored=0 unscored=0 alerts=0 sent=0 dropped: no stack keyword=3, block keyword=2, budget below floor=1, client=1
-2026-11-25T19:15Z run poll quiet fresh=29 kept=0 night=12 scored=0 unscored=0 alerts=0 sent=0 dropped: location=12, block keyword=7, no stack keyword=7, too many bids=2, client=1
-2026-11-25T19:26Z run poll quiet fresh=4 kept=0 night=12 scored=0 unscored=0 alerts=0 sent=0 dropped: unknown budget=1, no stack keyword=1, block keyword=1, too many bids=1
-2026-11-25T19:30Z run poll quiet fresh=0 kept=0 night=12 scored=0 unscored=0 alerts=0 sent=0
 2026-11-25T19:36Z run poll quiet fresh=2 kept=1 night=13 scored=0 unscored=0 alerts=0 sent=0 dropped: no stack keyword=1
 2026-11-25T19:45Z run poll quiet fresh=3 kept=0 night=13 scored=0 unscored=0 alerts=0 sent=0 dropped: no stack keyword=2, block keyword=1
 2026-11-25T20:00Z run poll quiet fresh=5 kept=0 night=13 scored=0 unscored=0 alerts=0 sent=0 dropped: no stack keyword=2, block keyword=2, client=1
@@ -19998,3 +19988,13 @@
 2026-12-22T20:00Z drop freelancer:40879714 not in Freelancer stack | Java Developer
 2026-12-22T20:00Z drop freelancer:40879725 not in Freelancer stack | Freelance Cosmetic Manufacturing Technologist Vienna -- 2
 2026-12-22T20:00Z drop freelancer:40879716 not in Freelancer stack | APA Manuscript Editing and Formatting
+2026-12-22T20:20Z run poll quiet agy=down queued=0 fallback=0/0 waiting=0 fresh=10 kept=0 night=0 held=0 boards=0 scored=0 unscored=0 alerts=0 sent=0 dropped: not in Freelancer stack=5, block keyword=3, too many bids=1, location=1 by source: freelancer[not in Freelancer stack=5, block keyword=3, too many bids=1] remoteok[location=1]
+2026-12-22T20:20Z drop freelancer:40879748 block keyword: youtube | Luxury Travel Thumbnail Designer
+2026-12-22T20:20Z drop freelancer:40879741 too many bids | Fix AI Platform Loading Errors with Audit
+2026-12-22T20:20Z drop freelancer:40879730 not in Freelancer stack | High-Contrast Personal Branding Poster
+2026-12-22T20:20Z drop freelancer:40879749 block keyword: data annotation | Limpieza y Organización de Datos
+2026-12-22T20:20Z drop freelancer:40879745 not in Freelancer stack | Weight-Loss Nutrition Blog Writer
+2026-12-22T20:20Z drop freelancer:40879746 block keyword: video editing | Arabic Educational Reels Creation
+2026-12-22T20:20Z drop freelancer:40879737 not in Freelancer stack | Tuya Zigbee App Branding
+2026-12-22T20:20Z drop freelancer:40879733 not in Freelancer stack | Italian M&A Target Liaison Support
+2026-12-22T20:20Z drop freelancer:40879754 not in Freelancer stack | Lighthearted Fantasy Novel Writing
