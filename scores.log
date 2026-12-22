@@ -1,18 +1,3 @@
-2026-11-23T16:57Z run poll quiet fresh=5 kept=1 night=5 scored=0 unscored=0 alerts=0 sent=0 dropped: no stack keyword=2, hourly below floor=1, budget below floor=1
-2026-11-23T17:00Z run poll quiet fresh=3 kept=0 night=5 scored=0 unscored=0 alerts=0 sent=0 dropped: client=2, block keyword=1
-2026-11-23T17:15Z run poll quiet fresh=10 kept=0 night=5 scored=0 unscored=0 alerts=0 sent=0 dropped: no stack keyword=5, too many bids=3, client=2
-2026-11-23T17:30Z run poll quiet fresh=27 kept=1 night=5 scored=0 unscored=0 alerts=0 sent=0 dropped: no stack keyword=13, location=5, risk=5, client=2, too many bids=1
-2026-11-23T17:31Z run poll quiet fresh=1 kept=0 night=5 scored=0 unscored=0 alerts=0 sent=0 dropped: too many bids=1
-2026-11-23T17:44Z run poll quiet fresh=7 kept=0 night=5 scored=0 unscored=0 alerts=0 sent=0 dropped: too many bids=2, no stack keyword=2, budget below floor=1, hourly below floor=1, block keyword=1
-2026-11-23T17:45Z run poll quiet fresh=2 kept=0 night=5 scored=0 unscored=0 alerts=0 sent=0 dropped: client=2
-2026-11-23T18:00Z run poll quiet fresh=31 kept=0 night=5 scored=0 unscored=0 alerts=0 sent=0 dropped: no stack keyword=17, location=10, block keyword=3, too many bids=1
-2026-11-23T18:02Z run poll quiet fresh=3 kept=1 night=6 scored=0 unscored=0 alerts=0 sent=0 errors=wwr: The operation was aborted due to timeout dropped: block keyword=1, client=1
-2026-11-23T18:13Z run poll quiet fresh=9 kept=1 night=7 scored=0 unscored=0 alerts=0 sent=0 dropped: too many bids=3, client=2, budget below floor=1, hourly below floor=1, block keyword=1
-2026-11-23T18:15Z run poll quiet fresh=1 kept=0 night=7 scored=0 unscored=0 alerts=0 sent=0 dropped: client=1
-2026-11-23T18:30Z run poll quiet fresh=14 kept=0 night=7 scored=0 unscored=0 alerts=0 sent=0 dropped: no stack keyword=6, block keyword=5, too many bids=2, client=1
-2026-11-23T18:45Z run poll quiet fresh=6 kept=0 night=7 scored=0 unscored=0 alerts=0 sent=0 dropped: no stack keyword=4, unknown budget=1, block keyword=1
-2026-11-23T19:00Z run poll quiet fresh=10 kept=0 night=7 scored=0 unscored=0 alerts=0 sent=0 dropped: no stack keyword=7, client=1, too many bids=1, block keyword=1
-2026-11-23T19:13Z run poll quiet fresh=20 kept=1 night=7 scored=0 unscored=0 alerts=0 sent=0 dropped: location=10, no stack keyword=4, block keyword=3, too many bids=1, unknown budget=1
 2026-11-23T19:15Z run poll quiet fresh=3 kept=0 night=7 scored=0 unscored=0 alerts=0 sent=0 dropped: no stack keyword=2, client=1
 2026-11-23T19:30Z run poll quiet fresh=7 kept=0 night=7 scored=0 unscored=0 alerts=0 sent=0 dropped: no stack keyword=5, unknown budget=1, block keyword=1
 2026-11-23T19:37Z run poll quiet fresh=5 kept=1 night=8 scored=0 unscored=0 alerts=0 sent=0 dropped: no stack keyword=3, block keyword=1
@@ -19998,3 +19983,18 @@
 2026-12-22T07:00Z drop freelancer:40878705 not in Freelancer stack | Political Strategy Consultant
 2026-12-22T07:00Z drop freelancer:40878700 block keyword: typing | Copy Typing: 5 Scanned Pages to Word
 2026-12-22T07:01Z run poll agy=down queued=0 fallback=0/0 waiting=0 fresh=0 kept=0 night=0 held=0 boards=0 scored=0 unscored=0 alerts=0 sent=0
+2026-12-22T07:20Z run poll agy=down queued=0 fallback=0/0 waiting=0 fresh=14 kept=0 night=0 held=0 boards=0 scored=0 unscored=0 alerts=0 sent=0 dropped: block keyword=7, not in Freelancer stack=4, budget below floor=2, hourly below floor=1 by source: freelancer[block keyword=7, not in Freelancer stack=4, budget below floor=2, hourly below floor=1]
+2026-12-22T07:20Z drop freelancer:40878745 block keyword: commission | Book Demos for Kriyah Platform - High Commission
+2026-12-22T07:20Z drop freelancer:40878743 block keyword: data annotation | US Logistics Video Contributors Needed -- 2
+2026-12-22T07:20Z drop freelancer:40878751 block keyword: lead generation | Google Ads Setup for Forex Leads
+2026-12-22T07:20Z drop freelancer:40878746 budget below floor | Site Verifier Needed in Malacca, Malaysia
+2026-12-22T07:20Z drop freelancer:40878750 not in Freelancer stack | Patient-Focused Medical Summary Writing
+2026-12-22T07:20Z drop freelancer:40878732 not in Freelancer stack | Entry level content writer and blog writers needed
+2026-12-22T07:20Z drop freelancer:40878740 block keyword: sales | Android Sales Recording App
+2026-12-22T07:20Z drop freelancer:40878712 hourly below floor | Automate End-to-End Playwright Flow - 22/12/2026 01:44 EST
+2026-12-22T07:20Z drop freelancer:40878754 not in Freelancer stack | Add Conflict to Comedy Script
+2026-12-22T07:20Z drop freelancer:40878713 budget below floor | Create Amazon India FBA Removal Order
+2026-12-22T07:20Z drop freelancer:40878736 block keyword: video editing | Youth-Focused Reels Video Editor
+2026-12-22T07:20Z drop freelancer:40878735 not in Freelancer stack | Convert Files to Editable Vectors
+2026-12-22T07:20Z drop freelancer:40878729 block keyword: autocad | Stamp Wireless Tower Structural Plans
+2026-12-22T07:20Z drop freelancer:40878714 block keyword: video editing | Singer Performance Video Production
