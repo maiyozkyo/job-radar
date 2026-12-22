@@ -1,16 +1,3 @@
-2026-11-25T03:41Z score 5 8h freelancer:40834440 | Customer Activity Dashboard & Analysis | https://www.freelancer.com/projects/data-analysis/Customer-Activity-Dashboard-Analysis
-2026-11-25T03:41Z run poll fresh=3 kept=1 night=0 scored=1 unscored=0 alerts=0 sent=0 dropped: too many bids=1, block keyword=1
-2026-11-25T03:45Z run poll fresh=4 kept=0 night=0 scored=0 unscored=0 alerts=0 sent=0 dropped: client=2, budget below floor=1, block keyword=1
-2026-11-25T03:59Z score 4 - freelancer:40834455 | AI Referral Ecommerce Website Build - 24/11/2026 22:58 EST | https://www.freelancer.com/projects/ai-integration/Referral-Ecommerce-Website-Build-EST
-2026-11-25T03:59Z run poll fresh=3 kept=1 night=0 scored=1 unscored=0 alerts=0 sent=0 dropped: no stack keyword=1, block keyword=1
-2026-11-25T04:00Z run poll fresh=0 kept=0 night=0 scored=0 unscored=0 alerts=0 sent=0
-2026-11-25T04:04Z run poll fresh=1 kept=0 night=0 scored=0 unscored=0 alerts=0 sent=0 dropped: block keyword=1
-2026-11-25T04:15Z score 1 - vlance:94923 | NHÂN VIÊN TRỰC PAGE PART-TIME (Offline kết hợp Online) | https://www.vlance.vn/viec-freelance/nhan-vien-truc-page-part-time-offline-ket-hop-online
-2026-11-25T04:15Z run poll fresh=6 kept=1 night=0 scored=1 unscored=0 alerts=0 sent=0 dropped: block keyword=3, unknown budget=1, no stack keyword=1
-2026-11-25T04:28Z score 4 30h freelancer:40834490 | Open-Source AI Funnel Automation | https://www.freelancer.com/projects/ai-chatbot-development/Open-Source-Funnel-Automation
-2026-11-25T04:28Z score 1 - vlance:94924 | Chạy GG Ads và quản lý hàng tháng | https://www.vlance.vn/viec-freelance/chay-gg-ads-va-quan-ly-hang-thang
-2026-11-25T04:28Z run poll fresh=28 kept=2 night=0 scored=2 unscored=0 alerts=0 sent=0 dropped: no stack keyword=9, location=9, block keyword=7, hourly below floor=1
-2026-11-25T04:30Z run poll fresh=0 kept=0 night=0 scored=0 unscored=0 alerts=0 sent=0
 2026-11-25T04:37Z score 6 40h freelancer:40834510 |  Operations Team Dashboard -- 2 | https://www.freelancer.com/projects/data-analysis/Operations-Team-Dashboard
 2026-11-25T04:37Z run poll fresh=8 kept=1 night=0 scored=1 unscored=0 alerts=0 sent=0 dropped: no stack keyword=3, block keyword=2, budget below floor=1, too many bids=1
 2026-11-25T04:43Z score 1 - freelancer:40834514 | RFC 2544 Fiber Test Setup | https://www.freelancer.com/projects/telecommunications-engineering/RFC-Fiber-Test-Setup
@@ -19998,3 +19985,16 @@
 2026-12-22T14:05Z run collect agy=alive queued=0 fallback=0/0 waiting=0 fresh=2 kept=0 night=0 held=0 boards=0 scored=0 unscored=0 alerts=0 sent=0 dropped: block keyword=2 by source: freelancer[block keyword=2]
 2026-12-22T14:05Z drop freelancer:40879291 block keyword: gambling | Meta Gambling Ads Launch Namibia Zambia
 2026-12-22T14:05Z drop freelancer:40879289 block keyword: autocad | Production Part Shop Drawing
+2026-12-22T14:20Z run poll agy=down queued=0 fallback=0/0 waiting=0 fresh=40 kept=0 night=0 held=0 boards=0 scored=0 unscored=0 alerts=0 sent=0 dropped: location=17, not in Freelancer stack=8, block keyword=8, no stack keyword=5, too many bids=1, client=1 by source: freelancer[not in Freelancer stack=8, block keyword=2, too many bids=1, client=1] remoteok[block keyword=1] jobicy[location=17, block keyword=5, no stack keyword=5]
+2026-12-22T14:20Z drop freelancer:40879302 not in Freelancer stack | Professional Technical Content Writer Needed for a Long-Term Collaboration
+2026-12-22T14:20Z drop freelancer:40879301 too many bids | Interactive Knowledge & AI-Assisted Discussion Project
+2026-12-22T14:20Z drop freelancer:40879275 not in Freelancer stack | Chemistry Educational Content Creation - 22/12/2026 08:55 EST
+2026-12-22T14:20Z drop freelancer:40879300 not in Freelancer stack | Bilingual IT Implementation Specialist Needed
+2026-12-22T14:20Z drop freelancer:40879296 client: no deposit, new account | Remote Assistant Wanted | Flexible Hours & Exciting Opportunity
+2026-12-22T14:20Z drop freelancer:40879308 block keyword: solidworks | OBJ TO SLDPRT
+2026-12-22T14:20Z drop freelancer:40879299 not in Freelancer stack | Entry level content writer and blog writers needed
+2026-12-22T14:20Z drop freelancer:40879304 not in Freelancer stack | Modern Responsive Business Website
+2026-12-22T14:20Z drop freelancer:40879298 block keyword: video editing | Create Trend-Driven Reels for digiRM
+2026-12-22T14:20Z drop freelancer:40879297 not in Freelancer stack | Make My Proposal More Persuasive
+2026-12-22T14:20Z drop freelancer:40879293 not in Freelancer stack | Eye-Catching Social Media Designs
+2026-12-22T14:20Z drop freelancer:40879292 not in Freelancer stack | Business Debt Restructuring Analysis
