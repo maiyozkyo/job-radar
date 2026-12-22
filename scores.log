@@ -1,25 +1,3 @@
-2026-11-25T13:45Z score 1 - freelancer:40835331 | Galician Document Sourcing for AI Training | https://www.freelancer.com/projects/ai-hw-sw/Galician-Document-Sourcing-for-Training
-2026-11-25T13:45Z run poll fresh=2 kept=1 night=0 scored=1 unscored=0 alerts=0 sent=0 dropped: client=1
-2026-11-25T13:46Z score 4 - freelancer:40835332 | Property Finance Power BI Dashboard | https://www.freelancer.com/projects/power-bi/Property-Finance-Power-Dashboard
-2026-11-25T13:46Z run poll fresh=1 kept=1 night=0 scored=1 unscored=0 alerts=0 sent=0
-2026-11-25T13:47Z run poll fresh=3 kept=0 night=0 scored=0 unscored=0 alerts=0 sent=0 dropped: no stack keyword=3
-2026-11-25T13:50Z score 2 - freelancer:40835336 | German Document Sourcing for AI Training | https://www.freelancer.com/projects/content-writing/German-Document-Sourcing-for-Training
-2026-11-25T13:50Z run poll fresh=1 kept=1 night=0 scored=1 unscored=0 alerts=0 sent=0
-2026-11-25T13:53Z score 1 - freelancer:40835342 | Hebrew Document Sourcing for AI Training | https://www.freelancer.com/projects/ai-training-data/Hebrew-Document-Sourcing-for-Training
-2026-11-25T13:53Z run poll fresh=5 kept=1 night=0 scored=1 unscored=0 alerts=0 sent=0 dropped: no stack keyword=3, block keyword=1
-2026-11-25T14:00Z run poll fresh=2 kept=0 night=0 scored=0 unscored=0 alerts=0 sent=0 dropped: block keyword=1, no stack keyword=1
-2026-11-25T14:06Z run poll fresh=7 kept=0 night=0 scored=0 unscored=0 alerts=0 sent=0 dropped: client=2, too many bids=2, block keyword=2, no stack keyword=1
-2026-11-25T14:12Z run poll fresh=2 kept=0 night=0 scored=0 unscored=0 alerts=0 sent=0 dropped: block keyword=1, no stack keyword=1
-2026-11-25T14:15Z run poll fresh=1 kept=0 night=0 scored=0 unscored=0 alerts=0 sent=0 dropped: no stack keyword=1
-2026-11-25T14:18Z score 2 - freelancer:40835367 | Electrical / MEP Estimator – Data Center Construction (Freelance / Remote) | https://www.freelancer.com/projects/quantity-surveying/Electrical-MEP-Estimator-Data-Center
-2026-11-25T14:18Z run poll fresh=11 kept=1 night=0 scored=1 unscored=0 alerts=0 sent=0 dropped: location=6, block keyword=3, no stack keyword=1
-2026-11-25T14:30Z run poll fresh=8 kept=0 night=0 scored=0 unscored=0 alerts=0 sent=0 dropped: no stack keyword=3, block keyword=2, client=1, too many bids=1, budget below floor=1
-2026-11-25T14:32Z score 2 - freelancer:40835384 | Online Job Application Assistant Needed | https://www.freelancer.com/projects/writing/Online-Job-Application-Assistant-Needed
-2026-11-25T14:32Z run poll fresh=1 kept=1 night=0 scored=1 unscored=0 alerts=0 sent=0
-2026-11-25T14:34Z score 1 - freelancer:40835388 | Hungarian Document Sourcing for AI Training | https://www.freelancer.com/projects/hungarian-translator/Hungarian-Document-Sourcing-for-Training
-2026-11-25T14:34Z score 2 - freelancer:40835386 | AI Language Learning Platform Development | https://www.freelancer.com/projects/ai-app-development/Language-Learning-Platform-Development
-2026-11-25T14:34Z run poll fresh=5 kept=2 night=0 scored=2 unscored=0 alerts=0 sent=0 dropped: no stack keyword=2, client=1
-2026-11-25T14:35Z score 2 - freelancer:40835389 | Online Job Application Assistant Needed -- 2 | https://www.freelancer.com/projects/proofreading/Online-Job-Application-Assistant-Needed
 2026-11-25T14:35Z run poll fresh=1 kept=1 night=0 scored=1 unscored=0 alerts=0 sent=0
 2026-11-25T14:36Z run poll fresh=1 kept=0 night=0 scored=0 unscored=0 alerts=0 sent=0 dropped: block keyword=1
 2026-11-25T14:40Z score 2 - freelancer:40835396 | Indonesian Document Sourcing for AI Training | https://www.freelancer.com/projects/ai-training-data/Indonesian-Document-Sourcing-for
@@ -19998,3 +19976,25 @@
 2026-12-22T17:20Z drop freelancer:40879531 block keyword: sales | Delhi NCR Nursery Sales Outreach
 2026-12-22T17:20Z drop freelancer:40879528 block keyword: video editing | Cinematic Storytelling Vlog Editing
 2026-12-22T17:26Z run scored scores=0 known=0 unknown=0 candidates=0
+2026-12-22T17:40Z run poll quiet agy=alive queued=0 fallback=0/0 waiting=0 fresh=22 kept=0 night=0 held=0 boards=0 scored=0 unscored=0 alerts=0 sent=0 dropped: block keyword=11, not in Freelancer stack=7, not biddable=1, risk=1, too many bids=1, location=1 by source: freelancer[block keyword=11, not in Freelancer stack=7, not biddable=1, risk=1, too many bids=1] remoteok[location=1]
+2026-12-22T17:40Z drop freelancer:40879571 not in Freelancer stack | Existing Game Projects, 3D Assets and Levels Wanted for AI Training Licence
+2026-12-22T17:40Z drop freelancer:40879569 not in Freelancer stack | Existing Finance Datasets Wanted for AI Training Licence
+2026-12-22T17:40Z drop freelancer:40866556 block keyword: video editing | Gardening YouTube Video Editor Needed
+2026-12-22T17:40Z drop freelancer:40879560 not biddable: preferred only | Modulare KI-Agenten SaaS-Plattform entwickeln
+2026-12-22T17:40Z drop freelancer:40879563 block keyword: sales | Custom Excel Sales Invoice Template
+2026-12-22T17:40Z drop freelancer:40879581 not in Freelancer stack | Custom ERP for Accounting Management
+2026-12-22T17:40Z drop freelancer:40879568 not in Freelancer stack | Premium Matcha Content Package
+2026-12-22T17:40Z drop freelancer:40879558 block keyword: virtual assistant | US Virtual Assistant for Daily Support
+2026-12-22T17:40Z drop freelancer:40879557 not in Freelancer stack | Reader Enthusiast 31 - 6
+2026-12-22T17:40Z drop freelancer:40879555 not in Freelancer stack | Human Rights Fundraising Campaign
+2026-12-22T17:40Z drop freelancer:40879565 risk: Đòi seed phrase, private key, mật khẩu hoặc mã xác minh | Fix Microsoft 365 2FA Issues
+2026-12-22T17:40Z drop freelancer:40879572 too many bids | Python Desktop 3D File Converter
+2026-12-22T17:40Z drop freelancer:40879580 block keyword: unpaid | Fast-Paced True Crime Documentary UNPAID SAMPLE 5MINEdit
+2026-12-22T17:40Z drop freelancer:37042433 block keyword: logo design | Your logo design - 11/08/2023 15:15 EDT
+2026-12-22T17:40Z drop freelancer:37031484 block keyword: logo design | Your logo design
+2026-12-22T17:40Z drop freelancer:40879573 block keyword: logo design | Classic Professional Logo Design
+2026-12-22T17:40Z drop freelancer:40879559 not in Freelancer stack | Band Sound Setup for Bar Event
+2026-12-22T17:40Z drop freelancer:40879562 block keyword: maya | 3D Product Visualization Artist
+2026-12-22T17:40Z drop freelancer:40879564 block keyword: video editing | Social Media Audio Mixing
+2026-12-22T17:40Z drop freelancer:40879561 block keyword: verification | Document Verification Task - Gibraltar
+2026-12-22T17:40Z drop freelancer:40879556 block keyword: video editing | Expert Video Editor & Animator Needed
