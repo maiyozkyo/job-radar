@@ -1,10 +1,3 @@
-2026-11-23T08:29Z score 1 - freelancer:40831448 | English Text Strings to Spanish | https://www.freelancer.com/projects/english-translation/English-Text-Strings-Spanish
-2026-11-23T08:29Z run poll fresh=3 kept=1 night=0 scored=1 unscored=0 alerts=0 sent=0 dropped: client=1, no stack keyword=1
-2026-11-23T08:30Z run poll fresh=0 kept=0 night=0 scored=0 unscored=0 alerts=0 sent=0
-2026-11-23T08:36Z score 2 - freelancer:40831460 | Update GMB & Listings | https://www.freelancer.com/projects/data-entry/Update-GMB-Listings
-2026-11-23T08:36Z run poll fresh=7 kept=1 night=0 scored=1 unscored=0 alerts=0 sent=0 dropped: no stack keyword=3, block keyword=2, client=1
-2026-11-23T08:45Z run poll fresh=5 kept=0 night=0 scored=0 unscored=0 alerts=0 sent=0 dropped: no stack keyword=3, block keyword=2
-2026-11-23T08:47Z score 1 - freelancer:40831470 | Interior BIM Development Specialist | https://www.freelancer.com/projects/3d-modelling/Interior-BIM-Development-Specialist
 2026-11-23T08:47Z run poll fresh=1 kept=1 night=0 scored=1 unscored=0 alerts=0 sent=0
 2026-11-23T09:00Z score 6 12h freelancer:40831489 | WhatsApp & Website AI Automation | https://www.freelancer.com/projects/ai-chatbot-development/WhatsApp-Website-Automation
 2026-11-23T09:00Z run poll fresh=8 kept=1 night=0 scored=1 unscored=0 alerts=0 sent=0 dropped: block keyword=5, no stack keyword=1, client=1
@@ -19998,3 +19991,10 @@
 2026-12-22T04:20Z drop freelancer:40878534 not in Freelancer stack | Social Community App Development
 2026-12-22T04:20Z drop freelancer:40878524 too many bids | Convert Figma Designs to Bootstrap
 2026-12-22T04:20Z drop freelancer:40878516 block keyword: video editing | Fast-Paced TikTok Promo Editing
+2026-12-22T04:40Z score 1 - vlance:95124 | Tuyển CTV Thiết kế áo thun Streetwear (Premium T-shirt Design) làm online | https://www.vlance.vn/viec-freelance/tuyen-ctv-thiet-ke-ao-thun-streetwear-premium-t-shirt-design-lam-online
+2026-12-22T04:40Z run poll agy=down queued=0 fallback=0/0 waiting=0 fresh=8 kept=1 night=0 held=0 boards=0 scored=1 unscored=0 alerts=0 sent=0 dropped: not in Freelancer stack=3, block keyword=2, hourly below floor=1, location=1 by source: freelancer[not in Freelancer stack=3, hourly below floor=1, block keyword=1] remoteok[location=1] vlance[block keyword=1]
+2026-12-22T04:40Z drop freelancer:40878544 hourly below floor | Extract Product Prices to Excel
+2026-12-22T04:40Z drop freelancer:40878538 not in Freelancer stack | Class 12 Science Practical Records -- 2
+2026-12-22T04:40Z drop freelancer:40878552 block keyword: video editing | Professional Reels and Shorts Editing
+2026-12-22T04:40Z drop freelancer:40878549 not in Freelancer stack | Convert Full Website to Bootstrap
+2026-12-22T04:40Z drop freelancer:40878548 not in Freelancer stack | Global Maritime Security Compliance Research
