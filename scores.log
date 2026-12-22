@@ -1,9 +1,3 @@
-2026-11-24T00:00Z score 1 - freelancer:40832362 | Personal & Business Tax Return Prep | https://www.freelancer.com/projects/tax-preparation/Personal-Business-Tax-Return-Prep
-2026-11-24T00:00Z score 1 - freelancer:40832475 | Bilingual English-Spanish Appointment Caller | https://www.freelancer.com/projects/customer-service/Bilingual-English-Spanish-Appointment
-2026-11-24T00:00Z run morning night=21 open=5 alerts=0 sent=0
-2026-11-24T00:00Z run poll fresh=23 kept=0 night=0 scored=0 unscored=0 alerts=0 sent=2 dropped: location=16, no stack keyword=6, block keyword=1
-2026-11-24T00:15Z run poll fresh=4 kept=0 night=0 scored=0 unscored=0 alerts=0 sent=0 dropped: no stack keyword=3, budget below floor=1
-2026-11-24T00:17Z run poll fresh=1 kept=0 night=0 scored=0 unscored=0 alerts=0 sent=0 dropped: no stack keyword=1
 2026-11-24T00:30Z run poll fresh=7 kept=0 night=0 scored=0 unscored=0 alerts=0 sent=0 dropped: no stack keyword=4, too many bids=1, block keyword=1, location=1
 2026-11-24T00:45Z run poll fresh=7 kept=0 night=0 scored=0 unscored=0 alerts=0 sent=0 dropped: client=4, no stack keyword=2, block keyword=1
 2026-11-24T00:55Z run poll fresh=4 kept=0 night=0 scored=0 unscored=0 alerts=0 sent=0 dropped: no stack keyword=2, client=1, block keyword=1
@@ -19998,3 +19992,9 @@
 2026-12-22T08:20Z drop freelancer:40878835 block keyword: video editing | Premium Travel Reels for AskSmaran
 2026-12-22T08:20Z drop freelancer:40878824 not in Freelancer stack | Clean Reels and Shorts Editing
 2026-12-22T08:20Z drop freelancer:40878819 not in Freelancer stack | Desain Media Sosial Global
+2026-12-22T08:22Z run collect agy=down queued=0 fallback=0/0 waiting=0 fresh=5 kept=0 night=0 held=0 boards=0 scored=0 unscored=0 alerts=0 sent=0 dropped: not in Freelancer stack=4, block keyword=1 by source: freelancer[not in Freelancer stack=4, block keyword=1]
+2026-12-22T08:22Z drop freelancer:40878836 block keyword: video editing | Filming malls and shopping centers in Poland, Hungary and the Netherlands
+2026-12-22T08:22Z drop freelancer:40878831 not in Freelancer stack | Business Tips Blog Writer
+2026-12-22T08:22Z drop freelancer:40878838 not in Freelancer stack | Finishing E-Learning Website and Archeticting future plans.
+2026-12-22T08:22Z drop freelancer:40878841 not in Freelancer stack | Social Marketing Agency for AI SaaS Product -- 2
+2026-12-22T08:22Z drop freelancer:40878837 not in Freelancer stack | Writing and Editing Support
