@@ -1,14 +1,3 @@
-2026-11-24T11:36Z run poll fresh=3 kept=0 night=0 scored=0 unscored=0 alerts=0 sent=0 dropped: no stack keyword=1, client=1, too many bids=1
-2026-11-24T11:41Z score 4 - freelancer:40833405 | GCP/Azure Cloud Server Setup | https://www.freelancer.com/projects/google-cloud-platform/GCP-Azure-Cloud-Server-Setup
-2026-11-24T11:41Z run poll fresh=5 kept=1 night=0 scored=1 unscored=0 alerts=0 sent=0 dropped: no stack keyword=2, budget below floor=1, block keyword=1
-2026-11-24T11:45Z run poll fresh=1 kept=0 night=0 scored=0 unscored=0 alerts=0 sent=0 dropped: block keyword=1
-2026-11-24T12:00Z run poll fresh=13 kept=0 night=0 scored=0 unscored=0 alerts=0 sent=0 errors=wwr: The operation was aborted due to timeout dropped: no stack keyword=7, block keyword=4, too many bids=1, client=1
-2026-11-24T12:15Z run poll fresh=11 kept=0 night=0 scored=0 unscored=0 alerts=0 sent=0 dropped: no stack keyword=6, client=3, block keyword=2
-2026-11-24T12:16Z run digest pending=0 sent=0
-2026-11-24T12:30Z run poll fresh=12 kept=0 night=0 scored=0 unscored=0 alerts=0 sent=0 dropped: block keyword=4, no stack keyword=3, client=2, too many bids=2, budget below floor=1
-2026-11-24T12:45Z run poll fresh=35 kept=0 night=0 scored=0 unscored=0 alerts=0 sent=0 dropped: location=13, no stack keyword=12, block keyword=4, client=3, too many bids=2, budget below floor=1
-2026-11-24T13:00Z run poll fresh=9 kept=0 night=0 scored=0 unscored=0 alerts=0 sent=0 dropped: no stack keyword=5, block keyword=4
-2026-11-24T13:06Z score 2 - freelancer:40833509 | Launch Luxury Resale Ecommerce Website | https://www.freelancer.com/projects/ai-integration/Launch-Luxury-Resale-Ecommerce-Website
 2026-11-24T13:06Z run poll fresh=34 kept=1 night=0 scored=1 unscored=0 alerts=0 sent=0 dropped: location=16, block keyword=12, no stack keyword=4, full-time only=1
 2026-11-24T13:15Z run poll fresh=24 kept=0 night=0 scored=0 unscored=0 alerts=0 sent=0 dropped: location=13, no stack keyword=9, block keyword=2
 2026-11-24T13:30Z run poll fresh=11 kept=0 night=0 scored=0 unscored=0 alerts=0 sent=0 dropped: no stack keyword=8, too many bids=1, block keyword=1, hourly below floor=1
@@ -19998,3 +19987,14 @@
 2026-12-22T10:40Z drop freelancer:40878985 block keyword: video editing | Modern Video Editor Portfolio Website
 2026-12-22T10:40Z drop freelancer:40878982 block keyword: typing | Numeric Captcha Typing Job
 2026-12-22T10:40Z drop freelancer:40878999 not in Freelancer stack | Qnom Affiliate Rewards Announcement
+2026-12-22T11:00Z run poll agy=down queued=0 fallback=0/0 waiting=0 fresh=10 kept=0 night=0 held=0 boards=0 scored=0 unscored=0 alerts=0 sent=0 dropped: block keyword=5, not in Freelancer stack=3, too many bids=2 by source: freelancer[block keyword=5, not in Freelancer stack=3, too many bids=2]
+2026-12-22T11:00Z drop freelancer:40879017 not in Freelancer stack | Premium Bluetooth Speaker Concept
+2026-12-22T11:00Z drop freelancer:40879009 block keyword: flutter | Flutter Voice-to-AI Audio App
+2026-12-22T11:00Z drop freelancer:40879012 too many bids | Convert Excel Sheets to PDFs
+2026-12-22T11:00Z drop freelancer:40879005 too many bids | Daily Jio Mart - Data Entry
+2026-12-22T11:00Z drop freelancer:40879013 block keyword: video editing | Brand Ambassador Content Creation
+2026-12-22T11:00Z drop freelancer:40879007 block keyword: verification | Pre-Employment Verification Needed in Singapore -- 2
+2026-12-22T11:00Z drop freelancer:40879027 block keyword: sales | Boost Etsy Digital Product Sales
+2026-12-22T11:00Z drop freelancer:40879024 block keyword: convert pdf | Convert PDFs to Editable Word
+2026-12-22T11:00Z drop freelancer:40879008 not in Freelancer stack | Vidio Platinum Indonesia Monthly Subscription
+2026-12-22T11:00Z drop freelancer:40879004 not in Freelancer stack | Medical Lab Promotional Design Package
