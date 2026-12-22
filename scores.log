@@ -1,9 +1,3 @@
-2026-11-23T11:13Z run poll fresh=7 kept=1 night=0 scored=1 unscored=0 alerts=0 sent=0 dropped: no stack keyword=2, client=2, too many bids=1, block keyword=1
-2026-11-23T11:15Z run poll fresh=1 kept=0 night=0 scored=0 unscored=0 alerts=0 sent=0 dropped: no stack keyword=1
-2026-11-23T11:30Z run poll fresh=10 kept=0 night=0 scored=0 unscored=0 alerts=0 sent=0 dropped: no stack keyword=6, block keyword=1, unknown budget=1, too many bids=1, client=1
-2026-11-23T11:38Z score 3 - freelancer:40831701 | Matka APK Clone And New Plays | https://www.freelancer.com/projects/mobile-app-development/Matka-APK-Clone-And-New
-2026-11-23T11:38Z run poll fresh=8 kept=1 night=0 scored=1 unscored=0 alerts=0 sent=0 dropped: no stack keyword=3, block keyword=2, too many bids=1, client=1
-2026-11-23T11:45Z run poll fresh=4 kept=0 night=0 scored=0 unscored=0 alerts=0 sent=0 dropped: no stack keyword=2, client=1, block keyword=1
 2026-11-23T11:51Z score 1 - freelancer:40831715 | White-Label Development Partners | https://www.freelancer.com/projects/web-development/White-Label-Development-Partners
 2026-11-23T11:51Z run poll fresh=3 kept=1 night=0 scored=1 unscored=0 alerts=0 sent=0 dropped: block keyword=2
 2026-11-23T12:00Z run poll fresh=3 kept=0 night=0 scored=0 unscored=0 alerts=0 sent=0 dropped: no stack keyword=2, hourly below floor=1
@@ -19998,3 +19992,9 @@
 2026-12-22T05:56Z drop freelancer:40878638 not in Freelancer stack | Laptop & PC Repair Website
 2026-12-22T05:56Z drop freelancer:40878628 not in Freelancer stack | Modern Responsive Portfolio Website -- 2
 2026-12-22T05:56Z drop freelancer:40878635 not in Freelancer stack | Book Typing Project
+2026-12-22T06:00Z score 1 - vlance:95150 | Editor dựng clip recap cá nhân | https://www.vlance.vn/viec-freelance/editor-dung-clip-recap-ca-nhan
+2026-12-22T06:00Z score 4 - himalayas:https://himalayas.app/companies/micro1/jobs/frontend-engineer-2112035209 | micro1: Frontend Engineer | https://himalayas.app/companies/micro1/jobs/frontend-engineer-2112035209?utm_source=api
+2026-12-22T06:00Z score 4 - himalayas:https://himalayas.app/companies/micro1/jobs/full-stack-developer-3177419367 | micro1: Full Stack Developer | https://himalayas.app/companies/micro1/jobs/full-stack-developer-3177419367?utm_source=api
+2026-12-22T06:00Z score 4 - himalayas:https://himalayas.app/companies/micro1/jobs/software-developer-8968717856 | micro1: Software Developer | https://himalayas.app/companies/micro1/jobs/software-developer-8968717856?utm_source=api
+2026-12-22T06:00Z score 4 - himalayas:https://himalayas.app/companies/micro1/jobs/backend-engineer-6781189251 | micro1: Backend Engineer | https://himalayas.app/companies/micro1/jobs/backend-engineer-6781189251?utm_source=api
+2026-12-22T06:00Z run poll agy=down queued=0 fallback=0/0 waiting=0 fresh=21 kept=5 night=0 held=0 boards=4 scored=5 unscored=0 alerts=0 sent=0 dropped: location=12, no stack keyword=3, block keyword=1 by source: himalayas[location=12, no stack keyword=3, block keyword=1]
