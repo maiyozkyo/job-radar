@@ -1,13 +1,3 @@
-2026-11-25T05:45Z run poll fresh=2 kept=0 night=0 scored=0 unscored=0 alerts=0 sent=0 dropped: client=1, no stack keyword=1
-2026-11-25T05:51Z score 7 5h freelancer:40834630 | Scanned Form Data to Excel | https://www.freelancer.com/projects/optical-character-recognition/Scanned-Form-Data-Excel
-2026-11-25T05:51Z run poll fresh=7 kept=1 night=0 scored=1 unscored=0 alerts=1 sent=1 dropped: no stack keyword=3, block keyword=2, too many bids=1
-2026-11-25T05:57Z score 2 - freelancer:40834641 | Early Adopter & User Research Coordinator – AI Travel Platform  -- 2 | https://www.freelancer.com/projects/project-management/Early-Adopter-User-Research-Coordinator
-2026-11-25T05:57Z run poll fresh=4 kept=1 night=0 scored=1 unscored=0 alerts=0 sent=0 dropped: block keyword=1, no stack keyword=1, client=1
-2026-11-25T06:00Z run poll fresh=2 kept=0 night=0 scored=0 unscored=0 alerts=0 sent=0 dropped: no stack keyword=2
-2026-11-25T06:02Z score 1 - freelancer:40834647 | UK English native speakers needed for 10-minute online recording | https://www.freelancer.com/projects/audio-services/English-native-speakers-needed-for
-2026-11-25T06:02Z run poll fresh=1 kept=1 night=0 scored=1 unscored=0 alerts=0 sent=0
-2026-11-25T06:03Z score 6 - freelancer:40834651 | Automatización IA Respuestas Multicanal CRM | https://www.freelancer.com/projects/ai-chatbot-development/Automatizaci-Respuestas-Multicanal-CRM
-2026-11-25T06:03Z run poll fresh=2 kept=1 night=0 scored=1 unscored=0 alerts=0 sent=0 dropped: no stack keyword=1
 2026-11-25T06:11Z score 1 - freelancer:40834659 | Prototype Patented Electronic Lock Design -- 2 | https://www.freelancer.com/projects/electronics/Prototype-Patented-Electronic-Lock-40834659
 2026-11-25T06:11Z run poll fresh=6 kept=1 night=0 scored=1 unscored=0 alerts=0 sent=0 dropped: block keyword=2, no stack keyword=2, too many bids=1
 2026-11-25T06:15Z run poll fresh=1 kept=0 night=0 scored=0 unscored=0 alerts=0 sent=0 dropped: no stack keyword=1
@@ -19998,3 +19988,13 @@
 2026-12-22T14:40Z drop freelancer:40879327 too many bids | Android Music Player with Downloads
 2026-12-22T14:40Z drop freelancer:40879321 not in Freelancer stack | Mobile Map Design Review
 2026-12-22T14:40Z drop freelancer:40879325 block keyword: logo designer | We are looking for beginner-level logo designers. Freshers can apply also
+2026-12-22T14:52Z run collect agy=down queued=0 fallback=0/0 waiting=0 fresh=9 kept=0 night=0 held=0 boards=0 scored=0 unscored=0 alerts=0 sent=0 dropped: not in Freelancer stack=5, too many bids=2, block keyword=2 by source: freelancer[not in Freelancer stack=5, too many bids=2, block keyword=2]
+2026-12-22T14:52Z drop freelancer:40879352 too many bids | Website Intelligence test tool with compare competitors
+2026-12-22T14:52Z drop freelancer:40879342 not in Freelancer stack | Aviation System Animation Visuals
+2026-12-22T14:52Z drop freelancer:40879354 too many bids | Google Sheets Payoneer Income Tracker
+2026-12-22T14:52Z drop freelancer:40879347 block keyword: sales | Generate Web Development Client Leads -- 3
+2026-12-22T14:52Z drop freelancer:40879353 not in Freelancer stack | Experienced Europe-Based Journalist Needed
+2026-12-22T14:52Z drop freelancer:40879339 not in Freelancer stack | Book-to-Film Screenwriter Needed
+2026-12-22T14:52Z drop freelancer:40879348 block keyword: video editing | Edit Crime Story for Suspense
+2026-12-22T14:52Z drop freelancer:40879344 not in Freelancer stack | 3D Laundry Store Interior Design
+2026-12-22T14:52Z drop freelancer:40879341 not in Freelancer stack | We are looking for skilled English content writers Urgently needed
