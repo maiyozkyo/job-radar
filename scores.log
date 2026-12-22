@@ -1,13 +1,3 @@
-2026-11-25T19:36Z run poll quiet fresh=2 kept=1 night=13 scored=0 unscored=0 alerts=0 sent=0 dropped: no stack keyword=1
-2026-11-25T19:45Z run poll quiet fresh=3 kept=0 night=13 scored=0 unscored=0 alerts=0 sent=0 dropped: no stack keyword=2, block keyword=1
-2026-11-25T20:00Z run poll quiet fresh=5 kept=0 night=13 scored=0 unscored=0 alerts=0 sent=0 dropped: no stack keyword=2, block keyword=2, client=1
-2026-11-25T20:04Z run poll quiet fresh=3 kept=1 night=14 scored=0 unscored=0 alerts=0 sent=0 dropped: block keyword=1, no stack keyword=1
-2026-11-25T20:15Z run poll quiet fresh=6 kept=0 night=14 scored=0 unscored=0 alerts=0 sent=0 dropped: no stack keyword=4, too many bids=2
-2026-11-25T20:15Z run poll quiet fresh=0 kept=0 night=14 scored=0 unscored=0 alerts=0 sent=0
-2026-11-25T20:30Z run poll quiet fresh=14 kept=0 night=14 scored=0 unscored=0 alerts=0 sent=0 dropped: location=5, block keyword=5, too many bids=1, hourly below floor=1, client=1, no stack keyword=1
-2026-11-25T20:38Z run poll quiet fresh=6 kept=1 night=15 scored=0 unscored=0 alerts=0 sent=0 dropped: no stack keyword=3, too many bids=1, client=1
-2026-11-25T20:45Z run poll quiet fresh=6 kept=0 night=15 scored=0 unscored=0 alerts=0 sent=0 dropped: too many bids=2, no stack keyword=2, block keyword=1, client=1
-2026-11-25T20:45Z run poll quiet fresh=1 kept=0 night=15 scored=0 unscored=0 alerts=0 sent=0 dropped: no stack keyword=1
 2026-11-25T21:00Z run poll quiet fresh=6 kept=0 night=15 scored=0 unscored=0 alerts=0 sent=0 dropped: block keyword=2, no stack keyword=2, client=1, too many bids=1
 2026-11-25T21:07Z run poll quiet fresh=25 kept=1 night=16 scored=0 unscored=0 alerts=0 sent=0 dropped: location=13, block keyword=6, no stack keyword=3, too many bids=2
 2026-11-25T21:10Z run poll quiet fresh=3 kept=1 night=17 scored=0 unscored=0 alerts=0 sent=0 dropped: block keyword=1, no stack keyword=1
@@ -19998,3 +19988,13 @@
 2026-12-22T20:20Z drop freelancer:40879737 not in Freelancer stack | Tuya Zigbee App Branding
 2026-12-22T20:20Z drop freelancer:40879733 not in Freelancer stack | Italian M&A Target Liaison Support
 2026-12-22T20:20Z drop freelancer:40879754 not in Freelancer stack | Lighthearted Fantasy Novel Writing
+2026-12-22T20:40Z run poll quiet agy=down queued=0 fallback=0/0 waiting=0 fresh=10 kept=0 night=0 held=0 boards=0 scored=0 unscored=0 alerts=0 sent=0 dropped: not in Freelancer stack=5, block keyword=3, too many bids=1, location=1 by source: freelancer[not in Freelancer stack=5, block keyword=3, too many bids=1] remoteok[location=1]
+2026-12-22T20:40Z drop freelancer:40879773 not in Freelancer stack | Build Interactive Language Learning Platform
+2026-12-22T20:40Z drop freelancer:40879761 not in Freelancer stack | Application Cartes Membres Hors Ligne
+2026-12-22T20:40Z drop freelancer:40879774 not in Freelancer stack | SEO Outreach & Organic Growth for a Free Independent Educational Platform in Pak
+2026-12-22T20:40Z drop freelancer:40879766 block keyword: onsite | Ubiquiti UDM Pro Configuration Specialist - UK based onsite
+2026-12-22T20:40Z drop freelancer:40879769 block keyword: video editing | Business Video Editor Needed
+2026-12-22T20:40Z drop freelancer:40879770 block keyword: lead generation | LinkedIn Profile for Insurance Leads
+2026-12-22T20:40Z drop freelancer:40879762 not in Freelancer stack | Launch a Profitable Business
+2026-12-22T20:40Z drop freelancer:40879757 too many bids | Complete Business Website Development
+2026-12-22T20:40Z drop freelancer:40879753 not in Freelancer stack | Rental Property Ownership Form Completion
