@@ -1,6 +1,3 @@
-2026-11-25T21:00Z run poll quiet fresh=6 kept=0 night=15 scored=0 unscored=0 alerts=0 sent=0 dropped: block keyword=2, no stack keyword=2, client=1, too many bids=1
-2026-11-25T21:07Z run poll quiet fresh=25 kept=1 night=16 scored=0 unscored=0 alerts=0 sent=0 dropped: location=13, block keyword=6, no stack keyword=3, too many bids=2
-2026-11-25T21:10Z run poll quiet fresh=3 kept=1 night=17 scored=0 unscored=0 alerts=0 sent=0 dropped: block keyword=1, no stack keyword=1
 2026-11-25T21:15Z run poll quiet fresh=1 kept=0 night=17 scored=0 unscored=0 alerts=0 sent=0 dropped: too many bids=1
 2026-11-25T21:23Z run poll quiet fresh=6 kept=1 night=18 scored=0 unscored=0 alerts=0 sent=0 dropped: no stack keyword=3, too many bids=1, client=1
 2026-11-25T21:30Z run poll quiet fresh=1 kept=0 night=18 scored=0 unscored=0 alerts=0 sent=0 dropped: no stack keyword=1
@@ -19998,3 +19995,6 @@
 2026-12-22T20:40Z drop freelancer:40879762 not in Freelancer stack | Launch a Profitable Business
 2026-12-22T20:40Z drop freelancer:40879757 too many bids | Complete Business Website Development
 2026-12-22T20:40Z drop freelancer:40879753 not in Freelancer stack | Rental Property Ownership Form Completion
+2026-12-22T20:49Z run poll quiet agy=down queued=0 fallback=0/0 waiting=0 fresh=2 kept=0 night=0 held=0 boards=0 scored=0 unscored=0 alerts=0 sent=0 dropped: block keyword=1, not in Freelancer stack=1 by source: freelancer[block keyword=1, not in Freelancer stack=1]
+2026-12-22T20:49Z drop freelancer:40879777 block keyword: on-site | US On-Site Computer Support
+2026-12-22T20:49Z drop freelancer:40879781 not in Freelancer stack | Securely Repair Vintage Wooden Sled
