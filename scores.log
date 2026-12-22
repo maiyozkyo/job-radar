@@ -1,21 +1,3 @@
-2026-11-24T07:30Z run poll fresh=2 kept=0 night=0 scored=0 unscored=0 alerts=0 sent=0 dropped: hourly below floor=1, no stack keyword=1
-2026-11-24T07:45Z run poll fresh=10 kept=1 night=0 scored=0 unscored=0 alerts=0 sent=0 dropped: no stack keyword=5, block keyword=2, hourly below floor=1, client=1
-2026-11-24T07:56Z score 2 - freelancer:40833122 | Quant AI Strategic Partnership Opportunities | https://www.freelancer.com/projects/ai-agents/Quant-Strategic-Partnership
-2026-11-24T07:56Z run poll fresh=8 kept=1 night=0 scored=1 unscored=0 alerts=0 sent=0 dropped: no stack keyword=4, block keyword=2, hourly below floor=1
-2026-11-24T08:00Z run poll fresh=3 kept=0 night=0 scored=0 unscored=0 alerts=0 sent=0 errors=wwr: The operation was aborted due to timeout dropped: client=1, block keyword=1, no stack keyword=1
-2026-11-24T08:15Z run poll fresh=11 kept=0 night=0 scored=0 unscored=0 alerts=0 sent=0 dropped: block keyword=6, client=3, no stack keyword=2
-2026-11-24T08:30Z run poll fresh=4 kept=0 night=0 scored=0 unscored=0 alerts=0 sent=0 dropped: no stack keyword=2, too many bids=1, block keyword=1
-2026-11-24T08:31Z score 1 - freelancer:40833161 | Complete APA Dementia Research Paper - TIME SENSITIVE  | https://www.freelancer.com/projects/academic-writing/Complete-APA-Dementia-Research-Paper
-2026-11-24T08:31Z run poll fresh=1 kept=1 night=0 scored=1 unscored=0 alerts=0 sent=0
-2026-11-24T08:45Z run poll fresh=27 kept=0 night=0 scored=0 unscored=0 alerts=0 sent=0 dropped: location=17, no stack keyword=4, block keyword=3, client=2, too many bids=1
-2026-11-24T08:58Z score 1 - freelancer:40833192 | Translate Spanish Contract to English | https://www.freelancer.com/projects/legal-translation/Translate-Spanish-Contract-English
-2026-11-24T08:58Z run poll fresh=57 kept=1 night=0 scored=1 unscored=0 alerts=0 sent=0 dropped: location=25, block keyword=18, no stack keyword=9, too many bids=2, hourly below floor=1, full-time only=1
-2026-11-24T09:00Z run poll fresh=0 kept=0 night=0 scored=0 unscored=0 alerts=0 sent=0 errors=wwr: The operation was aborted due to timeout
-2026-11-24T09:11Z score 3 - freelancer:40833207 | Remove Family Info from Web | https://www.freelancer.com/projects/data-management/Remove-Family-Info-from-Web
-2026-11-24T09:11Z run poll fresh=11 kept=1 night=0 scored=1 unscored=0 alerts=0 sent=0 dropped: no stack keyword=5, block keyword=2, hourly below floor=2, too many bids=1
-2026-11-24T09:15Z run poll fresh=2 kept=0 night=0 scored=0 unscored=0 alerts=0 sent=0 dropped: block keyword=1, too many bids=1
-2026-11-24T09:21Z score 2 - freelancer:40833221 | Tally Sync, Dashboard & Cloud Deployment | https://www.freelancer.com/projects/api-integration/Tally-Sync-Dashboard-Cloud-Deployment
-2026-11-24T09:21Z run poll fresh=5 kept=1 night=0 scored=1 unscored=0 alerts=0 sent=0 dropped: no stack keyword=2, budget below floor=1, location=1
 2026-11-24T09:26Z score 6 9h freelancer:40833230 | Claude 风险报告 工具 开发 | https://www.freelancer.com/projects/api-developmet/Claude
 2026-11-24T09:26Z run poll fresh=4 kept=1 night=0 scored=1 unscored=0 alerts=0 sent=0 dropped: too many bids=1, no stack keyword=1, block keyword=1
 2026-11-24T09:30Z run poll fresh=1 kept=0 night=0 scored=0 unscored=0 alerts=0 sent=0 dropped: block keyword=1
@@ -19998,3 +19980,21 @@
 2026-12-22T09:40Z drop freelancer:40878927 block keyword: flutter | Flutter AI Image Analysis App
 2026-12-22T09:40Z drop freelancer:40878930 not in Freelancer stack | Build “For The Plot” Movie Community
 2026-12-22T09:40Z drop freelancer:40878929 not in Freelancer stack | SEO Packages for Better Rankings
+2026-12-22T10:00Z score 2 - vlance:95153 | Cần tư vấn setup môi trường làm phim hoạt hình AI | https://www.vlance.vn/viec-freelance/can-tu-van-setup-moi-truong-lam-phim-hoat-hinh-ai
+2026-12-22T10:00Z run poll agy=down queued=0 fallback=0/0 waiting=0 fresh=37 kept=1 night=0 held=0 boards=0 scored=1 unscored=0 alerts=0 sent=0 dropped: location=16, block keyword=8, not in Freelancer stack=7, too many bids=3, budget below floor=2 by source: freelancer[not in Freelancer stack=7, block keyword=4, too many bids=3, budget below floor=2] himalayas[location=16, block keyword=4]
+2026-12-22T10:00Z drop freelancer:40878951 too many bids | LLM Engineer Needed to Improve and Fine-Tune a Self-Hosted Assistant for Ollama
+2026-12-22T10:00Z drop freelancer:40878934 not in Freelancer stack | HR & Recruitment Lead — Remote-First AI Startup
+2026-12-22T10:00Z drop freelancer:40878946 block keyword: commission | Commission-Based Cold Calling Sales Executive
+2026-12-22T10:00Z drop freelancer:40878944 block keyword: video editing | Create a 25th Anniversary Film
+2026-12-22T10:00Z drop freelancer:40878936 too many bids | Real-Time AI Pest Detection
+2026-12-22T10:00Z drop freelancer:40878932 block keyword: video editing | Hindi Story Cinematic Video Creation
+2026-12-22T10:00Z drop freelancer:40878953 block keyword: commission | Web Development Business Partner – 20% Commission
+2026-12-22T10:00Z drop freelancer:40878948 not in Freelancer stack | EViews Economic Data Analysis
+2026-12-22T10:00Z drop freelancer:40878937 not in Freelancer stack | Hindu Spiritual Content Writing
+2026-12-22T10:00Z drop freelancer:40878952 too many bids | Cashfree Gateway Integration for Laravel
+2026-12-22T10:00Z drop freelancer:40878939 budget below floor | Shopify Shampoo Store Design
+2026-12-22T10:00Z drop freelancer:40878942 not in Freelancer stack | Daily Healthy Eating Blog Posts
+2026-12-22T10:00Z drop freelancer:40878947 not in Freelancer stack | Showcase My Completed Projects
+2026-12-22T10:00Z drop freelancer:40878941 budget below floor | Looking for app testers for our new dating app.
+2026-12-22T10:00Z drop freelancer:40878931 not in Freelancer stack | Enhance Photo Colors and Lighting
+2026-12-22T10:00Z drop freelancer:40878940 not in Freelancer stack | Email Customer Support Assistant
