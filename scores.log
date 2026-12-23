@@ -1,12 +1,3 @@
-2026-11-26T20:52Z run poll quiet fresh=1 kept=1 night=3 held=0 boards=0 scored=1 unscored=0 alerts=0 sent=0
-2026-11-26T21:00Z run poll quiet fresh=1 kept=0 night=3 held=0 boards=0 scored=0 unscored=0 alerts=0 sent=0 dropped: no stack keyword=1
-2026-11-26T21:02Z score 1 - freelancer:40837641 | Build a Scalable Real-Money Ludo Platform | https://www.freelancer.com/projects/game-design/Build-Scalable-Real-Money-Ludo
-2026-11-26T21:02Z run poll quiet fresh=2 kept=1 night=3 held=0 boards=0 scored=1 unscored=0 alerts=0 sent=0 dropped: client=1
-2026-11-26T21:10Z run poll quiet fresh=1 kept=0 night=3 held=0 boards=0 scored=0 unscored=0 alerts=0 sent=0 dropped: no stack keyword=1
-2026-11-26T21:12Z run poll quiet fresh=22 kept=1 night=3 held=0 boards=0 scored=0 unscored=0 alerts=0 sent=0 dropped: location=12, no stack keyword=6, block keyword=2, too many bids=1
-2026-11-26T21:15Z score 3 - freelancer:40837648 | Montaje Tienda B2B Moda | https://www.freelancer.com/projects/shopify-site/Montaje-Tienda-Moda
-2026-11-26T21:15Z run poll quiet fresh=1 kept=1 night=3 held=0 boards=0 scored=1 unscored=0 alerts=0 sent=0
-2026-11-26T21:20Z run poll quiet fresh=3 kept=0 night=3 held=0 boards=0 scored=0 unscored=0 alerts=0 sent=0 dropped: budget below floor=1, client=1, block keyword=1
 2026-11-26T21:21Z score 2 - freelancer:40837657 | USDT Payment & Exchange Platform | https://www.freelancer.com/projects/blockchain/USDT-Payment-Exchange-Platform
 2026-11-26T21:21Z run poll quiet fresh=1 kept=1 night=3 held=0 boards=0 scored=1 unscored=0 alerts=0 sent=0
 2026-11-26T21:29Z score 1 - freelancer:40837651 | Tradução Inglês-Francês precisa-se - 26/11/2026 16:16 EST | https://www.freelancer.com/projects/editing/Tradu-Ingl-Franc-precisa-EST
@@ -19998,3 +19989,12 @@
 2026-12-23T06:40Z drop freelancer:40879140 not in Freelancer stack | Business Website for Services
 2026-12-23T06:49Z run scored scores=0 known=0 unknown=0 candidates=0
 2026-12-23T06:59Z run scored scores=0 known=0 unknown=0 candidates=0
+2026-12-23T07:01Z run poll agy=alive queued=0 fallback=0/0 waiting=0 fresh=8 kept=0 night=0 held=0 boards=0 scored=0 unscored=0 alerts=0 sent=0 dropped: not in Freelancer stack=6, block keyword=1, not biddable=1 by source: freelancer[not in Freelancer stack=6, block keyword=1, not biddable=1]
+2026-12-23T07:01Z drop freelancer:40880286 not in Freelancer stack | Native Tamil and Telugu speakers for paid remote voice recording
+2026-12-23T07:01Z drop freelancer:40880275 block keyword: power bi | Build Jarvis AI Analytics Assistant
+2026-12-23T07:01Z drop freelancer:40880276 not in Freelancer stack | Clean Vector Cartoon Character Turnarounds
+2026-12-23T07:01Z drop freelancer:40880273 not biddable: preferred only | Program Schneider Eco Structure Utk retrofit Balasted Clarifier system
+2026-12-23T07:01Z drop freelancer:40880269 not in Freelancer stack | We are looking for skilled English content writers Urgently needed
+2026-12-23T07:01Z drop freelancer:40880282 not in Freelancer stack | Defeat South Park Mission Boss
+2026-12-23T07:01Z drop freelancer:40880272 not in Freelancer stack | Restore and Retouch Wedding Photo
+2026-12-23T07:01Z drop freelancer:40880285 not in Freelancer stack | Publicar Landing Inmobiliaria en IONOS
