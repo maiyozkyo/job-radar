@@ -1,15 +1,3 @@
-2026-11-26T15:45Z run poll fresh=1 kept=1 night=0 scored=1 unscored=0 alerts=0 sent=0
-2026-11-26T15:46Z score 1 - freelancer:40837299 | Lead BodyPower Games Content 2027 | https://www.freelancer.com/projects/social-media-management/Lead-BodyPower-Games-Content
-2026-11-26T15:46Z run poll fresh=1 kept=1 night=0 scored=1 unscored=0 alerts=0 sent=0
-2026-11-26T15:57Z score 1 - freelancer:40837315 | Admin Chat Pelanggan Online | https://www.freelancer.com/projects/customer-service/Admin-Chat-Pelanggan-Online-40837315
-2026-11-26T15:57Z run poll fresh=10 kept=1 night=0 scored=1 unscored=0 alerts=0 sent=0 dropped: block keyword=5, no stack keyword=1, budget below floor=1, client=1, too many bids=1
-2026-11-26T16:00Z run poll fresh=4 kept=0 night=0 scored=0 unscored=0 alerts=0 sent=0 dropped: no stack keyword=2, hourly below floor=1, block keyword=1
-2026-11-26T16:04Z score 3 - freelancer:40837335 | Power Apps One-to-One App -- 2 | https://www.freelancer.com/projects/powerapps/Power-Apps-One-One-App
-2026-11-26T16:04Z run poll fresh=8 kept=1 night=0 scored=1 unscored=0 alerts=0 sent=0 dropped: hourly below floor=3, too many bids=2, block keyword=2
-2026-11-26T16:06Z run poll fresh=4 kept=0 night=0 scored=0 unscored=0 alerts=0 sent=0 dropped: too many bids=2, no stack keyword=1, block keyword=1
-2026-11-26T16:15Z run poll fresh=5 kept=0 night=0 scored=0 unscored=0 alerts=0 sent=0 dropped: block keyword=4, no stack keyword=1
-2026-11-26T16:30Z run poll quiet fresh=10 kept=0 night=0 scored=0 unscored=0 alerts=0 sent=0 dropped: block keyword=4, hourly below floor=2, no stack keyword=2, risk=1, budget below floor=1
-2026-11-26T16:35Z run poll quiet fresh=5 kept=1 night=1 scored=0 unscored=0 alerts=0 sent=0 dropped: block keyword=1, budget below floor=1, no stack keyword=1, client=1
 2026-11-26T16:45Z run poll quiet fresh=6 kept=0 night=1 scored=0 unscored=0 alerts=0 sent=0 dropped: block keyword=3, no stack keyword=2, too many bids=1
 2026-11-26T16:55Z run poll quiet fresh=8 kept=0 night=1 scored=0 unscored=0 alerts=0 sent=0 dropped: block keyword=3, no stack keyword=2, client=1, budget below floor=1, too many bids=1
 2026-11-26T17:00Z run poll quiet fresh=5 kept=0 night=1 scored=0 unscored=0 alerts=0 sent=0 dropped: no stack keyword=2, block keyword=1, client=1, too many bids=1
@@ -19998,3 +19986,15 @@
 2026-12-23T05:20Z drop freelancer:40880158 not in Freelancer stack | Instagram Designs for Livewire Engagement
 2026-12-23T05:27Z run scored scores=0 known=0 unknown=0 candidates=0
 2026-12-23T05:37Z run scored scores=0 known=0 unknown=0 candidates=0
+2026-12-23T05:40Z run poll agy=alive queued=0 fallback=0/0 waiting=0 fresh=11 kept=0 night=0 held=0 boards=0 scored=0 unscored=0 alerts=0 sent=0 dropped: not in Freelancer stack=5, block keyword=4, too many bids=2 by source: freelancer[not in Freelancer stack=5, block keyword=4, too many bids=2]
+2026-12-23T05:40Z drop freelancer:40880184 not in Freelancer stack | Algorithm Development -- 2
+2026-12-23T05:40Z drop freelancer:40880187 not in Freelancer stack | Modern Responsive Portfolio Website Design
+2026-12-23T05:40Z drop freelancer:40880178 too many bids | Write High-Converting Product Pages
+2026-12-23T05:40Z drop freelancer:40880180 not in Freelancer stack | Writing Project Needed
+2026-12-23T05:40Z drop freelancer:40880176 not in Freelancer stack | Mariana Trench Educational Short
+2026-12-23T05:40Z drop freelancer:40880192 block keyword: video editing | Crime Documentary Media Editor Sample
+2026-12-23T05:40Z drop freelancer:40880189 block keyword: unpaid | True Crime Video Editor Needed 30Min unpaid Sample
+2026-12-23T05:40Z drop freelancer:40880185 too many bids | SEO WooCommerce Product Copy
+2026-12-23T05:40Z drop freelancer:40880186 not in Freelancer stack | Fast-Paced Crime Documentary Sample -- 2
+2026-12-23T05:40Z drop freelancer:40880179 block keyword: video editing | Fast-Paced Crime Documentary Edit
+2026-12-23T05:40Z drop freelancer:40880175 block keyword: unpaid | Magnets-Style Video Editor 5min UNPAID SAMPLE
