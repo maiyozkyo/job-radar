@@ -1,15 +1,3 @@
-2026-11-27T23:10Z run poll quiet fresh=23 kept=0 night=0 held=1 boards=0 scored=0 unscored=0 alerts=0 sent=0 dropped: location=15, block keyword=4, no stack keyword=2, client=1, too many bids=1
-2026-11-27T23:20Z run poll quiet fresh=4 kept=0 night=0 held=1 boards=0 scored=0 unscored=0 alerts=0 sent=0 dropped: client=1, hourly below floor=1, block keyword=1, no stack keyword=1
-2026-11-27T23:23Z run poll quiet fresh=23 kept=0 night=0 held=1 boards=0 scored=0 unscored=0 alerts=0 sent=0 dropped: location=13, block keyword=6, no stack keyword=3, too many bids=1
-2026-11-27T23:29Z score 1 - freelancer:40839366 | Shopify Growth Partner for US Scaling | https://www.freelancer.com/projects/dropshipping/Shopify-Growth-Partner-for-Scaling
-2026-11-27T23:29Z run poll quiet fresh=3 kept=1 night=0 held=1 boards=0 scored=1 unscored=0 alerts=0 sent=0 dropped: block keyword=1, no stack keyword=1
-2026-11-27T23:30Z run poll quiet fresh=0 kept=0 night=0 held=1 boards=0 scored=0 unscored=0 alerts=0 sent=0
-2026-11-27T23:36Z score 1 - freelancer:40839368 | looking for someone with this experience C++ / C#Reverse engineeringDirectX / Im | https://www.freelancer.com/projects/c-programming/looking-for-someone-with-this
-2026-11-27T23:36Z run poll quiet fresh=1 kept=1 night=0 held=1 boards=0 scored=1 unscored=0 alerts=0 sent=0
-2026-11-27T23:38Z score 1 - freelancer:40839370 | US Shopify Dropshipping Growth Partner | https://www.freelancer.com/projects/dropshipping/Shopify-Dropshipping-Growth-Partner-40839370
-2026-11-27T23:38Z run poll quiet fresh=1 kept=1 night=0 held=1 boards=0 scored=1 unscored=0 alerts=0 sent=0
-2026-11-27T23:40Z run poll quiet fresh=0 kept=0 night=0 held=1 boards=0 scored=0 unscored=0 alerts=0 sent=0
-2026-11-27T23:43Z score 1 - freelancer:40839375 | Shopify US Dropshipping Growth Partner Needed | https://www.freelancer.com/projects/dropshipping/Shopify-Dropshipping-Growth-Partner-40839375
 2026-11-27T23:43Z run poll quiet fresh=24 kept=1 night=0 held=1 boards=0 scored=1 unscored=0 alerts=0 sent=0 dropped: location=12, no stack keyword=7, too many bids=2, risk=1, block keyword=1
 2026-11-27T23:44Z run poll quiet fresh=1 kept=0 night=0 held=1 boards=0 scored=0 unscored=0 alerts=0 sent=0 dropped: block keyword=1
 2026-11-27T23:50Z run poll quiet fresh=0 kept=0 night=0 held=1 boards=0 scored=0 unscored=0 alerts=0 sent=0
@@ -19998,3 +19986,15 @@
 2026-12-23T16:20Z drop freelancer:40880922 not in Freelancer stack | Elite Product Color Change Editing
 2026-12-23T16:24Z run scored scores=0 known=0 unknown=0 candidates=0
 2026-12-23T16:34Z run scored scores=0 known=0 unknown=0 candidates=0
+2026-12-23T16:40Z run poll quiet agy=alive queued=0 fallback=0/0 waiting=0 fresh=42 kept=0 night=0 held=0 boards=0 scored=0 unscored=0 alerts=0 sent=0 dropped: location=16, block keyword=14, not in Freelancer stack=6, no stack keyword=4, too many bids=1, risk=1 by source: freelancer[not in Freelancer stack=6, block keyword=4, too many bids=1] remoteok[risk=1] jobicy[location=16, block keyword=10, no stack keyword=4]
+2026-12-23T16:40Z drop freelancer:40880938 not in Freelancer stack | Looking for Training Partner for Long-Term Collaboration
+2026-12-23T16:40Z drop freelancer:40880926 block keyword: data annotation | Copy Contact Details to Sheets
+2026-12-23T16:40Z drop freelancer:40880940 block keyword: google ads | Google Ads Specialist for an Electrical Contractor – Audit & Strategy
+2026-12-23T16:40Z drop freelancer:40880944 block keyword: video editing | Youth Lacrosse Highlight Video
+2026-12-23T16:40Z drop freelancer:40880942 not in Freelancer stack | Modern Home Brand Name Ideas
+2026-12-23T16:40Z drop freelancer:40880937 not in Freelancer stack | Chinese Project Support Partner
+2026-12-23T16:40Z drop freelancer:40880936 not in Freelancer stack | Mow Small Apartment Lawn
+2026-12-23T16:40Z drop freelancer:40880932 not in Freelancer stack | Budapest DJ Booking Promotion Campaign
+2026-12-23T16:40Z drop freelancer:40880934 not in Freelancer stack | Remove Cat Urine From Mattress
+2026-12-23T16:40Z drop freelancer:40880931 block keyword: autocad | Church Addition Architectural Plans
+2026-12-23T16:40Z drop freelancer:40880929 too many bids | Integración Modular XML CSV JSON
