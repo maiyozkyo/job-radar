@@ -1,12 +1,3 @@
-2026-11-27T03:50Z run poll fresh=25 kept=0 night=0 held=0 boards=0 scored=0 unscored=0 alerts=0 sent=0 dropped: location=13, no stack keyword=10, block keyword=2
-2026-11-27T03:57Z score 4 5h freelancer:40838015 | Add Stop-Loss to C# Trader | https://www.freelancer.com/projects/fix-api/Add-Stop-Loss-Trader
-2026-11-27T03:57Z score 1 - freelancer:40837991 | Square Unlinked Refund Setup Expert | https://www.freelancer.com/projects/payment-processing/Square-Unlinked-Refund-Setup-Expert
-2026-11-27T03:57Z run poll fresh=4 kept=2 night=0 held=0 boards=0 scored=2 unscored=0 alerts=0 sent=0 dropped: client=2
-2026-11-27T03:58Z run poll fresh=1 kept=0 night=0 held=0 boards=0 scored=0 unscored=0 alerts=0 sent=0 dropped: no stack keyword=1
-2026-11-27T04:00Z run poll fresh=1 kept=0 night=0 held=0 boards=0 scored=0 unscored=0 alerts=0 sent=0 errors=wwr: The operation was aborted due to timeout dropped: location=1
-2026-11-27T04:10Z run poll fresh=10 kept=0 night=0 held=0 boards=0 scored=0 unscored=0 alerts=0 sent=0 dropped: no stack keyword=6, block keyword=3, client=1
-2026-11-27T04:14Z score 1 - freelancer:40838045 | Test subscription payments, renewal & refund - web, Android, iPhone (USA only) | https://www.freelancer.com/projects/mobile-app-testing/Test-subscription-payments-renewal
-2026-11-27T04:14Z run poll fresh=2 kept=1 night=0 held=0 boards=0 scored=1 unscored=0 alerts=0 sent=0 dropped: client=1
 2026-11-27T04:18Z score 1 - freelancer:40838046 | Test subscription payments, renewal & refund - web, Android, iPhone (Germany onl | https://www.freelancer.com/projects/payment-processing/Test-subscription-payments-renewal
 2026-11-27T04:18Z run poll fresh=1 kept=1 night=0 held=0 boards=0 scored=1 unscored=0 alerts=0 sent=0
 2026-11-27T04:20Z score 2 - freelancer:40838047 | Penulisan Makalah Pendidikan Sekolah | https://www.freelancer.com/projects/academic-writing/Penulisan-Makalah-Pendidikan-Sekolah
@@ -19998,3 +19989,12 @@
 2026-12-23T09:20Z drop freelancer:40880431 not in Freelancer stack | Cinematic Photo Enhancement
 2026-12-23T09:29Z run scored scores=0 known=0 unknown=0 candidates=0
 2026-12-23T09:39Z run scored scores=0 known=0 unknown=0 candidates=0
+2026-12-23T09:40Z run poll agy=alive queued=0 fallback=0/0 waiting=0 fresh=8 kept=0 night=0 held=0 boards=0 scored=0 unscored=0 alerts=0 sent=0 dropped: not in Freelancer stack=6, too many bids=1, not biddable=1 by source: freelancer[not in Freelancer stack=6, too many bids=1, not biddable=1]
+2026-12-23T09:40Z drop freelancer:40880450 not in Freelancer stack | Convert HTML Sites to Laravel
+2026-12-23T09:40Z drop freelancer:40880446 too many bids | Vendo IA tipo Gemini
+2026-12-23T09:40Z drop freelancer:40880466 not in Freelancer stack | Cross-Border Investment Licensing Roadmap
+2026-12-23T09:40Z drop freelancer:40880465 not in Freelancer stack | Integrated Stadium District Concept Design
+2026-12-23T09:40Z drop freelancer:40880462 not in Freelancer stack | OpenSea Instant-Reveal Drop Setup Guide
+2026-12-23T09:40Z drop freelancer:40880455 not in Freelancer stack | Artistic Pencil Sketch Creation
+2026-12-23T09:40Z drop freelancer:40880451 not biddable: preferred only | Professional WordPress Business Website
+2026-12-23T09:40Z drop freelancer:40880448 not in Freelancer stack | Custom Deathcore Instrumental Production
