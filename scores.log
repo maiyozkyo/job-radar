@@ -1,16 +1,3 @@
-2026-11-26T21:29Z score 1 - freelancer:40837651 | Tradução Inglês-Francês precisa-se - 26/11/2026 16:16 EST | https://www.freelancer.com/projects/editing/Tradu-Ingl-Franc-precisa-EST
-2026-11-26T21:29Z run poll quiet fresh=4 kept=1 night=3 held=0 boards=0 scored=1 unscored=0 alerts=0 sent=0 dropped: no stack keyword=3
-2026-11-26T21:30Z run poll quiet fresh=0 kept=0 night=3 held=0 boards=0 scored=0 unscored=0 alerts=0 sent=0
-2026-11-26T21:31Z score 2 - freelancer:40837666 | Unblock Google Search Ad Campaign | https://www.freelancer.com/projects/google-ads/Unblock-Google-Search-Campaign
-2026-11-26T21:31Z run poll quiet fresh=1 kept=1 night=3 held=0 boards=0 scored=1 unscored=0 alerts=0 sent=0
-2026-11-26T21:38Z score 1 - himalayas:https://himalayas.app/companies/ecomseo/jobs/ai-social-media-manager-remote-latam | EcomSEO: AI Social Media Manager (Remote, LATAM) | https://himalayas.app/companies/ecomseo/jobs/ai-social-media-manager-remote-latam?utm_source=api
-2026-11-26T21:38Z score 1 - himalayas:https://himalayas.app/companies/inv/jobs/japanese-voice-actor-freelance-ai-trainer-project | Invisible Technologies: Japanese Voice Actor - Freelance AI Trainer Project | https://himalayas.app/companies/inv/jobs/japanese-voice-actor-freelance-ai-trainer-project?utm_source=api
-2026-11-26T21:38Z score 1 - himalayas:https://himalayas.app/companies/inv/jobs/registered-nurse-ai-trainer | Invisible Technologies: Registered Nurse - AI Trainer | https://himalayas.app/companies/inv/jobs/registered-nurse-ai-trainer?utm_source=api
-2026-11-26T21:38Z score 1 - himalayas:https://himalayas.app/companies/inv/jobs/slovene-voice-actor-freelance-ai-trainer-project | Invisible Technologies: Slovene Voice Actor - Freelance AI Trainer Project | https://himalayas.app/companies/inv/jobs/slovene-voice-actor-freelance-ai-trainer-project?utm_source=api
-2026-11-26T21:38Z score 1 - jobicy:164416 | Cobalt: Cobalt Core Pentester | https://jobicy.com/jobs/164416-cobalt-core-pentester-2
-2026-11-26T21:38Z run digest pending=5 alerts=0 sent=0
-2026-11-26T21:39Z run poll quiet fresh=2 kept=0 night=3 held=0 boards=0 scored=0 unscored=0 alerts=0 sent=0 dropped: too many bids=1, no stack keyword=1
-2026-11-26T21:40Z run poll quiet fresh=0 kept=0 night=3 held=0 boards=0 scored=0 unscored=0 alerts=0 sent=0
 2026-11-26T21:50Z run poll quiet fresh=2 kept=0 night=3 held=0 boards=0 scored=0 unscored=0 alerts=0 sent=0 dropped: budget below floor=1, no stack keyword=1
 2026-11-26T22:00Z run poll quiet fresh=5 kept=0 night=3 held=0 boards=0 scored=0 unscored=0 alerts=0 sent=0 dropped: no stack keyword=4, block keyword=1
 2026-11-26T22:10Z run poll quiet fresh=5 kept=0 night=3 held=0 boards=0 scored=0 unscored=0 alerts=0 sent=0 dropped: no stack keyword=4, too many bids=1
@@ -19998,3 +19985,16 @@
 2026-12-23T07:01Z drop freelancer:40880285 not in Freelancer stack | Publicar Landing Inmobiliaria en IONOS
 2026-12-23T07:09Z run scored scores=0 known=0 unknown=0 candidates=0
 2026-12-23T07:16Z run digest pending=0 sent=0
+2026-12-23T07:18Z run collect agy=alive queued=1 fallback=0/0 waiting=1 fresh=13 kept=1 night=0 held=0 boards=0 scored=0 unscored=0 alerts=0 sent=0 dropped: not in Freelancer stack=5, block keyword=3, too many bids=2, not biddable=1, client=1 by source: freelancer[not in Freelancer stack=5, block keyword=3, too many bids=2, not biddable=1, client=1]
+2026-12-23T07:18Z drop freelancer:40880300 not biddable: preferred only | Financial Analytics Backend Development
+2026-12-23T07:18Z drop freelancer:40880290 block keyword: video editing | 2D Storytime Comedy Animator Needed
+2026-12-23T07:18Z drop freelancer:40880303 too many bids | Sistem Manajemen Data Karyawan
+2026-12-23T07:18Z drop freelancer:40880291 too many bids | Convert Text PDFs to Word
+2026-12-23T07:18Z drop freelancer:40880311 not in Freelancer stack | Proactive Pet Care Article
+2026-12-23T07:18Z drop freelancer:40880305 not in Freelancer stack | Write a Sincere Apology Message -- 2
+2026-12-23T07:18Z drop freelancer:40880309 block keyword: video editing | Crime Documentary Sample Edit
+2026-12-23T07:18Z drop freelancer:40880306 client: no deposit, new account | Recruit EV Owners for Market Research in Madrid, Spain
+2026-12-23T07:18Z drop freelancer:40880299 block keyword: video editing | Fast-Paced Documentary Video Sample
+2026-12-23T07:18Z drop freelancer:40880298 not in Freelancer stack | We are looking for skilled English content writers Urgently needed -- 2
+2026-12-23T07:18Z drop freelancer:40880294 not in Freelancer stack | Modern Logo for Stampare
+2026-12-23T07:18Z drop freelancer:40880295 not in Freelancer stack | 2027 LGBTQ+ Instagram Post Design
