@@ -1,8 +1,3 @@
-2026-11-26T08:45Z run poll fresh=61 kept=0 night=0 scored=0 unscored=0 alerts=0 sent=0 dropped: block keyword=30, location=24, no stack keyword=3, too many bids=2, client=1, budget below floor=1
-2026-11-26T09:00Z run poll fresh=12 kept=0 night=0 scored=0 unscored=0 alerts=0 sent=0 dropped: block keyword=4, no stack keyword=3, too many bids=2, location=2, unknown budget=1
-2026-11-26T09:09Z score 1 - freelancer:40836734 | Digital Marketing Agency for AI SaaS Product – Hiring Genie | https://www.freelancer.com/projects/digital-marketing/Digital-Marketing-Agency-for-SaaS
-2026-11-26T09:09Z run poll fresh=7 kept=1 night=0 scored=1 unscored=0 alerts=0 sent=0 dropped: block keyword=6
-2026-11-26T09:15Z score 1 - freelancer:40836753 | Craft Investor Package for Travel Company seeking funding | https://www.freelancer.com/projects/financial-analysis/Craft-Investor-Package-for-Travel
 2026-11-26T09:15Z run poll fresh=8 kept=1 night=0 scored=1 unscored=0 alerts=0 sent=0 dropped: block keyword=4, client=2, no stack keyword=1
 2026-11-26T09:16Z run poll fresh=2 kept=0 night=0 scored=0 unscored=0 alerts=0 sent=0 dropped: client=1, block keyword=1
 2026-11-26T09:21Z score 5 - freelancer:40836758 | Draft VCF Feature RFC | https://www.freelancer.com/projects/architecture/Draft-VCF-Feature-RFC
@@ -19998,3 +19993,8 @@
 2026-12-23T03:00Z drop freelancer:40880046 block keyword: sales | Social Media Business Opportunity Lead Generation
 2026-12-23T03:05Z run scored scores=0 known=0 unknown=0 candidates=0
 2026-12-23T03:15Z run scored scores=0 known=0 unknown=0 candidates=0
+2026-12-23T03:20Z run poll agy=alive queued=0 fallback=0/0 waiting=0 fresh=17 kept=0 night=0 held=0 boards=0 scored=0 unscored=0 alerts=0 sent=0 dropped: location=9, no stack keyword=3, not in Freelancer stack=2, block keyword=2, budget below floor=1 by source: freelancer[not in Freelancer stack=2, block keyword=1, budget below floor=1] himalayas[location=9, no stack keyword=3, block keyword=1]
+2026-12-23T03:20Z drop freelancer:40880060 not in Freelancer stack | Online Travel Booking Platform Development
+2026-12-23T03:20Z drop freelancer:40880053 block keyword: sales | Spanish B2B Cold Calling Sales
+2026-12-23T03:20Z drop freelancer:40880056 budget below floor | Figma Landing Page for Vyapar Expert
+2026-12-23T03:20Z drop freelancer:40880054 not in Freelancer stack | Beginner Italian Conversation Practice
