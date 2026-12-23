@@ -1,9 +1,3 @@
-2026-11-27T00:20Z run poll fresh=2 kept=0 night=0 held=0 boards=0 scored=0 unscored=0 alerts=0 sent=0 dropped: client=1, no stack keyword=1
-2026-11-27T00:25Z score 1 - freelancer:40837832 | Edit Verizon Call Log PDF | https://www.freelancer.com/projects/adobe-acrobat/Edit-Verizon-Call-Log-PDF
-2026-11-27T00:25Z run poll fresh=1 kept=1 night=0 held=0 boards=0 scored=1 unscored=0 alerts=0 sent=0
-2026-11-27T00:30Z run poll fresh=1 kept=0 night=0 held=0 boards=0 scored=0 unscored=0 alerts=0 sent=0 dropped: no stack keyword=1
-2026-11-27T00:30Z run poll fresh=0 kept=0 night=0 held=0 boards=0 scored=0 unscored=0 alerts=0 sent=0
-2026-11-27T00:40Z run poll fresh=2 kept=0 night=0 held=0 boards=0 scored=0 unscored=0 alerts=0 sent=0 dropped: block keyword=1, too many bids=1
 2026-11-27T00:42Z score 3 - freelancer:40837851 | Part-Time AI Development Advisor | https://www.freelancer.com/projects/ai-development/Part-Time-Development-Advisor
 2026-11-27T00:42Z run poll fresh=12 kept=1 night=0 held=0 boards=0 scored=1 unscored=0 alerts=0 sent=0 dropped: no stack keyword=4, block keyword=4, location=2, too many bids=1
 2026-11-27T00:50Z run poll fresh=1 kept=0 night=0 held=0 boards=0 scored=0 unscored=0 alerts=0 sent=0 dropped: block keyword=1
@@ -19998,3 +19992,9 @@
 2026-12-23T08:00Z drop freelancer:40880351 not in Freelancer stack | Nationwide Digital Brand Growth
 2026-12-23T08:09Z run scored scores=0 known=0 unknown=0 candidates=0
 2026-12-23T08:19Z run scored scores=0 known=0 unknown=0 candidates=0
+2026-12-23T08:20Z run poll agy=alive queued=0 fallback=0/0 waiting=0 fresh=25 kept=0 night=0 held=0 boards=0 scored=0 unscored=0 alerts=0 sent=0 dropped: location=15, not in Freelancer stack=5, block keyword=5 by source: freelancer[not in Freelancer stack=5] himalayas[location=15, block keyword=5]
+2026-12-23T08:20Z drop freelancer:40880384 not in Freelancer stack | Remote HR and Talent Acquisition Specialist - Full-Time,
+2026-12-23T08:20Z drop freelancer:40880365 not in Freelancer stack | Boost SEO for Global Rankings
+2026-12-23T08:20Z drop freelancer:40880374 not in Freelancer stack | Check Android WhatsApp View-Once Recovery
+2026-12-23T08:20Z drop freelancer:40880368 not in Freelancer stack | Abacus Learning App for Kids
+2026-12-23T08:20Z drop freelancer:40880391 not in Freelancer stack | Duplicate House Key Needed
