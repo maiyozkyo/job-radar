@@ -1,5 +1,58 @@
 {
  "note": "Freelancer jobs waiting for the agy first-pass score. Job data only.",
  "agyAliveAt": 1797998041,
- "jobs": []
+ "jobs": [
+  {
+   "job": {
+    "url": "https://www.freelancer.com/projects/research/Affordable-Rugged-Smartphone-Research",
+    "title": "Affordable Rugged 5G Smartphone Research & Performance Comparison",
+    "description": "I'm looking for a knowledgeable and resourceful freelancer to help me research and identify the cheapest smartphone that meets my requirements for performance, durability, battery endurance, charging speed and long-term reliability.\n\nI've previously enjoyed using the Realme 2 or Realme 3 because of its simplicity and responsive performance.\n\nI'm looking for a significant upgrade without unnecessary features or excessive cost.\n\nMy priorities are affordability, reliability, ruggedness and genuinely smooth everyday performance.\n\n1. Performance and responsiveness\n\nThe smartphone must:\n\nSupport 5G mobile networks in Malaysia.\nRun the full version of PUBG Mobile smoothly, not PUBG Mobile Lite.\nAvoid noticeable lag, freezing, stuttering or delayed responses.\nRespond to normal user interactions within approximately 0.3 seconds, where measurable.\nNever regularly experience delays exceeding one second.\nSwitch between Microsoft Copilot and Discord immediately.\nKeep Copilot and Discord running simultaneously without unnecessary app reloading.\nSupport at least two separate user accounts or user profiles on one device.\nProvide reliable, responsive on-screen Home, Back and Recent Apps buttons.\nHave sufficient physical RAM and processing power for multitasking.\n\nPlease distinguish independently measured performance from manufacturer marketing claims.\n\n2. Extreme durability and drop resistance\n\nI need a very rugged smartphone.\n\nRequirements:\n\nMaximum practical drop resistance.\nDocumented drop-test height in metres.\nResistance to accidental falls from heights greater than one metre.\nDurable screen glass and structural construction.\nStrong protection against impact damage.\nWater and dust resistance.\nPreferably IP68/IP69-rated construction where independently supported.\nReliable operation after ordinary accidental drops.\n\nPlease compare verified drop-test performance, not just marketing claims.\n\nMy priority is durability, not thinness or appearance.\n\nNo smartphone should be described as completely indestructible.\n\n3. Battery endurance\n\nThis is extremely important.\n\nMy desired battery performance is:\n\nAt least five full days per charge.\nBattery endurance must remain at least five days after one year of ownership.\nDaily usage includes several hours of YouTube and several hours of Discord.\nAdditional usage includes Copilot, web browsing and messaging.\nMinimal battery drain while idle.\nExcellent battery longevity.\n\nPlease investigate:\n\nBattery capacity in mAh and Wh.\nMeasured pow",
+    "budgetType": "fixed",
+    "budgetMinUsd": 10,
+    "budgetMaxUsd": 30,
+    "bidCount": 10,
+    "location": null,
+    "employmentType": null,
+    "postedAt": 1797998033,
+    "tags": [
+     "Research",
+     "Technical Writing",
+     "Web Search",
+     "Market Research",
+     "Internet Research",
+     "Mobile App Testing",
+     "Data Analysis",
+     "Product Research"
+    ],
+    "source": "freelancer",
+    "id": "40880093",
+    "avgBid": 17.5,
+    "avgBidUsd": 17.5,
+    "escrow": false,
+    "upgrades": {
+     "pfOnly": false,
+     "qualified": false,
+     "nda": false,
+     "sealed": false,
+     "nonpublic": false,
+     "featured": false,
+     "recruiter": false,
+     "hireme": false
+    },
+    "currency": null,
+    "client": {
+     "paymentVerified": true,
+     "depositMade": true,
+     "identityVerified": false,
+     "registeredAt": 1776945600,
+     "reviews": 1,
+     "rating": 5,
+     "completed": 1,
+     "country": "Malaysia"
+    },
+    "key": "freelancer:40880093"
+   },
+   "queuedAt": 1797998167
+  }
+ ]
 }
