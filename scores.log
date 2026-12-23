@@ -1,10 +1,3 @@
-2026-11-26T08:00Z run poll fresh=2 kept=0 night=0 scored=0 unscored=0 alerts=0 sent=0 dropped: no stack keyword=2
-2026-11-26T08:03Z score 1 - freelancer:40836636 | Smart Glove Hub PCB Design | https://www.freelancer.com/projects/bluetooth/Smart-Glove-Hub-PCB-Design
-2026-11-26T08:03Z run poll fresh=3 kept=1 night=0 scored=1 unscored=0 alerts=0 sent=0 dropped: client=1, no stack keyword=1
-2026-11-26T08:13Z score 3 - freelancer:40836632 | Local Small Business Email Research | https://www.freelancer.com/projects/data-annotation/Local-Small-Business-Email-Research
-2026-11-26T08:13Z run poll fresh=9 kept=1 night=0 scored=1 unscored=0 alerts=0 sent=0 dropped: client=3, no stack keyword=3, block keyword=2
-2026-11-26T08:15Z run poll fresh=4 kept=0 night=0 scored=0 unscored=0 alerts=0 sent=0 dropped: no stack keyword=2, block keyword=2
-2026-11-26T08:17Z score 2 - freelancer:40836659 | Publishable Banking Risk Research | https://www.freelancer.com/projects/data-analysis/Publishable-Banking-Risk-Research
 2026-11-26T08:17Z run poll fresh=1 kept=1 night=0 scored=1 unscored=0 alerts=0 sent=0
 2026-11-26T08:30Z run poll fresh=11 kept=0 night=0 scored=0 unscored=0 alerts=0 sent=0 dropped: no stack keyword=5, block keyword=4, too many bids=1, location=1
 2026-11-26T08:45Z run poll fresh=61 kept=0 night=0 scored=0 unscored=0 alerts=0 sent=0 dropped: block keyword=30, location=24, no stack keyword=3, too many bids=2, client=1, budget below floor=1
@@ -19998,3 +19991,10 @@
 2026-12-23T02:40Z drop freelancer:40880035 not in Freelancer stack | Create Life Skills Online Book
 2026-12-23T02:43Z run scored scores=0 known=0 unknown=0 candidates=0
 2026-12-23T02:55Z run scored scores=0 known=0 unknown=0 candidates=0
+2026-12-23T03:00Z run poll agy=alive queued=0 fallback=0/0 waiting=0 fresh=7 kept=0 night=0 held=0 boards=0 scored=0 unscored=0 alerts=0 sent=0 dropped: not in Freelancer stack=3, block keyword=2, too many bids=1, location=1 by source: freelancer[not in Freelancer stack=3, block keyword=2, too many bids=1] remoteok[location=1]
+2026-12-23T03:00Z drop freelancer:40880051 not in Freelancer stack | Sistema Web para Camión Volteo
+2026-12-23T03:00Z drop freelancer:40880047 too many bids | Ini thumbnail buat Upwork Project Catalog kamu: Sekarang copy-paste ini persis k
+2026-12-23T03:00Z drop freelancer:40880048 not in Freelancer stack | Modern Home Kitchen Design Package
+2026-12-23T03:00Z drop freelancer:40875781 block keyword: lead generation | Urgent Business Contact Research
+2026-12-23T03:00Z drop freelancer:40880049 not in Freelancer stack | I want to publish my article on your medium
+2026-12-23T03:00Z drop freelancer:40880046 block keyword: sales | Social Media Business Opportunity Lead Generation
