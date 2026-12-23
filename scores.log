@@ -1,7 +1,3 @@
-2026-11-26T05:45Z run poll fresh=3 kept=0 night=0 scored=0 unscored=0 alerts=0 sent=0 dropped: no stack keyword=2, client=1
-2026-11-26T06:00Z score 1 - freelancer:40836459 | Senior Kubernetes Platform Engineer | https://www.freelancer.com/projects/kubernetes/Senior-Kubernetes-Platform-Engineer
-2026-11-26T06:00Z run poll fresh=34 kept=1 night=0 scored=1 unscored=0 alerts=0 sent=0 errors=hn: The operation was aborted due to timeout dropped: location=14, no stack keyword=9, block keyword=7, budget below floor=1, hourly below floor=1, client=1
-2026-11-26T06:00Z run poll fresh=1 kept=0 night=0 scored=0 unscored=0 alerts=0 sent=0 dropped: no stack keyword=1
 2026-11-26T06:09Z score 2 - freelancer:40836482 | 20k Detailed explicit Image Annotations | https://www.freelancer.com/projects/data-entry/Detailed-explicit-Image-Annotations
 2026-11-26T06:09Z run poll fresh=6 kept=1 night=0 scored=1 unscored=0 alerts=0 sent=0 dropped: no stack keyword=3, block keyword=2
 2026-11-26T06:10Z score 1 - freelancer:40836483 | 350 Room Flat Interior Design | https://www.freelancer.com/projects/architectural-visualization/Room-Flat-Interior-Design
@@ -19998,3 +19994,7 @@
 2026-12-23T01:01Z run scored scores=0 known=0 unknown=0 candidates=0
 2026-12-23T01:13Z run scored scores=0 known=0 unknown=0 candidates=0
 2026-12-23T01:15Z run digest pending=0 sent=0
+2026-12-23T01:17Z run poll agy=alive queued=0 fallback=0/0 waiting=0 fresh=23 kept=0 night=0 held=0 boards=0 scored=0 unscored=0 alerts=0 sent=0 dropped: location=11, block keyword=6, no stack keyword=4, not in Freelancer stack=2 by source: freelancer[not in Freelancer stack=2, block keyword=1] himalayas[location=11, block keyword=5, no stack keyword=4]
+2026-12-23T01:17Z drop freelancer:40879970 not in Freelancer stack | Strategic Islamic History Book Marketing
+2026-12-23T01:17Z drop freelancer:40879980 not in Freelancer stack | Road Bicycle Research & Durable Equipment Recommendations
+2026-12-23T01:17Z drop freelancer:40879971 block keyword: solidworks | Precision CAD for Rotating Jewelry Pendants
