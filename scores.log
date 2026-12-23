@@ -1,19 +1,3 @@
-2026-11-26T19:10Z run poll quiet fresh=25 kept=0 night=3 held=0 boards=0 scored=0 unscored=0 alerts=0 sent=0 dropped: location=9, no stack keyword=8, block keyword=6, too many bids=1, budget below floor=1
-2026-11-26T19:18Z score 2 - freelancer:40837549 | AI Map Feature Tool | https://www.freelancer.com/projects/Map-Feature-Tool-fix
-2026-11-26T19:18Z run poll quiet fresh=3 kept=1 night=3 held=0 boards=0 scored=1 unscored=0 alerts=0 sent=0 dropped: hourly below floor=1, no stack keyword=1
-2026-11-26T19:19Z run poll quiet fresh=1 kept=0 night=3 held=0 boards=0 scored=0 unscored=0 alerts=0 sent=0 dropped: too many bids=1
-2026-11-26T19:20Z score 2 - freelancer:40837538 | Best Singles App | https://www.freelancer.com/projects/android/Best-Singles-App
-2026-11-26T19:20Z run poll quiet fresh=1 kept=1 night=3 held=0 boards=0 scored=1 unscored=0 alerts=0 sent=0
-2026-11-26T19:21Z run poll quiet fresh=1 kept=0 night=3 held=0 boards=0 scored=0 unscored=0 alerts=0 sent=0 dropped: client=1
-2026-11-26T19:26Z score 2 - freelancer:40837560 | Etsy shop build | https://www.freelancer.com/projects/etsy/Etsy-shop-build
-2026-11-26T19:26Z run poll quiet fresh=3 kept=1 night=3 held=0 boards=0 scored=1 unscored=0 alerts=0 sent=0 dropped: no stack keyword=2
-2026-11-26T19:30Z score 3 - freelancer:40837565 | Full-Stack Web App Build urgently  | https://www.freelancer.com/projects/php/Full-Stack-Web-App-Build-40837565
-2026-11-26T19:30Z run poll quiet fresh=4 kept=1 night=3 held=0 boards=0 scored=1 unscored=0 alerts=0 sent=0 dropped: client=1, no stack keyword=1, block keyword=1
-2026-11-26T19:31Z run poll quiet fresh=1 kept=0 night=3 held=0 boards=0 scored=0 unscored=0 alerts=0 sent=0 dropped: block keyword=1
-2026-11-26T19:40Z run poll quiet fresh=3 kept=0 night=3 held=0 boards=0 scored=0 unscored=0 alerts=0 sent=0 dropped: no stack keyword=2, block keyword=1
-2026-11-26T19:50Z run poll quiet fresh=3 kept=0 night=3 held=0 boards=0 scored=0 unscored=0 alerts=0 sent=0 dropped: no stack keyword=3
-2026-11-26T19:56Z run poll quiet fresh=2 kept=0 night=3 held=0 boards=0 scored=0 unscored=0 alerts=0 sent=0 dropped: too many bids=1, no stack keyword=1
-2026-11-26T20:00Z run poll quiet fresh=1 kept=0 night=3 held=0 boards=0 scored=0 unscored=0 alerts=0 sent=0 dropped: block keyword=1
 2026-11-26T20:10Z run poll quiet fresh=3 kept=0 night=3 held=0 boards=0 scored=0 unscored=0 alerts=0 sent=0 dropped: block keyword=1, client=1, no stack keyword=1
 2026-11-26T20:16Z score 1 - freelancer:40837603 | Software Business Virtual Assistant – Remote (mainly US, Canada, UK, Mexico) | https://www.freelancer.com/projects/customer-support/Software-Business-Virtual-Assistant
 2026-11-26T20:16Z run poll quiet fresh=3 kept=1 night=3 held=0 boards=0 scored=1 unscored=0 alerts=0 sent=0 dropped: block keyword=1, no stack keyword=1
@@ -19998,3 +19982,19 @@
 2026-12-23T06:00Z drop freelancer:40880218 block keyword: blender | Cinematic Blender Plane Crash Video
 2026-12-23T06:07Z run scored scores=0 known=0 unknown=0 candidates=0
 2026-12-23T06:17Z run scored scores=0 known=0 unknown=0 candidates=0
+2026-12-23T06:20Z run poll agy=alive queued=0 fallback=0/0 waiting=0 fresh=22 kept=0 night=0 held=0 boards=0 scored=0 unscored=0 alerts=0 sent=0 dropped: too old=6, not in Freelancer stack=5, block keyword=5, hourly below floor=3, too many bids=1, not biddable=1, no stack keyword=1 by source: freelancer[not in Freelancer stack=5, block keyword=5, hourly below floor=3, too many bids=1, not biddable=1] wwr[too old=6, no stack keyword=1]
+2026-12-23T06:20Z drop freelancer:40880238 hourly below floor | QR Visitor Check-In Platform -- 2
+2026-12-23T06:20Z drop freelancer:40880209 too many bids | Reliable Gemini API Access Needed
+2026-12-23T06:20Z drop freelancer:40880245 hourly below floor | Excel Dashboard for Product Insights
+2026-12-23T06:20Z drop freelancer:40880231 not in Freelancer stack | Move Laravel Blog to Subdomain
+2026-12-23T06:20Z drop freelancer:40880233 not in Freelancer stack | Article and Website Content Writing
+2026-12-23T06:20Z drop freelancer:40880222 not in Freelancer stack | PMG Expert for Low RPM Optimization
+2026-12-23T06:20Z drop freelancer:40880244 not in Freelancer stack | Create a Stunning Portfolio Website
+2026-12-23T06:20Z drop freelancer:40880243 not biddable: preferred only | Railway Control Room Dashboard
+2026-12-23T06:20Z drop freelancer:40880225 hourly below floor | Bilingual School Transportation Dispatcher
+2026-12-23T06:20Z drop freelancer:40880230 block keyword: video editing | Fast-Paced Crime Video Editor
+2026-12-23T06:20Z drop freelancer:40880227 not in Freelancer stack | Fashion Brand Backlink Outreach
+2026-12-23T06:20Z drop freelancer:40880226 block keyword: video editing | High-Paced True Crime Sample Edit
+2026-12-23T06:20Z drop freelancer:40880223 block keyword: sales | Promote Virtual Trade Expos Worldwide
+2026-12-23T06:20Z drop freelancer:40880220 block keyword: sales | Hindi Wellness Demo Lead Outreach
+2026-12-23T06:20Z drop freelancer:40880246 block keyword: bigcommerce | BigCommerce Design and Product Improvements
