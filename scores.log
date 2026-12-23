@@ -1,4 +1,3 @@
-2026-11-26T06:27Z run poll fresh=3 kept=1 night=0 scored=1 unscored=0 alerts=0 sent=0 dropped: no stack keyword=2
 2026-11-26T06:30Z run poll fresh=0 kept=0 night=0 scored=0 unscored=0 alerts=0 sent=0
 2026-11-26T06:45Z score 1 - vlance:94934 | Cần Senior Fullstack làm hệ thống tài chính | https://www.vlance.vn/viec-freelance/can-senior-fullstack-lam-he-thong-tai-chinh
 2026-11-26T06:45Z run poll fresh=11 kept=1 night=0 scored=1 unscored=0 alerts=0 sent=0 dropped: block keyword=8, no stack keyword=1, too many bids=1
@@ -19998,3 +19997,4 @@
 2026-12-23T01:40Z drop freelancer:40879986 not in Freelancer stack | Privacy-Focused Stripe Checkout Integration
 2026-12-23T01:40Z drop freelancer:40879994 not in Freelancer stack | US Device Hosting for Testing
 2026-12-23T01:40Z drop freelancer:40879984 not in Freelancer stack | Crypto User Acquisition Marketing
+2026-12-23T01:43Z run scored scores=0 known=0 unknown=0 candidates=0
