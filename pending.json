@@ -1,5 +1,63 @@
 {
  "note": "Freelancer jobs waiting for the agy first-pass score. Job data only.",
  "agyAliveAt": 1798030322,
- "jobs": []
+ "jobs": [
+  {
+   "job": {
+    "url": "https://www.freelancer.com/projects/mechanical-engineering/Scientific-Falling-Body-Impact",
+    "title": "Scientific 3D Falling-Body Impact Simulation",
+    "description": "Advanced 3D Kinematic and Dynamic Analysis of a Falling Body with Multiple Obstacle Impacts – Scientific Simulation\nProject Description\nI am looking for an experienced mechanical engineer, computational physicist, or multibody dynamics specialist to perform a comprehensive and scientifically rigorous numerical simulation of a falling body interacting with surrounding obstacles and structural elements.\n\nThe project is intended as an advanced educational exercise in classical mechanics, impact dynamics, and computational simulation.\n\nThe main objective is to investigate the trajectory, motion, orientation, and physical interactions of a falling body under gravitational acceleration, considering possible intermediate collisions, changes in trajectory, rotational movements, and subsequent impacts.\n\nThe simulation must be physically accurate, mathematically justified, reproducible, and supported by a detailed engineering report.\n1. Scope of Work\n1.1 – Three-Dimensional Geometric Reconstruction\n- Accurate 3D reconstruction of the physical environment based on supplied drawings, photographs, dimensions, and reference information.\n- Identification and modelling of all potentially interfering obstacles.\n- Definition of a consistent Cartesian coordinate system.\n- Accurate positioning of structural elements and relevant surfaces.\n- Assessment of geometric uncertainties and dimensional tolerances.\n1.2 – Physical Modelling of the Falling Body\nThe numerical model shall account for:\n- Total mass and mass distribution.\n- Centre of gravity.\n- Moments and products of inertia.\n- Geometrical dimensions.\n- Initial position and spatial orientation.\n- Initial linear and angular velocities.\n- Translational and rotational degrees of freedom.\n- Material properties and contact behaviour.\n- Articulated multibody representation, where applicable.\nThe selected modelling approach must be justified according to the required level of accuracy.\n1.3 – Kinematic Analysis\nA complete three-dimensional kinematic investigation shall be performed, including:\n- Position as a function of time.\n- Linear velocity and acceleration.\n- Angular velocity and angular acceleration.\n- Evolution of spatial orientation.\n- Centre-of-gravity trajectory.\n- Trajectories of relevant reference points.\n- Free-fall duration.\n- Identification of potential interference with surrounding elements.\n- Minimum clearance distances.\n- Time and coordinates of each contact event.\n1.4 – Dynamic and Impact Analysis\nThe investigati",
+    "budgetType": "hourly",
+    "budgetMinUsd": 12.81,
+    "budgetMaxUsd": 19.22,
+    "bidCount": 7,
+    "location": null,
+    "employmentType": null,
+    "postedAt": 1798030733,
+    "tags": [
+     "Python",
+     "Scientific Research",
+     "Mechanical Engineering",
+     "3D Modelling",
+     "Data Analysis",
+     "Engineering Mathematics",
+     "MATLAB"
+    ],
+    "source": "freelancer",
+    "id": "40880699",
+    "avgBid": 17.428571428571427,
+    "avgBidUsd": 18.61,
+    "escrow": false,
+    "upgrades": {
+     "pfOnly": false,
+     "qualified": false,
+     "nda": false,
+     "sealed": false,
+     "nonpublic": false,
+     "featured": false,
+     "recruiter": false,
+     "hireme": false
+    },
+    "currency": {
+     "code": "EUR",
+     "sign": "€",
+     "usdRate": 1.067627,
+     "min": 12,
+     "max": 18
+    },
+    "client": {
+     "paymentVerified": true,
+     "depositMade": true,
+     "identityVerified": true,
+     "registeredAt": 1582286400,
+     "reviews": 18,
+     "rating": 4.995208433157643,
+     "completed": 18,
+     "country": "Italy"
+    },
+    "key": "freelancer:40880699"
+   },
+   "queuedAt": 1798030847
+  }
+ ]
 }
