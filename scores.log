@@ -1,6 +1,3 @@
-2026-11-27T09:00Z run poll fresh=0 kept=0 night=0 held=0 boards=0 scored=0 unscored=0 alerts=0 sent=0
-2026-11-27T09:00Z run poll fresh=3 kept=0 night=0 held=0 boards=0 scored=0 unscored=0 alerts=0 sent=0 dropped: hourly below floor=1, client=1, no stack keyword=1
-2026-11-27T09:10Z run poll fresh=1 kept=0 night=0 held=0 boards=0 scored=0 unscored=0 alerts=0 sent=0 dropped: no stack keyword=1
 2026-11-27T09:20Z run poll fresh=6 kept=0 night=0 held=0 boards=0 scored=0 unscored=0 alerts=0 sent=0 dropped: no stack keyword=3, block keyword=2, client=1
 2026-11-27T09:24Z score 3 - freelancer:40838460 | WeWeb-Supabase Integration Expansion | https://www.freelancer.com/projects/supabase/WeWeb-Supabase-Integration-Expansion
 2026-11-27T09:24Z run poll fresh=5 kept=1 night=0 held=0 boards=0 scored=1 unscored=0 alerts=0 sent=0 dropped: block keyword=3, no stack keyword=1
@@ -19998,3 +19995,6 @@
 2026-12-23T11:40Z drop freelancer:40880612 not in Freelancer stack | Luxury Jewellery Shop Branding
 2026-12-23T11:40Z drop freelancer:40880604 not in Freelancer stack | OpenSea Instant-Reveal Drop Tutorial
 2026-12-23T11:40Z drop freelancer:40880615 block keyword: commission | Commission-Based SaaS Sales Partner -- 2
+2026-12-23T11:44Z score 2 - freelancer:40880619 | Logbook Pre-Vetting in Bremen | https://www.freelancer.com/projects/document-checking/Logbook-Pre-Vetting-Bremen
+2026-12-23T11:44Z run collect agy=down queued=0 fallback=0/0 waiting=0 fresh=2 kept=1 night=0 held=0 boards=0 scored=1 unscored=0 alerts=0 sent=0 dropped: too many bids=1 by source: freelancer[too many bids=1]
+2026-12-23T11:44Z drop freelancer:40880618 too many bids | Claude AI Agents for Amazon Seller Central & Amazon Ads
