@@ -1,55 +1,5 @@
 {
  "note": "Freelancer jobs waiting for the agy first-pass score. Job data only.",
  "agyAliveAt": 1798025281,
- "jobs": [
-  {
-   "job": {
-    "url": "https://www.freelancer.com/projects/cicd/Improve-Build-Infrastructure-Security",
-    "title": "Improve CI/CD Build Infrastructure and Security Auditing",
-    "description": "We need help to improve the build infrastructure and security auditing of our software delivery pipeline. This project has the following milestones and deliverables:\n\nMilestone 1 - Build infrastructure\nSet up private, on-demand build capacity for the CI/CD pipeline.\n\nMilestone 2 - Migration\nMove suitable build, test and deployment jobs to the new infrastructure.\n\nMilestone 3 - Isolation and reliability\nKeep workloads separate, with automatic clean-up after each job.\n\nMilestone 4 - Security audits\nReplace repeated scans with scheduled full audits, and send findings to our issue tracker.\n\nMilestone 5 - Handover\nDocumentation and a walkthrough of what was delivered.\n\nPlease only bid if you have CI/CD, cloud infrastructure and DevSecOps experience.",
-    "budgetType": "fixed",
-    "budgetMinUsd": 750,
-    "budgetMaxUsd": 1500,
-    "bidCount": 0,
-    "location": null,
-    "employmentType": null,
-    "postedAt": 1798024841,
-    "tags": [
-     "Cloud Computing",
-     "Security",
-     "DevOps",
-     "Automation",
-     "CI/CD"
-    ],
-    "source": "freelancer",
-    "id": "40880593",
-    "avgBid": null,
-    "avgBidUsd": null,
-    "escrow": false,
-    "upgrades": {
-     "pfOnly": false,
-     "qualified": false,
-     "nda": false,
-     "sealed": false,
-     "nonpublic": false,
-     "featured": false,
-     "recruiter": true,
-     "hireme": false
-    },
-    "currency": null,
-    "client": {
-     "paymentVerified": true,
-     "depositMade": true,
-     "identityVerified": false,
-     "registeredAt": 1085227200,
-     "reviews": 63,
-     "rating": 4.8557597102996715,
-     "completed": 79,
-     "country": "United Kingdom"
-    },
-    "key": "freelancer:40880593"
-   },
-   "queuedAt": 1798024837
-  }
- ]
+ "jobs": []
 }

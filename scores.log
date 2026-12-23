@@ -1,14 +1,3 @@
-2026-11-27T08:42Z run poll fresh=20 kept=0 night=0 held=0 boards=0 scored=0 unscored=0 alerts=0 sent=0 dropped: location=13, no stack keyword=5, block keyword=2
-2026-11-27T08:45Z score 2 - freelancer:40838413 | Terjemahan Akademik Indonesia–Inggris | https://www.freelancer.com/projects/translation/Terjemahan-Akademik-Indonesia-Inggris
-2026-11-27T08:45Z run poll fresh=4 kept=1 night=0 held=0 boards=0 scored=1 unscored=0 alerts=0 sent=0 dropped: too many bids=1, no stack keyword=1, block keyword=1
-2026-11-27T08:49Z score 4 - freelancer:40838423 | Build App Connectors & Reports | https://www.freelancer.com/projects/api-developmet/Build-App-Connectors-Reports
-2026-11-27T08:49Z score 1 - freelancer:40838424 | Factory Electrical Plan Drafting in EPLAN P8 | https://www.freelancer.com/projects/drafting/Factory-Electrical-Plan-Drafting-EPLAN
-2026-11-27T08:49Z score 1 - freelancer:40838406 | High-Rise Residential Building Design | https://www.freelancer.com/projects/3d-modelling/High-Rise-Residential-Building-Design
-2026-11-27T08:49Z run poll fresh=7 kept=3 night=0 held=0 boards=0 scored=3 unscored=0 alerts=0 sent=0 dropped: no stack keyword=2, client=1, block keyword=1
-2026-11-27T08:50Z run poll fresh=1 kept=0 night=0 held=0 boards=0 scored=0 unscored=0 alerts=0 sent=0 dropped: no stack keyword=1
-2026-11-27T08:51Z run poll fresh=1 kept=0 night=0 held=0 boards=0 scored=0 unscored=0 alerts=0 sent=0 dropped: no stack keyword=1
-2026-11-27T08:59Z score 1 - freelancer:40838432 | Multilingual Voice Command Recordings | https://www.freelancer.com/projects/voice-acting/Multilingual-Voice-Command-Recordings
-2026-11-27T08:59Z run poll fresh=6 kept=1 night=0 held=0 boards=0 scored=1 unscored=0 alerts=0 sent=0 dropped: block keyword=2, too many bids=1, no stack keyword=1, client=1
 2026-11-27T09:00Z run poll fresh=0 kept=0 night=0 held=0 boards=0 scored=0 unscored=0 alerts=0 sent=0
 2026-11-27T09:00Z run poll fresh=3 kept=0 night=0 held=0 boards=0 scored=0 unscored=0 alerts=0 sent=0 dropped: hourly below floor=1, client=1, no stack keyword=1
 2026-11-27T09:10Z run poll fresh=1 kept=0 night=0 held=0 boards=0 scored=0 unscored=0 alerts=0 sent=0 dropped: no stack keyword=1
@@ -19998,3 +19987,14 @@
 2026-12-23T11:20Z drop freelancer:40880574 block keyword: video editing | Romantic Cinematic Wedding Video Edit
 2026-12-23T11:20Z drop freelancer:40880566 not in Freelancer stack | Entry level content writer and blog writers needed
 2026-12-23T11:28Z run scored scores=0 known=0 unknown=0 candidates=0
+2026-12-23T11:40Z run poll agy=alive queued=0 fallback=0/1 waiting=0 fresh=10 kept=0 night=0 held=0 boards=0 scored=0 unscored=0 alerts=0 sent=0 dropped: block keyword=6, not in Freelancer stack=4 by source: freelancer[block keyword=6, not in Freelancer stack=4]
+2026-12-23T11:40Z drop freelancer:40880597 block keyword: sales | Remote PTIN Tax Preparers Wanted
+2026-12-23T11:40Z drop freelancer:40880602 block keyword: youtube | ElevenLabs Voiceover Expert for YouTube
+2026-12-23T11:40Z drop freelancer:40880596 block keyword: sales | Creator Acquisition Sales Closer Needed
+2026-12-23T11:40Z drop freelancer:40880598 block keyword: autocad | UAE Villa Quantity Takeoff & BOQ
+2026-12-23T11:40Z drop freelancer:40880610 not in Freelancer stack | Service Selling Web App Development
+2026-12-23T11:40Z drop freelancer:40880614 not in Freelancer stack | We are looking for skilled English content writers Urgently needed -- 2
+2026-12-23T11:40Z drop freelancer:40880613 block keyword: verification | Pre-vetting employment verification, Bristol
+2026-12-23T11:40Z drop freelancer:40880612 not in Freelancer stack | Luxury Jewellery Shop Branding
+2026-12-23T11:40Z drop freelancer:40880604 not in Freelancer stack | OpenSea Instant-Reveal Drop Tutorial
+2026-12-23T11:40Z drop freelancer:40880615 block keyword: commission | Commission-Based SaaS Sales Partner -- 2
