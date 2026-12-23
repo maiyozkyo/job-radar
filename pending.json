@@ -1,5 +1,60 @@
 {
  "note": "Freelancer jobs waiting for the agy first-pass score. Job data only.",
  "agyAliveAt": 1798048082,
- "jobs": []
+ "jobs": [
+  {
+   "job": {
+    "url": "https://www.freelancer.com/projects/financial-analysis/Find-Best-Foreign-Currency-Rates",
+    "title": "Find Best Foreign Currency Rates - Pakistan Rupees to USDT",
+    "description": "I need help identifying the best place in Pakistan to buy foreign currency using Pakistani rupees. The main goal is to find the most favorable exchange rates from reliable providers.\n\nPlease share current options for purchasing foreign currency, including the quoted rate, any applicable fees, and the final amount I would receive. The information should be accurate, practical, and based on legitimate exchange providers.\n\nI need someone who can Help me to Sale Pakistani Rupees to Buy USDT in Binance",
+    "budgetType": "fixed",
+    "budgetMinUsd": 250,
+    "budgetMaxUsd": 750,
+    "bidCount": 9,
+    "location": null,
+    "employmentType": null,
+    "postedAt": 1798048034,
+    "tags": [
+     "Internet Marketing",
+     "Data Entry",
+     "Web Search",
+     "Market Research",
+     "Financial Analysis",
+     "Internet Research",
+     "Financial Services Tax",
+     "Financial Consulting",
+     "Cryptocurrency",
+     "Forex Trading"
+    ],
+    "source": "freelancer",
+    "id": "40881023",
+    "avgBid": 323.8888888888889,
+    "avgBidUsd": 323.89,
+    "escrow": false,
+    "upgrades": {
+     "pfOnly": false,
+     "qualified": false,
+     "nda": false,
+     "sealed": false,
+     "nonpublic": false,
+     "featured": false,
+     "recruiter": false,
+     "hireme": false
+    },
+    "currency": null,
+    "client": {
+     "paymentVerified": true,
+     "depositMade": true,
+     "identityVerified": true,
+     "registeredAt": 1379246400,
+     "reviews": 409,
+     "rating": 4.4594649202085925,
+     "completed": 419,
+     "country": "United Arab Emirates"
+    },
+    "key": "freelancer:40881023"
+   },
+   "queuedAt": 1798048197
+  }
+ ]
 }
