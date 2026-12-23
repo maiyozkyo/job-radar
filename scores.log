@@ -1,8 +1,3 @@
-2026-11-26T06:45Z score 1 - vlance:94934 | Cần Senior Fullstack làm hệ thống tài chính | https://www.vlance.vn/viec-freelance/can-senior-fullstack-lam-he-thong-tai-chinh
-2026-11-26T06:45Z run poll fresh=11 kept=1 night=0 scored=1 unscored=0 alerts=0 sent=0 dropped: block keyword=8, no stack keyword=1, too many bids=1
-2026-11-26T07:00Z run poll fresh=10 kept=0 night=0 scored=0 unscored=0 alerts=0 sent=0 dropped: no stack keyword=6, hourly below floor=2, risk=1, block keyword=1
-2026-11-26T07:09Z score 1 - freelancer:40836562 | Desktop Connector Upgrade Needed | https://www.freelancer.com/projects/desktop-application/Desktop-Connector-Upgrade-Needed
-2026-11-26T07:09Z run poll fresh=7 kept=1 night=0 scored=1 unscored=0 alerts=0 sent=0 dropped: block keyword=2, hourly below floor=2, client=1, no stack keyword=1
 2026-11-26T07:15Z score 1 - freelancer:40836566 | Claude.ai Pro Subscription Assistant | https://www.freelancer.com/projects/payment-processing/Claude-Pro-Subscription-Assistant
 2026-11-26T07:15Z run poll fresh=4 kept=1 night=0 scored=1 unscored=0 alerts=0 sent=0 dropped: no stack keyword=2, block keyword=1
 2026-11-26T07:15Z run poll fresh=2 kept=0 night=0 scored=0 unscored=0 alerts=0 sent=0 dropped: hourly below floor=1, block keyword=1
@@ -19998,3 +19993,8 @@
 2026-12-23T01:40Z drop freelancer:40879984 not in Freelancer stack | Crypto User Acquisition Marketing
 2026-12-23T01:43Z run scored scores=0 known=0 unknown=0 candidates=0
 2026-12-23T01:53Z run scored scores=0 known=0 unknown=0 candidates=0
+2026-12-23T02:00Z run poll agy=alive queued=0 fallback=0/0 waiting=0 fresh=4 kept=0 night=0 held=0 boards=0 scored=0 unscored=0 alerts=0 sent=0 dropped: not in Freelancer stack=3, block keyword=1 by source: freelancer[not in Freelancer stack=3, block keyword=1]
+2026-12-23T02:00Z drop freelancer:40880003 not in Freelancer stack | Fix Text Errors in PDF
+2026-12-23T02:00Z drop freelancer:40880009 block keyword: autocad | Health Campus Architectural & QS Services
+2026-12-23T02:00Z drop freelancer:40880000 not in Freelancer stack | BIC Plans for Randwick Council
+2026-12-23T02:00Z drop freelancer:40880011 not in Freelancer stack | Design Cruise Duck Display Fanny Pack -- 2
