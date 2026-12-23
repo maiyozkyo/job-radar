@@ -1,12 +1,3 @@
-2026-11-27T03:00Z run poll fresh=4 kept=0 night=0 held=0 boards=0 scored=0 unscored=0 alerts=0 sent=0 dropped: block keyword=2, no stack keyword=1, location=1
-2026-11-27T03:08Z score 2 - freelancer:40837965 | Draft Surat Kesanggupan Kerja Sama | https://www.freelancer.com/projects/business-writing/Draft-Surat-Kesanggupan-Kerja-Sama
-2026-11-27T03:08Z run poll fresh=3 kept=1 night=0 held=0 boards=0 scored=1 unscored=0 alerts=0 sent=0 dropped: hourly below floor=1, block keyword=1
-2026-11-27T03:10Z run poll fresh=0 kept=0 night=0 held=0 boards=0 scored=0 unscored=0 alerts=0 sent=0
-2026-11-27T03:20Z run poll fresh=5 kept=0 night=0 held=0 boards=0 scored=0 unscored=0 alerts=0 sent=0 dropped: no stack keyword=3, too many bids=1, block keyword=1
-2026-11-27T03:22Z score 1 - freelancer:40837977 | Industrial Inspection Camera Lift/drop | https://www.freelancer.com/projects/mechatronics/Industrial-Inspection-Camera-Lift-drop
-2026-11-27T03:22Z run poll fresh=2 kept=1 night=0 held=0 boards=0 scored=1 unscored=0 alerts=0 sent=0 dropped: client=1
-2026-11-27T03:30Z run poll fresh=3 kept=0 night=0 held=0 boards=0 scored=0 unscored=0 alerts=0 sent=0 dropped: block keyword=1, too many bids=1, no stack keyword=1
-2026-11-27T03:40Z score 1 - freelancer:40837993 | Aluminum Solar Carport Drawings | https://www.freelancer.com/projects/cad-solidworks/Aluminum-Solar-Carport-Drawings
 2026-11-27T03:40Z run poll fresh=2 kept=1 night=0 held=0 boards=0 scored=1 unscored=0 alerts=0 sent=0 dropped: too many bids=1
 2026-11-27T03:40Z run poll fresh=2 kept=0 night=0 held=0 boards=0 scored=0 unscored=0 alerts=0 sent=0 dropped: no stack keyword=1, location=1
 2026-11-27T03:50Z run poll fresh=25 kept=0 night=0 held=0 boards=0 scored=0 unscored=0 alerts=0 sent=0 dropped: location=13, no stack keyword=10, block keyword=2
@@ -19998,3 +19989,12 @@
 2026-12-23T09:01Z drop freelancer:40880425 block keyword: video editing | Create a Cinematic Documentary Sample
 2026-12-23T09:09Z run scored scores=0 known=0 unknown=0 candidates=0
 2026-12-23T09:19Z run scored scores=0 known=0 unknown=0 candidates=0
+2026-12-23T09:20Z run poll agy=alive queued=0 fallback=0/0 waiting=0 fresh=8 kept=0 night=0 held=0 boards=0 scored=0 unscored=0 alerts=0 sent=0 dropped: not in Freelancer stack=5, block keyword=1, client=1, hourly below floor=1 by source: freelancer[not in Freelancer stack=5, block keyword=1, client=1, hourly below floor=1]
+2026-12-23T09:20Z drop freelancer:40880440 block keyword: data annotation | Offline Image-to-Editable Visio Converter
+2026-12-23T09:20Z drop freelancer:40880432 client: payment not verified | Job Search Outreach Assistant Needed
+2026-12-23T09:20Z drop freelancer:40880439 not in Freelancer stack | Beginner-Friendly Investing Article Writer
+2026-12-23T09:20Z drop freelancer:40880443 not in Freelancer stack | Redesign Trading Dashboard UX
+2026-12-23T09:20Z drop freelancer:40880442 not in Freelancer stack | Integrated Stadium and Mixed-Use Concept Design
+2026-12-23T09:20Z drop freelancer:40880433 hourly below floor | Type Scanned PDFs Into Word
+2026-12-23T09:20Z drop freelancer:40880430 not in Freelancer stack | Nursery Songs Production
+2026-12-23T09:20Z drop freelancer:40880431 not in Freelancer stack | Cinematic Photo Enhancement
