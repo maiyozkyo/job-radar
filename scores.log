@@ -1,11 +1,3 @@
-2026-11-28T01:52Z run poll fresh=23 kept=0 night=0 held=0 boards=0 scored=0 unscored=0 alerts=0 sent=0 dropped: location=10, no stack keyword=8, block keyword=4, risk=1
-2026-11-28T02:00Z run poll fresh=2 kept=0 night=0 held=0 boards=0 scored=0 unscored=0 alerts=0 sent=0 errors=wwr: The operation was aborted due to timeout dropped: no stack keyword=1, location=1
-2026-11-28T02:10Z run poll fresh=4 kept=0 night=0 held=0 boards=0 scored=0 unscored=0 alerts=0 sent=0 dropped: no stack keyword=3, client=1
-2026-11-28T02:20Z run poll fresh=3 kept=0 night=0 held=0 boards=0 scored=0 unscored=0 alerts=0 sent=0 dropped: no stack keyword=3
-2026-11-28T02:30Z run poll fresh=3 kept=0 night=0 held=0 boards=0 scored=0 unscored=0 alerts=0 sent=0 dropped: no stack keyword=2, location=1
-2026-11-28T02:40Z run poll fresh=3 kept=0 night=0 held=0 boards=0 scored=0 unscored=0 alerts=0 sent=0 dropped: client=1, block keyword=1, no stack keyword=1
-2026-11-28T02:46Z score 1 - freelancer:40839486 | Claude.ai Pro Subscription Assistant -- 2 | https://www.freelancer.com/projects/website-design/Claude-Pro-Subscription-Assistant
-2026-11-28T02:46Z score 1 - remoteok:1138211 | Sardine: Software Engineer - Backend | https://remoteOK.com/remote-jobs/remote-software-engineer-backend-sardine-1138211
 2026-11-28T02:46Z run poll fresh=6 kept=2 night=0 held=0 boards=1 scored=2 unscored=0 alerts=0 sent=0 dropped: no stack keyword=2, block keyword=1, client=1
 2026-11-28T02:50Z run poll fresh=0 kept=0 night=0 held=0 boards=0 scored=0 unscored=0 alerts=0 sent=0
 2026-11-28T02:55Z score 7 5h freelancer:40839497 | WhatsApp Meta API Automation | https://www.freelancer.com/projects/api-developmet/WhatsApp-Meta-API-Automation
@@ -19998,3 +19990,11 @@
 2026-12-23T17:20Z drop freelancer:40880983 block keyword: solidworks | 3D CAD for Gaming Gear
 2026-12-23T17:26Z run scored scores=0 known=0 unknown=0 candidates=0
 2026-12-23T17:38Z run scored scores=0 known=0 unknown=0 candidates=0
+2026-12-23T17:40Z run poll quiet agy=alive queued=0 fallback=0/0 waiting=0 fresh=7 kept=0 night=0 held=0 boards=0 scored=0 unscored=0 alerts=0 sent=0 dropped: not in Freelancer stack=5, block keyword=1, too many bids=1 by source: freelancer[not in Freelancer stack=5, block keyword=1, too many bids=1]
+2026-12-23T17:40Z drop freelancer:40881008 not in Freelancer stack | Convert Logo PNG to DST
+2026-12-23T17:40Z drop freelancer:40880995 not in Freelancer stack | Photo Edit: Add Arm and Remove Person
+2026-12-23T17:40Z drop freelancer:40881012 not in Freelancer stack | Informational Multi-Page Website Design
+2026-12-23T17:40Z drop freelancer:40880998 block keyword: verification | Educational Certificate verification - Brussels, Belgium
+2026-12-23T17:40Z drop freelancer:40881009 not in Freelancer stack | Fun Adventure Story for Kids
+2026-12-23T17:40Z drop freelancer:40881003 not in Freelancer stack | Beginner Business How-To Blog Articles
+2026-12-23T17:40Z drop freelancer:40880997 too many bids | Prototipo ERP Windows de Inventario
