@@ -1,15 +1,3 @@
-2026-11-27T08:00Z run poll fresh=1 kept=0 night=0 held=0 boards=0 scored=0 unscored=0 alerts=0 sent=0 errors=wwr: The operation was aborted due to timeout dropped: no stack keyword=1
-2026-11-27T08:08Z score 1 - freelancer:40838359 | Urgent Diamond Necklace CAD Design | https://www.freelancer.com/projects/cad-solidworks/Urgent-Diamond-Necklace-CAD-Design
-2026-11-27T08:08Z run poll fresh=6 kept=1 night=0 held=0 boards=0 scored=1 unscored=0 alerts=0 sent=0 dropped: no stack keyword=2, client=1, block keyword=1, too many bids=1
-2026-11-27T08:10Z score 1 - freelancer:40838368 | Freelance iOS App Tester – Must Own an iPhone (Nairobi or Nyeri) | https://www.freelancer.com/projects/ios-development/Freelance-iOS-App-Tester-Must
-2026-11-27T08:10Z run poll fresh=4 kept=1 night=0 held=0 boards=0 scored=1 unscored=0 alerts=0 sent=0 dropped: block keyword=1, client=1, no stack keyword=1
-2026-11-27T08:11Z run poll fresh=1 kept=0 night=0 held=0 boards=0 scored=0 unscored=0 alerts=0 sent=0 dropped: too many bids=1
-2026-11-27T08:20Z score 1 - vlance:94940 | Báo cáo thuế cho doanh nghiệp siêu nhỏ | https://www.vlance.vn/viec-freelance/bao-cao-thue-cho-doanh-nghiep-sieu-nho
-2026-11-27T08:20Z run poll fresh=6 kept=1 night=0 held=0 boards=0 scored=1 unscored=0 alerts=0 sent=0 dropped: block keyword=2, no stack keyword=2, location=1
-2026-11-27T08:29Z score 2 - freelancer:40838391 | SaaS Proposal Slide Refresh | https://www.freelancer.com/projects/corporate-identity/SaaS-Proposal-Slide-Refresh
-2026-11-27T08:29Z run poll fresh=8 kept=1 night=0 held=0 boards=0 scored=1 unscored=0 alerts=0 sent=0 dropped: no stack keyword=5, client=1, budget below floor=1
-2026-11-27T08:30Z run poll fresh=1 kept=0 night=0 held=0 boards=0 scored=0 unscored=0 alerts=0 sent=0 errors=wwr: The operation was aborted due to timeout dropped: too many bids=1
-2026-11-27T08:40Z score 1 - freelancer:40838394 | Mechanical Product Design Engineer Needed – 3D CAD, Dimension Validation & Manuf | https://www.freelancer.com/projects/3d-modelling/Mechanical-Product-Design-Engineer-40838394
 2026-11-27T08:40Z run poll fresh=11 kept=1 night=0 held=0 boards=0 scored=1 unscored=0 alerts=0 sent=0 dropped: block keyword=5, too many bids=3, no stack keyword=1, location=1
 2026-11-27T08:42Z run poll fresh=20 kept=0 night=0 held=0 boards=0 scored=0 unscored=0 alerts=0 sent=0 dropped: location=13, no stack keyword=5, block keyword=2
 2026-11-27T08:45Z score 2 - freelancer:40838413 | Terjemahan Akademik Indonesia–Inggris | https://www.freelancer.com/projects/translation/Terjemahan-Akademik-Indonesia-Inggris
@@ -19998,3 +19986,15 @@
 2026-12-23T11:01Z run scored scores=0 known=0 unknown=0 candidates=0
 2026-12-23T11:04Z run scored scores=0 known=0 unknown=0 candidates=0
 2026-12-23T11:14Z run scored scores=0 known=0 unknown=0 candidates=0
+2026-12-23T11:20Z run poll agy=alive queued=1 fallback=0/0 waiting=1 fresh=12 kept=1 night=0 held=0 boards=0 scored=0 unscored=0 alerts=0 sent=0 dropped: not in Freelancer stack=6, block keyword=3, hourly below floor=1, too many bids=1 by source: freelancer[not in Freelancer stack=6, block keyword=3, hourly below floor=1, too many bids=1]
+2026-12-23T11:20Z drop freelancer:40880567 block keyword: sales | GCC B2B Distributor Sales Partner
+2026-12-23T11:20Z drop freelancer:40880453 not in Freelancer stack | Promuovere la Mia Attività Online
+2026-12-23T11:20Z drop freelancer:40880580 not in Freelancer stack | Business Website Copywriting
+2026-12-23T11:20Z drop freelancer:40880579 hourly below floor | Data Entry and Website Copywriting
+2026-12-23T11:20Z drop freelancer:40880570 too many bids | DPDP Compliance Software for Healthcare
+2026-12-23T11:20Z drop freelancer:40880584 not in Freelancer stack | Personal Loan Article Writer Needed
+2026-12-23T11:20Z drop freelancer:40880586 not in Freelancer stack | We are looking for skilled English content writers Urgently needed
+2026-12-23T11:20Z drop freelancer:40880576 block keyword: video editing | Fast-Paced YouTube Shorts Editing
+2026-12-23T11:20Z drop freelancer:40880581 not in Freelancer stack | Meesho Product Promotion Articles
+2026-12-23T11:20Z drop freelancer:40880574 block keyword: video editing | Romantic Cinematic Wedding Video Edit
+2026-12-23T11:20Z drop freelancer:40880566 not in Freelancer stack | Entry level content writer and blog writers needed
