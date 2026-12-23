@@ -1,10 +1,3 @@
-2026-11-26T11:02Z score 6 4h freelancer:40836898 | AI Workflow Setup in n8n -- 2 | https://www.freelancer.com/projects/ai-workflow-automation/Workflow-Setup
-2026-11-26T11:02Z run poll fresh=2 kept=1 night=0 scored=1 unscored=0 alerts=0 sent=0 dropped: block keyword=1
-2026-11-26T11:15Z run poll fresh=5 kept=0 night=0 scored=0 unscored=0 alerts=0 sent=0 dropped: no stack keyword=2, budget below floor=1, block keyword=1, client=1
-2026-11-26T11:30Z run poll fresh=8 kept=0 night=0 scored=0 unscored=0 alerts=0 sent=0 dropped: block keyword=4, location=2, client=1, too many bids=1
-2026-11-26T11:31Z run poll fresh=1 kept=0 night=0 scored=0 unscored=0 alerts=0 sent=0 dropped: block keyword=1
-2026-11-26T11:45Z run poll fresh=10 kept=0 night=0 scored=0 unscored=0 alerts=0 sent=0 dropped: block keyword=5, client=3, too many bids=1, hourly below floor=1
-2026-11-26T12:00Z run poll fresh=30 kept=0 night=0 scored=0 unscored=0 alerts=0 sent=0 dropped: block keyword=10, location=9, no stack keyword=8, unknown budget=1, too many bids=1, risk=1
 2026-11-26T12:15Z run poll fresh=8 kept=0 night=0 scored=0 unscored=0 alerts=0 sent=0 dropped: block keyword=6, no stack keyword=1, unknown budget=1
 2026-11-26T12:16Z run digest pending=0 sent=0
 2026-11-26T12:20Z score 1 - freelancer:40837006 | Node.js Role-Based Access Control | https://www.freelancer.com/projects/restful-api/Node-Role-Based-Access-Control
@@ -19998,3 +19991,10 @@
 2026-12-23T04:00Z drop freelancer:40880096 not in Freelancer stack | AI Search Visibility for Consulting
 2026-12-23T04:07Z run scored scores=0 known=0 unknown=0 candidates=0
 2026-12-23T04:17Z run scored scores=0 known=0 unknown=0 candidates=0
+2026-12-23T04:20Z run poll agy=alive queued=0 fallback=0/0 waiting=0 fresh=7 kept=0 night=0 held=0 boards=0 scored=0 unscored=0 alerts=0 sent=0 dropped: not in Freelancer stack=5, too many bids=1, location=1 by source: freelancer[not in Freelancer stack=5, too many bids=1] remoteok[location=1]
+2026-12-23T04:20Z drop freelancer:40880090 not in Freelancer stack | Tailor CVs for Remote IT Roles
+2026-12-23T04:20Z drop freelancer:40880107 not in Freelancer stack | Strategic Partnerships on a Profit-Sharing Basis
+2026-12-23T04:20Z drop freelancer:40880111 too many bids | Comprehensive Printing Services Website Development
+2026-12-23T04:20Z drop freelancer:40880097 not in Freelancer stack | Build B2B Founder Authority
+2026-12-23T04:20Z drop freelancer:40879976 not in Freelancer stack | Etsy Store Revamp
+2026-12-23T04:20Z drop freelancer:40880101 not in Freelancer stack | Organizador Online de Responsabilidades
