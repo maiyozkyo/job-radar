@@ -1,8 +1,3 @@
-2026-11-28T01:37Z run poll fresh=4 kept=1 night=0 held=0 boards=0 scored=1 unscored=0 alerts=0 sent=0 dropped: no stack keyword=2, too many bids=1
-2026-11-28T01:40Z run poll fresh=1 kept=0 night=0 held=0 boards=0 scored=0 unscored=0 alerts=0 sent=0 dropped: client=1
-2026-11-28T01:50Z score 1 - vlance:94947 | Tuyển cộng tác viên phát triển cộng đồng cho ứng dụng di động (Làm việc từ xa) | https://www.vlance.vn/viec-freelance/tuyen-cong-tac-vien-phat-trien-cong-dong-cho-ung-dung-di-dong-lam-viec-tu-xa
-2026-11-28T01:50Z score 1 - vlance:94946 | TÌM KIẾM CHUYÊN VIÊN MARKETING CHO CÔNG TY DU HỌC - ĐỊNH CƯ | https://www.vlance.vn/viec-freelance/tim-kiem-chuyen-vien-marketing-cho-cong-ty-du-hoc-dinh-cu
-2026-11-28T01:50Z score 1 - vlance:94945 | THIẾT KẾ BỘ NHẬN DIỆN THƯƠNG HIỆU CHO CÔNG TY DU HỌC - ĐỊNH CƯ | https://www.vlance.vn/viec-freelance/thiet-ke-bo-nhan-dien-thuong-hieu-cho-cong-ty-du-hoc-dinh-cu
 2026-11-28T01:50Z score 3 - vlance:94944 | Tím lỗ hổng bảo mật bàn phím | https://www.vlance.vn/viec-freelance/tim-lo-hong-bao-mat-ban-phim
 2026-11-28T01:50Z run poll fresh=27 kept=4 night=0 held=0 boards=0 scored=4 unscored=0 alerts=0 sent=0 dropped: location=12, no stack keyword=7, block keyword=2, hourly below floor=1, full-time only=1
 2026-11-28T01:52Z run poll fresh=23 kept=0 night=0 held=0 boards=0 scored=0 unscored=0 alerts=0 sent=0 dropped: location=10, no stack keyword=8, block keyword=4, risk=1
@@ -19998,3 +19993,8 @@
 2026-12-23T17:10Z drop freelancer:40879917 block keyword: sales | B2B Cold Caller / Appointment Setter (Commercial Cleaning, US Eastern Hours)
 2026-12-23T17:10Z drop freelancer:40880968 block keyword: video editing | 18th Birthday Video Montage
 2026-12-23T17:14Z run scored scores=0 known=0 unknown=0 candidates=0
+2026-12-23T17:20Z run poll quiet agy=alive queued=0 fallback=0/0 waiting=0 fresh=25 kept=0 night=0 held=0 boards=0 scored=0 unscored=0 alerts=0 sent=0 dropped: location=13, block keyword=7, not in Freelancer stack=3, no stack keyword=1, risk=1 by source: freelancer[not in Freelancer stack=3, block keyword=1] remoteok[location=1] himalayas[location=12, block keyword=6, no stack keyword=1, risk=1]
+2026-12-23T17:20Z drop freelancer:40880992 not in Freelancer stack | Mexican Spanish Voice Talent Required – 668 Sentence Recording Task
+2026-12-23T17:20Z drop freelancer:40880988 not in Freelancer stack | Build Cinematic Birthday Universe
+2026-12-23T17:20Z drop freelancer:40880978 not in Freelancer stack | In-Home PC Setup and Transfer
+2026-12-23T17:20Z drop freelancer:40880983 block keyword: solidworks | 3D CAD for Gaming Gear
