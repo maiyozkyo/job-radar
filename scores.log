@@ -1,15 +1,3 @@
-2026-11-27T01:48Z run poll fresh=21 kept=1 night=0 held=0 boards=0 scored=1 unscored=0 alerts=1 sent=1 dropped: location=9, no stack keyword=9, block keyword=2
-2026-11-27T01:50Z run poll fresh=1 kept=0 night=0 held=0 boards=0 scored=0 unscored=0 alerts=0 sent=0 dropped: unknown budget=1
-2026-11-27T02:00Z run poll fresh=3 kept=0 night=0 held=0 boards=0 scored=0 unscored=0 alerts=0 sent=0 dropped: block keyword=2, client=1
-2026-11-27T02:10Z run poll fresh=1 kept=0 night=0 held=0 boards=0 scored=0 unscored=0 alerts=0 sent=0 dropped: client=1
-2026-11-27T02:20Z run poll fresh=3 kept=0 night=0 held=0 boards=0 scored=0 unscored=0 alerts=0 sent=0 dropped: no stack keyword=1, hourly below floor=1, block keyword=1
-2026-11-27T02:28Z run poll fresh=5 kept=0 night=0 held=0 boards=0 scored=0 unscored=0 alerts=0 sent=0 dropped: client=2, no stack keyword=2, too many bids=1
-2026-11-27T02:30Z run poll fresh=0 kept=0 night=0 held=0 boards=0 scored=0 unscored=0 alerts=0 sent=0
-2026-11-27T02:31Z score 6 10h freelancer:40837931 | Automated Appointment Booking Software | https://www.freelancer.com/projects/web-development/Automated-Appointment-Booking-Software
-2026-11-27T02:31Z score 2 - freelancer:40837930 | Finalize Ride-Hailing Android Apps | https://www.freelancer.com/projects/kotlin/Finalize-Ride-Hailing-Android-Apps
-2026-11-27T02:31Z run poll fresh=2 kept=2 night=0 held=0 boards=0 scored=2 unscored=0 alerts=0 sent=0
-2026-11-27T02:35Z run poll fresh=3 kept=0 night=0 held=0 boards=0 scored=0 unscored=0 alerts=0 sent=0 dropped: no stack keyword=2, too many bids=1
-2026-11-27T02:40Z run poll fresh=4 kept=0 night=0 held=0 boards=0 scored=0 unscored=0 alerts=0 sent=0 dropped: no stack keyword=3, block keyword=1
 2026-11-27T02:46Z run poll fresh=5 kept=0 night=0 held=0 boards=0 scored=0 unscored=0 alerts=0 sent=0 dropped: block keyword=2, too many bids=1, no stack keyword=1, client=1
 2026-11-27T02:50Z run poll fresh=4 kept=0 night=0 held=0 boards=0 scored=0 unscored=0 alerts=0 sent=0 dropped: no stack keyword=2, block keyword=2
 2026-11-27T03:00Z run poll fresh=4 kept=0 night=0 held=0 boards=0 scored=0 unscored=0 alerts=0 sent=0 dropped: block keyword=2, no stack keyword=1, location=1
@@ -19998,3 +19986,15 @@
 2026-12-23T08:40Z drop freelancer:40880406 client: payment not verified | Sambungkan Ilustrasi yang Terputus
 2026-12-23T08:49Z run scored scores=0 known=0 unknown=0 candidates=0
 2026-12-23T08:59Z run scored scores=0 known=0 unknown=0 candidates=0
+2026-12-23T09:01Z score 1 - vlance:95159 | Chạy FB và GG  Ads | https://www.vlance.vn/viec-freelance/chay-fb-va-gg-ads
+2026-12-23T09:01Z run poll agy=alive queued=0 fallback=0/0 waiting=0 fresh=11 kept=1 night=0 held=0 boards=0 scored=1 unscored=0 alerts=0 sent=0 dropped: block keyword=5, not in Freelancer stack=4, hourly below floor=1 by source: freelancer[block keyword=5, not in Freelancer stack=4, hourly below floor=1]
+2026-12-23T09:01Z drop freelancer:40880419 block keyword: solidworks | Scan-to-CAD Cast Part Model
+2026-12-23T09:01Z drop freelancer:40880422 block keyword: video editing | Film 10 short overhead videos of a hand filling in maths worksheets (phone is fi
+2026-12-23T09:01Z drop freelancer:40880414 block keyword: sales | Promote AI Masterclass Affiliate Links
+2026-12-23T09:01Z drop freelancer:40880412 hourly below floor | AI Remote Job Matching Platform
+2026-12-23T09:01Z drop freelancer:40880424 block keyword: commission | Commission Sales Partner for Web Clients
+2026-12-23T09:01Z drop freelancer:40880420 not in Freelancer stack | SEO for Valuation Service Rankings
+2026-12-23T09:01Z drop freelancer:40880428 not in Freelancer stack | Design Software for Printing Machine
+2026-12-23T09:01Z drop freelancer:40880426 not in Freelancer stack | Senior D365 F&O SCM Functional Expert
+2026-12-23T09:01Z drop freelancer:40880418 not in Freelancer stack | ATTAM Chip Funding Proposal
+2026-12-23T09:01Z drop freelancer:40880425 block keyword: video editing | Create a Cinematic Documentary Sample
