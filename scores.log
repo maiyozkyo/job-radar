@@ -1,16 +1,3 @@
-2026-11-28T22:25Z score 3 - freelancer:40840648 | AI Tool for Live-Action Short Films | https://www.freelancer.com/projects/ai-audio-to-audio/Tool-for-Live-Action-Short
-2026-11-28T22:25Z run poll quiet fresh=2 kept=1 night=0 held=2 boards=0 scored=1 unscored=0 alerts=0 sent=0 dropped: no stack keyword=1 by source: freelancer[no stack keyword=1]
-2026-11-28T22:25Z drop freelancer:40840650 no stack keyword | Creepy Circus Puppeteer Costume Design
-2026-11-28T22:30Z run poll quiet fresh=0 kept=0 night=0 held=2 boards=0 scored=0 unscored=0 alerts=0 sent=0
-2026-11-28T22:33Z score 2 - freelancer:40840652 | Bluebeam Quantity Take-Off Exercises | https://www.freelancer.com/projects/bluebeam/Bluebeam-Quantity-Take-Off-Exercises
-2026-11-28T22:33Z run poll quiet fresh=1 kept=1 night=0 held=2 boards=0 scored=1 unscored=0 alerts=0 sent=0
-2026-11-28T22:40Z run poll quiet fresh=3 kept=0 night=0 held=2 boards=0 scored=0 unscored=0 alerts=0 sent=0 dropped: no stack keyword=1, block keyword=1, client=1 by source: freelancer[no stack keyword=1, block keyword=1, client=1]
-2026-11-28T22:40Z drop freelancer:40840655 no stack keyword | Complete KiCad BNC Adapter
-2026-11-28T22:40Z drop freelancer:40840476 block keyword: sales | Outbound B2B Sales Closer Needed
-2026-11-28T22:40Z drop freelancer:40840640 client: no deposit, new account | News Article Removal Request – Third-Party Website
-2026-11-28T22:50Z run poll quiet fresh=5 kept=0 night=0 held=2 boards=0 scored=0 unscored=0 alerts=0 sent=0 dropped: block keyword=2, unknown budget=1, client=1, no stack keyword=1 by source: freelancer[block keyword=2, unknown budget=1, client=1, no stack keyword=1]
-2026-11-28T22:50Z drop freelancer:40840661 block keyword: logo design | Modern Minimalist Business Logo Design
-2026-11-28T22:50Z drop freelancer:40840664 block keyword: lead generation | London Luxury B2B Lead Data Crawler
 2026-11-28T22:50Z drop freelancer:40840668 unknown budget | كتابة مقالات صحة وحياة
 2026-11-28T22:50Z drop freelancer:40840658 client: no deposit, new account | Copy Promosi Instagram/TikTok
 2026-11-28T22:50Z drop freelancer:40840660 no stack keyword | Tasteful Ancestral Photo Labeling
@@ -19998,3 +19985,16 @@
 2026-12-24T17:00Z drop freelancer:40882251 not in Freelancer stack | Create Professional PowerPoint Presentation
 2026-12-24T17:10Z run scored scores=0 known=0 unknown=0 candidates=0
 2026-12-24T17:20Z run scored scores=0 known=0 unknown=0 candidates=0
+2026-12-24T17:20Z run poll quiet agy=alive queued=0 fallback=0/0 waiting=0 fresh=37 kept=0 night=0 held=0 boards=0 scored=0 unscored=0 alerts=0 sent=0 dropped: location=14, block keyword=10, not in Freelancer stack=6, too old=4, no stack keyword=3 by source: freelancer[block keyword=6, not in Freelancer stack=6] wwr[too old=4] remoteok[location=1] himalayas[location=13, block keyword=4, no stack keyword=3]
+2026-12-24T17:20Z drop freelancer:40882275 block keyword: video editing | Realistic AI Product Demo Videos
+2026-12-24T17:20Z drop freelancer:40882265 not in Freelancer stack | AI Training Engineer for Our Team
+2026-12-24T17:20Z drop freelancer:40882270 block keyword: lead generation | Optimize Google Ads Nursing Leads
+2026-12-24T17:20Z drop freelancer:40882280 not in Freelancer stack | Manage Data Cabling Projects
+2026-12-24T17:20Z drop freelancer:40882281 block keyword: video editing | Edit Dark Crime Documentary Sample
+2026-12-24T17:20Z drop freelancer:40882282 not in Freelancer stack | Build LocalKart Marketplace Platform
+2026-12-24T17:20Z drop freelancer:40882274 not in Freelancer stack | Customer Service Training Presentation
+2026-12-24T17:20Z drop freelancer:40882269 block keyword: video editing | YouTube Vlog Editor -- 2
+2026-12-24T17:20Z drop freelancer:40882267 not in Freelancer stack | Build a Local Online Business -- 2
+2026-12-24T17:20Z drop freelancer:40882268 block keyword: video editing | YouTube Vlog Editor
+2026-12-24T17:20Z drop freelancer:40882266 not in Freelancer stack | Collect Final U.S. Court Judgment
+2026-12-24T17:20Z drop freelancer:40882271 block keyword: video editing | Cinematic Reels and Shorts Editing
