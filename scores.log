@@ -1,14 +1,3 @@
-2026-11-28T22:00Z drop freelancer:40840628 block keyword: youtube | YouTube Mascot Art Creation -- 2
-2026-11-28T22:00Z drop freelancer:40840624 no stack keyword | Podcast Audio Restoration Needed
-2026-11-28T22:10Z run poll quiet fresh=10 kept=0 night=0 held=2 boards=0 scored=0 unscored=0 alerts=0 sent=0 dropped: location=6, block keyword=2, no stack keyword=1, client=1 by source: freelancer[block keyword=1, no stack keyword=1, client=1] jobicy[location=6, block keyword=1]
-2026-11-28T22:10Z drop freelancer:40840634 block keyword: video editing | AI-Animated Interior Walkthrough
-2026-11-28T22:10Z drop freelancer:40840633 no stack keyword | Clean Professional Business Card Design
-2026-11-28T22:10Z drop freelancer:40840630 client: no deposit, new account | English-to-Polish Historical Literature Translator
-2026-11-28T22:20Z score 1 - freelancer:40840645 | Erase AI Watermarks for Publication | https://www.freelancer.com/projects/python/Erase-Watermarks-for-Publication
-2026-11-28T22:20Z run poll quiet fresh=5 kept=1 night=0 held=2 boards=0 scored=1 unscored=0 alerts=0 sent=0 dropped: block keyword=3, client=1 by source: freelancer[block keyword=3, client=1]
-2026-11-28T22:20Z drop freelancer:40840638 client: no deposit, new account | Special Forces Operator Needed – Remote | $80–$170/hr
-2026-11-28T22:20Z drop freelancer:40840642 block keyword: sales | Agence Cold Calling B2B Sites Web
-2026-11-28T22:20Z drop freelancer:40840636 block keyword: video editing | Nature Landmark Video Presentation
 2026-11-28T22:20Z drop freelancer:40840635 block keyword: lead generation | 2-Page WordPress Lead Capture
 2026-11-28T22:21Z run poll quiet fresh=0 kept=0 night=0 held=2 boards=0 scored=0 unscored=0 alerts=0 sent=0
 2026-11-28T22:25Z score 3 - freelancer:40840648 | AI Tool for Live-Action Short Films | https://www.freelancer.com/projects/ai-audio-to-audio/Tool-for-Live-Action-Short
@@ -19998,3 +19987,14 @@
 2026-12-24T16:41Z drop freelancer:40882210 client: payment not verified | Handwritten Notes to Word
 2026-12-24T16:50Z run scored scores=0 known=0 unknown=0 candidates=0
 2026-12-24T17:00Z run scored scores=0 known=0 unknown=0 candidates=0
+2026-12-24T17:00Z run poll quiet agy=alive queued=0 fallback=0/0 waiting=0 fresh=11 kept=0 night=0 held=0 boards=0 scored=0 unscored=0 alerts=0 sent=0 dropped: not in Freelancer stack=5, block keyword=3, client=1, hourly below floor=1, location=1 by source: freelancer[not in Freelancer stack=5, block keyword=3, client=1, hourly below floor=1] remoteok[location=1]
+2026-12-24T17:00Z drop freelancer:40882259 client: payment not verified | NIQ SaaS-Style Financial Model
+2026-12-24T17:00Z drop freelancer:40882252 not in Freelancer stack | Build Browser-Based Music Studio MVP
+2026-12-24T17:00Z drop freelancer:40882262 not in Freelancer stack | Growth Lead for Streetwear Marketplace
+2026-12-24T17:00Z drop freelancer:40882250 not in Freelancer stack | Farsi (Persian) narration review — trial payment
+2026-12-24T17:00Z drop freelancer:40882042 not in Freelancer stack | Experienced Developers who have High Level for Long-Term Remote Roles
+2026-12-24T17:00Z drop freelancer:40882255 hourly below floor | (Senegal) Orange User Acquisition Testing
+2026-12-24T17:00Z drop freelancer:40882264 block keyword: lead generation | Virtual Assistants for Lead Outreach
+2026-12-24T17:00Z drop freelancer:40882261 block keyword: lead generation | Title: Arabic-Speaking Cold Caller & Virtual Assistant in Egypt (10–15 Days)
+2026-12-24T17:00Z drop freelancer:40882260 block keyword: video editing | Engaging Reels and Shorts Editing
+2026-12-24T17:00Z drop freelancer:40882251 not in Freelancer stack | Create Professional PowerPoint Presentation
