@@ -1,5 +1,53 @@
 {
  "note": "Freelancer jobs waiting for the agy first-pass score. Job data only.",
  "agyAliveAt": 1798120801,
- "jobs": []
+ "jobs": [
+  {
+   "job": {
+    "url": "https://www.freelancer.com/projects/grok-bot/Integrate-Grok-into-CRM",
+    "title": "Integrate Grok AI into CRM",
+    "description": "We are looking for an experienced AI integration and backend developer to integrate Grok Bot into an existing cloud-based CRM system.\n\nThe core CRM system and AI Employee interfaces are being developed internally using Replit. The selected developer will review the existing implementation, complete outstanding technical functionality, integrate the AI intelligence engine and deploy a working MVP.\n\nProject Objective\n\nEnable businesses to configure and manage AI employees directly within our CRM system without requiring customers to access Grok or any separate AI platform.\n\nThe initial implementation will support two AI employee roles:\n\n1. AI Sales and Lead Generation Officer\n\nResearch prospective customers and decision-makers.\n\nIdentify upcoming events, company launches, rebranding initiatives and potential business opportunities.\n\nMonitor incoming and outgoing emails and social media communications.\n\nAutomatically create and update prospects in the CRM system.\n\nQualify prospects and create sales opportunities.\n\nProgress prospects through CRM stages until human intervention is required.\n\nAutomatically respond to basic customer enquiries.\n\nEscalate pricing, quotations and commercial commitments for human approval.\n\nGenerate daily sales activity reports.\n\n2. AI Marketing and Social Media Officer\n\nGenerate marketing campaigns and content calendars.\n\nCreate promotional images, captions and email marketing content.\n\nSchedule and publish approved marketing content.\n\nIntegrate with Facebook, Instagram, LinkedIn, TikTok and X, subject to API availability.\n\nCapture marketing leads and transfer them to the AI Sales Officer.\n\nGenerate marketing performance reports.\n\nDeveloper Responsibilities\n\nReview and enhance the existing Replit codebase.\n\nValidate Grok Bot's programmatic integration and commercial embedding capabilities.\n\nIntegrate Grok Bot as the preferred backend intelligence engine.\n\nUse the xAI API as an alternative only where necessary and with our approval.\n\nIntegrate Microsoft 365 / Outlook and supported social media APIs.\n\nEnable AI employees to interact with existing CRM functionality through controlled APIs.\n\nImplement scheduled tasks and continuous background processing.\n\nImplement configurable, risk-based human approval workflows.\n\nEnsure multi-tenant data isolation, security, audit logging and AI usage controls.\n\nComplete integration testing and production deployment.\n\nProvide technical documentation and source code handover.\n\nRequired Technical Exper",
+    "budgetType": "fixed",
+    "budgetMinUsd": 30,
+    "budgetMaxUsd": 250,
+    "bidCount": 0,
+    "location": null,
+    "employmentType": null,
+    "postedAt": 1798120858,
+    "tags": [
+     "API Integration",
+     "Replit",
+     "Grok Bot"
+    ],
+    "source": "freelancer",
+    "id": "40882085",
+    "avgBid": null,
+    "avgBidUsd": null,
+    "escrow": false,
+    "upgrades": {
+     "pfOnly": false,
+     "qualified": false,
+     "nda": false,
+     "sealed": false,
+     "nonpublic": false,
+     "featured": false,
+     "recruiter": false,
+     "hireme": false
+    },
+    "currency": null,
+    "client": {
+     "paymentVerified": true,
+     "depositMade": true,
+     "identityVerified": false,
+     "registeredAt": 1385380800,
+     "reviews": 64,
+     "rating": 4.388200983810757,
+     "completed": 72,
+     "country": "Nigeria"
+    },
+    "key": "freelancer:40882085"
+   },
+   "queuedAt": 1798120859
+  }
+ ]
 }
