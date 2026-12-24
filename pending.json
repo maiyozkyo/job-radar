@@ -1,52 +1,5 @@
 {
  "note": "Freelancer jobs waiting for the agy first-pass score. Job data only.",
- "agyAliveAt": 1798108441,
- "jobs": [
-  {
-   "job": {
-    "url": "https://www.freelancer.com/projects/translation/Tok-Pisin-Transcription-Translation",
-    "title": "Tok Pisin Transcription & Translation",
-    "description": "Hi, we are Weavlog, a localization service provider based out of Japan.\n\nWe have a batch of Tok pisin videos (~8 hours) for which we need transcription in Tok pisin and translation in English to be done on web-platform. With hotkeys for adding timestamps at start of every line.\n\nYou should have very good experience in transcription and translation and native fluency in Tok pisin and English.\n\nSince this is a long-term opportunity, we're looking for someone who can work at competitive per video-hour rate.\n\nKindly bid with your best per video hour rate.\n\nStart your application with \"EMPOWER\"\n\nHappy bidding!",
-    "budgetType": "fixed",
-    "budgetMinUsd": 30,
-    "budgetMaxUsd": 250,
-    "bidCount": 3,
-    "location": null,
-    "employmentType": null,
-    "postedAt": 1798108636,
-    "tags": [
-     "Translation",
-     "Transcription"
-    ],
-    "source": "freelancer",
-    "id": "40881861",
-    "avgBid": 46.666666666666664,
-    "avgBidUsd": 46.67,
-    "escrow": false,
-    "upgrades": {
-     "pfOnly": false,
-     "qualified": false,
-     "nda": false,
-     "sealed": false,
-     "nonpublic": false,
-     "featured": false,
-     "recruiter": false,
-     "hireme": false
-    },
-    "currency": null,
-    "client": {
-     "paymentVerified": true,
-     "depositMade": true,
-     "identityVerified": false,
-     "registeredAt": 1572436800,
-     "reviews": 20,
-     "rating": 4.772119835793519,
-     "completed": 21,
-     "country": "Japan"
-    },
-    "key": "freelancer:40881861"
-   },
-   "queuedAt": 1798108685
-  }
- ]
+ "agyAliveAt": 1798108801,
+ "jobs": []
 }
