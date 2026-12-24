@@ -1,6 +1,3 @@
-2026-11-28T14:11Z drop freelancer:40840182 block keyword: video editing | Dynamic YouTube-Style Video Production
-2026-11-28T14:11Z drop freelancer:40840180 no stack keyword | Classic Double-Sided Business Card
-2026-11-28T14:15Z score 2 - freelancer:40840185 | Full-Service SEO for Two Sites | https://www.freelancer.com/projects/content-writing/Full-Service-SEO-for-Two
 2026-11-28T14:15Z run poll fresh=2 kept=1 night=0 held=0 boards=0 scored=1 unscored=0 alerts=0 sent=0 dropped: no stack keyword=1 by source: freelancer[no stack keyword=1]
 2026-11-28T14:15Z drop freelancer:40840168 no stack keyword | Christmas Influencer Outreach for Families
 2026-11-28T14:17Z score 2 - freelancer:40840186 | Construction Management Reports Package | https://www.freelancer.com/projects/construction-engineering/Construction-Management-Reports-Package
@@ -19998,3 +19995,6 @@
 2026-12-24T07:44Z run collect agy=alive queued=2 fallback=0/0 waiting=2 fresh=4 kept=2 night=0 held=0 boards=0 scored=0 unscored=0 alerts=0 sent=0 dropped: block keyword=1, not in Freelancer stack=1 by source: freelancer[block keyword=1, not in Freelancer stack=1]
 2026-12-24T07:44Z drop freelancer:40881687 block keyword: sales | B2B Bearing Tele-Prospecting
 2026-12-24T07:44Z drop freelancer:40881693 not in Freelancer stack | Informative Health Article Writer for Students
+2026-12-24T07:46Z agyscore 1 - freelancer:40881692 wait=2m | Native Italian Reviewer for Software Translation Review | https://www.freelancer.com/projects/translation/Native-Italian-Reviewer-for-Software
+2026-12-24T07:46Z agyscore 1 - freelancer:40881686 wait=2m | Native Portuguese Reviewer for Software Translation Review | https://www.freelancer.com/projects/excel/Native-Portuguese-Reviewer-for-Software
+2026-12-24T07:46Z run scored scores=2 known=2 unknown=0 candidates=0
