@@ -1,6 +1,3 @@
-2026-11-29T03:20Z drop freelancer:40840814 block keyword: lead generation | Investor Outreach for Safety Bracelet
-2026-11-29T03:20Z drop freelancer:40840815 no stack keyword | Paris Anki Tutorial for Japanese
-2026-11-29T03:30Z run poll fresh=12 kept=0 night=0 held=0 boards=0 scored=0 unscored=0 alerts=0 sent=0 dropped: no stack keyword=6, client=3, block keyword=2, location=1 by source: freelancer[client=3, no stack keyword=2] remoteok[no stack keyword=1] himalayas[no stack keyword=3, block keyword=2, location=1]
 2026-11-29T03:30Z drop freelancer:40839848 no stack keyword | Poster & Banner TikTok Menarik
 2026-11-29T03:30Z drop freelancer:40840826 client: no deposit, new account | Engaging Product Descriptions
 2026-11-29T03:30Z drop freelancer:40840825 no stack keyword | Konsultan Pemilihan Barang Rumah Tangga
@@ -19998,3 +19995,6 @@
 2026-12-24T21:24Z run scored scores=0 known=0 unknown=0 candidates=0
 2026-12-24T21:29Z run poll quiet agy=alive queued=0 fallback=0/0 waiting=0 fresh=11 kept=0 night=0 held=0 boards=0 scored=0 unscored=0 alerts=0 sent=0 dropped: block keyword=7, location=4 by source: jobicy[block keyword=7, location=4]
 2026-12-24T21:34Z run scored scores=0 known=0 unknown=0 candidates=0
+2026-12-24T21:40Z run poll quiet agy=alive queued=0 fallback=0/0 waiting=0 fresh=2 kept=0 night=0 held=0 boards=0 scored=0 unscored=0 alerts=0 sent=0 dropped: not in Freelancer stack=1, block keyword=1 by source: freelancer[not in Freelancer stack=1, block keyword=1]
+2026-12-24T21:40Z drop freelancer:40882499 not in Freelancer stack | Acquire Women’s Safety App Platform
+2026-12-24T21:40Z drop freelancer:40882495 block keyword: video editing | TikTok Ideas and Clip Sourcing
