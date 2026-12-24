@@ -1,5 +1,122 @@
 {
  "note": "Freelancer jobs waiting for the agy first-pass score. Job data only.",
  "agyAliveAt": 1798098122,
- "jobs": []
+ "jobs": [
+  {
+   "job": {
+    "url": "https://www.freelancer.com/projects/translation/Native-Italian-Reviewer-for-Software",
+    "title": "Native Italian Reviewer for Software Translation Review",
+    "description": "About the Role\n\nWe are looking for an experienced native Italian speaker to review and validate existing translations of our financial SaaS platform.\n\nThe goal is to ensure that translations are accurate, consistent, professional and natural for native speakers.\n\nLanguage Required: Italian\nLocation: Remote\n\nProject Details\n\n- Existing translations will be provided for review.\n- This is a translation review project, not translation from scratch.\n- Feedback and corrections must be provided in the shared Excel sheet.\n\nResponsibilities\n\n- Review every translated sentence against the original English content.\n- Check grammar, spelling, punctuation and sentence structure.\n- Ensure the original meaning and context are preserved.\n- Check terminology consistency across the platform.\n- Identify incorrect, missing, inconsistent or unnatural translations.\n- Provide complete corrected translations wherever required.\n- Explain why the existing translation is incorrect and why the suggested correction is more appropriate.\n- Flag sentences requiring additional context or clarification.\n- Review software UI content, including buttons, labels, menus, notifications and error messages.\n- Ensure placeholders, variables and HTML tags remain unchanged.\n\nRequirements\n\n- Must be a native Italian speaker.\n- Strong understanding of written English.\n- Experience in translation review, proofreading or software localization.\n- Ability to identify errors and provide meaningful explanations.\n- Attention to detail and consistency.\n- Experience with financial or SaaS platforms is a plus.\n- Availability for a video call before project assignment.\n\nHow to Apply\n\nPlease share:\n\n- Your native language and country.\n- Relevant experience.\n- Experience with financial or SaaS terminology, if any.\n- Availability and estimated delivery timeline.\n- Expected fixed price for the project.\n- Availability for a video call.",
+    "budgetType": "fixed",
+    "budgetMinUsd": 16.16,
+    "budgetMaxUsd": 134.63,
+    "bidCount": 2,
+    "location": null,
+    "employmentType": null,
+    "postedAt": 1798098279,
+    "tags": [
+     "Translation",
+     "Proofreading",
+     "Excel",
+     "Editing",
+     "Finance",
+     "Italian Translator",
+     "Investment Management",
+     "Language Tutoring",
+     "SaaS"
+    ],
+    "source": "freelancer",
+    "id": "40881692",
+    "avgBid": 2050,
+    "avgBidUsd": 22.08,
+    "escrow": false,
+    "upgrades": {
+     "pfOnly": false,
+     "qualified": false,
+     "nda": false,
+     "sealed": false,
+     "nonpublic": false,
+     "featured": false,
+     "recruiter": false,
+     "hireme": false
+    },
+    "currency": {
+     "code": "INR",
+     "sign": "₹",
+     "usdRate": 0.01077,
+     "min": 1500,
+     "max": 12500
+    },
+    "client": {
+     "paymentVerified": true,
+     "depositMade": true,
+     "identityVerified": true,
+     "registeredAt": 1781524800,
+     "reviews": 2,
+     "rating": 5,
+     "completed": 2,
+     "country": "India"
+    },
+    "key": "freelancer:40881692"
+   },
+   "queuedAt": 1798098299
+  },
+  {
+   "job": {
+    "url": "https://www.freelancer.com/projects/excel/Native-Portuguese-Reviewer-for-Software",
+    "title": "Native Portuguese Reviewer for Software Translation Review",
+    "description": "About the Role\n\nWe are looking for an experienced native Portuguese speaker to review and validate existing translations of our financial SaaS platform.\n\nThe goal is to ensure that translations are accurate, consistent, professional and natural for native speakers.\n\nLanguage Required: Portuguese\nLocation: Remote\n\nProject Details\n\n- Existing translations will be provided for review.\n- This is a translation review project, not translation from scratch.\n- Feedback and corrections must be provided in the shared Excel sheet.\n\nResponsibilities\n\n- Review every translated sentence against the original English content.\n- Check grammar, spelling, punctuation and sentence structure.\n- Ensure the original meaning and context are preserved.\n- Check terminology consistency across the platform.\n- Identify incorrect, missing, inconsistent or unnatural translations.\n- Provide complete corrected translations wherever required.\n- Explain why the existing translation is incorrect and why the suggested correction is more appropriate.\n- Flag sentences requiring additional context or clarification.\n- Review software UI content, including buttons, labels, menus, notifications and error messages.\n- Ensure placeholders, variables and HTML tags remain unchanged.\n\nRequirements\n\n- Must be a native Portuguese speaker.\n- Strong understanding of written English.\n- Experience in translation review, proofreading or software localization.\n- Ability to identify errors and provide meaningful explanations.\n- Attention to detail and consistency.\n- Experience with financial or SaaS platforms is a plus.\n- Availability for a video call before project assignment.\n\nHow to Apply\n\nPlease share:\n\n- Your native language and country.\n- Relevant experience.\n- Experience with financial or SaaS terminology, if any.\n- Availability and estimated delivery timeline.\n- Expected fixed price for the project.\n- Availability for a video call.",
+    "budgetType": "fixed",
+    "budgetMinUsd": 16.16,
+    "budgetMaxUsd": 134.63,
+    "bidCount": 3,
+    "location": null,
+    "employmentType": null,
+    "postedAt": 1798098067,
+    "tags": [
+     "Translation",
+     "Proofreading",
+     "Excel",
+     "Editing",
+     "Portuguese Translator",
+     "Language Tutoring",
+     "SaaS"
+    ],
+    "source": "freelancer",
+    "id": "40881686",
+    "avgBid": 5533.333333333333,
+    "avgBidUsd": 59.59,
+    "escrow": false,
+    "upgrades": {
+     "pfOnly": false,
+     "qualified": false,
+     "nda": false,
+     "sealed": false,
+     "nonpublic": false,
+     "featured": false,
+     "recruiter": false,
+     "hireme": false
+    },
+    "currency": {
+     "code": "INR",
+     "sign": "₹",
+     "usdRate": 0.01077,
+     "min": 1500,
+     "max": 12500
+    },
+    "client": {
+     "paymentVerified": true,
+     "depositMade": true,
+     "identityVerified": true,
+     "registeredAt": 1781524800,
+     "reviews": 2,
+     "rating": 5,
+     "completed": 2,
+     "country": "India"
+    },
+    "key": "freelancer:40881686"
+   },
+   "queuedAt": 1798098299
+  }
+ ]
 }
