@@ -1,5 +1,178 @@
 {
  "note": "Freelancer jobs waiting for the agy first-pass score. Job data only.",
  "agyAliveAt": 1798097522,
- "jobs": []
+ "jobs": [
+  {
+   "job": {
+    "url": "https://www.freelancer.com/projects/proofreading/Native-Arabic-Reviewer-for-Software",
+    "title": "Native Arabic Reviewer for Software Translation Review",
+    "description": "About the Role\n\nWe are looking for an experienced native Arabic speaker to review and validate existing translations of our financial SaaS platform.\n\nThe goal is to ensure that translations are accurate, consistent, professional and natural for native speakers.\n\nLanguage Required: Arabic\nLocation: Remote\n\nProject Details\n\n- Existing AI-generated translations will be provided for review.\n- This is a translation review project, not translation from scratch.\n- Feedback and corrections must be provided in the shared Excel spreadsheet.\n\nResponsibilities\n\n- Review every translated sentence against the original English content.\n- Check grammar, spelling, punctuation and sentence structure.\n- Ensure the original meaning and context are preserved.\n- Check terminology consistency across the platform.\n- Identify incorrect, missing, inconsistent or unnatural translations.\n- Provide complete corrected translations wherever required.\n- Explain why the existing translation is incorrect and why the suggested correction is more appropriate.\n- Flag sentences requiring additional context or clarification.\n- Review software UI content, including buttons, labels, menus, notifications and error messages.\n- Ensure placeholders, variables and HTML tags remain unchanged.\n\nRequirements\n\n- Must be a native Arabic speaker.\n- Strong understanding of written English.\n- Experience in translation review, proofreading or software localization.\n- Ability to identify errors and provide meaningful explanations.\n- Attention to detail and consistency.\n- Experience with financial or SaaS platforms is a plus.\n- Availability for a video call before project assignment.\n\nHow to Apply\n\nPlease share:\n\n- Your native language and country.\n- Relevant experience.\n- Experience with financial or SaaS terminology, if any.\n- Availability and estimated delivery timeline.\n- Expected fixed price for the project.\n- Availability for a video call.",
+    "budgetType": "fixed",
+    "budgetMinUsd": 16.16,
+    "budgetMaxUsd": 134.64,
+    "bidCount": 1,
+    "location": null,
+    "employmentType": null,
+    "postedAt": 1798097472,
+    "tags": [
+     "Translation",
+     "Proofreading",
+     "Excel",
+     "Editing",
+     "Arabic Translator",
+     "SaaS",
+     "AI Translation"
+    ],
+    "source": "freelancer",
+    "id": "40881677",
+    "avgBid": 2600,
+    "avgBidUsd": 28,
+    "escrow": false,
+    "upgrades": {
+     "pfOnly": false,
+     "qualified": false,
+     "nda": false,
+     "sealed": false,
+     "nonpublic": false,
+     "featured": false,
+     "recruiter": false,
+     "hireme": false
+    },
+    "currency": {
+     "code": "INR",
+     "sign": "₹",
+     "usdRate": 0.010771,
+     "min": 1500,
+     "max": 12500
+    },
+    "client": {
+     "paymentVerified": true,
+     "depositMade": true,
+     "identityVerified": true,
+     "registeredAt": 1781524800,
+     "reviews": 2,
+     "rating": 5,
+     "completed": 2,
+     "country": "India"
+    },
+    "key": "freelancer:40881677"
+   },
+   "queuedAt": 1798097720
+  },
+  {
+   "job": {
+    "url": "https://www.freelancer.com/projects/saas/Native-German-Reviewer-for-Software",
+    "title": "Native German Reviewer for Software Translation Review",
+    "description": "About the Role\n\nWe are looking for an experienced native German speaker to review and validate existing translations of our financial SaaS platform.\n\nThe goal is to ensure that translations are accurate, consistent, professional and natural for native speakers.\n\nLanguage Required: German\nLocation: Remote\n\nProject Details\n\n- Existing translations will be provided for review.\n- This is a translation review project, not translation from scratch.\n- Feedback and corrections must be provided in the shared Excel spreadsheet.\n\nResponsibilities\n\n- Review every translated sentence against the original English content.\n- Check grammar, spelling, punctuation and sentence structure.\n- Ensure the original meaning and context are preserved.\n- Check terminology consistency across the platform.\n- Identify incorrect, missing, inconsistent or unnatural translations.\n- Provide complete corrected translations wherever required.\n- Explain why the existing translation is incorrect and why the suggested correction is more appropriate.\n- Flag sentences requiring additional context or clarification.\n- Review software UI content, including buttons, labels, menus, notifications and error messages.\n- Ensure placeholders, variables and HTML tags remain unchanged.\n\nRequirements\n\n- Must be a native German speaker.\n- Strong understanding of written English.\n- Experience in translation review, proofreading or software localization.\n- Ability to identify errors and provide meaningful explanations.\n- Attention to detail and consistency.\n- Experience with financial or SaaS platforms is a plus.\n- Availability for a video call before project assignment.\n\nHow to Apply\n\nPlease share:\n\n- Your native language and country.\n- Relevant experience.\n- Experience with financial or SaaS terminology, if any.\n- Availability and estimated delivery timeline.\n- Expected fixed price for the project.\n- Availability for a video call.",
+    "budgetType": "fixed",
+    "budgetMinUsd": 16.16,
+    "budgetMaxUsd": 134.64,
+    "bidCount": 1,
+    "location": null,
+    "employmentType": null,
+    "postedAt": 1798097627,
+    "tags": [
+     "Translation",
+     "Proofreading",
+     "Excel",
+     "Editing",
+     "German Translator",
+     "SaaS"
+    ],
+    "source": "freelancer",
+    "id": "40881678",
+    "avgBid": 5900,
+    "avgBidUsd": 63.55,
+    "escrow": false,
+    "upgrades": {
+     "pfOnly": false,
+     "qualified": false,
+     "nda": false,
+     "sealed": false,
+     "nonpublic": false,
+     "featured": false,
+     "recruiter": false,
+     "hireme": false
+    },
+    "currency": {
+     "code": "INR",
+     "sign": "₹",
+     "usdRate": 0.010771,
+     "min": 1500,
+     "max": 12500
+    },
+    "client": {
+     "paymentVerified": true,
+     "depositMade": true,
+     "identityVerified": true,
+     "registeredAt": 1781524800,
+     "reviews": 2,
+     "rating": 5,
+     "completed": 2,
+     "country": "India"
+    },
+    "key": "freelancer:40881678"
+   },
+   "queuedAt": 1798097720
+  },
+  {
+   "job": {
+    "url": "https://www.freelancer.com/projects/excel/Native-French-Reviewer-for-Software",
+    "title": "Native French Reviewer for Software Translation Review",
+    "description": "About the Role\n\nWe are looking for an experienced native French speaker to review and validate existing translations of our financial SaaS platform.\n\nThe goal is to ensure that translations are accurate, consistent, professional and natural for native speakers.\n\nLanguage Required: French\nLocation: Remote\n\nProject Details\n\n- Existing translations will be provided for review.\n- This is a translation review project, not translation from scratch.\n- Feedback and corrections must be provided in the shared Excel sheet.\n\nResponsibilities\n\n- Review every translated sentence against the original English content.\n- Check grammar, spelling, punctuation and sentence structure.\n- Ensure the original meaning and context are preserved.\n- Check terminology consistency across the platform.\n- Identify incorrect, missing, inconsistent or unnatural translations.\n- Provide complete corrected translations wherever required.\n- Explain why the existing translation is incorrect and why the suggested correction is more appropriate.\n- Flag sentences requiring additional context or clarification.\n- Review software UI content, including buttons, labels, menus, notifications and error messages.\n- Ensure placeholders, variables and HTML tags remain unchanged.\n\nRequirements\n\n- Must be a native French speaker.\n- Strong understanding of written English.\n- Experience in translation review, proofreading or software localization.\n- Ability to identify errors and provide meaningful explanations.\n- Attention to detail and consistency.\n- Experience with financial or SaaS platforms is a plus.\n- Availability for a video call before project assignment.\n\nHow to Apply\n\nPlease share:\n\n- Your native language and country.\n- Relevant experience.\n- Experience with financial or SaaS terminology, if any.\n- Availability and estimated delivery timeline.\n- Expected fixed price for the project.\n- Availability for a video call.",
+    "budgetType": "fixed",
+    "budgetMinUsd": 16.16,
+    "budgetMaxUsd": 134.64,
+    "bidCount": 0,
+    "location": null,
+    "employmentType": null,
+    "postedAt": 1798097721,
+    "tags": [
+     "Translation",
+     "Project Management",
+     "Proofreading",
+     "Excel",
+     "Editing",
+     "Canadian French Translator",
+     "French Translator",
+     "Language Tutoring",
+     "SaaS"
+    ],
+    "source": "freelancer",
+    "id": "40881680",
+    "avgBid": null,
+    "avgBidUsd": null,
+    "escrow": false,
+    "upgrades": {
+     "pfOnly": false,
+     "qualified": false,
+     "nda": false,
+     "sealed": false,
+     "nonpublic": false,
+     "featured": false,
+     "recruiter": false,
+     "hireme": false
+    },
+    "currency": {
+     "code": "INR",
+     "sign": "₹",
+     "usdRate": 0.010771,
+     "min": 1500,
+     "max": 12500
+    },
+    "client": {
+     "paymentVerified": true,
+     "depositMade": true,
+     "identityVerified": true,
+     "registeredAt": 1781524800,
+     "reviews": 2,
+     "rating": 5,
+     "completed": 2,
+     "country": "India"
+    },
+    "key": "freelancer:40881680"
+   },
+   "queuedAt": 1798097720
+  }
+ ]
 }
