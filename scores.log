@@ -1,11 +1,3 @@
-2026-11-28T15:00Z drop freelancer:40840230 block keyword: minecraft | Minecraft Java Secret Lucky Block
-2026-11-28T15:10Z run poll fresh=24 kept=0 night=0 held=0 boards=0 scored=0 unscored=0 alerts=0 sent=0 dropped: location=13, no stack keyword=4, block keyword=3, client=2, too many bids=1, risk=1 by source: freelancer[client=2, too many bids=1, risk=1] himalayas[location=13, no stack keyword=4, block keyword=3]
-2026-11-28T15:10Z drop freelancer:40840233 too many bids | Premium Shopify UX/UI Experience
-2026-11-28T15:10Z drop freelancer:40840239 risk: Đòi đóng phí hoặc mua bộ kit | Company Google & D-U-N-S Setup
-2026-11-28T15:10Z drop freelancer:40840240 client: no deposit, new account | Introductory Business & Tech Blog Series
-2026-11-28T15:10Z drop freelancer:40840241 client: no deposit, new account | Social Messaging Mobile App
-2026-11-28T15:13Z score 1 - freelancer:40840244 | English-Indonesian Academic Translation | https://www.freelancer.com/projects/indonesian-translator/English-Indonesian-Academic-Translation-40840244
-2026-11-28T15:13Z run poll fresh=3 kept=1 night=0 held=0 boards=0 scored=1 unscored=0 alerts=0 sent=0 dropped: no stack keyword=2 by source: freelancer[no stack keyword=2]
 2026-11-28T15:13Z drop freelancer:40840245 no stack keyword | PDF-to-Word Conversion
 2026-11-28T15:13Z drop freelancer:40840226 no stack keyword | Luxury Womenswear Virtual Model Photography
 2026-11-28T15:16Z score 1 - freelancer:40840247 | Luxury Diamond Ad Creative Suite | https://www.freelancer.com/projects/adobe-photoshop/Luxury-Diamond-Creative-Suite
@@ -19998,3 +19990,11 @@
 2026-12-24T08:40Z drop freelancer:40881731 block keyword: video editing | Cinematic YouTube Video Editing
 2026-12-24T08:40Z drop freelancer:40881733 block keyword: youtube | Eye-Catching YouTube Promotional Designs
 2026-12-24T08:44Z run scored scores=0 known=0 unknown=0 candidates=0
+2026-12-24T08:45Z score 1 - himalayas:https://himalayas.app/companies/mercor/jobs/audiobook-qa-specialist-spanish | Mercor: Audiobook QA Specialist - Spanish | https://himalayas.app/companies/mercor/jobs/audiobook-qa-specialist-spanish?utm_source=api
+2026-12-24T08:45Z score 1 - himalayas:https://himalayas.app/companies/mercor/jobs/audiobook-qa-specialist-portuguese | Mercor: Audiobook QA Specialist - Portuguese | https://himalayas.app/companies/mercor/jobs/audiobook-qa-specialist-portuguese?utm_source=api
+2026-12-24T08:45Z score 1 - himalayas:https://himalayas.app/companies/mercor/jobs/audiobook-qa-specialist-italian | Mercor: Audiobook QA Specialist - Italian | https://himalayas.app/companies/mercor/jobs/audiobook-qa-specialist-italian?utm_source=api
+2026-12-24T08:45Z run poll agy=alive queued=0 fallback=0/0 waiting=0 fresh=20 kept=3 night=0 held=0 boards=3 scored=3 unscored=0 alerts=0 sent=0 dropped: no stack keyword=6, location=4, block keyword=3, client=2, not in Freelancer stack=2 by source: freelancer[client=2, not in Freelancer stack=2] himalayas[no stack keyword=6, location=4, block keyword=3]
+2026-12-24T08:45Z drop freelancer:40881755 client: no deposit, new account | Rekap Data Dokumen dan Laporan
+2026-12-24T08:45Z drop freelancer:40881759 not in Freelancer stack | Elegant Law Firm Website Design
+2026-12-24T08:45Z drop freelancer:40881757 not in Freelancer stack | Payment Collection Tracking System
+2026-12-24T08:45Z drop freelancer:40881738 client: payment not verified | Type English PDF Into Word
