@@ -1,10 +1,3 @@
-2026-11-28T10:00Z drop freelancer:40839467 too many bids | Cross-Platform MVP Mobile App
-2026-11-28T10:00Z drop freelancer:40839916 too many bids | Long-Term Investment Platform Technical Support -- 2
-2026-11-28T10:00Z drop freelancer:40839918 client: no deposit, new account | Migrate Busy Data to Zoho
-2026-11-28T10:00Z drop freelancer:40839915 too many bids | Stripe Payments for Quotes & Invoices
-2026-11-28T10:00Z drop freelancer:40839919 block keyword: sales | Club Member Re-Enrollment Calls
-2026-11-28T10:00Z drop freelancer:40839917 block keyword: video editing | Confident Product & Interview Anchor
-2026-11-28T10:00Z drop freelancer:40839926 block keyword: video editing | Condense Strategy/SIM Gameplay
 2026-11-28T10:05Z run poll fresh=2 kept=0 night=0 held=0 boards=0 scored=0 unscored=0 alerts=0 sent=0 dropped: too many bids=1, no stack keyword=1 by source: freelancer[too many bids=1, no stack keyword=1]
 2026-11-28T10:05Z drop freelancer:40839932 too many bids | AI Recommendation SaaS Platform Build
 2026-11-28T10:05Z drop freelancer:40839929 no stack keyword | 1st Birthday Beach Photography
@@ -19998,3 +19991,10 @@
 2026-12-24T02:20Z drop freelancer:40881377 block keyword: telemarketing | Remote Phone Receptionist Support
 2026-12-24T02:26Z run scored scores=0 known=0 unknown=0 candidates=0
 2026-12-24T02:36Z run scored scores=0 known=0 unknown=0 candidates=0
+2026-12-24T02:40Z score 1 - remoteok:1139447 | Oportun: Senior Staff Software Engineer (R14418) | https://remoteOK.com/remote-jobs/remote-senior-staff-software-engineer-r14418-oportun-1139447
+2026-12-24T02:40Z run poll agy=alive queued=0 fallback=0/0 waiting=0 fresh=6 kept=1 night=0 held=0 boards=1 scored=1 unscored=0 alerts=0 sent=0 dropped: too many bids=2, block keyword=2, not in Freelancer stack=1 by source: freelancer[too many bids=2, block keyword=2, not in Freelancer stack=1]
+2026-12-24T02:40Z drop freelancer:40881362 too many bids | Fix Custom AI Chatbot Bugs
+2026-12-24T02:40Z drop freelancer:40881383 block keyword: sales | Create December Template Sales Post
+2026-12-24T02:40Z drop freelancer:40881382 not in Freelancer stack | Event Promotion Marketing Copy
+2026-12-24T02:40Z drop freelancer:40881381 too many bids | Hiring Process Tracking System
+2026-12-24T02:40Z drop freelancer:40881389 block keyword: video editing | Best video editingEngaging YouTube Shorts Editing
