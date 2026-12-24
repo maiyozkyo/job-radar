@@ -1,12 +1,3 @@
-2026-11-28T09:25Z run poll fresh=4 kept=2 night=0 held=0 boards=0 scored=2 unscored=0 alerts=1 sent=1 dropped: client=1, no stack keyword=1 by source: freelancer[client=1, no stack keyword=1]
-2026-11-28T09:25Z drop freelancer:40839885 client: no deposit, new account | Proofreading and Copy Editing 
-2026-11-28T09:25Z drop freelancer:40839883 no stack keyword |  Handwritten Notes to Word
-2026-11-28T09:27Z run poll fresh=1 kept=0 night=0 held=0 boards=0 scored=0 unscored=0 alerts=0 sent=0 dropped: client=1 by source: freelancer[client=1]
-2026-11-28T09:27Z drop freelancer:40839888 client: no deposit, new account | Online Strategy Game Website Development
-2026-11-28T09:28Z score 2 - freelancer:40839891 | Refine PhD-Level Research Prose | https://www.freelancer.com/projects/academic-writing/Refine-PhD-Level-Research-Prose
-2026-11-28T09:28Z run poll fresh=1 kept=1 night=0 held=0 boards=0 scored=1 unscored=0 alerts=0 sent=0
-2026-11-28T09:30Z run poll fresh=0 kept=0 night=0 held=0 boards=0 scored=0 unscored=0 alerts=0 sent=0
-2026-11-28T09:40Z run poll fresh=8 kept=0 night=0 held=0 boards=0 scored=0 unscored=0 alerts=0 sent=0 dropped: block keyword=4, no stack keyword=2, too many bids=1, client=1 by source: freelancer[block keyword=4, no stack keyword=2, too many bids=1, client=1]
 2026-11-28T09:40Z drop freelancer:40839904 block keyword: youtube | Ongoing YouTube AI Voiceovers
 2026-11-28T09:40Z drop freelancer:40839895 too many bids | Android & Web Finance Portal
 2026-11-28T09:40Z drop freelancer:40839894 block keyword: video editing | Documentary Motion Graphics Animator
@@ -19998,3 +19989,12 @@
 2026-12-24T01:40Z drop freelancer:40881324 not in Freelancer stack | Bicycle Commuting Incentive Program
 2026-12-24T01:40Z drop freelancer:40881339 not in Freelancer stack | Post Intern Jobs on LinkedIn (India, Remote, Simple Copy-Paste Task)
 2026-12-24T01:42Z run scored scores=0 known=0 unknown=0 candidates=0
+2026-12-24T01:51Z score 1 - vlance:95163 | Bypass tên miền  tiết kiệm proxy quốc tế | https://www.vlance.vn/viec-freelance/bypass-ten-mien-tiet-kiem-proxy-quoc-te
+2026-12-24T01:51Z score 1 - vlance:95162 | Giặt Hông tuyển nhân viên giặt sấy & chăm sóc khách hàng part-time tại Quận 7 | https://www.vlance.vn/viec-freelance/giat-hong-tuyen-nhan-vien-giat-say-cham-soc-khach-hang-part-time-tai-quan-7
+2026-12-24T01:51Z run poll agy=alive queued=0 fallback=0/0 waiting=0 fresh=28 kept=2 night=0 held=0 boards=0 scored=2 unscored=0 alerts=0 sent=0 dropped: location=13, block keyword=7, not in Freelancer stack=3, no stack keyword=3 by source: freelancer[block keyword=3, not in Freelancer stack=3] jobicy[location=13, block keyword=4, no stack keyword=3]
+2026-12-24T01:51Z drop freelancer:40881346 block keyword: commission | Sales Representatives Wanted — Earn ¥20,000 Commission Per AI Music Video Sold -
+2026-12-24T01:51Z drop freelancer:40881344 block keyword: sales | BUSCAMOS VENDEDORES COMISIONISTAS
+2026-12-24T01:51Z drop freelancer:40881342 block keyword: sales | I need usa only agents to generate their own inbound leads by using our proven b
+2026-12-24T01:51Z drop freelancer:40881336 not in Freelancer stack | HR & Technical Call Supporter
+2026-12-24T01:51Z drop freelancer:40881349 not in Freelancer stack | Modern Elegant Restaurant Menu Design
+2026-12-24T01:51Z drop freelancer:40881345 not in Freelancer stack | Editing of word file
