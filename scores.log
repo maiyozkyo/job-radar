@@ -1,11 +1,3 @@
-2026-11-28T12:26Z drop freelancer:40840054 block keyword: sales | Cold-Call Lead Qualification
-2026-11-28T12:26Z drop freelancer:40840057 no stack keyword | Seeking Experienced Legal Professional – Complex UK Multi-Jurisdictional Case (E
-2026-11-28T12:26Z drop freelancer:40840060 block keyword: sales | Sales-Focused Google Ads Management -- 2
-2026-11-28T12:30Z run poll fresh=2 kept=0 night=0 held=0 boards=0 scored=0 unscored=0 alerts=0 sent=0 dropped: no stack keyword=2 by source: freelancer[no stack keyword=2]
-2026-11-28T12:30Z drop freelancer:40840062 no stack keyword | Radio Module PCB Reengineering
-2026-11-28T12:30Z drop freelancer:40840061 no stack keyword | Base44 App UI Refresh
-2026-11-28T12:34Z score 5 5h freelancer:40840067 | Multi-Period Ledger Reconciliation Cleanup | https://www.freelancer.com/projects/data-analysis/Multi-Period-Ledger-Reconciliation
-2026-11-28T12:34Z run poll fresh=3 kept=1 night=0 held=0 boards=0 scored=1 unscored=0 alerts=0 sent=0 dropped: client=2 by source: freelancer[client=2]
 2026-11-28T12:34Z drop freelancer:40840063 client: no deposit, new account | Product Competitor Research Spreadsheet
 2026-11-28T12:34Z drop freelancer:40840048 client: no deposit, new account | AutoCAD Electrical Panel Diagram
 2026-11-28T12:40Z run poll fresh=3 kept=0 night=0 held=0 boards=0 scored=0 unscored=0 alerts=0 sent=0 dropped: client=1, block keyword=1, no stack keyword=1 by source: freelancer[client=1, block keyword=1, no stack keyword=1]
@@ -19998,3 +19990,11 @@
 2026-12-24T05:40Z drop freelancer:40881523 not in Freelancer stack | FiBrand Instagram Reels Collaboration
 2026-12-24T05:40Z drop freelancer:40881537 not in Freelancer stack | Activewear Tech Packs for Production
 2026-12-24T05:52Z run scored scores=0 known=0 unknown=0 candidates=0
+2026-12-24T06:00Z score 1 - vlance:95166 | Thuê người cài đặt ứng dụng Tammi và nhập mã giới thiệu | https://www.vlance.vn/viec-freelance/thue-nguoi-cai-dat-ung-dung-tammi-va-nhap-ma-gioi-thieu
+2026-12-24T06:00Z run poll agy=alive queued=0 fallback=0/0 waiting=0 fresh=8 kept=1 night=0 held=0 boards=0 scored=1 unscored=0 alerts=0 sent=0 dropped: block keyword=3, not in Freelancer stack=2, too many bids=1, location=1 by source: freelancer[block keyword=3, not in Freelancer stack=2, too many bids=1] remoteok[location=1]
+2026-12-24T06:00Z drop freelancer:40881091 block keyword: commission | Commission-Based Sales Hunters Needed – Find Local Business Clients for Website 
+2026-12-24T06:00Z drop freelancer:40881569 block keyword: sales | Generate 100 Verified Calling Leads
+2026-12-24T06:00Z drop freelancer:40799293 not in Freelancer stack | Enhance Existing Laravel Web Features
+2026-12-24T06:00Z drop freelancer:40881554 too many bids | تطوير بوت اتصال غرفة Linux
+2026-12-24T06:00Z drop freelancer:40881557 not in Freelancer stack | Laravel CRM for Staff Management
+2026-12-24T06:00Z drop freelancer:40881553 block keyword: thesis | Format Academic Thesis in Word
