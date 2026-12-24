@@ -1,5 +1,62 @@
 {
  "note": "Freelancer jobs waiting for the agy first-pass score. Job data only.",
  "agyAliveAt": 1798097042,
- "jobs": []
+ "jobs": [
+  {
+   "job": {
+    "url": "https://www.freelancer.com/projects/excel/Native-Spanish-Reviewer-for-Software",
+    "title": "Native Spanish Reviewer for Software Translation Review",
+    "description": "About the Role\n\nWe are looking for an experienced native Spanish speaker to review and validate existing translations of our financial SaaS platform.\n\nThe goal is to ensure that translations are accurate, consistent, professional and natural for native speakers.\n\nLanguage Required: Spanish\nLocation: Remote\n\nProject Details\n\n- Existing AI-generated translations will be provided for review.\n- This is a translation review project, not translation from scratch.\n- Feedback and corrections must be provided in the shared Excel spreadsheet.\n\nResponsibilities\n\n- Review every translated sentence against the original English content.\n- Check grammar, spelling, punctuation and sentence structure.\n- Ensure the original meaning and context are preserved.\n- Check terminology consistency across the platform.\n- Identify incorrect, missing, inconsistent or unnatural translations.\n- Provide complete corrected translations wherever required.\n- Explain why the existing translation is incorrect and why the suggested correction is more appropriate.\n- Flag sentences requiring additional context or clarification.\n- Review software UI content, including buttons, labels, menus, notifications and error messages.\n- Ensure placeholders, variables and HTML tags remain unchanged.\n\nRequirements\n\n- Must be a native Spanish speaker.\n- Strong understanding of written English.\n- Experience in translation review, proofreading or software localization.\n- Ability to identify errors and provide meaningful explanations.\n- Attention to detail and consistency.\n- Experience with financial or SaaS platforms is a plus.\n- Availability for a video call before project assignment.\n\nHow to Apply\n\nPlease share:\n\n- Your native language and country.\n- Relevant experience.\n- Experience with financial or SaaS terminology, if any.\n- Availability and estimated delivery timeline.\n- Expected fixed price for the project.\n- Availability for a video call.",
+    "budgetType": "fixed",
+    "budgetMinUsd": 16.16,
+    "budgetMaxUsd": 134.64,
+    "bidCount": 0,
+    "location": null,
+    "employmentType": null,
+    "postedAt": 1798097348,
+    "tags": [
+     "Translation",
+     "Proofreading",
+     "Excel",
+     "Spanish Translator",
+     "Language Tutoring",
+     "SaaS"
+    ],
+    "source": "freelancer",
+    "id": "40881674",
+    "avgBid": null,
+    "avgBidUsd": null,
+    "escrow": false,
+    "upgrades": {
+     "pfOnly": false,
+     "qualified": false,
+     "nda": false,
+     "sealed": false,
+     "nonpublic": false,
+     "featured": false,
+     "recruiter": false,
+     "hireme": false
+    },
+    "currency": {
+     "code": "INR",
+     "sign": "₹",
+     "usdRate": 0.010771,
+     "min": 1500,
+     "max": 12500
+    },
+    "client": {
+     "paymentVerified": true,
+     "depositMade": true,
+     "identityVerified": true,
+     "registeredAt": 1781524800,
+     "reviews": 2,
+     "rating": 5,
+     "completed": 2,
+     "country": "India"
+    },
+    "key": "freelancer:40881674"
+   },
+   "queuedAt": 1798097399
+  }
+ ]
 }
