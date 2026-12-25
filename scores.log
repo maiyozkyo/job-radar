@@ -1,4 +1,3 @@
-2026-11-29T12:10Z run poll fresh=9 kept=0 night=0 held=0 boards=0 scored=0 unscored=0 alerts=0 sent=0 dropped: client=4, no stack keyword=3, block keyword=2 by source: freelancer[client=4, no stack keyword=3, block keyword=2]
 2026-11-29T12:10Z drop freelancer:40841402 block keyword: sales | Referral Partner for Training Services
 2026-11-29T12:10Z drop freelancer:40841397 block keyword: sales | iPhone Resale Email Marketing Partnership
 2026-11-29T12:10Z drop freelancer:40841396 no stack keyword | Creative Gen-Z T-Shirt Designs
@@ -19998,3 +19997,4 @@
 2026-12-25T09:59Z drop freelancer:40882993 block keyword: sales | Close High-Ticket Coaching Sales
 2026-12-25T09:59Z drop freelancer:40882998 not in Freelancer stack | Interior Design Portfolio Website
 2026-12-25T10:00Z run poll agy=alive queued=0 fallback=0/0 waiting=0 fresh=0 kept=0 night=0 held=0 boards=0 scored=0 unscored=0 alerts=0 sent=0
+2026-12-25T10:08Z run scored scores=0 known=0 unknown=0 candidates=0
