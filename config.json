@@ -290,8 +290,6 @@
     "gtmetrix"
   ],
   "blockKeywords": [
-    "commission",
-    "sales",
     "essay",
     "assignment",
     "homework",
@@ -300,8 +298,6 @@
     "onsite",
     "on-site",
     "video editing",
-    "youtube",
-    "verification",
     "account opening",
     "xác minh",
     "framer",
@@ -379,9 +375,15 @@
   "titleBlockExceptions": [
     "testing",
     "tester",
-    "qa"
+    "qa",
+    "shopify",
+    "claude code"
   ],
   "titleBlockKeywords": [
+    "sales",
+    "commission",
+    "youtube",
+    "verification",
     "logo design",
     "logo designer",
     "graphic design",

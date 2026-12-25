@@ -89,7 +89,17 @@ test('urgent sources are Freelancer and HN', () => {
 
 test('block keywords only look at the title and tags', () => {
   assert.equal(keep(fl({ title: 'Angular dashboard', description: 'Show daily sales and email verification from our .NET API' })), true);
-  assert.equal(keep(fl({ title: 'Angular dashboard', tags: ['Sales'] })), false);
+  assert.equal(keep(fl({ title: 'Angular dashboard', tags: ['Lead Generation'] })), false);
+});
+
+test('sales/commission/youtube/verification block only in the title (đại ca 25/12)', () => {
+  assert.equal(keep(fl({ title: 'Angular dashboard', tags: ['Sales'] })), true);
+  assert.equal(keep(fl({ title: 'Angular sales rep wanted' })), false);
+});
+
+test('shopify and claude code titles skip title blocks (đại ca 25/12)', () => {
+  assert.equal(keep(fl({ title: 'BigCommerce to Shopify migration' })), true);
+  assert.equal(keep(fl({ title: 'BigCommerce theme fix' })), false);
 });
 
 test('a plain "Remote" location counts as open', () => {
