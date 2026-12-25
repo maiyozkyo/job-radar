@@ -1,5 +1,58 @@
 {
  "note": "Freelancer jobs waiting for the agy first-pass score. Job data only.",
  "agyAliveAt": 1798201201,
- "jobs": []
+ "jobs": [
+  {
+   "job": {
+    "url": "https://www.freelancer.com/projects/teaching-lecturing/Teach-Python-Through-Small-Projects",
+    "title": "Teach Python Through Small Projects",
+    "description": "I need 10 basic Python lessons delivered online via Zoom for a complete beginner with no coding experience.\n\nThe lessons should introduce Python fundamentals in a clear, practical way and gradually help the learner build small projects such as a calculator or quiz. Please structure the sessions so the learner can understand the concepts, write simple code independently, and apply what they learn through guided exercises.",
+    "budgetType": "fixed",
+    "budgetMinUsd": 10,
+    "budgetMaxUsd": 30,
+    "bidCount": 13,
+    "location": null,
+    "employmentType": null,
+    "postedAt": 1798200991,
+    "tags": [
+     "JavaScript",
+     "Python",
+     "Education & Tutoring",
+     "Software Architecture",
+     "Software Development",
+     "Coding",
+     "Programming",
+     "Teaching/Lecturing"
+    ],
+    "source": "freelancer",
+    "id": "40883149",
+    "avgBid": 18.076923076923077,
+    "avgBidUsd": 18.08,
+    "escrow": false,
+    "upgrades": {
+     "pfOnly": false,
+     "qualified": false,
+     "nda": false,
+     "sealed": false,
+     "nonpublic": false,
+     "featured": false,
+     "recruiter": false,
+     "hireme": false
+    },
+    "currency": null,
+    "client": {
+     "paymentVerified": true,
+     "depositMade": true,
+     "identityVerified": true,
+     "registeredAt": 1486123200,
+     "reviews": 125,
+     "rating": 4.870170724487488,
+     "completed": 154,
+     "country": "Pakistan"
+    },
+    "key": "freelancer:40883149"
+   },
+   "queuedAt": 1798201242
+  }
+ ]
 }
