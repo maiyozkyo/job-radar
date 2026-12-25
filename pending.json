@@ -1,5 +1,64 @@
 {
  "note": "Freelancer jobs waiting for the agy first-pass score. Job data only.",
  "agyAliveAt": 1798186081,
- "jobs": []
+ "jobs": [
+  {
+   "job": {
+    "url": "https://www.freelancer.com/projects/digital-marketing/Shopify-Store-Manager-Digital-Marketing",
+    "title": "Shopify Store Manager + Digital Marketing for a Devotional Clothing Brand (Raasbihari)",
+    "description": "THE STORE\n\nRaasbihari (raasbihari.in) is a small Indian D2C brand from Kolkata selling hand-embroidered poshak - traditional devotional clothing for Laddu Gopal Ji. The Shopify store is built and live: 77 products, priced Rs 180 to Rs 2,400, in multiple colours and sizes, with Indian payments and shipping set up. The website is ready. What it does not have is a marketing engine and someone accountable for revenue month after month.\n\nI am not looking for a website build. I am looking for one person who takes the commercial side of the store and runs it.\n\nWHAT YOU WILL OWN - ALL OF IT, NOT A SLICE\n\n1. Store operations: product pages, photos, descriptions, collections, pricing and discounts, variants, shipping and COD settings, apps, checkout and abandoned-cart recovery on Shopify.\n2. Monetisation: pricing and bundle architecture, festive campaign calendar (Janmashtami, Radha Ashtami, Diwali, Holi, Navratri), cross-sell and repeat-purchase retention, and a clear answer to \"how does this store make money\".\n3. Marketing: Instagram and Facebook organic (content calendar, reels, posts), Meta ads, Google Shopping/Performance Max, SEO for product and collection pages, WhatsApp and email flows (Shopify Email or Klaviyo).\n4. Marketplaces: list and manage on Amazon India, Flipkart or Meesho where the numbers justify it.\n5. Creator and community outreach: collabs with Krishna-bhajan and devotional Instagram pages, temples and Radha-Krishna communities.\n6. Reporting: a one-page monthly report - revenue, orders, AOV, traffic sources, ad spend and return, what you did, what you will do next month.\n\nWHO I AM LOOKING FOR\n\n- 2+ years running Shopify stores for Indian D2C brands, with results you can show in numbers (revenue growth, ROAS, AOV) - links and screenshots, not just a portfolio.\n- Hands-on with Shopify admin, Meta Ads Manager, Google Ads, and email/WhatsApp flows. You do the work yourself; tell me if a team does it and who exactly.\n- Comfortable with a small budget and a niche, community-driven product. Devotional or ethnic wear experience is a big plus.\n- India-based, English (Hindi a plus), reachable on WhatsApp during Indian business hours.\n\nCOMMERCIALS\n\n- Retainer: Rs 5,000 a month, paid as a Freelancer milestone.\n- Commission: 10% of net sales (after returns, excluding shipping and GST), paid monthly as a milestone against the Shopify sales report. Rs 50,000 of sales in a month means Rs 5,000 commission, so Rs 10,000 total that month.\n- Total budget for the ye",
+    "budgetType": "fixed",
+    "budgetMinUsd": 53.84,
+    "budgetMaxUsd": 64.61,
+    "bidCount": 11,
+    "location": null,
+    "employmentType": null,
+    "postedAt": 1798186482,
+    "tags": [
+     "SEO",
+     "eCommerce",
+     "Shopify",
+     "Social Media Marketing",
+     "Digital Marketing",
+     "Instagram Marketing",
+     "Google Ads",
+     "Facebook Ads"
+    ],
+    "source": "freelancer",
+    "id": "40882927",
+    "avgBid": 6332.809090909091,
+    "avgBidUsd": 68.19,
+    "escrow": false,
+    "upgrades": {
+     "pfOnly": false,
+     "qualified": false,
+     "nda": false,
+     "sealed": false,
+     "nonpublic": false,
+     "featured": false,
+     "recruiter": false,
+     "hireme": false
+    },
+    "currency": {
+     "code": "INR",
+     "sign": "₹",
+     "usdRate": 0.010768,
+     "min": 5000,
+     "max": 6000
+    },
+    "client": {
+     "paymentVerified": true,
+     "depositMade": true,
+     "identityVerified": false,
+     "registeredAt": 1458820800,
+     "reviews": 2,
+     "rating": 5,
+     "completed": 3,
+     "country": "India"
+    },
+    "key": "freelancer:40882927"
+   },
+   "queuedAt": 1798186558
+  }
+ ]
 }
