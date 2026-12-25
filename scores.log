@@ -1,12 +1,3 @@
-2026-11-29T06:40Z drop freelancer:40841037 client: payment not verified | Mobile CRM Flow for Showroom
-2026-11-29T06:40Z drop freelancer:40841032 client: payment not verified | Build Mobile CRM Flow Web App
-2026-11-29T06:40Z drop freelancer:40841045 no stack keyword | Precast Post-Tension Tank Design
-2026-11-29T06:40Z drop freelancer:40841046 hourly below floor | Modern Minimalist Ring CAD
-2026-11-29T06:40Z drop freelancer:40841042 no stack keyword |  Handwritten Notes to Word
-2026-11-29T06:50Z run poll fresh=5 kept=0 night=0 held=0 boards=0 scored=0 unscored=0 alerts=0 sent=0 dropped: client=2, block keyword=2, no stack keyword=1 by source: freelancer[client=2, block keyword=1, no stack keyword=1] remoteok[block keyword=1]
-2026-11-29T06:50Z drop freelancer:40841056 client: no deposit, new account | Scrape NCR Real Estate Consultants
-2026-11-29T06:50Z drop freelancer:40841054 client: no deposit, new account | Indian Beauty Product Copywriting Bundle 
-2026-11-29T06:50Z drop freelancer:40841055 block keyword: lead generation | Long-Term IT Staffing Leads Sourcing
 2026-11-29T06:50Z drop freelancer:40841052 no stack keyword | Social Account Recovery Assistance
 2026-11-29T07:00Z run poll fresh=9 kept=0 night=0 held=0 boards=0 scored=0 unscored=0 alerts=0 sent=0 dropped: client=4, block keyword=4, no stack keyword=1 by source: freelancer[client=4, block keyword=4, no stack keyword=1]
 2026-11-29T07:00Z drop freelancer:40841067 client: no deposit, new account | Beginner Tech-Education Article Writer
@@ -19998,3 +19989,12 @@
 2026-12-25T02:40Z drop freelancer:40882628 block keyword: video editing | Edit Polished Product Reels
 2026-12-25T02:48Z run scored scores=0 known=0 unknown=0 candidates=0
 2026-12-25T03:00Z run scored scores=0 known=0 unknown=0 candidates=0
+2026-12-25T03:00Z score 1 - vlance:95171 | Tuyển cộng tác viên bán web | https://www.vlance.vn/viec-freelance/tuyen-cong-tac-vien-ban-web
+2026-12-25T03:00Z run poll agy=alive queued=0 fallback=0/0 waiting=0 fresh=9 kept=1 night=0 held=0 boards=0 scored=1 unscored=0 alerts=0 sent=0 dropped: block keyword=3, not in Freelancer stack=3, too many bids=1, location=1 by source: freelancer[block keyword=3, not in Freelancer stack=3, too many bids=1] remoteok[location=1]
+2026-12-25T03:00Z drop freelancer:40882645 block keyword: mobile app | UI UX developer for Angular mobile app
+2026-12-25T03:00Z drop freelancer:40882639 too many bids | Edit DevOps Tutorial Videos
+2026-12-25T03:00Z drop freelancer:40882643 not in Freelancer stack | Network Technician Needed to Diagnose and Fix Slow Ethernet Connection at High S
+2026-12-25T03:00Z drop freelancer:40882641 not in Freelancer stack | Interactive Aviation Training PowerPoint Design
+2026-12-25T03:00Z drop freelancer:40882642 block keyword: sales | Outbound US Lead Generation Caller -- 2
+2026-12-25T03:00Z drop freelancer:40882647 block keyword: solidworks | Install SOLIDWORKS for Engineering Design
+2026-12-25T03:00Z drop freelancer:40882646 not in Freelancer stack | Secure Credential Key Management App
