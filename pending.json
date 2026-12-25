@@ -1,5 +1,53 @@
 {
  "note": "Freelancer jobs waiting for the agy first-pass score. Job data only.",
  "agyAliveAt": 1798213202,
- "jobs": []
+ "jobs": [
+  {
+   "job": {
+    "url": "https://www.freelancer.com/projects/mobile-app-development/Business-Development-Partnership",
+    "title": "AI Business Development Partnership",
+    "description": "# MUX Digitals – AI Business Development Partnership\n\nMUX Digitals is a software development company with a dedicated team of developers specializing in AI and modern software solutions. We are looking for a reliable business development partner to help us acquire clients and projects exclusively related to Artificial Intelligence.\n\n### Projects We Are Looking For\n\nWe welcome AI projects of any size and industry, including:\n\n- AI Agents and Intelligent Automation\n- Generative AI, LLMs and RAG Applications\n- AI Chatbots and Voice Assistants\n- Machine Learning and Predictive Analytics\n- Computer Vision and Image Recognition\n- AI-Powered Business and E-commerce Solutions\n- Custom AI Applications and Integrations\n\n### Your Responsibilities\n\n- Identify potential clients looking for AI solutions.\n- Connect with businesses and generate qualified leads.\n- Arrange meetings and help close projects.\n- Build long-term relationships with acquired clients.\n\n### What MUX Digitals Offers\n\n- **40% Revenue Share for You** on every successfully acquired and paid AI project.\n- **40% Recurring Commission** on future projects from clients you introduce.\n- Free customized demos and proof-of-concept development for potential clients.\n- Full technical assistance during client meetings and negotiations.\n- Complete AI development, deployment, integration, and ongoing support.\n- Flexible working hours with unlimited earning potential.\n\n### Simple Earning Example\n\nSuppose you bring a client who needs an AI chatbot worth $2,000.\n\n- Total project value: $2,000\n- Your share (40%): $800\n- MUX Digitals share (60%): $1,200\n\nIf the same client brings another project worth $3,000, you earn another $1,200.\n\nYour commission continues on future projects from clients you introduce, as long as we continue working with them.\n\n### Partnership Model\n\nThis is a commission-based, long-term business partnership with no fixed salary. We are looking for someone with strong networking, communication, sales, and client acquisition skills who wants to grow with MUX Digitals.\n\nYou focus on finding clients, generating opportunities, and building relationships. MUX Digitals handles technical discussions, AI development, project delivery, and ongoing technical support.\n\n**You bring the AI projects. MUX Digitals handles the technical execution. We share the revenue: 60% for MUX Digitals and 40% for you.**\n\n**MUX Digitals**  \nAI-Powered Mobile & Web Solutions",
+    "budgetType": "fixed",
+    "budgetMinUsd": 30,
+    "budgetMaxUsd": 250,
+    "bidCount": 9,
+    "location": null,
+    "employmentType": null,
+    "postedAt": 1798213842,
+    "tags": [
+     "Mobile App Development",
+     "Business Development",
+     "AI Agents"
+    ],
+    "source": "freelancer",
+    "id": "40883319",
+    "avgBid": 117.11111111111111,
+    "avgBidUsd": 117.11,
+    "escrow": false,
+    "upgrades": {
+     "pfOnly": false,
+     "qualified": false,
+     "nda": false,
+     "sealed": false,
+     "nonpublic": false,
+     "featured": false,
+     "recruiter": false,
+     "hireme": false
+    },
+    "currency": null,
+    "client": {
+     "paymentVerified": true,
+     "depositMade": true,
+     "identityVerified": true,
+     "registeredAt": 1762862400,
+     "reviews": 0,
+     "rating": 0,
+     "completed": 0,
+     "country": "Pakistan"
+    },
+    "key": "freelancer:40883319"
+   },
+   "queuedAt": 1798213919
+  }
+ ]
 }
