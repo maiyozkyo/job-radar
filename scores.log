@@ -1,11 +1,3 @@
-2026-11-29T07:40Z drop freelancer:40841116 no stack keyword | Photo Blending for Memorial
-2026-11-29T07:50Z run poll fresh=4 kept=0 night=0 held=0 boards=0 scored=0 unscored=0 alerts=0 sent=0 dropped: block keyword=3, client=1 by source: freelancer[block keyword=2, client=1] remoteok[block keyword=1]
-2026-11-29T07:50Z drop freelancer:40841125 block keyword: sales | Full-Stack / AI Developer & Growth Specialist for SwapLearn Platform (  Smart Hi
-2026-11-29T07:50Z drop freelancer:40841132 block keyword: sales | Lead Generator for Custom Software
-2026-11-29T07:50Z drop freelancer:40841128 client: no deposit, new account | Social Media Post Writer Needed
-2026-11-29T08:00Z run poll fresh=8 kept=0 night=0 held=0 boards=0 scored=0 unscored=0 alerts=0 sent=0 dropped: client=3, block keyword=3, no stack keyword=2 by source: freelancer[client=3, block keyword=2, no stack keyword=2] remoteok[block keyword=1]
-2026-11-29T08:00Z drop freelancer:40841145 client: no deposit, new account | Phone Call Audio Transcription
-2026-11-29T08:00Z drop freelancer:40841144 block keyword: sales | Sales Data Duplicate Cleanup
 2026-11-29T08:00Z drop freelancer:40841143 block keyword: typing | Typing from Scanned Documents
 2026-11-29T08:00Z drop freelancer:40841133 client: no deposit, new account | Rewrite and Clarify Family Lectures
 2026-11-29T08:00Z drop freelancer:40841137 no stack keyword | Install Affordable Electrical CAD
@@ -19998,3 +19990,11 @@
 2026-12-25T04:40Z drop freelancer:40882711 block keyword: video editing | Create a Fun Cocktail Lab Ad
 2026-12-25T04:44Z run scored scores=0 known=0 unknown=0 candidates=0
 2026-12-25T04:54Z run scored scores=0 known=0 unknown=0 candidates=0
+2026-12-25T05:00Z score 3 - vlance:95173 | Chuyên gia bảo trì hệ thống AI , theo dõi quản lý phát sinh chi phí AI | https://www.vlance.vn/viec-freelance/chuyen-gia-bao-tri-he-thong-ai-theo-doi-quan-ly-phat-sinh-chi-phi-ai
+2026-12-25T05:00Z run poll agy=alive queued=0 fallback=0/0 waiting=0 fresh=7 kept=1 night=0 held=0 boards=0 scored=1 unscored=0 alerts=0 sent=0 dropped: not in Freelancer stack=3, block keyword=2, too many bids=1 by source: freelancer[not in Freelancer stack=3, block keyword=2, too many bids=1]
+2026-12-25T05:00Z drop freelancer:40882729 not in Freelancer stack | Natural Photo Retouching Needed
+2026-12-25T05:00Z drop freelancer:40882727 not in Freelancer stack | Real Participants Needed for Simple Survey
+2026-12-25T05:00Z drop freelancer:40882716 block keyword: youtube | Hiring: Deep American Male Voiceover Artist for Animated YouTube Channel
+2026-12-25T05:00Z drop freelancer:40882724 not in Freelancer stack | Google Play Store ASO Expert Needed – Improve Puzzle Game Ranking & Organic Down
+2026-12-25T05:00Z drop freelancer:40882721 too many bids | Premium WordPress Technology Website Redesign
+2026-12-25T05:00Z drop freelancer:40882719 block keyword: autocad | Residential Site Civil Engineering Design
