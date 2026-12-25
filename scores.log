@@ -1,9 +1,3 @@
-2026-11-29T04:50Z run poll fresh=3 kept=0 night=0 held=0 boards=0 scored=0 unscored=0 alerts=0 sent=0 dropped: block keyword=2, too many bids=1 by source: freelancer[block keyword=1, too many bids=1] remoteok[block keyword=1]
-2026-11-29T04:50Z drop freelancer:40840901 block keyword: sales | High-Converting Sales Email Sequence -- 2
-2026-11-29T04:50Z drop freelancer:40840898 too many bids | Criar Plataforma de Investimentos Segura
-2026-11-29T05:00Z run poll fresh=15 kept=0 night=0 held=0 boards=0 scored=0 unscored=0 alerts=0 sent=0 dropped: no stack keyword=5, location=4, block keyword=3, hourly below floor=1, unknown budget=1, client=1 by source: freelancer[hourly below floor=1, unknown budget=1, client=1, no stack keyword=1] himalayas[location=4, no stack keyword=4, block keyword=3]
-2026-11-29T05:00Z drop freelancer:40840907 hourly below floor | Conversion-Focused Ad Copywriting
-2026-11-29T05:00Z drop freelancer:40840906 unknown budget | Choose Ideal Claude.ai Pro Plan
 2026-11-29T05:00Z drop freelancer:40840905 client: no deposit, new account | Handwritten Notes to Editable Word
 2026-11-29T05:00Z drop freelancer:40840902 no stack keyword | Licensed Civil Stamp for Dairy
 2026-11-29T05:10Z run poll fresh=4 kept=0 night=0 held=0 boards=0 scored=0 unscored=0 alerts=0 sent=0 dropped: block keyword=4 by source: freelancer[block keyword=3] remoteok[block keyword=1]
@@ -19998,3 +19992,9 @@
 2026-12-24T23:40Z drop freelancer:40882557 not in Freelancer stack | Professional Copywriter Needed for Business Marketing Content
 2026-12-24T23:42Z run scored scores=0 known=0 unknown=0 candidates=0
 2026-12-24T23:52Z run scored scores=0 known=0 unknown=0 candidates=0
+2026-12-25T00:00Z score 1 - remoteok:1139479 | BrowserStack: Associate Technical Program Manager | https://remoteOK.com/remote-jobs/remote-associate-technical-program-manager-browserstack-1139479
+2026-12-25T00:00Z run poll agy=alive queued=0 fallback=0/0 waiting=0 fresh=16 kept=0 night=0 held=0 boards=1 scored=1 unscored=0 alerts=0 sent=1 dropped: location=5, block keyword=5, too many bids=2, no stack keyword=2, not in Freelancer stack=1, client=1 by source: freelancer[too many bids=2, not in Freelancer stack=1, client=1] remoteok[location=1] jobicy[block keyword=5, location=4, no stack keyword=2]
+2026-12-25T00:00Z drop freelancer:40882568 too many bids | IPK Satellite Trigger Automation
+2026-12-25T00:00Z drop freelancer:40882566 not in Freelancer stack | Presentation Designer Needed – Part-Time Remote Opportunity
+2026-12-25T00:00Z drop freelancer:40882564 client: payment not verified | Reliable English Audio Transcription Needed
+2026-12-25T00:00Z drop freelancer:40882565 too many bids | Full-Time Word Data Entry
