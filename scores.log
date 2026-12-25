@@ -1,10 +1,3 @@
-2026-11-29T18:30Z drop freelancer:40841824 too many bids | NGO Job Scraping & ATS Integration
-2026-11-29T18:30Z drop freelancer:40841829 client: payment not verified | Build Kajabi Student Results Dashboard
-2026-11-29T18:30Z drop freelancer:40841833 block keyword: video editing | CapCut Editor for Political Branding Reels
-2026-11-29T18:30Z drop freelancer:40841828 no stack keyword | Education App Development for Students
-2026-11-29T18:38Z run poll quiet fresh=4 kept=0 night=0 held=0 boards=0 scored=0 unscored=0 alerts=0 sent=0 dropped: block keyword=3, too many bids=1 by source: freelancer[block keyword=3, too many bids=1]
-2026-11-29T18:38Z drop freelancer:40841836 block keyword: lead generation | Lead-Generating Website & Social Setup
-2026-11-29T18:38Z drop freelancer:40841837 block keyword: sales | Cerchiamo Professionisti per Piattaforma E-commerce
 2026-11-29T18:38Z drop freelancer:40841835 block keyword: video editing | AI 3D Preschool Cartoon Videos
 2026-11-29T18:38Z drop freelancer:40841842 too many bids | Canadian Editorial Link Building Campaign
 2026-11-29T18:40Z run poll quiet fresh=0 kept=0 night=0 held=0 boards=0 scored=0 unscored=0 alerts=0 sent=0
@@ -19998,3 +19991,10 @@
 2026-12-25T17:20Z drop freelancer:40883394 too many bids | Nexara Global Trade Website Development
 2026-12-25T17:22Z run scored scores=0 known=0 unknown=0 candidates=0
 2026-12-25T17:34Z run scored scores=0 known=0 unknown=0 candidates=0
+2026-12-25T17:40Z run poll quiet agy=alive queued=0 fallback=0/0 waiting=0 fresh=7 kept=0 night=0 held=0 boards=0 scored=0 unscored=0 alerts=0 sent=0 dropped: block keyword=3, too many bids=1, risk=1, not in Freelancer stack=1, too old=1 by source: freelancer[block keyword=3, too many bids=1, risk=1, not in Freelancer stack=1] wwr[too old=1]
+2026-12-25T17:40Z drop freelancer:40883408 block keyword: lead generation | US High-Ticket AI Sales Closer
+2026-12-25T17:40Z drop freelancer:40883409 too many bids | Lead Ethereum-to-Arbitrum Migration
+2026-12-25T17:40Z drop freelancer:40883407 risk: Đòi seed phrase, private key, mật khẩu hoặc mã xác minh | Comprehensive Chat App Development (whatsapp)
+2026-12-25T17:40Z drop freelancer:40883419 block keyword: video editing | Instagram Reels for Productivity Growth
+2026-12-25T17:40Z drop freelancer:40883416 block keyword: video editing | Movie Commentary YouTube Video Editor
+2026-12-25T17:40Z drop freelancer:40883405 not in Freelancer stack | professional content writer needed for website articles
