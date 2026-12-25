@@ -1,8 +1,3 @@
-2026-11-29T11:10Z run poll fresh=0 kept=0 night=0 held=0 boards=0 scored=0 unscored=0 alerts=0 sent=0
-2026-11-29T11:20Z run poll fresh=24 kept=0 night=0 held=0 boards=0 scored=0 unscored=0 alerts=0 sent=0 dropped: location=18, block keyword=4, client=2 by source: freelancer[block keyword=2, client=2] himalayas[location=18, block keyword=2]
-2026-11-29T11:20Z drop freelancer:40841346 block keyword: sales | Spam Label Removal and Verified Business Caller ID for Ayurvedic Business Calls 
-2026-11-29T11:20Z drop freelancer:40841342 block keyword: video editing | Medical Condition Overview Creation
-2026-11-29T11:20Z drop freelancer:40841345 client: no deposit, new account | Romantic Good-Night Poem Needed
 2026-11-29T11:20Z drop freelancer:40841343 client: payment not verified | Fundraising Campaign Promotion & Management – No Upfront Payment
 2026-11-29T11:30Z run poll fresh=6 kept=0 night=0 held=0 boards=0 scored=0 unscored=0 alerts=0 sent=0 dropped: block keyword=2, no stack keyword=2, client=1, too many bids=1 by source: freelancer[block keyword=2, no stack keyword=2, client=1, too many bids=1]
 2026-11-29T11:30Z drop freelancer:40841359 block keyword: sales | Beer Private-Label Sourcing
@@ -19998,3 +19993,8 @@
 2026-12-25T08:40Z drop freelancer:40882934 not in Freelancer stack | X (Twitter) Traffic VA - We Supply the Content, Paid Weekly on Clicks
 2026-12-25T08:40Z drop freelancer:40882931 block keyword: youtube | Instagram Traffic VA - Post Reels, Paid Weekly on Clicks
 2026-12-25T08:48Z run scored scores=0 known=0 unknown=0 candidates=0
+2026-12-25T08:55Z run poll agy=alive queued=0 fallback=0/0 waiting=0 fresh=4 kept=0 night=0 held=0 boards=0 scored=0 unscored=0 alerts=0 sent=0 dropped: not in Freelancer stack=3, too many bids=1 by source: freelancer[not in Freelancer stack=3, too many bids=1]
+2026-12-25T08:55Z drop freelancer:40882947 not in Freelancer stack | Mozambique Portuguese AI Conversation Recording
+2026-12-25T08:55Z drop freelancer:40882609 not in Freelancer stack | Abstract Refinement for Submission
+2026-12-25T08:55Z drop freelancer:40882946 not in Freelancer stack | Research Abstract for Academic Submission
+2026-12-25T08:55Z drop freelancer:40882953 too many bids | Upload Shopify Products from Spreadsheet
