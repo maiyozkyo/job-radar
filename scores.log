@@ -1,12 +1,3 @@
-2026-11-29T07:00Z run poll fresh=9 kept=0 night=0 held=0 boards=0 scored=0 unscored=0 alerts=0 sent=0 dropped: client=4, block keyword=4, no stack keyword=1 by source: freelancer[client=4, block keyword=4, no stack keyword=1]
-2026-11-29T07:00Z drop freelancer:40841067 client: no deposit, new account | Beginner Tech-Education Article Writer
-2026-11-29T07:00Z drop freelancer:40841060 client: no deposit, new account | Service-Selling Mobile App Development -- 2
-2026-11-29T07:00Z drop freelancer:40841049 block keyword: sales | Tally Sales & Expense Recording
-2026-11-29T07:00Z drop freelancer:40841071 block keyword: lead generation | SEO & Customer Lead Generation for Amutha Blower
-2026-11-29T07:00Z drop freelancer:40841062 client: payment not verified | Affiliate Funnel Page + Ads
-2026-11-29T07:00Z drop freelancer:40841072 client: payment not verified | Dramatic Dark Portfolio GitHub Site
-2026-11-29T07:00Z drop freelancer:40841035 block keyword: sales | Lifestyle E-Commerce Copywriter Needed
-2026-11-29T07:00Z drop freelancer:40841061 block keyword: video editing | Urgent Expert video Editor
 2026-11-29T07:00Z drop freelancer:40840956 no stack keyword | Civil Appeal Brief Writing
 2026-11-29T07:07Z run poll fresh=57 kept=0 night=0 held=0 boards=0 scored=0 unscored=0 alerts=0 sent=0 dropped: location=26, block keyword=22, no stack keyword=7, client=2 by source: freelancer[no stack keyword=3, client=2, block keyword=1] remoteok[block keyword=1] jobicy[location=26, block keyword=20, no stack keyword=4]
 2026-11-29T07:07Z drop freelancer:40841080 no stack keyword | Rustic Log Home Deck
@@ -19998,3 +19989,12 @@
 2026-12-25T03:00Z drop freelancer:40882647 block keyword: solidworks | Install SOLIDWORKS for Engineering Design
 2026-12-25T03:00Z drop freelancer:40882646 not in Freelancer stack | Secure Credential Key Management App
 2026-12-25T03:12Z run scored scores=0 known=0 unknown=0 candidates=0
+2026-12-25T03:20Z score 1 - vlance:95167 | Thiết kế hình ảnh nội thất phòng trong tương lai. | https://www.vlance.vn/viec-freelance/thiet-ke-hinh-anh-noi-that-phong-trong-tuong-lai
+2026-12-25T03:20Z score 1 - himalayas:https://himalayas.app/companies/g2i-inc/jobs/software-engineer-navigation-and-positioning-ai-task-creation | G2i Inc.: Software Engineer, Navigation and Positioning (AI Task Creation) | https://himalayas.app/companies/g2i-inc/jobs/software-engineer-navigation-and-positioning-ai-task-creation?utm_source=api
+2026-12-25T03:20Z score 1 - himalayas:https://himalayas.app/companies/g2i-inc/jobs/software-engineer-quantum-computing-ai-task-creation | G2i Inc.: Software Engineer, Quantum Computing (AI Task Creation) | https://himalayas.app/companies/g2i-inc/jobs/software-engineer-quantum-computing-ai-task-creation?utm_source=api
+2026-12-25T03:20Z run poll agy=alive queued=0 fallback=0/0 waiting=0 fresh=27 kept=3 night=0 held=0 boards=2 scored=3 unscored=0 alerts=0 sent=0 dropped: block keyword=9, location=8, no stack keyword=4, too many bids=1, budget below floor=1, hourly below floor=1 by source: freelancer[block keyword=2, too many bids=1, budget below floor=1, hourly below floor=1] remoteok[location=1] himalayas[block keyword=7, location=7, no stack keyword=4]
+2026-12-25T03:20Z drop freelancer:40882660 too many bids | Build Adult Video Store Tickets
+2026-12-25T03:20Z drop freelancer:40882649 block keyword: sales | Local Distributor Partnership for Crystal Pet Collars
+2026-12-25T03:20Z drop freelancer:40882653 budget below floor | Set Up Hostinger VPS Hosting
+2026-12-25T03:20Z drop freelancer:40882654 block keyword: video editing | 4K Paratrooper Simulation Video
+2026-12-25T03:20Z drop freelancer:40882650 hourly below floor | Executive Assistant for Online Research
