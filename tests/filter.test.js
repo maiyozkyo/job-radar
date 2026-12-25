@@ -417,3 +417,7 @@ test('Freelancer non-biddable jobs (pf_only, qualified, hireme) are dropped; NDA
   assert.equal(keep(fl({ upgrades: null })), true);
   assert.equal(keep(fl({})), true);
 });
+
+test('a RAG title passes the keyword gate (đại ca 25/12)', () => {
+  assert.equal(keep(board('remoteok', { title: 'Build a RAG pipeline over our docs', location: 'Remote' })), true);
+});
