@@ -1,5 +1,58 @@
 {
  "note": "Freelancer jobs waiting for the agy first-pass score. Job data only.",
  "agyAliveAt": 1798212482,
- "jobs": []
+ "jobs": [
+  {
+   "job": {
+    "url": "https://www.freelancer.com/projects/ai-content-writing/Professional-Bid-Message",
+    "title": "Professional AI Bid Message",
+    "description": "I need a complete bid message created with AI for a project application. The message should use a professional and formal tone while focusing primarily on demonstrating a clear understanding of the client’s goals and needs.\n\nThe final bid should be well written, persuasive, and ready to submit, with wording tailored to the project requirements rather than generic proposal language.",
+    "budgetType": "hourly",
+    "budgetMinUsd": 15,
+    "budgetMaxUsd": 25,
+    "bidCount": 14,
+    "location": null,
+    "employmentType": null,
+    "postedAt": 1798212501,
+    "tags": [
+     "Content Writing",
+     "AI Consulting",
+     "AI Chatbot Development",
+     "AI Model Development",
+     "AI Content Writing",
+     "AI Development",
+     "AI Automation",
+     "AI Strategy"
+    ],
+    "source": "freelancer",
+    "id": "40883299",
+    "avgBid": 17.678571428571427,
+    "avgBidUsd": 17.68,
+    "escrow": false,
+    "upgrades": {
+     "pfOnly": false,
+     "qualified": false,
+     "nda": false,
+     "sealed": false,
+     "nonpublic": false,
+     "featured": false,
+     "recruiter": false,
+     "hireme": false
+    },
+    "currency": null,
+    "client": {
+     "paymentVerified": true,
+     "depositMade": false,
+     "identityVerified": false,
+     "registeredAt": 1776254400,
+     "reviews": 0,
+     "rating": 0,
+     "completed": 0,
+     "country": "Pakistan"
+    },
+    "key": "freelancer:40883299"
+   },
+   "queuedAt": 1798212553
+  }
+ ]
 }
