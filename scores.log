@@ -1,5 +1,3 @@
-2026-11-29T10:53Z run poll fresh=21 kept=1 night=0 held=0 boards=0 scored=1 unscored=0 alerts=0 sent=0 dropped: location=17, block keyword=2, no stack keyword=1 by source: himalayas[location=17, block keyword=2, no stack keyword=1]
-2026-11-29T11:00Z score 2 - vlance:94956 | shop coffee | https://www.vlance.vn/viec-freelance/shop-coffee
 2026-11-29T11:00Z run poll fresh=8 kept=1 night=0 held=0 boards=0 scored=1 unscored=0 alerts=0 sent=0 errors=wwr: The operation was aborted due to timeout dropped: block keyword=4, risk=1, no stack keyword=1, client=1 by source: freelancer[block keyword=4, risk=1, no stack keyword=1, client=1]
 2026-11-29T11:00Z drop freelancer:40841326 block keyword: sales | Spam Label Removal and Verified Business Caller ID for Ayurvedic Business Calls
 2026-11-29T11:00Z drop freelancer:40841327 block keyword: sales | Urgent Meta Ads Launch for Shopify
@@ -19998,3 +19996,5 @@
 2026-12-25T08:15Z drop freelancer:40882905 hourly below floor | Convert Scanned Books to Word
 2026-12-25T08:15Z drop freelancer:40882918 block keyword: commission | Commission Sales Partner for SyncApp
 2026-12-25T08:15Z drop freelancer:40882923 block keyword: sales | Recruit Territory Sales Cluster Head
+2026-12-25T08:18Z agyscore 1 - freelancer:40882927 wait=3m | Shopify Store Manager + Digital Marketing for a Devotional Clothing Brand (Raasb | https://www.freelancer.com/projects/digital-marketing/Shopify-Store-Manager-Digital-Marketing
+2026-12-25T08:18Z run scored scores=1 known=1 unknown=0 candidates=0
