@@ -1,5 +1,58 @@
 {
  "note": "Freelancer jobs waiting for the agy first-pass score. Job data only.",
  "agyAliveAt": 1798206721,
- "jobs": []
+ "jobs": [
+  {
+   "job": {
+    "url": "https://www.freelancer.com/projects/image-processing/Create-Vibrant-Photo-Edit-Prompt",
+    "title": "Create a Vibrant Photo Edit Prompt",
+    "description": "I need a clear, ready-to-use ChatGPT prompt for editing a photo to improve its lighting, colors, and overall quality. The desired result should look bright and vibrant, with the main emphasis on enhancing colors and overall brightness.\n\nThe prompt should preserve a natural-looking image while improving visual appeal, balance, and clarity. Please provide the final prompt in a format I can copy and use directly for photo editing.",
+    "budgetType": "fixed",
+    "budgetMinUsd": 30,
+    "budgetMaxUsd": 250,
+    "bidCount": 2,
+    "location": null,
+    "employmentType": null,
+    "postedAt": 1798207224,
+    "tags": [
+     "Graphic Design",
+     "Photoshop",
+     "Photo Editing",
+     "Photoshop Design",
+     "Image Processing",
+     "Adobe Photoshop",
+     "ChatGPT",
+     "AI Content Creation"
+    ],
+    "source": "freelancer",
+    "id": "40883231",
+    "avgBid": 105,
+    "avgBidUsd": 105,
+    "escrow": false,
+    "upgrades": {
+     "pfOnly": false,
+     "qualified": false,
+     "nda": false,
+     "sealed": false,
+     "nonpublic": false,
+     "featured": false,
+     "recruiter": false,
+     "hireme": false
+    },
+    "currency": null,
+    "client": {
+     "paymentVerified": true,
+     "depositMade": true,
+     "identityVerified": false,
+     "registeredAt": 1798200000,
+     "reviews": 0,
+     "rating": 0,
+     "completed": 0,
+     "country": "Pakistan"
+    },
+    "key": "freelancer:40883231"
+   },
+   "queuedAt": 1798207246
+  }
+ ]
 }
