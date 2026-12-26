@@ -1,5 +1,60 @@
 {
  "note": "Freelancer jobs waiting for the agy first-pass score. Job data only.",
  "agyAliveAt": 1798280762,
- "jobs": []
+ "jobs": [
+  {
+   "job": {
+    "url": "https://www.freelancer.com/projects/research/Authorized-Vehicle-Records-Investigation",
+    "title": "Authorized Vehicle Records Investigation",
+    "description": "I need authorized access to LexisNexis, TLOXP, or a similar professional vehicle-information database for an existing business and a legal case or asset investigation. I will provide a legal authorization certificate for the required searches.\n\nThe work involves researching specific vehicles and providing:\n- Current owner and contact details\n- Vehicle history, title, and registration details\n- Location or recovery-related information\n\nI will share the vehicle details and additional context privately. Please ensure all searches and reporting are handled lawfully, confidentially, and in accordance with applicable data-access requirements.",
+    "budgetType": "hourly",
+    "budgetMinUsd": 15,
+    "budgetMaxUsd": 25,
+    "bidCount": 1,
+    "location": null,
+    "employmentType": null,
+    "postedAt": 1798280995,
+    "tags": [
+     "Legal",
+     "Data Entry",
+     "Research",
+     "Legal Research",
+     "Data Analysis",
+     "Data Governance",
+     "Data Collection",
+     "Data Management",
+     "Data Protection",
+     "OSINT"
+    ],
+    "source": "freelancer",
+    "id": "40884154",
+    "avgBid": 15,
+    "avgBidUsd": 15,
+    "escrow": false,
+    "upgrades": {
+     "pfOnly": false,
+     "qualified": false,
+     "nda": false,
+     "sealed": false,
+     "nonpublic": false,
+     "featured": false,
+     "recruiter": true,
+     "hireme": false
+    },
+    "currency": null,
+    "client": {
+     "paymentVerified": true,
+     "depositMade": true,
+     "identityVerified": true,
+     "registeredAt": 1340971200,
+     "reviews": 14,
+     "rating": 4.935918626827718,
+     "completed": 16,
+     "country": "India"
+    },
+    "key": "freelancer:40884154"
+   },
+   "queuedAt": 1798281182
+  }
+ ]
 }
