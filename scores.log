@@ -1,4 +1,3 @@
-2026-11-30T07:40Z drop freelancer:40842666 block keyword: sales | HubSpot Sales & Marketing Integration (South Africa based consultants)
 2026-11-30T07:50Z run poll fresh=9 kept=0 night=0 held=0 boards=0 scored=0 unscored=0 alerts=0 sent=0 dropped: no stack keyword=4, client=2, block keyword=1, hourly below floor=1, too many bids=1 by source: freelancer[no stack keyword=4, client=2, block keyword=1, hourly below floor=1, too many bids=1]
 2026-11-30T07:50Z drop freelancer:40842678 block keyword: data entry | PDF Contact Details Data Entry
 2026-11-30T07:50Z drop freelancer:40842680 hourly below floor | PDF Tables to Excel Sheets
@@ -19998,3 +19997,4 @@
 2026-12-26T09:40Z drop freelancer:40884104 budget below floor | Indeed Job Posting Support
 2026-12-26T09:40Z drop freelancer:40884089 block keyword: video editing | Cinematic Automotive Reels Editor
 2026-12-26T09:44Z run scored scores=0 known=0 unknown=0 candidates=0
+2026-12-26T09:54Z run scored scores=0 known=0 unknown=0 candidates=0
