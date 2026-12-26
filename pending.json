@@ -1,5 +1,64 @@
 {
  "note": "Freelancer jobs waiting for the agy first-pass score. Job data only.",
  "agyAliveAt": 1798321082,
- "jobs": []
+ "jobs": [
+  {
+   "job": {
+    "url": "https://www.freelancer.com/projects/web-design/Premium-Shopify-Pre-Launch-Website",
+    "title": "Premium Shopify Pre-Launch Website",
+    "description": "I need a simple, premium-looking Shopify pre-launch website for an India-based home and lifestyle brand.\n\nVisitors should be able to browse the product collection without purchasing yet. The site should present the brand and products in a polished, engaging way while making email sign-ups for launch updates the main focus.\n\nPlease set up a clean, mobile-friendly design with clear calls to action, product browsing functionality, and an email capture form integrated into the pre-launch experience.",
+    "budgetType": "fixed",
+    "budgetMinUsd": 19.58,
+    "budgetMaxUsd": 163.13,
+    "bidCount": 3,
+    "location": null,
+    "employmentType": null,
+    "postedAt": 1798321243,
+    "tags": [
+     "Website Design",
+     "HTML",
+     "Shopify Templates",
+     "Shopify",
+     "Email Marketing",
+     "Shopify Development",
+     "Web Design",
+     "Website Development"
+    ],
+    "source": "freelancer",
+    "id": "40884767",
+    "avgBid": 116.66666666666667,
+    "avgBidUsd": 76.13,
+    "escrow": false,
+    "upgrades": {
+     "pfOnly": false,
+     "qualified": false,
+     "nda": false,
+     "sealed": false,
+     "nonpublic": false,
+     "featured": false,
+     "recruiter": false,
+     "hireme": false
+    },
+    "currency": {
+     "code": "AUD",
+     "sign": "$",
+     "usdRate": 0.6525,
+     "min": 30,
+     "max": 250
+    },
+    "client": {
+     "paymentVerified": true,
+     "depositMade": true,
+     "identityVerified": false,
+     "registeredAt": 1490443200,
+     "reviews": 49,
+     "rating": 5,
+     "completed": 49,
+     "country": "Australia"
+    },
+    "key": "freelancer:40884767"
+   },
+   "queuedAt": 1798321238
+  }
+ ]
 }
