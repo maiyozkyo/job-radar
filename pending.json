@@ -1,5 +1,60 @@
 {
  "note": "Freelancer jobs waiting for the agy first-pass score. Job data only.",
  "agyAliveAt": 1798286281,
- "jobs": []
+ "jobs": [
+  {
+   "job": {
+    "url": "https://www.freelancer.com/projects/ai-content-creation/Blog-Writing-System-Setup",
+    "title": "AI Blog Writing System Setup",
+    "description": "I need someone who has used and can develop blog writing system for our two websites that gives highly human blog post seo & geo optimized and completely human natural sounding and no ai slop, please share me your proven work and let me know if you can develop such system. Thanks!",
+    "budgetType": "fixed",
+    "budgetMinUsd": 10,
+    "budgetMaxUsd": 30,
+    "bidCount": 9,
+    "location": null,
+    "employmentType": null,
+    "postedAt": 1798286669,
+    "tags": [
+     "SEO",
+     "Content Strategy",
+     "Blog Writing",
+     "Content Management System (CMS)",
+     "Content Development",
+     "AI Model Development",
+     "AI Content Creation",
+     "AI Writing",
+     "AI Development",
+     "AI Integration"
+    ],
+    "source": "freelancer",
+    "id": "40884260",
+    "avgBid": 18.11111111111111,
+    "avgBidUsd": 18.11,
+    "escrow": false,
+    "upgrades": {
+     "pfOnly": false,
+     "qualified": false,
+     "nda": false,
+     "sealed": false,
+     "nonpublic": false,
+     "featured": false,
+     "recruiter": false,
+     "hireme": false
+    },
+    "currency": null,
+    "client": {
+     "paymentVerified": true,
+     "depositMade": true,
+     "identityVerified": false,
+     "registeredAt": 1724846400,
+     "reviews": 16,
+     "rating": 5,
+     "completed": 16,
+     "country": "India"
+    },
+    "key": "freelancer:40884260"
+   },
+   "queuedAt": 1798286717
+  }
+ ]
 }
