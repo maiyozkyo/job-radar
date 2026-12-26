@@ -1,5 +1,3 @@
-2026-11-30T09:50Z drop freelancer:40842883 too many bids | Complete Digital Brand Launch
-2026-11-30T09:50Z drop freelancer:40842882 no stack keyword | [Tlajomulco de Zúñiga, Mexico] Hiring urine specimen collector for pre-employmen
 2026-11-30T09:50Z drop freelancer:40842880 no stack keyword | [Tonalá, Mexico] Hiring urine specimen collector for pre-employment drug testing
 2026-11-30T09:54Z score 1 - wwr:https://weworkremotely.com/remote-jobs/proarch-data-platform-architect | ProArch: Data Platform Architect | https://weworkremotely.com/remote-jobs/proarch-data-platform-architect
 2026-11-30T09:54Z score 1 - wwr:https://weworkremotely.com/remote-jobs/proarch-business-system-analyst | ProArch: Business System Analyst | https://weworkremotely.com/remote-jobs/proarch-business-system-analyst
@@ -19998,3 +19996,5 @@
 2026-12-26T13:44Z run scored scores=0 known=0 unknown=0 candidates=0
 2026-12-26T13:46Z run collect agy=alive queued=0 fallback=0/0 waiting=0 fresh=0 kept=0 night=0 held=0 boards=0 scored=0 unscored=0 alerts=0 sent=0
 2026-12-26T13:56Z run scored scores=0 known=0 unknown=0 candidates=0
+2026-12-26T14:00Z run poll agy=alive queued=0 fallback=0/0 waiting=0 fresh=1 kept=0 night=0 held=0 boards=0 scored=0 unscored=0 alerts=0 sent=0 dropped: not in Freelancer stack=1 by source: freelancer[not in Freelancer stack=1]
+2026-12-26T14:00Z drop freelancer:40884356 not in Freelancer stack | Ottoman Archive Istanbul (BOA) — retrieve scans of 3 known registers
