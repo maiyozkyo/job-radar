@@ -1,11 +1,3 @@
-2026-11-30T07:30Z drop freelancer:40842662 block keyword: sales | Sales Tracker App Development
-2026-11-30T07:30Z drop freelancer:40842648 block keyword: sales | Sales-Focused IG & TikTok Management
-2026-11-30T07:40Z run poll fresh=9 kept=2 night=0 held=0 boards=2 scored=0 unscored=2 alerts=0 sent=0 dropped: client=3, block keyword=2, no stack keyword=1, hourly below floor=1 by source: freelancer[client=3, block keyword=2, no stack keyword=1, hourly below floor=1]
-2026-11-30T07:40Z drop freelancer:40842684 no stack keyword | Real TikTok Followers Needed
-2026-11-30T07:40Z drop freelancer:40842686 hourly below floor | PLC Panel Design
-2026-11-30T07:40Z drop freelancer:40842672 block keyword: youtube | Professional YouTube Thumbnail Design
-2026-11-30T07:40Z drop freelancer:40842673 client: payment not verified | Abstract Cricket T-Shirt Designs
-2026-11-30T07:40Z drop freelancer:40842685 client: no deposit, new account | Add Members to WhatsApp Groups
 2026-11-30T07:40Z drop freelancer:40842683 client: payment not verified | Input Data & Laporan Keuangan
 2026-11-30T07:40Z drop freelancer:40842666 block keyword: sales | HubSpot Sales & Marketing Integration (South Africa based consultants)
 2026-11-30T07:50Z run poll fresh=9 kept=0 night=0 held=0 boards=0 scored=0 unscored=0 alerts=0 sent=0 dropped: no stack keyword=4, client=2, block keyword=1, hourly below floor=1, too many bids=1 by source: freelancer[no stack keyword=4, client=2, block keyword=1, hourly below floor=1, too many bids=1]
@@ -19998,3 +19990,11 @@
 2026-12-26T09:20Z drop freelancer:40884071 not in Freelancer stack | Create Personal Blog Websites
 2026-12-26T09:24Z run scored scores=0 known=0 unknown=0 candidates=0
 2026-12-26T09:34Z run scored scores=0 known=0 unknown=0 candidates=0
+2026-12-26T09:40Z run poll agy=alive queued=0 fallback=0/0 waiting=0 fresh=7 kept=0 night=0 held=0 boards=0 scored=0 unscored=0 alerts=0 sent=0 dropped: not in Freelancer stack=5, budget below floor=1, block keyword=1 by source: freelancer[not in Freelancer stack=5, budget below floor=1, block keyword=1]
+2026-12-26T09:40Z drop freelancer:40884107 not in Freelancer stack | Modélisation théorique en astrophysique -- 2
+2026-12-26T09:40Z drop freelancer:40884103 not in Freelancer stack | Urgent English Content Writers Needed
+2026-12-26T09:40Z drop freelancer:40884087 not in Freelancer stack | We are looking for skilled English content writers Urgently needed
+2026-12-26T09:40Z drop freelancer:40884110 not in Freelancer stack | Zoho Books Setup
+2026-12-26T09:40Z drop freelancer:40884105 not in Freelancer stack | Build PCM Notes Practice Platform
+2026-12-26T09:40Z drop freelancer:40884104 budget below floor | Indeed Job Posting Support
+2026-12-26T09:40Z drop freelancer:40884089 block keyword: video editing | Cinematic Automotive Reels Editor
