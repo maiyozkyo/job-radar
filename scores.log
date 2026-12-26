@@ -1,6 +1,3 @@
-2026-11-30T07:00Z drop freelancer:40842613 block keyword: on-site | France On-Site Employment Check -- 2
-2026-11-30T07:00Z drop freelancer:40842611 block keyword: video editing | Fast Energetic Instagram Reels Editing
-2026-11-30T07:08Z score 1 - freelancer:40842636 | Japanese Interpreter for Factory Visit | https://www.freelancer.com/projects/manufacturing/Japanese-Interpreter-for-Factory-Visit
 2026-11-30T07:08Z run poll fresh=7 kept=1 night=0 held=0 boards=0 scored=1 unscored=0 alerts=0 sent=0 dropped: client=3, hourly below floor=1, block keyword=1, no stack keyword=1 by source: freelancer[client=3, hourly below floor=1, block keyword=1, no stack keyword=1]
 2026-11-30T07:08Z drop freelancer:40842635 client: no reviews | Mexico Consumer Insights Partner Needed - 30/11/2026 02:07 EST
 2026-11-30T07:08Z drop freelancer:40842621 hourly below floor | 100-Page PDF to Google Docs
@@ -19998,3 +19995,6 @@
 2026-12-26T08:24Z run scored scores=3 known=3 unknown=0 candidates=0
 2026-12-26T08:28Z run collect agy=alive queued=0 fallback=0/0 waiting=0 fresh=0 kept=0 night=0 held=0 boards=0 scored=0 unscored=0 alerts=0 sent=0
 2026-12-26T08:34Z run scored scores=0 known=0 unknown=0 candidates=0
+2026-12-26T08:34Z run poll agy=alive queued=0 fallback=0/0 waiting=0 fresh=2 kept=0 night=0 held=0 boards=0 scored=0 unscored=0 alerts=0 sent=0 dropped: too many bids=1, not in Freelancer stack=1 by source: freelancer[too many bids=1, not in Freelancer stack=1]
+2026-12-26T08:34Z drop freelancer:40884043 too many bids | Convert Excel Worksheets to PDF
+2026-12-26T08:34Z drop freelancer:40884046 not in Freelancer stack | Social Media Content Management
