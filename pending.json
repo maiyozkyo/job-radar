@@ -1,5 +1,161 @@
 {
  "note": "Freelancer jobs waiting for the agy first-pass score. Job data only.",
  "agyAliveAt": 1798272841,
- "jobs": []
+ "jobs": [
+  {
+   "job": {
+    "url": "https://www.freelancer.com/projects/ai-hw-sw/GPU-Infrastructure-Specialist-Required-40625761",
+    "title": "AI/GPU Infrastructure Specialist Required",
+    "description": "We are seeking an experienced AI/GPU Infrastructure Specialist with expertise in high-performance computing systems, GPU architecture, and liquid cooling solutions. The ideal candidate will have practical experience working with AI servers, GPU clusters, and thermal management technologies used in demanding AI and machine learning environments.\n\nThe freelancer will support technical evaluation and guidance related to liquid-cooled GPU systems, including GPU server configurations, cooling architectures, thermal performance considerations, and infrastructure requirements for AI workloads. Experience with high-end GPU platforms, data center environments, NVIDIA GPU technologies, HPC systems, and AI compute infrastructure is highly preferred.\n\nCandidates should have strong knowledge of GPU hardware, server architecture, cooling solutions (direct-to-chip liquid cooling, immersion cooling, or similar technologies), and the challenges involved in deploying scalable AI compute environments. Experience designing, deploying, or maintaining AI/GPU clusters and enterprise data center infrastructure will be a strong advantage.",
+    "budgetType": "fixed",
+    "budgetMinUsd": 250,
+    "budgetMaxUsd": 750,
+    "bidCount": 6,
+    "location": null,
+    "employmentType": null,
+    "postedAt": 1798273300,
+    "tags": [
+     "Electrical Engineering",
+     "GPGPU",
+     "Machine Learning (ML)",
+     "Artificial Intelligence",
+     "Docker",
+     "AI (Artificial Intelligence) HW/SW",
+     "Kubernetes",
+     "Deep Learning",
+     "DevOps"
+    ],
+    "source": "freelancer",
+    "id": "40625761",
+    "avgBid": 438.3333333333333,
+    "avgBidUsd": 438.33,
+    "escrow": false,
+    "upgrades": {
+     "pfOnly": false,
+     "qualified": false,
+     "nda": false,
+     "sealed": false,
+     "nonpublic": false,
+     "featured": false,
+     "recruiter": false,
+     "hireme": false
+    },
+    "currency": null,
+    "client": {
+     "paymentVerified": true,
+     "depositMade": false,
+     "identityVerified": false,
+     "registeredAt": 1593086400,
+     "reviews": 0,
+     "rating": 0,
+     "completed": 0,
+     "country": "Pakistan"
+    },
+    "key": "freelancer:40625761"
+   },
+   "queuedAt": 1798273378
+  },
+  {
+   "job": {
+    "url": "https://www.freelancer.com/projects/compliance/Expert-Assistance-with-Saudi-Government-40216425",
+    "title": "Expert Assistance with Saudi Government Platforms - 09/02/2026 05:33 EST",
+    "description": "Thanks for sharing the project details. I can help you assess fit and outline how I’d approach this role. Since you’re seeking a freelancer with hands-on experience on Saudi government online platforms (Absher Business, Muqeem, Qiwa, GOSI, etc.), here’s how I’d position myself for this project and what you can expect from me as a candidate or collaborator.\n\nWhy I’m a strong candidate for this project\n\nDeep familiarity with government workflow logic\nI can map renewal and licensing workflows across Absher Business, Muqeem, Qiwa, and GOSI, including required documents, timelines, and common pitfalls.\nProcess-driven execution\nI operate with clear step-by-step plans, checklists, and status tracking to ensure every renewal or transaction progresses without gaps.\nStrong communication and updates\nI can provide regular, transparent status updates, escalation points, and concise summaries tailored to different stakeholders (finance, compliance, operations).\nRemote collaboration ready\nI’m designed for asynchronous work, able to log actions, attach notes, and share documentation in a structured way, suitable for remote teams.\nAttention to accuracy and compliance\nI can guide you through required documents, ensure data consistency, and flag potential issues or missing approvals before submissions.\nScalability and consistency\nI can handle multiple licenses/renewals in parallel, maintain a centralized tracker, and reproduce standardized processes for new entities or regions.\nWhat I’d need from you to tailor my approach\n\nA list of target company profiles (industry, size, number of licenses/permits to renew per cycle).\nAccess provisions and security requirements (how credentials or portals will be managed, and any MFA considerations).\nThe exact deliverables and cadence (e.g., weekly status reports, monthly renewal calendar, dashboards).\nAny brand, language, or compliance guidelines to follow in communications and documentation.\nPreferred tools for tracking (e.g., project management board, spreadsheets, CRM, ticketing system).\nProposed plan and milestones (high-level)\n\nDiscovery and mapping (1–2 weeks)\nCatalogue all required portals, documents, renewal timelines, and typical approval paths.\nCreate a consolidated renewal/transaction calendar with reminders.\nSetup and onboarding (1 week)\nEstablish secure access, create standardized templates for submissions, and define naming conventions for documents.\nDevelop a centralized tracker (status, due date, responsible party, last ac",
+    "budgetType": "fixed",
+    "budgetMinUsd": 250,
+    "budgetMaxUsd": 750,
+    "bidCount": 2,
+    "location": null,
+    "employmentType": null,
+    "postedAt": 1798273303,
+    "tags": [
+     "Project Management",
+     "Compliance",
+     "Risk Management",
+     "Documentation",
+     "Process Automation",
+     "Data Management",
+     "Project Planning"
+    ],
+    "source": "freelancer",
+    "id": "40216425",
+    "avgBid": 315,
+    "avgBidUsd": 315,
+    "escrow": false,
+    "upgrades": {
+     "pfOnly": false,
+     "qualified": false,
+     "nda": false,
+     "sealed": false,
+     "nonpublic": false,
+     "featured": false,
+     "recruiter": false,
+     "hireme": false
+    },
+    "currency": null,
+    "client": {
+     "paymentVerified": true,
+     "depositMade": false,
+     "identityVerified": false,
+     "registeredAt": 1593086400,
+     "reviews": 0,
+     "rating": 0,
+     "completed": 0,
+     "country": "Pakistan"
+    },
+    "key": "freelancer:40216425"
+   },
+   "queuedAt": 1798273378
+  },
+  {
+   "job": {
+    "url": "https://www.freelancer.com/projects/compliance/Expert-Assistance-with-Saudi-Government",
+    "title": "Expert Assistance with Saudi Government Platforms",
+    "description": "Thanks for sharing the project details. I can help you assess fit and outline how I’d approach this role. Since you’re seeking a freelancer with hands-on experience on Saudi government online platforms (Absher Business, Muqeem, Qiwa, GOSI, etc.), here’s how I’d position myself for this project and what you can expect from me as a candidate or collaborator.\n\nWhy I’m a strong candidate for this project\n\nDeep familiarity with government workflow logic\nI can map renewal and licensing workflows across Absher Business, Muqeem, Qiwa, and GOSI, including required documents, timelines, and common pitfalls.\nProcess-driven execution\nI operate with clear step-by-step plans, checklists, and status tracking to ensure every renewal or transaction progresses without gaps.\nStrong communication and updates\nI can provide regular, transparent status updates, escalation points, and concise summaries tailored to different stakeholders (finance, compliance, operations).\nRemote collaboration ready\nI’m designed for asynchronous work, able to log actions, attach notes, and share documentation in a structured way, suitable for remote teams.\nAttention to accuracy and compliance\nI can guide you through required documents, ensure data consistency, and flag potential issues or missing approvals before submissions.\nScalability and consistency\nI can handle multiple licenses/renewals in parallel, maintain a centralized tracker, and reproduce standardized processes for new entities or regions.\nWhat I’d need from you to tailor my approach\n\nA list of target company profiles (industry, size, number of licenses/permits to renew per cycle).\nAccess provisions and security requirements (how credentials or portals will be managed, and any MFA considerations).\nThe exact deliverables and cadence (e.g., weekly status reports, monthly renewal calendar, dashboards).\nAny brand, language, or compliance guidelines to follow in communications and documentation.\nPreferred tools for tracking (e.g., project management board, spreadsheets, CRM, ticketing system).\nProposed plan and milestones (high-level)\n\nDiscovery and mapping (1–2 weeks)\nCatalogue all required portals, documents, renewal timelines, and typical approval paths.\nCreate a consolidated renewal/transaction calendar with reminders.\nSetup and onboarding (1 week)\nEstablish secure access, create standardized templates for submissions, and define naming conventions for documents.\nDevelop a centralized tracker (status, due date, responsible party, last ac",
+    "budgetType": "fixed",
+    "budgetMinUsd": 250,
+    "budgetMaxUsd": 750,
+    "bidCount": 1,
+    "location": null,
+    "employmentType": null,
+    "postedAt": 1798273302,
+    "tags": [
+     "Project Management",
+     "Compliance",
+     "Risk Management",
+     "Documentation",
+     "Process Automation",
+     "Data Management",
+     "Project Planning"
+    ],
+    "source": "freelancer",
+    "id": "40212397",
+    "avgBid": 380,
+    "avgBidUsd": 380,
+    "escrow": false,
+    "upgrades": {
+     "pfOnly": false,
+     "qualified": false,
+     "nda": false,
+     "sealed": false,
+     "nonpublic": false,
+     "featured": false,
+     "recruiter": false,
+     "hireme": false
+    },
+    "currency": null,
+    "client": {
+     "paymentVerified": true,
+     "depositMade": false,
+     "identityVerified": false,
+     "registeredAt": 1593086400,
+     "reviews": 0,
+     "rating": 0,
+     "completed": 0,
+     "country": "Pakistan"
+    },
+    "key": "freelancer:40212397"
+   },
+   "queuedAt": 1798273378
+  }
+ ]
 }
