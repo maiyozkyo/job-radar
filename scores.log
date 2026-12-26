@@ -1,10 +1,3 @@
-2026-11-30T04:50Z run poll fresh=6 kept=0 night=0 held=0 boards=0 scored=0 unscored=0 alerts=0 sent=0 dropped: too many bids=2, client=1, block keyword=1, no stack keyword=1, location=1 by source: freelancer[too many bids=2, client=1, block keyword=1, no stack keyword=1] remoteok[location=1]
-2026-11-30T04:50Z drop freelancer:40842421 too many bids | Claude Code + GitHub tutor for a beginner: 60-min Zoom session, evenings after 9
-2026-11-30T04:50Z drop freelancer:40842430 client: no deposit, new account | Penulisan Artikel Promosi Bisnis
-2026-11-30T04:50Z drop freelancer:40842432 block keyword: sales | Cybersecurity Client Acquisition Specialist
-2026-11-30T04:50Z drop freelancer:40842413 too many bids | Trust Building Service Website
-2026-11-30T04:50Z drop freelancer:40842431 no stack keyword | 3D Chess Set Modeling
-2026-11-30T05:00Z run poll fresh=7 kept=0 night=0 held=0 boards=0 scored=0 unscored=0 alerts=0 sent=0 dropped: client=3, block keyword=3, no stack keyword=1 by source: freelancer[client=3, block keyword=3, no stack keyword=1]
 2026-11-30T05:00Z drop freelancer:40842433 client: no deposit, new account | C Bank Account Management Prototype
 2026-11-30T05:00Z drop freelancer:40842436 client: no deposit, new account | Digital Forensic Expert | BSA Section 63 Part B Certificate
 2026-11-30T05:00Z drop freelancer:40842434 block keyword: sales | Customer Success & Creator Outreach Specialist
@@ -19998,3 +19991,10 @@
 2026-12-26T05:40Z drop freelancer:40883840 block keyword: lead generation | Field Sales Executive (Doctor-to-Doctor / Clinics & Hospitals) – Fixed Monthly P
 2026-12-26T05:50Z run scored scores=0 known=0 unknown=0 candidates=0
 2026-12-26T06:00Z run scored scores=0 known=0 unknown=0 candidates=0
+2026-12-26T06:00Z run poll agy=alive queued=0 fallback=0/0 waiting=0 fresh=6 kept=0 night=0 held=0 boards=0 scored=0 unscored=0 alerts=0 sent=0 dropped: too many bids=2, block keyword=2, not in Freelancer stack=2 by source: freelancer[too many bids=2, block keyword=2, not in Freelancer stack=2]
+2026-12-26T06:00Z drop freelancer:40883877 too many bids | AI Document Reporting Center
+2026-12-26T06:00Z drop freelancer:40883874 block keyword: lead generation | Sales Partner Required – Earn 50% on Every Successful Deal
+2026-12-26T06:00Z drop freelancer:40883871 not in Freelancer stack | Build Scalable Laravel Marketplace Foundation
+2026-12-26T06:00Z drop freelancer:40883868 too many bids | Luxury Fashion Descriptions That Convert -- 3
+2026-12-26T06:00Z drop freelancer:40883876 block keyword: video editing | Edit Natural Talking-Head Shorts
+2026-12-26T06:00Z drop freelancer:40883866 not in Freelancer stack | Create a Website for Yes Aim Readi
