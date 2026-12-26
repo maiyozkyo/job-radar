@@ -1,13 +1,3 @@
-2026-11-30T08:49Z run poll fresh=4 kept=0 night=0 held=0 boards=0 scored=0 unscored=0 alerts=0 sent=0 dropped: too many bids=2, client=1, no stack keyword=1 by source: freelancer[too many bids=2, client=1, no stack keyword=1]
-2026-11-30T08:49Z drop freelancer:40842780 client: no reviews | Legal Complaints Management Support
-2026-11-30T08:49Z drop freelancer:40842781 too many bids | Claude & GPT Site Assistant
-2026-11-30T08:49Z drop freelancer:40842778 too many bids | Build 2D Multiplayer Social Deduction Game -- 2
-2026-11-30T08:49Z drop freelancer:40842765 no stack keyword | Manual Patient Payments in NextGen
-2026-11-30T08:50Z run poll fresh=0 kept=0 night=0 held=0 boards=0 scored=0 unscored=0 alerts=0 sent=0
-2026-11-30T08:53Z score 1 - freelancer:40842790 | Malay Audio Annotation Task | https://www.freelancer.com/projects/audio-editing/Malay-Audio-Annotation-Task
-2026-11-30T08:53Z run poll fresh=3 kept=1 night=0 held=0 boards=0 scored=1 unscored=0 alerts=0 sent=0 dropped: unknown budget=1, hourly below floor=1 by source: freelancer[unknown budget=1, hourly below floor=1]
-2026-11-30T08:53Z drop freelancer:40842784 unknown budget | Professional IG & FB Draft Generator
-2026-11-30T08:53Z drop freelancer:40842787 hourly below floor | Convert Notes to Word
 2026-11-30T09:00Z run poll fresh=5 kept=0 night=0 held=0 boards=0 scored=0 unscored=0 alerts=0 sent=0 dropped: block keyword=2, client=1, no stack keyword=1, too many bids=1 by source: freelancer[block keyword=2, client=1, no stack keyword=1, too many bids=1]
 2026-11-30T09:00Z drop freelancer:40842797 client: payment not verified | Proposal Bisnis Lengkap Investasi
 2026-11-30T09:00Z drop freelancer:40842796 no stack keyword | Soft Watercolor Floral Fabric Design
@@ -19998,3 +19988,13 @@
 2026-12-26T11:20Z drop freelancer:40884177 hourly below floor | Streamline Accounts Payable Operations
 2026-12-26T11:28Z run scored scores=0 known=0 unknown=0 candidates=0
 2026-12-26T11:38Z run scored scores=0 known=0 unknown=0 candidates=0
+2026-12-26T11:40Z run poll agy=alive queued=0 fallback=0/0 waiting=0 fresh=9 kept=0 night=0 held=0 boards=0 scored=0 unscored=0 alerts=0 sent=0 dropped: not in Freelancer stack=5, block keyword=4 by source: freelancer[not in Freelancer stack=5, block keyword=4]
+2026-12-26T11:40Z drop freelancer:40884217 block keyword: video editing | long term PA - Philipines or Viet-nam preffered
+2026-12-26T11:40Z drop freelancer:40884231 block keyword: lead generation | Real Estate Cold Calling Executive – US & India
+2026-12-26T11:40Z drop freelancer:40884228 block keyword: lead generation | Social Media Growth and Lead Generation
+2026-12-26T11:40Z drop freelancer:40884227 not in Freelancer stack | Improve an Existing Digital Product
+2026-12-26T11:40Z drop freelancer:40884226 block keyword: video editing | Fast-Paced YouTube Documentary Sample not paid
+2026-12-26T11:40Z drop freelancer:40884224 not in Freelancer stack | Hindi 2D Animators Needed
+2026-12-26T11:40Z drop freelancer:40884222 not in Freelancer stack | Fractional Property Investment Platform
+2026-12-26T11:40Z drop freelancer:40884219 not in Freelancer stack | Conference Registration Management
+2026-12-26T11:40Z drop freelancer:40884220 not in Freelancer stack | Convert Text PDFs to Word
