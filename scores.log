@@ -1,4 +1,3 @@
-2026-11-30T05:07Z drop freelancer:40842451 no stack keyword | Warm Telugu Voice-Over Needed
 2026-11-30T05:10Z run poll fresh=1 kept=0 night=0 held=0 boards=0 scored=0 unscored=0 alerts=0 sent=0 dropped: hourly below floor=1 by source: freelancer[hourly below floor=1]
 2026-11-30T05:10Z drop freelancer:40842441 hourly below floor | Extract Contacts from PDFs
 2026-11-30T05:20Z score 2 - vlance:94959 | Tìm Power Apps / Power Automate Freelancer hỗ trợ Co-build | https://www.vlance.vn/viec-freelance/tim-power-apps-power-automate-freelancer-ho-tro-co-build
@@ -19998,3 +19997,4 @@
 2026-12-26T06:18Z drop freelancer:40883887 block keyword: pdf to | Convert Scanned PDF to Editable Word
 2026-12-26T06:18Z drop freelancer:40883772 not in Freelancer stack | Strategi Jual Makanan Online
 2026-12-26T06:20Z run poll agy=alive queued=0 fallback=0/0 waiting=0 fresh=3 kept=0 night=0 held=0 boards=0 scored=0 unscored=0 alerts=0 sent=0 dropped: too old=2, no stack keyword=1 by source: wwr[too old=2, no stack keyword=1]
+2026-12-26T06:24Z run scored scores=0 known=0 unknown=0 candidates=0
