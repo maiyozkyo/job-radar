@@ -1,6 +1,3 @@
-2026-12-01T02:00Z drop freelancer:40844051 block keyword: video editing | Short-Form Promotional Video Editing
-2026-12-01T02:00Z drop freelancer:40844046 client: payment not verified | Create/Build Smart Contract
-2026-12-01T02:19Z run digest pending=0 sent=0
 2026-12-01T02:20Z score 2 - vlance:94961 | Thuê Freelancer phân tích dữ liệu RFM và viết Chương 3 tiểu luận MIS về MoMo | https://www.vlance.vn/viec-freelance/thue-freelancer-phan-tich-du-lieu-rfm-va-viet-chuong-3-tieu-luan-mis-ve-momo
 2026-12-01T02:20Z run poll fresh=10 kept=1 night=0 held=0 boards=0 scored=1 unscored=0 alerts=0 sent=0 dropped: no stack keyword=4, block keyword=3, too many bids=1, risk=1 by source: freelancer[no stack keyword=4, block keyword=3, too many bids=1] remoteok[risk=1]
 2026-12-01T02:20Z drop freelancer:40844087 block keyword: video editing | Viral Reels for German RPG Promotion
@@ -19998,3 +19995,6 @@
 2026-12-27T12:00Z drop freelancer:40885424 block keyword: data annotation | Business Contact Research and Organization
 2026-12-27T12:00Z drop freelancer:40885433 block keyword: video editing | Premium Franchise Commercial Production
 2026-12-27T12:00Z drop freelancer:40885432 not in Freelancer stack | Auto Parts Business Website
+2026-12-27T12:04Z run poll agy=alive queued=0 fallback=0/0 waiting=0 fresh=2 kept=0 night=0 held=0 boards=0 scored=0 unscored=0 alerts=0 sent=0 dropped: not in Freelancer stack=2 by source: freelancer[not in Freelancer stack=2]
+2026-12-27T12:04Z drop freelancer:40885454 not in Freelancer stack | Beginner Article Writers Wanted -- 2
+2026-12-27T12:04Z drop freelancer:40882381 not in Freelancer stack | SEO Business Marketing Article
