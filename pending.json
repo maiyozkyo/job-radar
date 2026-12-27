@@ -1,5 +1,60 @@
 {
  "note": "Freelancer jobs waiting for the agy first-pass score. Job data only.",
  "agyAliveAt": 1798394282,
- "jobs": []
+ "jobs": [
+  {
+   "job": {
+    "url": "https://www.freelancer.com/projects/figma/Figma-Mini-Game-Designs-for",
+    "title": "Figma Mini-Game Designs for Xora Live",
+    "description": "Project Brief: Mini-Game Designs for Xora Live\nI’m looking for a designer to create professional Figma designs for three mini-games for the Xora Live app. The designs must be original, well organized, clear, and ready for our development team to implement. I’m looking for actual game interfaces and assets designed in Figma, not AI-generated images or mockups.\nGame References\nI will provide larger reference games for inspiration. Please design smaller versions suited to a mobile app, using different symbols and visual elements. The final designs should be original and distinctive to my app, not direct copies of the reference games.\nApp Compatibility\n- The games will run inside the mobile app on Android and iOS.\n- The interfaces should fit within the app’s embedded game view using Capacitor WebView.\n- Display X Coins and Diamonds balances clearly, along with entry costs and rewards where needed.\n- Include the main game states: start, gameplay, win, loss, replay, and session end.\n- Show how results and updates appear in the interface. Game logic, result validation, reward calculations, and wallet transactions will be handled by the game and backend systems.\nDeliverables\n- A well-organized Figma file with reusable components and clearly structured layers.\n- Designs for the game screens, pop-ups, and different game states.\n- The icons, symbols, and visual assets needed for each game.\n- Notes showing the required transitions and animations.\n- Consistent dimensions, spacing, colors, and typography, with handoff notes to help developers implement the designs.\nThe planned technologies include HTML5, Phaser.js, and TypeScript for the games, and Next.js, React, and TypeScript for the app. This information is provided to explain the compatibility requirements. This project is for Figma design only.\nRelevant Experience\nPlease include examples of your actual previous work related to this project, such as slot games similar to Sweet Bonanza, The Power of the Bonus, and other slot games. I’d like to review relevant work before choosing a designer.\n\nI will assess the quality, accuracy, and how closely the work meets the requirements. If the project goes well, I may hire the designer for a future project involving 30 games.\nBudget and Proposals\nMy budget is $50 per game. Please do not send a proposal if this budget does not work for you, or if you intend to quote a substantially higher price. If the offer suits you, please message me. Otherwise, please do not submit a propo",
+    "budgetType": "fixed",
+    "budgetMinUsd": 30,
+    "budgetMaxUsd": 250,
+    "bidCount": 0,
+    "location": null,
+    "employmentType": null,
+    "postedAt": 1798394467,
+    "tags": [
+     "Graphic Design",
+     "Mobile App Development",
+     "iPhone",
+     "Android",
+     "Game Design",
+     "HTML5",
+     "Game Development",
+     "Typescript",
+     "Figma",
+     "Next.js"
+    ],
+    "source": "freelancer",
+    "id": "40885859",
+    "avgBid": null,
+    "avgBidUsd": null,
+    "escrow": false,
+    "upgrades": {
+     "pfOnly": false,
+     "qualified": false,
+     "nda": false,
+     "sealed": false,
+     "nonpublic": false,
+     "featured": false,
+     "recruiter": false,
+     "hireme": false
+    },
+    "currency": null,
+    "client": {
+     "paymentVerified": true,
+     "depositMade": true,
+     "identityVerified": false,
+     "registeredAt": 1774267200,
+     "reviews": 0,
+     "rating": 0,
+     "completed": 0,
+     "country": "Germany"
+    },
+    "key": "freelancer:40885859"
+   },
+   "queuedAt": 1798394468
+  }
+ ]
 }
