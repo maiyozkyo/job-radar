@@ -19,10 +19,10 @@ import { fetchReddit, hasRedditKeys } from './reddit.js';
  * 62 minutes, since `now` is taken at the start of a run and the call itself
  * can come a little later in one run than in the next.
  * StoreJobs.dev: shopify.txt only, at most once every 3 hours.
- * Working Nomads / QAAnywhere: polite 3-hour poll interval. Freelancermap: 55 minutes
- * (one list page per run; with 30-min polls that is about once an hour; đại ca 28/12).
+ * Working Nomads / QAAnywhere: polite 3-hour poll interval. Freelancermap: 10-minute floor,
+ * so it is read on every 15-min radar run (one list page per run; đại ca 28/12 "15 phút").
  */
-export const RATE_LIMITS = { remotive: 6 * 3600, jobicy: 62 * 60, storejobs: 3 * 3600, workingnomads: 3 * 3600, qaanywhere: 3 * 3600, freelancermap: 55 * 60 };
+export const RATE_LIMITS = { remotive: 6 * 3600, jobicy: 62 * 60, storejobs: 3 * 3600, workingnomads: 3 * 3600, qaanywhere: 3 * 3600, freelancermap: 10 * 60 };
 
 /**
  * Runs every source that is due; a failing source is reported in `errors`,

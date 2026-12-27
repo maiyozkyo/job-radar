@@ -273,7 +273,7 @@ test('Freelancermap: parses ProjectSearch JSON from HTML and drops German-only p
   assert.equal(isGermanOnly('Node.js Migration', 'Migrate Google Sheets to PostgreSQL'), false);
 });
 
-test('fetchAll: Freelancermap is rate-limited to once every 55 minutes (about hourly) and errors do not break other sources', async () => {
+test('fetchAll: Freelancermap is rate-limited to a 10-minute floor (read on every 15-min run) and errors do not break other sources', async () => {
   const ask = async (ago) => {
     const calls = [];
     const fetchFn = async (url) => { calls.push(url); return allFetch()(url); };
@@ -283,9 +283,8 @@ test('fetchAll: Freelancermap is rate-limited to once every 55 minutes (about ho
     });
     return calls.some((u) => u.includes('freelancermap.com'));
   };
-  assert.equal(await ask(30 * 60), false, 'the next 30-min poll is too soon');
-  assert.equal(await ask(55 * 60 - 1), false);
-  assert.equal(await ask(55 * 60), true);
+  assert.equal(await ask(10 * 60 - 1), false, 'a manual rerun within 10 minutes is too soon');
+  assert.equal(await ask(15 * 60), true, 'the next 15-min run reads it');
 
   const down = { ok: false, status: 503, json: async () => ({}), text: async () => '' };
   const { jobs, errors } = await fetchAll({ freelancerQueries: ['angular'] }, allFetch({ 'freelancermap.com': down }), NOW);
