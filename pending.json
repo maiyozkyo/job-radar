@@ -1,54 +1,5 @@
 {
  "note": "Freelancer jobs waiting for the agy first-pass score. Job data only.",
- "agyAliveAt": 1798405081,
- "jobs": [
-  {
-   "job": {
-    "url": "https://www.freelancer.com/projects/mobile-app-testing/Android-testers-for-app-Google",
-    "title": "25 Android testers for my app (Google Play closed test, 14 days)",
-    "description": "I need 25 real Android users to test my app Vibzo on Google Play for 14 days in a row (Google Play closed test). Vibzo is a free app to watch and post short videos, find jobs, sell products and meet people (app in French).\n\nWhat you do:\n1. Join the Google Group \"vibzo-testeurs\" with your Gmail account.\n2. Open the Google Play test link, install the app and stay opted in for 14 days (don't uninstall).\n3. Open and use the app a few minutes most days, and send short feedback (bugs, ideas) at the end.\n\nRequirements: an Android phone, a Gmail account, available for 14 days. Each tester must be a different real person.\n\nPayment at the end of the 14 days, after the test is completed.",
-    "budgetType": "fixed",
-    "budgetMinUsd": 10,
-    "budgetMaxUsd": 30,
-    "bidCount": 7,
-    "location": null,
-    "employmentType": null,
-    "postedAt": 1798405471,
-    "tags": [
-     "Android",
-     "Mobile App Testing",
-     "App Usability Analysis",
-     "User Experience Research"
-    ],
-    "source": "freelancer",
-    "id": "40886015",
-    "avgBid": 26.285714285714285,
-    "avgBidUsd": 26.29,
-    "escrow": false,
-    "upgrades": {
-     "pfOnly": false,
-     "qualified": false,
-     "nda": false,
-     "sealed": false,
-     "nonpublic": false,
-     "featured": false,
-     "recruiter": false,
-     "hireme": false
-    },
-    "currency": null,
-    "client": {
-     "paymentVerified": true,
-     "depositMade": true,
-     "identityVerified": true,
-     "registeredAt": 1737374400,
-     "reviews": 0,
-     "rating": 0,
-     "completed": 0,
-     "country": "Azerbaijan"
-    },
-    "key": "freelancer:40886015"
-   },
-   "queuedAt": 1798405564
-  }
- ]
+ "agyAliveAt": 1798405681,
+ "jobs": []
 }
