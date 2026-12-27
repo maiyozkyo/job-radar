@@ -1,5 +1,66 @@
 {
  "note": "Freelancer jobs waiting for the agy first-pass score. Job data only.",
  "agyAliveAt": 1798411202,
- "jobs": []
+ "jobs": [
+  {
+   "job": {
+    "url": "https://www.freelancer.com/projects/chatgpt/Fix-ChatGPT-Ads-Campaign-Setup",
+    "title": "Fix ChatGPT Ads Campaign Setup",
+    "description": "Ads are just not working - prompts are set up perfectly good, geolocation as well. When trying the prompts from different devices it never shows our ad. The clicks and impressions are being counted however - for what clicks or keywords (prompts) we don't know.",
+    "budgetType": "fixed",
+    "budgetMinUsd": 8.56,
+    "budgetMaxUsd": 32.1,
+    "bidCount": 14,
+    "location": null,
+    "employmentType": null,
+    "postedAt": 1798411754,
+    "tags": [
+     "Advertising",
+     "Analytics",
+     "A/B Testing",
+     "Google Ads",
+     "ChatGPT",
+     "AI Chatbot Development",
+     "AI Chatbot",
+     "AI Content Creation",
+     "AI Integration",
+     "AI Strategy"
+    ],
+    "source": "freelancer",
+    "id": "40886093",
+    "avgBid": 24.614285714285717,
+    "avgBidUsd": 26.34,
+    "escrow": false,
+    "upgrades": {
+     "pfOnly": false,
+     "qualified": false,
+     "nda": false,
+     "sealed": false,
+     "nonpublic": false,
+     "featured": false,
+     "recruiter": false,
+     "hireme": false
+    },
+    "currency": {
+     "code": "EUR",
+     "sign": "€",
+     "usdRate": 1.070142,
+     "min": 8,
+     "max": 30
+    },
+    "client": {
+     "paymentVerified": true,
+     "depositMade": true,
+     "identityVerified": false,
+     "registeredAt": 1433505600,
+     "reviews": 41,
+     "rating": 4.999999999999999,
+     "completed": 41,
+     "country": "Austria"
+    },
+    "key": "freelancer:40886093"
+   },
+   "queuedAt": 1798411816
+  }
+ ]
 }
