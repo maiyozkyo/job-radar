@@ -8,6 +8,8 @@ import { parseHimalayas } from '../src/sources/himalayas.js';
 import { parseRemotive } from '../src/sources/remotive.js';
 import { parseJobicy } from '../src/sources/jobicy.js';
 import { parseStorejobs } from '../src/sources/storejobs.js';
+import { parseWorkingNomads } from '../src/sources/workingnomads.js';
+import { parseQaAnywhere } from '../src/sources/qaanywhere.js';
 import { fetchAll } from '../src/sources/index.js';
 
 const read = (name) => readFileSync(new URL(`./fixtures/${name}`, import.meta.url), 'utf8');
@@ -70,6 +72,8 @@ const allFetch = (overrides = {}) => async (url) => {
   if (url.includes('remotive.com')) return ok(json('remotive.json'));
   if (url.includes('jobicy.com')) return ok(json('jobicy.json'));
   if (url.includes('storejobs.dev')) return ok(null, read('storejobs-shopify.txt'));
+  if (url.includes('workingnomads.com')) return ok(json('workingnomads.json'));
+  if (url.includes('qaanywhere.com')) return ok(null, read('qaanywhere.xml'));
   if (url.includes('freelancerviet.vn')) return ok(null, read('freelancerviet.xml'));
   if (url.includes('vlance.vn')) return ok(null, read('vlance.xml'));
   return hnFetch(url);
@@ -80,7 +84,7 @@ test('fetchAll: one source down does not stop the others', async () => {
   const { jobs, errors } = await fetchAll({ freelancerQueries: ['angular'] }, allFetch({ 'remoteok.com': down }), NOW);
   assert.deepEqual(errors, ['remoteok: HTTP 403']);
   const sources = new Set(jobs.map((j) => j.source));
-  assert.deepEqual([...sources].sort(), ['freelancer', 'freelancerviet', 'himalayas', 'hn', 'jobicy', 'remotive', 'storejobs', 'vlance', 'wwr']);
+  assert.deepEqual([...sources].sort(), ['freelancer', 'freelancerviet', 'himalayas', 'hn', 'jobicy', 'qaanywhere', 'remotive', 'storejobs', 'vlance', 'workingnomads', 'wwr']);
 });
 
 test('Remotive: company in title, location and job type kept, link back to Remotive', () => {
@@ -205,4 +209,44 @@ test('fetchAll: StoreJobs is rate-limited to once every 3 hours', async () => {
   };
   assert.equal(await ask(3 * 3600 - 1), false, 'within 3 hours is too soon');
   assert.equal(await ask(3 * 3600), true);
+});
+
+test('Working Nomads: parses JSON and drops lemon.io and Proxify', () => {
+  const jobs = parseWorkingNomads(json('workingnomads.json'));
+  assert.equal(jobs.length, 1);
+  assert.equal(jobs[0].key, 'workingnomads:https://www.workingnomads.com/job/go/2105562/');
+  assert.equal(jobs[0].title, 'Zencore: Software Engineer');
+  assert.equal(jobs[0].location, 'Anywhere');
+  assert.deepEqual(jobs[0].tags, ['python', 'playwright', 'gcp', 'Development']);
+  assert.match(jobs[0].description, /Playwright automation/);
+  assert.ok(jobs[0].postedAt > 0);
+});
+
+test('QAAnywhere: parses RSS XML and extracts location and employmentType from description header', () => {
+  const [a, b] = parseQaAnywhere(read('qaanywhere.xml'));
+  assert.equal(a.key, 'qaanywhere:https://qaanywhere.com/jobs/abc123/');
+  assert.equal(a.title, 'QA Automation Engineer at AcmeQA');
+  assert.equal(a.location, 'Worldwide');
+  assert.equal(a.employmentType, 'Part-time');
+  assert.deepEqual(a.tags, ['Automation']);
+  assert.ok(a.postedAt > 0);
+  assert.equal(b.location, 'Washington, D.C., US');
+  assert.equal(b.employmentType, 'Full-time');
+});
+
+test('fetchAll: Working Nomads and QAAnywhere are rate-limited to once every 3 hours', async () => {
+  const ask = async (ago) => {
+    const calls = [];
+    const fetchFn = async (url) => { calls.push(url); return allFetch()(url); };
+    await fetchAll({ freelancerQueries: ['angular'] }, fetchFn, NOW, {
+      remotive: NOW, jobicy: NOW, storejobs: NOW,
+      workingnomads: NOW - ago, qaanywhere: NOW - ago,
+    });
+    return {
+      wn: calls.some((u) => u.includes('workingnomads.com')),
+      qa: calls.some((u) => u.includes('qaanywhere.com')),
+    };
+  };
+  assert.deepEqual(await ask(3 * 3600 - 1), { wn: false, qa: false });
+  assert.deepEqual(await ask(3 * 3600), { wn: true, qa: true });
 });

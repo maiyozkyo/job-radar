@@ -1,0 +1,32 @@
+[
+  {
+    "url": "https://www.workingnomads.com/job/go/2105562/",
+    "title": "Software Engineer",
+    "description": "<p>Part-time Python and Playwright automation.</p>",
+    "company_name": "Zencore",
+    "category_name": "Development",
+    "tags": "python,playwright,gcp",
+    "location": "Anywhere",
+    "pub_date": "2026-12-20T10:00:00-05:00"
+  },
+  {
+    "url": "https://www.workingnomads.com/job/go/2115893/",
+    "title": "Senior Data Engineer",
+    "description": "<p>Lemon.io listing</p>",
+    "company_name": "lemon.io",
+    "category_name": "Development",
+    "tags": "python",
+    "location": "Anywhere",
+    "pub_date": "2026-12-26T10:00:00-05:00"
+  },
+  {
+    "url": "https://www.workingnomads.com/job/go/2115900/",
+    "title": "QA Engineer",
+    "description": "<p>Proxify listing</p>",
+    "company_name": "Proxify",
+    "category_name": "Development",
+    "tags": "qa,playwright",
+    "location": "Worldwide",
+    "pub_date": "2026-12-26T12:00:00-05:00"
+  }
+]

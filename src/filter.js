@@ -12,10 +12,10 @@ const matcher = (kw) => {
 };
 const firstMatch = (text, keywords) => keywords.find((kw) => matcher(kw)(text));
 
-const BOARDS = new Set(['wwr', 'remoteok', 'himalayas', 'remotive', 'jobicy', 'storejobs']);
+const BOARDS = new Set(['wwr', 'remoteok', 'himalayas', 'remotive', 'jobicy', 'storejobs', 'workingnomads', 'qaanywhere']);
 const VN_BOARDS = new Set(['freelancerviet', 'vlance']);
 const FULL_TIME = /full[\s_-]?time/i; // Remotive writes "full_time"
-const FLEXIBLE = /contract|part[\s-]?time|freelance/i;
+const FLEXIBLE = /contract|part[\s-]?time|freelance|\bhourly\b|\bfractional\b|\bretainer\b|\bindependent\s+contractor\b|\b(?:1\d|2[0-5])\s*(?:[-–—]|to)\s*(?:1\d|2[0-5])\s*(?:hours?|hrs?)\b|\b(?:1\d|2[0-5])\s*(?:hours?|hrs?)\s*(?:\/|per)\s*(?:week|wk)\b/i;
 const tooOld = (job, maxDays, now) => maxDays > 0 && job.postedAt > 0 && now - job.postedAt > maxDays * 86400;
 
 /**

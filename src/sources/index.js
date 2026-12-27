@@ -6,6 +6,8 @@ import { fetchHimalayas } from './himalayas.js';
 import { fetchRemotive } from './remotive.js';
 import { fetchJobicy } from './jobicy.js';
 import { fetchStorejobs } from './storejobs.js';
+import { fetchWorkingNomads } from './workingnomads.js';
+import { fetchQaAnywhere } from './qaanywhere.js';
 import { fetchFreelancerViet, fetchVlance } from './vnboards.js';
 import { fetchReddit, hasRedditKeys } from './reddit.js';
 
@@ -16,8 +18,9 @@ import { fetchReddit, hasRedditKeys } from './reddit.js';
  * 62 minutes, since `now` is taken at the start of a run and the call itself
  * can come a little later in one run than in the next.
  * StoreJobs.dev: shopify.txt only, at most once every 3 hours.
+ * Working Nomads / QAAnywhere: polite 3-hour poll interval.
  */
-export const RATE_LIMITS = { remotive: 6 * 3600, jobicy: 62 * 60, storejobs: 3 * 3600 };
+export const RATE_LIMITS = { remotive: 6 * 3600, jobicy: 62 * 60, storejobs: 3 * 3600, workingnomads: 3 * 3600, qaanywhere: 3 * 3600 };
 
 /**
  * Runs every source that is due; a failing source is reported in `errors`,
@@ -38,6 +41,8 @@ export async function fetchAll(config, fetchFn = fetch, now = Math.floor(Date.no
     remotive: () => fetchRemotive(fetchFn),
     jobicy: () => fetchJobicy(fetchFn),
     storejobs: () => fetchStorejobs(fetchFn),
+    workingnomads: () => fetchWorkingNomads(fetchFn),
+    qaanywhere: () => fetchQaAnywhere(fetchFn),
     freelancerviet: () => fetchFreelancerViet(fetchFn),
     vlance: () => fetchVlance(fetchFn),
   };

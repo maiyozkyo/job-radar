@@ -1,0 +1,22 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<rss version="2.0">
+  <channel>
+    <title>QAAnywhere</title>
+    <item>
+      <title>QA Automation Engineer at AcmeQA</title>
+      <link>https://qaanywhere.com/jobs/abc123/</link>
+      <guid>https://qaanywhere.com/jobs/abc123/</guid>
+      <pubDate>Sat, 26 Dec 2026 10:00:00 GMT</pubDate>
+      <category>Automation</category>
+      <description>AcmeQA · Worldwide · Part-time — Playwright and TypeScript E2E testing, 15-20 hours/week.</description>
+    </item>
+    <item>
+      <title>Manual Tester at USCorp</title>
+      <link>https://qaanywhere.com/jobs/def456/</link>
+      <guid>https://qaanywhere.com/jobs/def456/</guid>
+      <pubDate>Sat, 26 Dec 2026 08:00:00 GMT</pubDate>
+      <category>Manual QA</category>
+      <description>USCorp · Washington, D.C., US · Full-time — Manual QA role in the US.</description>
+    </item>
+  </channel>
+</rss>

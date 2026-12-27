@@ -421,3 +421,45 @@ test('Freelancer non-biddable jobs (pf_only, qualified, hireme) are dropped; NDA
 test('a RAG title passes the keyword gate (đại ca 25/12)', () => {
   assert.equal(keep(board('remoteok', { title: 'Build a RAG pipeline over our docs', location: 'Remote' })), true);
 });
+
+test('Working Nomads and QAAnywhere follow remote-board rules (location, full-time, age, not urgent)', () => {
+  const NOW = 1795000000;
+  for (const source of ['workingnomads', 'qaanywhere']) {
+    assert.equal(keep(board(source, { location: 'USA only' })), false, `${source}: US-only dropped`);
+    assert.equal(keep(board(source, { location: 'Worldwide', employmentType: 'Full-time', description: 'Great team' })), false, `${source}: full-time dropped`);
+    assert.equal(filterJob(board(source, { location: 'Worldwide', postedAt: NOW - 22 * 86400 }), config, NOW).reason, 'too old', `${source}: >21d dropped`);
+    assert.equal(keep(board(source, { location: 'Worldwide', employmentType: 'Part-time' })), true, `${source}: open part-time kept`);
+    assert.equal(isUrgent(board(source)), false, `${source}: not urgent`);
+  }
+});
+
+test('FLEXIBLE catches hourly, fractional, retainer, independent contractor and 10-25h/week without matching full-time 40 hours', () => {
+  for (const phrase of [
+    'Hourly engagement',
+    'Fractional QA lead',
+    'Monthly retainer available',
+    'Independent contractor role',
+    '10-20 hours per week',
+    '15-20 hours',
+    '20 hours/week',
+  ]) {
+    assert.equal(keep(board('himalayas', { employmentType: 'Full-time', description: `Angular role, ${phrase}` })), true, phrase);
+  }
+  for (const ft of [
+    'full-time 40 hours',
+    '40 hours/week',
+    '35-40 hours per week',
+    '20 hours of experience with Angular',
+  ]) {
+    assert.equal(keep(board('himalayas', { employmentType: 'Full-time', description: `Angular role, ${ft}` })), false, ft);
+  }
+});
+
+test('allowedLocations keeps global/international/southeast asia/utc+7 and does not false-match Seattle or Research', () => {
+  for (const loc of ['Global', 'International', 'Southeast Asia', 'UTC+7']) {
+    assert.equal(keep(board('remoteok', { location: loc })), true, loc);
+  }
+  for (const loc of ['Seattle, WA', 'Research Triangle, US', 'USA only']) {
+    assert.equal(keep(board('remoteok', { location: loc })), false, loc);
+  }
+});
