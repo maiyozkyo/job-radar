@@ -45698,31 +45698,7 @@
   "freelancer:40885454": 1798373049,
   "freelancer:40882381": 1798373049
  },
- "pending": [
-  {
-   "url": "https://himalayas.app/companies/mercor/jobs/bilingual-content-analyst-fully-remote-upto-20-hr-part-time?utm_source=api",
-   "title": "Mercor: Bilingual Content Analyst - Fully Remote | Upto $20/hr Part-time",
-   "description": "About the job\nMercor connects elite creative and technical talent with leading AI research labs. Headquartered in San Francisco, our investors include Benchmark, General Catalyst, Peter Thiel, Adam D'Angelo, Larry Summers, and Jack Dorsey.\nPosition: Generalist - English & Gujarati\n Type: Contract\n Compensation: $15–$20/hour\n Location: Remote\nRole Responsibilities \nConduct fact-checking using trusted public sources and external tools. \nGenerate high-quality human evaluation data by identifying response strengths, areas for improvement, and factual inaccuracies. \nAssess reasoning quality, clarity, tone, and completeness of responses. \nEnsure model responses align with expected conversational behavior and system guidelines. QualificationsMust-Have \nBachelor's degree \nNative speaker in Gujarati\n \nSignificant experience using large language models (LLMs) \nExcellent writing skills in English \nStrong attention to detail \nBackground or experience in domains requiring structured analytical thinking (e.g., research, policy, analytics, linguistics, engineering) Preferred \nPrior experience with RLHF, model evaluation, or data annotation work\n \nExperience writing or editing high-quality written content\n \nExperience comparing multiple outputs and making fine-grained qualitative judgments\n Application Process (Takes 20–30 mins to complete) \nUpload resume \nAI interview based on your resume \nSubmit form Resources & Support \nFor details about the interview process and platform information, please check:  \nFor any help or support, reach out to:  \nPS: Our team reviews applications daily. Please complete your AI interview and application steps to be considered for this opportunity.\nOriginally posted on Himalayas",
-   "budgetType": "salary",
-   "budgetMinUsd": 15,
-   "budgetMaxUsd": 20,
-   "bidCount": null,
-   "location": "Albania, Algeria, Angola, Antigua and Barbuda, Argentina, Australia, Austria, Bahrain, Bangladesh, Belgium, Benin, Bolivia, Bosnia and Herzegovina, Botswana, Brazil, Brunei Darussalam, Bulgaria, Canada, Chile, Colombia, Costa Rica, Croatia, Cyprus, Czechia, Côte d'Ivoire, Denmark, Dominican Republic, Ecuador, Egypt, El Salvador, Estonia, Finland, France, Gabon, Gambia, Germany, Ghana, Greece, Guatemala, Guyana, Hungary, Iceland, India, Indonesia, Ireland, Italy, Jamaica, Japan, Jordan, Kuwait, Lao People's Democratic Republic, Latvia, Lithuania, Luxembourg, Madagascar, Malaysia, Malta, Mauritius, Mexico, Monaco, Mongolia, Morocco, Mozambique, Namibia, Nepal, Netherlands, New Zealand, Nigeria, North Macedonia, Norway, Oman, Panama, Paraguay, Peru, Philippines, Poland, Portugal, Qatar, Romania, Rwanda, Saint Lucia, San Marino, Saudi Arabia, Senegal, Serbia, Singapore, Slovakia, Slovenia, South Africa, South Korea, Spain, Sri Lanka, Sweden, Switzerland, Taiwan, Tanzania, Thailand, Trinidad and Tobago, Tunisia, Turkey, United Arab Emirates, United Kingdom, United States, Uruguay, Uzbekistan, Vietnam",
-   "employmentType": "Part Time",
-   "postedAt": 1798354606,
-   "tags": [
-    "Content-Analyst",
-    "Data-Analyst",
-    "AI-Training",
-    "NLP-Data-Analyst",
-    "Annotation-Specialist"
-   ],
-   "source": "himalayas",
-   "id": "https://himalayas.app/companies/mercor/jobs/bilingual-content-analyst-fully-remote-upto-20-hr-part-time",
-   "key": "himalayas:https://himalayas.app/companies/mercor/jobs/bilingual-content-analyst-fully-remote-upto-20-hr-part-time",
-   "polled": true
-  }
- ],
+ "pending": [],
  "night": [],
  "nightAlerts": [],
  "clientDrops": {
