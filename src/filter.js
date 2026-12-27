@@ -12,7 +12,7 @@ const matcher = (kw) => {
 };
 const firstMatch = (text, keywords) => keywords.find((kw) => matcher(kw)(text));
 
-const BOARDS = new Set(['wwr', 'remoteok', 'himalayas', 'remotive', 'jobicy', 'storejobs', 'workingnomads', 'qaanywhere']);
+const BOARDS = new Set(['wwr', 'remoteok', 'himalayas', 'remotive', 'jobicy', 'storejobs', 'workingnomads', 'qaanywhere', 'freelancermap']);
 const VN_BOARDS = new Set(['freelancerviet', 'vlance']);
 const FULL_TIME = /full[\s_-]?time/i; // Remotive writes "full_time"
 const FLEXIBLE = /contract|part[\s-]?time|freelance|\bhourly\b|\bfractional\b|\bretainer\b|\bindependent\s+contractor\b|\b(?:1\d|2[0-5])\s*(?:[-–—]|to)\s*(?:1\d|2[0-5])\s*(?:hours?|hrs?)\b|\b(?:1\d|2[0-5])\s*(?:hours?|hrs?)\s*(?:\/|per)\s*(?:week|wk)\b/i;

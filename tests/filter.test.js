@@ -422,9 +422,9 @@ test('a RAG title passes the keyword gate (đại ca 25/12)', () => {
   assert.equal(keep(board('remoteok', { title: 'Build a RAG pipeline over our docs', location: 'Remote' })), true);
 });
 
-test('Working Nomads and QAAnywhere follow remote-board rules (location, full-time, age, not urgent)', () => {
+test('Working Nomads, QAAnywhere and Freelancermap follow remote-board rules (location, full-time, age, not urgent)', () => {
   const NOW = 1795000000;
-  for (const source of ['workingnomads', 'qaanywhere']) {
+  for (const source of ['workingnomads', 'qaanywhere', 'freelancermap']) {
     assert.equal(keep(board(source, { location: 'USA only' })), false, `${source}: US-only dropped`);
     assert.equal(keep(board(source, { location: 'Worldwide', employmentType: 'Full-time', description: 'Great team' })), false, `${source}: full-time dropped`);
     assert.equal(filterJob(board(source, { location: 'Worldwide', postedAt: NOW - 22 * 86400 }), config, NOW).reason, 'too old', `${source}: >21d dropped`);

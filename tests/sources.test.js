@@ -10,6 +10,7 @@ import { parseJobicy } from '../src/sources/jobicy.js';
 import { parseStorejobs } from '../src/sources/storejobs.js';
 import { parseWorkingNomads } from '../src/sources/workingnomads.js';
 import { parseQaAnywhere } from '../src/sources/qaanywhere.js';
+import { parseFreelancermap, isGermanOnly } from '../src/sources/freelancermap.js';
 import { fetchAll } from '../src/sources/index.js';
 
 const read = (name) => readFileSync(new URL(`./fixtures/${name}`, import.meta.url), 'utf8');
@@ -74,6 +75,7 @@ const allFetch = (overrides = {}) => async (url) => {
   if (url.includes('storejobs.dev')) return ok(null, read('storejobs-shopify.txt'));
   if (url.includes('workingnomads.com')) return ok(json('workingnomads.json'));
   if (url.includes('qaanywhere.com')) return ok(null, read('qaanywhere.xml'));
+  if (url.includes('freelancermap.com')) return ok(null, read('freelancermap.html'));
   if (url.includes('freelancerviet.vn')) return ok(null, read('freelancerviet.xml'));
   if (url.includes('vlance.vn')) return ok(null, read('vlance.xml'));
   return hnFetch(url);
@@ -84,7 +86,7 @@ test('fetchAll: one source down does not stop the others', async () => {
   const { jobs, errors } = await fetchAll({ freelancerQueries: ['angular'] }, allFetch({ 'remoteok.com': down }), NOW);
   assert.deepEqual(errors, ['remoteok: HTTP 403']);
   const sources = new Set(jobs.map((j) => j.source));
-  assert.deepEqual([...sources].sort(), ['freelancer', 'freelancerviet', 'himalayas', 'hn', 'jobicy', 'qaanywhere', 'remotive', 'storejobs', 'vlance', 'workingnomads', 'wwr']);
+  assert.deepEqual([...sources].sort(), ['freelancer', 'freelancermap', 'freelancerviet', 'himalayas', 'hn', 'jobicy', 'qaanywhere', 'remotive', 'storejobs', 'vlance', 'workingnomads', 'wwr']);
 });
 
 test('Remotive: company in title, location and job type kept, link back to Remotive', () => {
@@ -240,7 +242,7 @@ test('fetchAll: Working Nomads and QAAnywhere are rate-limited to once every 3 h
     const fetchFn = async (url) => { calls.push(url); return allFetch()(url); };
     await fetchAll({ freelancerQueries: ['angular'] }, fetchFn, NOW, {
       remotive: NOW, jobicy: NOW, storejobs: NOW,
-      workingnomads: NOW - ago, qaanywhere: NOW - ago,
+      workingnomads: NOW - ago, qaanywhere: NOW - ago, freelancermap: NOW,
     });
     return {
       wn: calls.some((u) => u.includes('workingnomads.com')),
@@ -249,4 +251,43 @@ test('fetchAll: Working Nomads and QAAnywhere are rate-limited to once every 3 h
   };
   assert.deepEqual(await ask(3 * 3600 - 1), { wn: false, qa: false });
   assert.deepEqual(await ask(3 * 3600), { wn: true, qa: true });
+});
+
+test('Freelancermap: parses ProjectSearch JSON from HTML and drops German-only projects', () => {
+  const jobs = parseFreelancermap(read('freelancermap.html'));
+  assert.equal(jobs.length, 2);
+  const [a, b] = jobs;
+  assert.equal(a.key, 'freelancermap:node-js-und-postgresql-migration-from-google-sheets-und-apps-script');
+  assert.equal(a.url, 'https://www.freelancermap.com/project/node-js-und-postgresql-migration-from-google-sheets-und-apps-script');
+  assert.equal(a.title, 'Shubhkarma Udyog P Ltd: Node.js & PostgreSQL Migration from Google Sheets & Apps Script');
+  assert.equal(a.company, 'Shubhkarma Udyog P Ltd');
+  assert.equal(a.location, 'Remote');
+  assert.equal(a.employmentType, 'Contract');
+  assert.deepEqual(a.tags, ['Manufacturing']);
+  assert.match(a.description, /Google Sheets and Google Apps Script/);
+  assert.ok(a.postedAt > 0);
+  assert.equal(b.company, 'OPTIFLOW LABS LTD');
+  assert.match(b.description, /Power BI semantic model/);
+  assert.equal(isGermanOnly('UI/UX Designer', 'Wir suchen ab sofort einen Designer mit Erfahrung.'), true);
+  assert.equal(isGermanOnly('React Developer', 'Remote contract, fluent German required'), true);
+  assert.equal(isGermanOnly('Node.js Migration', 'Migrate Google Sheets to PostgreSQL'), false);
+});
+
+test('fetchAll: Freelancermap is rate-limited to once every 3 hours and errors do not break other sources', async () => {
+  const ask = async (ago) => {
+    const calls = [];
+    const fetchFn = async (url) => { calls.push(url); return allFetch()(url); };
+    await fetchAll({ freelancerQueries: ['angular'] }, fetchFn, NOW, {
+      remotive: NOW, jobicy: NOW, storejobs: NOW,
+      workingnomads: NOW, qaanywhere: NOW, freelancermap: NOW - ago,
+    });
+    return calls.some((u) => u.includes('freelancermap.com'));
+  };
+  assert.equal(await ask(3 * 3600 - 1), false, 'within 3 hours is too soon');
+  assert.equal(await ask(3 * 3600), true);
+
+  const down = { ok: false, status: 503, json: async () => ({}), text: async () => '' };
+  const { jobs, errors } = await fetchAll({ freelancerQueries: ['angular'] }, allFetch({ 'freelancermap.com': down }), NOW);
+  assert.deepEqual(errors, ['freelancermap: HTTP 503']);
+  assert.ok(jobs.some((j) => j.source === 'hn'));
 });
