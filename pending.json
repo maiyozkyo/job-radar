@@ -1,5 +1,53 @@
 {
  "note": "Freelancer jobs waiting for the agy first-pass score. Job data only.",
  "agyAliveAt": 1798329601,
- "jobs": []
+ "jobs": [
+  {
+   "job": {
+    "url": "https://www.freelancer.com/projects/transcription/Native-level-Spanish-listener-sung",
+    "title": "Native-level Spanish listener — sung lyric check for a short Bible song film",
+    "description": "We are preparing a short Spanish Bible song film, \"Sabía todo de mí, y no se fue\" (about 3:55), based on John 4. Before the song can be published, two independent listeners with native-level Spanish will check the sung words against the locked lyric sheet.\n\nYour job is to listen with your own ears and report, line by line, anywhere the sung Spanish differs from the lyric sheet — a wrong word, a missing word, an added word, words in the wrong order, or a pronunciation that changes or obscures a word. The quoted Scripture fragments in the lyric are from RVR1909 (public domain) and must match exactly as written; the rest of the lyric is also locked. We are not asking for rewording suggestions. We also need your naturalness notes on the sung delivery: phrasing, emphasis, diction, and whether the lines sound like natural Spanish when sung.\n\nPlease do not use AI transcription or any automated transcription tool. We are paying for a native-level Spanish listener's ear, and two listeners will check the song independently.\n\nPaid trial — $10\nIf your proposal is selected for the trial, you will receive: a sung excerpt of about 1 minute; the lyric sheet for that excerpt; a worked example showing the format and level of detail expected.\n\nThe trial excerpt contains a small number of deliberate test discrepancies. Flag every place where what you hear differs from the lyric sheet. For each flag, give: 1. the timestamp (mm:ss); 2. the word(s) you actually heard; 3. the word(s) on the lyric sheet; 4. one short line explaining the difference or why it sounds wrong.\n\nAlso answer two short naturalness questions in your own words: which line felt most natural and which felt least natural, and whether the singer's emphasis falls on the right words (with one example).\n\nTrial pass bar: catch at least 2 of the 3 planted errors, with timestamps within about 3 seconds, no more than 2 false flags, plus your own naturalness notes. Please return the trial notes within 48 hours if you can.\n\nFull song check — additional $20\nIf your trial notes pass, the full job follows on the same terms: listen to the complete 3:55 song against the full locked lyric sheet and report every sung word that differs from the sheet, with timestamps, plus naturalness notes on the sung delivery.\n\nTotal pay for one listener who completes both stages: $30 — $10 trial milestone + $20 full-song milestone, paid inside the platform.\n\nWhat makes a strong proposal: native-level Spanish listening skill with careful atten",
+    "budgetType": "fixed",
+    "budgetMinUsd": 30,
+    "budgetMaxUsd": 31,
+    "bidCount": 0,
+    "location": null,
+    "employmentType": null,
+    "postedAt": 1798329746,
+    "tags": [
+     "Proofreading",
+     "Transcription",
+     "Spanish Translator"
+    ],
+    "source": "freelancer",
+    "id": "40884847",
+    "avgBid": null,
+    "avgBidUsd": null,
+    "escrow": false,
+    "upgrades": {
+     "pfOnly": false,
+     "qualified": false,
+     "nda": false,
+     "sealed": false,
+     "nonpublic": false,
+     "featured": false,
+     "recruiter": false,
+     "hireme": false
+    },
+    "currency": null,
+    "client": {
+     "paymentVerified": true,
+     "depositMade": true,
+     "identityVerified": false,
+     "registeredAt": 1797508800,
+     "reviews": 6,
+     "rating": 5,
+     "completed": 6,
+     "country": "United States"
+    },
+    "key": "freelancer:40884847"
+   },
+   "queuedAt": 1798329900
+  }
+ ]
 }
