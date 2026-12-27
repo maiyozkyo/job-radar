@@ -1,14 +1,3 @@
-2026-12-01T00:59Z run poll fresh=29 kept=2 night=0 held=0 boards=1 scored=2 unscored=0 alerts=0 sent=0 dropped: location=15, no stack keyword=6, block keyword=4, too many bids=1, client=1 by source: freelancer[no stack keyword=3, block keyword=3, too many bids=1, client=1] himalayas[location=15, no stack keyword=3, block keyword=1]
-2026-12-01T00:59Z drop freelancer:40843982 too many bids | Beginner Business Blog Writer
-2026-12-01T00:59Z drop freelancer:40843992 no stack keyword | One Million Blutik App Installs
-2026-12-01T00:59Z drop freelancer:40843949 block keyword: sales | HubSpot Sales-Marketing Integration Setup
-2026-12-01T00:59Z drop freelancer:40843997 client: no deposit, new account | Patient-Specific Education Content
-2026-12-01T00:59Z drop freelancer:40843996 block keyword: commission | SDR Sales Rep for Pre-built Websites Agency (25% Commission Only)
-2026-12-01T00:59Z drop freelancer:40843995 no stack keyword | Write Magical Adventure Kids Book
-2026-12-01T00:59Z drop freelancer:40843991 no stack keyword | Cinematic Movie Poster Designer Needed
-2026-12-01T00:59Z drop freelancer:40843988 block keyword: lead generation | PPC Ads for Secure Meetings - 30/11/2026 19:46 EST
-2026-12-01T01:00Z run poll fresh=1 kept=0 night=0 held=0 boards=0 scored=0 unscored=0 alerts=0 sent=0 dropped: location=1 by source: remoteok[location=1]
-2026-12-01T01:15Z score 2 - himalayas:https://himalayas.app/companies/rise-data-labs/jobs/c-ai-training-specialist-8418308681 | Rise Data Labs: C++ AI Training Specialist | https://himalayas.app/companies/rise-data-labs/jobs/c-ai-training-specialist-8418308681?utm_source=api
 2026-12-01T01:15Z run digest pending=1 alerts=0 sent=0
 2026-12-01T01:20Z run poll fresh=17 kept=0 night=0 held=0 boards=0 scored=0 unscored=0 alerts=0 sent=0 dropped: location=8, no stack keyword=7, client=1, block keyword=1 by source: freelancer[no stack keyword=3, client=1] himalayas[location=8, no stack keyword=4, block keyword=1]
 2026-12-01T01:20Z drop freelancer:40844007 client: no deposit, new account | Knight Online Otomasyon Aracı
@@ -19998,3 +19987,14 @@
 2026-12-27T11:00Z drop freelancer:40885383 block keyword: video editing | Create Engaging UGC Video Ads
 2026-12-27T11:10Z run scored scores=0 known=0 unknown=0 candidates=0
 2026-12-27T11:20Z run scored scores=0 known=0 unknown=0 candidates=0
+2026-12-27T11:21Z run poll agy=alive queued=0 fallback=0/0 waiting=0 fresh=30 kept=0 night=0 held=0 boards=0 scored=0 unscored=0 alerts=0 sent=0 dropped: no stack keyword=12, location=7, not in Freelancer stack=6, block keyword=4, too many bids=1 by source: freelancer[not in Freelancer stack=6, block keyword=3, too many bids=1] himalayas[no stack keyword=12, location=7, block keyword=1]
+2026-12-27T11:21Z drop freelancer:40885407 block keyword: lead generation | Market Research, B2B Customer Acquisition & UK Innovator Founder Business Plan f
+2026-12-27T11:21Z drop freelancer:40885403 not in Freelancer stack | Content Writing for Maksihsuda
+2026-12-27T11:21Z drop freelancer:40885410 too many bids | WordPress Blog Setup & Content Writing
+2026-12-27T11:21Z drop freelancer:40885384 not in Freelancer stack | Health & Fitness Content Writers
+2026-12-27T11:21Z drop freelancer:40885409 not in Freelancer stack | Minimalist Women's Pyjama Set Design
+2026-12-27T11:21Z drop freelancer:40885408 block keyword: lead generation | Freelance Wedding Photography Client Acquisition Specialist -- 2
+2026-12-27T11:21Z drop freelancer:40885400 not in Freelancer stack | EmailOctopus España – configuración y prueba
+2026-12-27T11:21Z drop freelancer:40885396 block keyword: sales | JioMart Sales Promotion Articles
+2026-12-27T11:21Z drop freelancer:40885395 not in Freelancer stack | Find Design Freelance Work
+2026-12-27T11:21Z drop freelancer:40885397 not in Freelancer stack | Promote GitHub repo and LinkedIn Posts
