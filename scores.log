@@ -1,8 +1,3 @@
-2026-12-03T05:00Z drop freelancer:40847937 block keyword: sales | B2B Lead Generation for Fulfillment
-2026-12-03T05:00Z drop freelancer:40847940 client: payment not verified | Off-Page SEO Specialist
-2026-12-03T05:00Z drop freelancer:40847920 block keyword: autocad | Part CAD & Tech Drawing
-2026-12-03T05:00Z drop freelancer:40847925 block keyword: pcb | Buck Converter PWM Design
-2026-12-03T05:00Z drop freelancer:40847942 block keyword: sales | Affiliate Marketers for Home Improvement
 2026-12-03T05:03Z score 3 - freelancer:40847949 | SMS-Verified Secure RDP Access Using Cloudflare | https://www.freelancer.com/projects/cloudflare/SMS-Verified-Secure-RDP-Access
 2026-12-03T05:03Z run poll fresh=2 kept=1 night=0 held=0 boards=0 scored=1 unscored=0 alerts=0 sent=0 dropped: location=1 by source: remoteok[location=1]
 2026-12-03T05:20Z score 1 - freelancer:40847953 | Recover 64GB SD Card Image | https://www.freelancer.com/projects/data-recovery/Recover-Card-Image
@@ -19998,3 +19993,8 @@
 2026-12-28T17:34Z agyscore 1 - freelancer:40887312 wait=2m | Native German listener to review short audio narration (trial $10, full set $30  | https://www.freelancer.com/projects/proofreading/Native-German-listener-review-short
 2026-12-28T17:34Z agyscore 1 - freelancer:40887310 wait=2m | Native Brazilian Portuguese listener — pronunciation check for short Bible films | https://www.freelancer.com/projects/proofreading/Native-Brazilian-Portuguese-listener
 2026-12-28T17:34Z run scored scores=2 known=2 unknown=0 candidates=0
+2026-12-28T17:38Z run collect quiet agy=alive queued=1 fallback=0/0 waiting=1 fresh=5 kept=1 night=0 held=0 boards=0 scored=0 unscored=0 alerts=0 sent=0 dropped: not in Freelancer stack=2, client=2 by source: freelancer[not in Freelancer stack=2, client=2]
+2026-12-28T17:38Z drop freelancer:40887320 not in Freelancer stack | Multi-Service Taxi Aggregator App
+2026-12-28T17:38Z drop freelancer:40887321 not in Freelancer stack | Social Media Posting - no experience but extra phone needed - 3$/hour -- 2
+2026-12-28T17:38Z drop freelancer:40887315 client: payment not verified | Voice Isolation and Transcription
+2026-12-28T17:38Z drop freelancer:40887316 client: payment not verified | Voice Isolation and Transcription -- 2
