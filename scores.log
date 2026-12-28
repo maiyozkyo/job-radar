@@ -1,7 +1,3 @@
-2026-12-02T17:54Z drop freelancer:40847254 block keyword: logo design | Sleek Text-Only Logo Design
-2026-12-02T17:54Z drop freelancer:40847250 too many bids | Shopify UX/UI Designer – Storefront Enhancements & Theme Optimization
-2026-12-02T17:54Z drop freelancer:40847249 block keyword: virtual assistant | Virtual Assistant for Email & Calendar
-2026-12-02T17:54Z drop freelancer:40847252 no stack keyword | Dark Harry Potter Hoodie Design
 2026-12-02T18:00Z run poll quiet fresh=4 kept=0 night=0 held=0 boards=0 scored=0 unscored=0 alerts=0 sent=0 dropped: block keyword=2, too many bids=1, client=1 by source: freelancer[block keyword=2, too many bids=1, client=1]
 2026-12-02T18:00Z drop freelancer:40847265 too many bids | Streetwear Clothing Design for 2026 Brand
 2026-12-02T18:00Z drop freelancer:40847261 block keyword: video editing | Cortometraggio 3D Pixar Natale
@@ -19998,3 +19994,7 @@
 2026-12-28T09:50Z agyscore 2 - freelancer:40886750 wait=2m | Document Sourcing- Tsonga (AI Training Project)_3 | https://www.freelancer.com/projects/sourcing/Document-Sourcing-Tsonga-Training
 2026-12-28T09:50Z agyscore 2 - freelancer:40886749 wait=2m | Document Sourcing- Javanese (AI Training Project)_3 | https://www.freelancer.com/projects/data-processing/Document-Sourcing-Javanese-Training
 2026-12-28T09:50Z run scored scores=4 known=4 unknown=0 candidates=0
+2026-12-28T09:54Z run collect agy=alive queued=2 fallback=0/0 waiting=2 fresh=5 kept=2 night=0 held=0 boards=0 scored=0 unscored=0 alerts=0 sent=0 dropped: not in Freelancer stack=3 by source: freelancer[not in Freelancer stack=3]
+2026-12-28T09:54Z drop freelancer:40886764 not in Freelancer stack | Amazon, Meesho & Flipkart SEO Manager
+2026-12-28T09:54Z drop freelancer:40886759 not in Freelancer stack | Build 29-Page Company Portfolio
+2026-12-28T09:54Z drop freelancer:40886767 not in Freelancer stack | Source Authentic Estonian Documents
