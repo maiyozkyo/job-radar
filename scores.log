@@ -1,8 +1,3 @@
-2026-12-02T16:51Z run poll quiet fresh=13 kept=0 night=0 held=0 boards=0 scored=0 unscored=0 alerts=0 sent=0 dropped: no stack keyword=5, too many bids=4, block keyword=2, unknown budget=1, client=1 by source: freelancer[no stack keyword=5, too many bids=4, block keyword=2, unknown budget=1, client=1]
-2026-12-02T16:51Z drop freelancer:40847144 no stack keyword | Kuliner makanan
-2026-12-02T16:51Z drop freelancer:40847157 too many bids | Beginner How-To Blog Content
-2026-12-02T16:51Z drop freelancer:40847145 no stack keyword | Desain Logo menarik
-2026-12-02T16:51Z drop freelancer:40847166 block keyword: lead generation | 100 Global Department Head Leads
 2026-12-02T16:51Z drop freelancer:40847161 too many bids | Journal-Ready Medical Literature Review
 2026-12-02T16:51Z drop freelancer:40847160 no stack keyword | Write Soothing Baby Bedtime Story
 2026-12-02T16:51Z drop freelancer:40847156 unknown budget | Ketik Tulisan Tangan ke Word
@@ -19998,3 +19993,8 @@
 2026-12-28T09:14Z drop freelancer:40886693 block keyword: illustration | Hand-Drawn Product Illustration
 2026-12-28T09:16Z agyscore 2 - freelancer:40886698 wait=3m | Document Sourcing- Tigre (AI Training Project)_3 | https://www.freelancer.com/projects/data-processing/Document-Sourcing-Tigre-Training-Project
 2026-12-28T09:16Z run scored scores=1 known=1 unknown=0 candidates=0
+2026-12-28T09:18Z run collect agy=alive queued=0 fallback=0/0 waiting=0 fresh=4 kept=0 night=0 held=0 boards=0 scored=0 unscored=0 alerts=0 sent=0 dropped: not in Freelancer stack=2, client=1, block keyword=1 by source: freelancer[not in Freelancer stack=2, client=1, block keyword=1]
+2026-12-28T09:18Z drop freelancer:40886701 client: payment not verified | Administrative Support, Scheduling & Communication
+2026-12-28T09:18Z drop freelancer:40886699 not in Freelancer stack | Personal Story for Collaborative Book
+2026-12-28T09:18Z drop freelancer:40886702 not in Freelancer stack | Proofread My Book Naturally
+2026-12-28T09:18Z drop freelancer:40886700 block keyword: video editing | Gaming Video and Thumbnail Editing
