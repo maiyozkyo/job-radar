@@ -1,5 +1,60 @@
 {
  "note": "Freelancer jobs waiting for the agy first-pass score. Job data only.",
  "agyAliveAt": 1798468561,
- "jobs": []
+ "jobs": [
+  {
+   "job": {
+    "url": "https://www.freelancer.com/projects/account-management/Looking-for-Previously-Banned-Reinstated",
+    "title": "Looking for Previously Banned and Reinstated Claude Accounts",
+    "description": "Looking for Previously Banned and Reinstated Claude Accounts or Account Recovery Experts\nPreviously Banned and Reinstated Claude Account\n- The Claude account must have been previously banned or suspended by Anthropic.\n- The account must have been successfully reinstated and be fully functional now.\n- Proof of the previous suspension and subsequent reinstatement is required.\nIMPORTANT: Brand-new accounts, accounts that have never been banned, and accounts that are still suspended DO NOT qualify.",
+    "budgetType": "fixed",
+    "budgetMinUsd": 30,
+    "budgetMaxUsd": 250,
+    "bidCount": 5,
+    "location": null,
+    "employmentType": null,
+    "postedAt": 1798468410,
+    "tags": [
+     "Customer Support",
+     "Compliance",
+     "Account Management",
+     "AI Consulting",
+     "AI Model Development",
+     "AI Research",
+     "AI Integration",
+     "AI Compliance",
+     "AI Ethics",
+     "AI Governance"
+    ],
+    "source": "freelancer",
+    "id": "40887102",
+    "avgBid": 80,
+    "avgBidUsd": 80,
+    "escrow": false,
+    "upgrades": {
+     "pfOnly": false,
+     "qualified": false,
+     "nda": false,
+     "sealed": true,
+     "nonpublic": false,
+     "featured": false,
+     "recruiter": false,
+     "hireme": false
+    },
+    "currency": null,
+    "client": {
+     "paymentVerified": true,
+     "depositMade": true,
+     "identityVerified": false,
+     "registeredAt": 1798459200,
+     "reviews": 0,
+     "rating": 0,
+     "completed": 0,
+     "country": "United States"
+    },
+    "key": "freelancer:40887102"
+   },
+   "queuedAt": 1798468842
+  }
+ ]
 }
