@@ -1,5 +1,58 @@
 {
  "note": "Freelancer jobs waiting for the agy first-pass score. Job data only.",
  "agyAliveAt": 1798452362,
- "jobs": []
+ "jobs": [
+  {
+   "job": {
+    "url": "https://www.freelancer.com/projects/data-entry/Verify-Professional-Certificate",
+    "title": "Verify Professional Certificate Authenticity-Dearborn, USA",
+    "description": "I need a reliable freelancer for a document verification task.\n\nRequirements\n-Attention to detail\n-Experience with document verification (No issues if you have no prior experience)\n\n\nPlease only bid if you are located in or near Dearborn, USA as this is an onsite project.",
+    "budgetType": "fixed",
+    "budgetMinUsd": 10,
+    "budgetMaxUsd": 100,
+    "bidCount": 10,
+    "location": null,
+    "employmentType": null,
+    "postedAt": 1798452559,
+    "tags": [
+     "Data Processing",
+     "Data Entry",
+     "Research",
+     "Compliance",
+     "Data Analysis",
+     "Administrative Support",
+     "Data Collection",
+     "Data Management"
+    ],
+    "source": "freelancer",
+    "id": "40886790",
+    "avgBid": 39.5,
+    "avgBidUsd": 39.5,
+    "escrow": false,
+    "upgrades": {
+     "pfOnly": false,
+     "qualified": false,
+     "nda": false,
+     "sealed": false,
+     "nonpublic": false,
+     "featured": false,
+     "recruiter": false,
+     "hireme": false
+    },
+    "currency": null,
+    "client": {
+     "paymentVerified": true,
+     "depositMade": true,
+     "identityVerified": true,
+     "registeredAt": 1778068800,
+     "reviews": 5,
+     "rating": 5,
+     "completed": 8,
+     "country": "Pakistan"
+    },
+    "key": "freelancer:40886790"
+   },
+   "queuedAt": 1798452601
+  }
+ ]
 }
