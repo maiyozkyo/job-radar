@@ -1,5 +1,108 @@
 {
  "note": "Freelancer jobs waiting for the agy first-pass score. Job data only.",
  "agyAliveAt": 1798448402,
- "jobs": []
+ "jobs": [
+  {
+   "job": {
+    "url": "https://www.freelancer.com/projects/sourcing/Document-Sourcing-Naga-Training-Project",
+    "title": "Document Sourcing- Naga (Ao) (AI Training Project)_3",
+    "description": "Summary\n\nWe are looking for native Naga (Ao) speakers or experienced document sourcing specialists to collect authentic, publicly available documents written in Naga (Ao) for an AI training project.\n\nThe project focuses on sourcing real-world documents with meaningful content, natural language usage, and varied layouts to improve AI systems' multilingual document understanding and processing capabilities.\n\nNative-language knowledge is strongly preferred to ensure authenticity, linguistic accuracy, and correct identification of the target language.\n\nDocument Requirements\n\n- Documents must be written in Naga (Ao).\n- Each submitted document must contain at least 300 words.\n- Documents must have a natural, meaningful, and readable structure.\n- Each document must contain at least two structural elements, such as tables, key-value fields, signatures, figures or images, clickable fields, text sections or headings, lists, columns, or form fields.\n- Documents must be authentic and publicly available online.\n- A valid original source URL must be provided for every document.\n- The actual document must be downloadable in PDF, JPG, PNG, or another approved file format.\n- Webpage screenshots, screen captures, browser snapshots, and text snippets are not acceptable as final submissions.\n- Documents must be clearly identifiable as being written in the target language.\n- Documents must be complete, legible, and of good quality, without missing or truncated content.\n\nPreferred Document Types\n\n- Loans and mortgage documents\n- Newspapers and news articles\n- Legal documents and official notices\n- Contracts and agreements\n- Financial reports\n- Environmental reports\n- Tax documents\n- Handwritten doctor's notes\n- Handwritten applications\n- Receipts and invoices\n- Certificates of analysis\n- Insurance documents\n- Hospital claims and patient forms\n- Checks and deposit slips\n- Educational documents and academic reports\n- Government forms and public administration records\n- Business letters and correspondence\n- Manuals, guides, and informational brochures\n\nDomain-Based Sourcing\n\nWe will provide a list of required document categories and specific approved websites or source domains from which documents must be sourced.\n\nFreelancers must search within the assigned sources and identify documents that meet all project requirements. Additional sources may be used only with prior approval.\n\nFreelancers are responsible for verifying the language, word count, structure, authenticity, download",
+    "budgetType": "fixed",
+    "budgetMinUsd": 10,
+    "budgetMaxUsd": 30,
+    "bidCount": 1,
+    "location": null,
+    "employmentType": null,
+    "postedAt": 1798448492,
+    "tags": [
+     "Translation",
+     "Data Processing",
+     "Data Entry",
+     "PDF",
+     "Documentation",
+     "Sourcing",
+     "Document Checking"
+    ],
+    "source": "freelancer",
+    "id": "40886681",
+    "avgBid": 30,
+    "avgBidUsd": 30,
+    "escrow": false,
+    "upgrades": {
+     "pfOnly": false,
+     "qualified": false,
+     "nda": false,
+     "sealed": false,
+     "nonpublic": false,
+     "featured": false,
+     "recruiter": false,
+     "hireme": false
+    },
+    "currency": null,
+    "client": {
+     "paymentVerified": true,
+     "depositMade": true,
+     "identityVerified": false,
+     "registeredAt": 1741089600,
+     "reviews": 0,
+     "rating": 0,
+     "completed": 0,
+     "country": "United States"
+    },
+    "key": "freelancer:40886681"
+   },
+   "queuedAt": 1798448663
+  },
+  {
+   "job": {
+    "url": "https://www.freelancer.com/projects/sourcing/Document-Sourcing-Khasi-Training-Project",
+    "title": "Document Sourcing- Khasi (AI Training Project)_3",
+    "description": "Summary\n\nWe are looking for native Khasi speakers or experienced document sourcing specialists to collect authentic, publicly available documents written in Khasi for an AI training project.\n\nThe project focuses on sourcing real-world documents with meaningful content, natural language usage, and varied layouts to improve AI systems' multilingual document understanding and processing capabilities.\n\nNative-language knowledge is strongly preferred to ensure authenticity, linguistic accuracy, and correct identification of the target language.\n\nDocument Requirements\n\n- Documents must be written in Khasi.\n- Each submitted document must contain at least 300 words.\n- Documents must have a natural, meaningful, and readable structure.\n- Each document must contain at least two structural elements, such as tables, key-value fields, signatures, figures or images, clickable fields, text sections or headings, lists, columns, or form fields.\n- Documents must be authentic and publicly available online.\n- A valid original source URL must be provided for every document.\n- The actual document must be downloadable in PDF, JPG, PNG, or another approved file format.\n- Webpage screenshots, screen captures, browser snapshots, and text snippets are not acceptable as final submissions.\n- Documents must be clearly identifiable as being written in the target language.\n- Documents must be complete, legible, and of good quality, without missing or truncated content.\n\nPreferred Document Types\n\n- Loans and mortgage documents\n- Newspapers and news articles\n- Legal documents and official notices\n- Contracts and agreements\n- Financial reports\n- Environmental reports\n- Tax documents\n- Handwritten doctor's notes\n- Handwritten applications\n- Receipts and invoices\n- Certificates of analysis\n- Insurance documents\n- Hospital claims and patient forms\n- Checks and deposit slips\n- Educational documents and academic reports\n- Government forms and public administration records\n- Business letters and correspondence\n- Manuals, guides, and informational brochures\n\nDomain-Based Sourcing\n\nWe will provide a list of required document categories and specific approved websites or source domains from which documents must be sourced.\n\nFreelancers must search within the assigned sources and identify documents that meet all project requirements. Additional sources may be used only with prior approval.\n\nFreelancers are responsible for verifying the language, word count, structure, authenticity, downloadability, and",
+    "budgetType": "fixed",
+    "budgetMinUsd": 10,
+    "budgetMaxUsd": 30,
+    "bidCount": 0,
+    "location": null,
+    "employmentType": null,
+    "postedAt": 1798448679,
+    "tags": [
+     "Translation",
+     "Data Processing",
+     "Data Entry",
+     "PDF",
+     "Documentation",
+     "Sourcing",
+     "Document Checking"
+    ],
+    "source": "freelancer",
+    "id": "40886683",
+    "avgBid": null,
+    "avgBidUsd": null,
+    "escrow": false,
+    "upgrades": {
+     "pfOnly": false,
+     "qualified": false,
+     "nda": false,
+     "sealed": false,
+     "nonpublic": false,
+     "featured": false,
+     "recruiter": false,
+     "hireme": false
+    },
+    "currency": null,
+    "client": {
+     "paymentVerified": true,
+     "depositMade": true,
+     "identityVerified": false,
+     "registeredAt": 1741089600,
+     "reviews": 0,
+     "rating": 0,
+     "completed": 0,
+     "country": "United States"
+    },
+    "key": "freelancer:40886683"
+   },
+   "queuedAt": 1798448663
+  }
+ ]
 }
