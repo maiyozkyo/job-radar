@@ -1,5 +1,152 @@
 {
  "note": "Freelancer jobs waiting for the agy first-pass score. Job data only.",
  "agyAliveAt": 1798444082,
- "jobs": []
+ "jobs": [
+  {
+   "job": {
+    "url": "https://www.freelancer.com/projects/data-entry/Document-Sourcing-ori-Training-Project",
+    "title": "Document Sourcing- Māori (AI Training Project)_3",
+    "description": "Summary\n\nWe are looking for native Māori speakers or experienced document sourcing specialists to collect authentic, publicly available documents written in Māori for an AI training project.\n\nThe project focuses on sourcing real-world documents with meaningful content, natural language usage, and varied layouts to improve AI systems' multilingual document understanding and processing capabilities.\n\nNative-language knowledge is strongly preferred to ensure authenticity, linguistic accuracy, and correct identification of the target language.\n\nDocument Requirements\nDocuments must be written in Māori.\nEach submitted document must contain at least 300 words.\nDocuments must have a natural, meaningful, and readable structure.\nEach document must contain at least two structural elements, such as tables, key-value fields, signatures, figures or images, clickable fields, text sections or headings, lists, columns, or form fields.\nDocuments must be authentic and publicly available online.\nA valid original source URL must be provided for every document.\nThe actual document must be downloadable in PDF, JPG, PNG, or another approved file format.\nWebpage screenshots, screen captures, browser snapshots, and text snippets are not acceptable as final submissions.\nDocuments must be clearly identifiable as being written in Māori.\nDocuments must be complete, legible, and of good quality, without missing or truncated content.\nPreferred Document Types\nLoans and mortgage documents\nNewspapers and news articles\nLegal documents and official notices\nContracts and agreements\nFinancial reports\nEnvironmental reports\nTax documents\nHandwritten doctor's notes\nHandwritten applications\nReceipts and invoices\nCertificates of analysis\nInsurance documents\nHospital claims and patient forms\nChecks and deposit slips\nEducational documents and academic reports\nGovernment forms and public administration records\nBusiness letters and correspondence\nManuals, guides, and informational brochures\nDomain-Based Sourcing\n\nWe will provide a list of required document categories and specific approved websites or source domains from which documents must be sourced.\n\nFreelancers must search within the assigned sources and identify documents that meet all project requirements. Additional sources may be used only with prior approval.\n\nFreelancers are responsible for verifying the language, word count, structure, authenticity, downloadability, and quality of each document before submission.\n\nThe original downloadable fi",
+    "budgetType": "fixed",
+    "budgetMinUsd": 10,
+    "budgetMaxUsd": 30,
+    "bidCount": 2,
+    "location": null,
+    "employmentType": null,
+    "postedAt": 1798444283,
+    "tags": [
+     "Data Entry",
+     "Web Search",
+     "Documentation",
+     "Sourcing"
+    ],
+    "source": "freelancer",
+    "id": "40886577",
+    "avgBid": 15,
+    "avgBidUsd": 15,
+    "escrow": false,
+    "upgrades": {
+     "pfOnly": false,
+     "qualified": false,
+     "nda": false,
+     "sealed": false,
+     "nonpublic": false,
+     "featured": false,
+     "recruiter": false,
+     "hireme": false
+    },
+    "currency": null,
+    "client": {
+     "paymentVerified": true,
+     "depositMade": true,
+     "identityVerified": false,
+     "registeredAt": 1741089600,
+     "reviews": 0,
+     "rating": 0,
+     "completed": 0,
+     "country": "United States"
+    },
+    "key": "freelancer:40886577"
+   },
+   "queuedAt": 1798444315
+  },
+  {
+   "job": {
+    "url": "https://www.freelancer.com/projects/data-entry/Document-Sourcing-Balinese-Training",
+    "title": "Document Sourcing- Balinese (AI Training Project)_3",
+    "description": "Summary\n\nWe are looking for native Balinese speakers or experienced document sourcing specialists to collect authentic, publicly available documents written in Balinese for an AI training project.\n\nThe project focuses on sourcing real-world documents with meaningful content, natural language usage, and varied layouts to improve AI systems' multilingual document understanding and processing capabilities.\n\nNative-language knowledge is strongly preferred to ensure authenticity, linguistic accuracy, and correct identification of the target language.\n\nDocument Requirements\n\n- Documents must be written in Balinese.\n- Each submitted document must contain at least 300 words.\n- Documents must have a natural, meaningful, and readable structure.\n- Each document must contain at least two structural elements, such as tables, key-value fields, signatures, figures or images, clickable fields, text sections or headings, lists, columns, or form fields.\n- Documents must be authentic and publicly available online.\n- A valid original source URL must be provided for every document.\n- The actual document must be downloadable in PDF, JPG, PNG, or another approved file format.\n- Webpage screenshots, screen captures, browser snapshots, and text snippets are not acceptable as final submissions.\n- Documents must be clearly identifiable as being written in the target language.\n- Documents must be complete, legible, and of good quality, without missing or truncated content.\n\nPreferred Document Types\n\n- Loans and mortgage documents\n- Newspapers and news articles\n- Legal documents and official notices\n- Contracts and agreements\n- Financial reports\n- Environmental reports\n- Tax documents\n- Handwritten doctor's notes\n- Handwritten applications\n- Receipts and invoices\n- Certificates of analysis\n- Insurance documents\n- Hospital claims and patient forms\n- Checks and deposit slips\n- Educational documents and academic reports\n- Government forms and public administration records\n- Business letters and correspondence\n- Manuals, guides, and informational brochures\n\nDomain-Based Sourcing\n\nWe will provide a list of required document categories and specific approved websites or source domains from which documents must be sourced.\n\nFreelancers must search within the assigned sources and identify documents that meet all project requirements. Additional sources may be used only with prior approval.\n\nFreelancers are responsible for verifying the language, word count, structure, authenticity, downloadabi",
+    "budgetType": "fixed",
+    "budgetMinUsd": 10,
+    "budgetMaxUsd": 30,
+    "bidCount": 2,
+    "location": null,
+    "employmentType": null,
+    "postedAt": 1798444132,
+    "tags": [
+     "Translation",
+     "Data Processing",
+     "Data Entry",
+     "Documentation",
+     "Sourcing",
+     "Document Checking"
+    ],
+    "source": "freelancer",
+    "id": "40886574",
+    "avgBid": 10,
+    "avgBidUsd": 10,
+    "escrow": false,
+    "upgrades": {
+     "pfOnly": false,
+     "qualified": false,
+     "nda": false,
+     "sealed": false,
+     "nonpublic": false,
+     "featured": false,
+     "recruiter": false,
+     "hireme": false
+    },
+    "currency": null,
+    "client": {
+     "paymentVerified": true,
+     "depositMade": true,
+     "identityVerified": false,
+     "registeredAt": 1741089600,
+     "reviews": 0,
+     "rating": 0,
+     "completed": 0,
+     "country": "United States"
+    },
+    "key": "freelancer:40886574"
+   },
+   "queuedAt": 1798444315
+  },
+  {
+   "job": {
+    "url": "https://www.freelancer.com/projects/sourcing/Document-Sourcing-Belarusian-Training",
+    "title": "Document Sourcing- Belarusian (AI Training Project)_3",
+    "description": "Summary\n\nWe are looking for native Belarusian speakers or experienced document sourcing specialists to collect authentic, publicly available documents written in Belarusian for an AI training project.\n\nThe project focuses on sourcing real-world documents with meaningful content, natural language usage, and varied layouts to improve AI systems' multilingual document understanding and processing capabilities.\n\nNative-language knowledge is strongly preferred to ensure authenticity, linguistic accuracy, and correct identification of the target language.\n\nDocument Requirements\nDocuments must be written in Belarusian.\nEach submitted document must contain at least 300 words.\nDocuments must have a natural, meaningful, and readable structure.\nEach document must contain at least two structural elements, such as tables, key-value fields, signatures, figures or images, clickable fields, text sections or headings, lists, columns, or form fields.\nDocuments must be authentic and publicly available online.\nA valid original source URL must be provided for every document.\nThe actual document must be downloadable in PDF, JPG, PNG, or another approved file format.\nWebpage screenshots, screen captures, browser snapshots, and text snippets are not acceptable as final submissions.\nDocuments must be clearly identifiable as being written in Belarusian.\nDocuments must be complete, legible, and of good quality, without missing or truncated content.\nPreferred Document Types\nLoans and mortgage documents\nNewspapers and news articles\nLegal documents and official notices\nContracts and agreements\nFinancial reports\nEnvironmental reports\nTax documents\nHandwritten doctor's notes\nHandwritten applications\nReceipts and invoices\nCertificates of analysis\nInsurance documents\nHospital claims and patient forms\nChecks and deposit slips\nEducational documents and academic reports\nGovernment forms and public administration records\nBusiness letters and correspondence\nManuals, guides, and informational brochures\nDomain-Based Sourcing\n\nWe will provide a list of required document categories and specific approved websites or source domains from which documents must be sourced.\n\nFreelancers must search within the assigned sources and identify documents that meet all project requirements. Additional sources may be used only with prior approval.\n\nFreelancers are responsible for verifying the language, word count, structure, authenticity, downloadability, and quality of each document before submission.\n\nThe orig",
+    "budgetType": "fixed",
+    "budgetMinUsd": 10,
+    "budgetMaxUsd": 30,
+    "bidCount": 0,
+    "location": null,
+    "employmentType": null,
+    "postedAt": 1798444314,
+    "tags": [
+     "Translation",
+     "Data Entry",
+     "Web Search",
+     "Sourcing"
+    ],
+    "source": "freelancer",
+    "id": "40886580",
+    "avgBid": null,
+    "avgBidUsd": null,
+    "escrow": false,
+    "upgrades": {
+     "pfOnly": false,
+     "qualified": false,
+     "nda": false,
+     "sealed": false,
+     "nonpublic": false,
+     "featured": false,
+     "recruiter": false,
+     "hireme": false
+    },
+    "currency": null,
+    "client": {
+     "paymentVerified": true,
+     "depositMade": true,
+     "identityVerified": false,
+     "registeredAt": 1741089600,
+     "reviews": 0,
+     "rating": 0,
+     "completed": 0,
+     "country": "United States"
+    },
+    "key": "freelancer:40886580"
+   },
+   "queuedAt": 1798444315
+  }
+ ]
 }
