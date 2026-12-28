@@ -1,5 +1,54 @@
 {
  "note": "Freelancer jobs waiting for the agy first-pass score. Job data only.",
  "agyAliveAt": 1798460762,
- "jobs": []
+ "jobs": [
+  {
+   "job": {
+    "url": "https://www.freelancer.com/projects/telecommunications-engineering/Test-eSIM-Network-Activation",
+    "title": "Test US eSIM Network Activation",
+    "description": "Project Title: Quick 5-Minute US Mobile Network & eSIM Provisioning Test (US Unlocked Phone Required)\n\nDescription:\nLooking for a tester physically located in the United States with an unlocked, eSIM-compatible smartphone (iPhone XS/newer or recent Android) to run a quick 5-minute cellular connectivity check.\n\nWhat you will do:\n1. Scan a standard carrier eSIM QR code provided by me onto your unlocked device.\n2. Confirm that the device successfully registers on the local US T-Mobile/MVNO network and displays signal bars.\n3. Send a screenshot confirming network registration, then remove the test eSIM profile from your device.\n\nRequirements:\n• Must be physically inside the US with T-Mobile coverage.\n• Unlocked smartphone supporting eSIM.\n• No login credentials or personal information required.",
+    "budgetType": "fixed",
+    "budgetMinUsd": 10,
+    "budgetMaxUsd": 30,
+    "bidCount": 0,
+    "location": null,
+    "employmentType": null,
+    "postedAt": 1798461123,
+    "tags": [
+     "iPhone",
+     "Testing / QA",
+     "Telecommunications Engineering",
+     "Mobile Development"
+    ],
+    "source": "freelancer",
+    "id": "40886960",
+    "avgBid": null,
+    "avgBidUsd": null,
+    "escrow": false,
+    "upgrades": {
+     "pfOnly": false,
+     "qualified": false,
+     "nda": false,
+     "sealed": false,
+     "nonpublic": false,
+     "featured": false,
+     "recruiter": false,
+     "hireme": false
+    },
+    "currency": null,
+    "client": {
+     "paymentVerified": true,
+     "depositMade": true,
+     "identityVerified": false,
+     "registeredAt": 1798459200,
+     "reviews": 0,
+     "rating": 0,
+     "completed": 0,
+     "country": "Uzbekistan"
+    },
+    "key": "freelancer:40886960"
+   },
+   "queuedAt": 1798461185
+  }
+ ]
 }
