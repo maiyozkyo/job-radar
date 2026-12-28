@@ -1,5 +1,204 @@
 {
  "note": "Freelancer jobs waiting for the agy first-pass score. Job data only.",
  "agyAliveAt": 1798451162,
- "jobs": []
+ "jobs": [
+  {
+   "job": {
+    "url": "https://www.freelancer.com/projects/data-entry/Document-Sourcing-Sundanese-Training",
+    "title": "Document Sourcing- Sundanese (AI Training Project)_3",
+    "description": "Summary\n\nWe are looking for native Sundanese speakers or experienced document sourcing specialists to collect authentic, publicly available documents written in Sundanese for an AI training project.\n\nThe project focuses on sourcing real-world documents with meaningful content, natural language usage, and varied layouts to improve AI systems' multilingual document understanding and processing capabilities.\n\nNative-language knowledge is strongly preferred to ensure authenticity, linguistic accuracy, and correct identification of the target language.\n\nDocument Requirements\n\n- Documents must be written in Sundanese.\n- Each submitted document must contain at least 300 words.\n- Documents must have a natural, meaningful, and readable structure.\n- Each document must contain at least two structural elements, such as tables, key-value fields, signatures, figures or images, clickable fields, text sections or headings, lists, columns, or form fields.\n- Documents must be authentic and publicly available online.\n- A valid original source URL must be provided for every document.\n- The actual document must be downloadable in PDF, JPG, PNG, or another approved file format.\n- Webpage screenshots, screen captures, browser snapshots, and text snippets are not acceptable as final submissions.\n- Documents must be clearly identifiable as being written in the target language.\n- Documents must be complete, legible, and of good quality, without missing or truncated content.\n\nPreferred Document Types\n\n- Loans and mortgage documents\n- Newspapers and news articles\n- Legal documents and official notices\n- Contracts and agreements\n- Financial reports\n- Environmental reports\n- Tax documents\n- Handwritten doctor's notes\n- Handwritten applications\n- Receipts and invoices\n- Certificates of analysis\n- Insurance documents\n- Hospital claims and patient forms\n- Checks and deposit slips\n- Educational documents and academic reports\n- Government forms and public administration records\n- Business letters and correspondence\n- Manuals, guides, and informational brochures\n\nDomain-Based Sourcing\n\nWe will provide a list of required document categories and specific approved websites or source domains from which documents must be sourced.\n\nFreelancers must search within the assigned sources and identify documents that meet all project requirements. Additional sources may be used only with prior approval.\n\nFreelancers are responsible for verifying the language, word count, structure, authenticity, download",
+    "budgetType": "fixed",
+    "budgetMinUsd": 10,
+    "budgetMaxUsd": 30,
+    "bidCount": 1,
+    "location": null,
+    "employmentType": null,
+    "postedAt": 1798451314,
+    "tags": [
+     "Translation",
+     "Data Processing",
+     "Data Entry",
+     "PDF",
+     "Documentation",
+     "Document Checking"
+    ],
+    "source": "freelancer",
+    "id": "40886755",
+    "avgBid": 10,
+    "avgBidUsd": 10,
+    "escrow": false,
+    "upgrades": {
+     "pfOnly": false,
+     "qualified": false,
+     "nda": false,
+     "sealed": false,
+     "nonpublic": false,
+     "featured": false,
+     "recruiter": false,
+     "hireme": false
+    },
+    "currency": null,
+    "client": {
+     "paymentVerified": true,
+     "depositMade": true,
+     "identityVerified": false,
+     "registeredAt": 1741089600,
+     "reviews": 0,
+     "rating": 0,
+     "completed": 0,
+     "country": "United States"
+    },
+    "key": "freelancer:40886755"
+   },
+   "queuedAt": 1798451338
+  },
+  {
+   "job": {
+    "url": "https://www.freelancer.com/projects/translation/Document-Sourcing-Dari-Training-Project",
+    "title": "Document Sourcing- Dari (AI Training Project)_3",
+    "description": "Summary\n\nWe are looking for native Dari speakers or experienced document sourcing specialists to collect authentic, publicly available documents written in Dari for an AI training project.\n\nThe project focuses on sourcing real-world documents with meaningful content, natural language usage, and varied layouts to improve AI systems' multilingual document understanding and processing capabilities.\n\nNative-language knowledge is strongly preferred to ensure authenticity, linguistic accuracy, and correct identification of the target language.\n\nDocument Requirements\nDocuments must be written in Dari.\nEach submitted document must contain at least 300 words.\nDocuments must have a natural, meaningful, and readable structure.\nEach document must contain at least two structural elements, such as tables, key-value fields, signatures, figures or images, clickable fields, text sections or headings, lists, columns, or form fields.\nDocuments must be authentic and publicly available online.\nA valid original source URL must be provided for every document.\nThe actual document must be downloadable in PDF, JPG, PNG, or another approved file format.\nWebpage screenshots, screen captures, browser snapshots, and text snippets are not acceptable as final submissions.\nDocuments must be clearly identifiable as being written in Dari.\nDocuments must be complete, legible, and of good quality, without missing or truncated content.\nPreferred Document Types\nLoans and mortgage documents\nNewspapers and news articles\nLegal documents and official notices\nContracts and agreements\nFinancial reports\nEnvironmental reports\nTax documents\nHandwritten doctor's notes\nHandwritten applications\nReceipts and invoices\nCertificates of analysis\nInsurance documents\nHospital claims and patient forms\nChecks and deposit slips\nEducational documents and academic reports\nGovernment forms and public administration records\nBusiness letters and correspondence\nManuals, guides, and informational brochures\nDomain-Based Sourcing\n\nWe will provide a list of required document categories and specific approved websites or source domains from which documents must be sourced.\n\nFreelancers must search within the assigned sources and identify documents that meet all project requirements. Additional sources may be used only with prior approval.\n\nFreelancers are responsible for verifying the language, word count, structure, authenticity, downloadability, and quality of each document before submission.\n\nThe original downloadable file a",
+    "budgetType": "fixed",
+    "budgetMinUsd": 10,
+    "budgetMaxUsd": 30,
+    "bidCount": 3,
+    "location": null,
+    "employmentType": null,
+    "postedAt": 1798451218,
+    "tags": [
+     "Translation",
+     "Data Entry",
+     "Web Search",
+     "Sourcing"
+    ],
+    "source": "freelancer",
+    "id": "40886753",
+    "avgBid": 30,
+    "avgBidUsd": 30,
+    "escrow": false,
+    "upgrades": {
+     "pfOnly": false,
+     "qualified": false,
+     "nda": false,
+     "sealed": false,
+     "nonpublic": false,
+     "featured": false,
+     "recruiter": false,
+     "hireme": false
+    },
+    "currency": null,
+    "client": {
+     "paymentVerified": true,
+     "depositMade": true,
+     "identityVerified": false,
+     "registeredAt": 1741089600,
+     "reviews": 0,
+     "rating": 0,
+     "completed": 0,
+     "country": "United States"
+    },
+    "key": "freelancer:40886753"
+   },
+   "queuedAt": 1798451338
+  },
+  {
+   "job": {
+    "url": "https://www.freelancer.com/projects/sourcing/Document-Sourcing-Tsonga-Training",
+    "title": "Document Sourcing- Tsonga (AI Training Project)_3",
+    "description": "Summary\n\nWe are looking for native Tsonga speakers or experienced document sourcing specialists to collect authentic, publicly available documents written in Tsonga for an AI training project.\n\nThe project focuses on sourcing real-world documents with meaningful content, natural language usage, and varied layouts to improve AI systems' multilingual document understanding and processing capabilities.\n\nNative Tsonga language knowledge is strongly preferred to ensure authenticity, linguistic accuracy, and correct identification of the target language.\n\nDocument Requirements\n\n- Documents must be written in Tsonga.\n- Each submitted document must contain at least 300 words.\n- Documents must have a natural, meaningful, and readable structure.\n- Each document must contain at least two structural elements, such as tables, key-value fields, signatures, figures or images, clickable fields, text sections or headings, lists, columns, or form fields.\n- Documents must be authentic and publicly available online.\n- A valid original source URL must be provided for every document.\n- The actual document must be downloadable in PDF, JPG, PNG, or another approved file format.\n- Webpage screenshots, screen captures, browser snapshots, and text snippets are not acceptable as final submissions.\n- Documents must be clearly identifiable as being written in Tsonga.\n- Documents must be complete, legible, and of good quality, without missing or truncated content.\n\nPreferred Document Types\n\n- Loans and mortgage documents\n- Newspapers and news articles\n- Legal documents and official notices\n- Contracts and agreements\n- Financial reports\n- Environmental reports\n- Tax documents\n- Handwritten doctor's notes\n- Handwritten applications\n- Receipts and invoices\n- Certificates of analysis\n- Insurance documents\n- Hospital claims and patient forms\n- Checks and deposit slips\n- Educational documents and academic reports\n- Government forms and public administration records\n- Business letters and correspondence\n- Manuals, guides, and informational brochures\n\nDomain-Based Sourcing\n\nWe will provide a list of required document categories and specific approved websites or source domains from which documents must be sourced.\n\nFreelancers must search within the assigned sources and identify documents that meet all project requirements. Additional sources may be used only with prior approval.\n\nFreelancers are responsible for verifying the language, word count, structure, authenticity, downloadability, and qu",
+    "budgetType": "fixed",
+    "budgetMinUsd": 10,
+    "budgetMaxUsd": 30,
+    "bidCount": 1,
+    "location": null,
+    "employmentType": null,
+    "postedAt": 1798451090,
+    "tags": [
+     "Translation",
+     "Data Entry",
+     "Research",
+     "PDF",
+     "Sourcing",
+     "Data Collection"
+    ],
+    "source": "freelancer",
+    "id": "40886750",
+    "avgBid": 150,
+    "avgBidUsd": 150,
+    "escrow": false,
+    "upgrades": {
+     "pfOnly": false,
+     "qualified": false,
+     "nda": false,
+     "sealed": false,
+     "nonpublic": false,
+     "featured": false,
+     "recruiter": false,
+     "hireme": false
+    },
+    "currency": null,
+    "client": {
+     "paymentVerified": true,
+     "depositMade": true,
+     "identityVerified": false,
+     "registeredAt": 1741089600,
+     "reviews": 0,
+     "rating": 0,
+     "completed": 0,
+     "country": "United States"
+    },
+    "key": "freelancer:40886750"
+   },
+   "queuedAt": 1798451338
+  },
+  {
+   "job": {
+    "url": "https://www.freelancer.com/projects/data-processing/Document-Sourcing-Javanese-Training",
+    "title": "Document Sourcing- Javanese (AI Training Project)_3",
+    "description": "Summary\n\nWe are looking for native Javanese speakers or experienced document sourcing specialists to collect authentic, publicly available documents written in Javanese for an AI training project.\n\nThe project focuses on sourcing real-world documents with meaningful content, natural language usage, and varied layouts to improve AI systems' multilingual document understanding and processing capabilities.\n\nNative-language knowledge is strongly preferred to ensure authenticity, linguistic accuracy, and correct identification of the target language.\n\nDocument Requirements\n\n- Documents must be written in Javanese.\n- Each submitted document must contain at least 300 words.\n- Documents must have a natural, meaningful, and readable structure.\n- Each document must contain at least two structural elements, such as tables, key-value fields, signatures, figures or images, clickable fields, text sections or headings, lists, columns, or form fields.\n- Documents must be authentic and publicly available online.\n- A valid original source URL must be provided for every document.\n- The actual document must be downloadable in PDF, JPG, PNG, or another approved file format.\n- Webpage screenshots, screen captures, browser snapshots, and text snippets are not acceptable as final submissions.\n- Documents must be clearly identifiable as being written in the target language.\n- Documents must be complete, legible, and of good quality, without missing or truncated content.\n\nPreferred Document Types\n\n- Loans and mortgage documents\n- Newspapers and news articles\n- Legal documents and official notices\n- Contracts and agreements\n- Financial reports\n- Environmental reports\n- Tax documents\n- Handwritten doctor's notes\n- Handwritten applications\n- Receipts and invoices\n- Certificates of analysis\n- Insurance documents\n- Hospital claims and patient forms\n- Checks and deposit slips\n- Educational documents and academic reports\n- Government forms and public administration records\n- Business letters and correspondence\n- Manuals, guides, and informational brochures\n\nDomain-Based Sourcing\n\nWe will provide a list of required document categories and specific approved websites or source domains from which documents must be sourced.\n\nFreelancers must search within the assigned sources and identify documents that meet all project requirements. Additional sources may be used only with prior approval.\n\nFreelancers are responsible for verifying the language, word count, structure, authenticity, downloadabi",
+    "budgetType": "fixed",
+    "budgetMinUsd": 250,
+    "budgetMaxUsd": 750,
+    "bidCount": 13,
+    "location": null,
+    "employmentType": null,
+    "postedAt": 1798451082,
+    "tags": [
+     "Translation",
+     "Data Processing",
+     "Data Entry",
+     "PDF",
+     "Documentation",
+     "Document Checking"
+    ],
+    "source": "freelancer",
+    "id": "40886749",
+    "avgBid": 302.3076923076923,
+    "avgBidUsd": 302.31,
+    "escrow": false,
+    "upgrades": {
+     "pfOnly": false,
+     "qualified": false,
+     "nda": false,
+     "sealed": false,
+     "nonpublic": false,
+     "featured": false,
+     "recruiter": false,
+     "hireme": false
+    },
+    "currency": null,
+    "client": {
+     "paymentVerified": true,
+     "depositMade": true,
+     "identityVerified": false,
+     "registeredAt": 1741089600,
+     "reviews": 0,
+     "rating": 0,
+     "completed": 0,
+     "country": "United States"
+    },
+    "key": "freelancer:40886749"
+   },
+   "queuedAt": 1798451338
+  }
+ ]
 }
