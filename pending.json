@@ -54,6 +54,64 @@
     "key": "freelancer:40887318"
    },
    "queuedAt": 1798479506
+  },
+  {
+   "job": {
+    "url": "https://www.freelancer.com/projects/zoho/Zoho-Real-Estate-Platform-Revamp",
+    "title": "Zoho Real Estate Platform Revamp",
+    "description": "I need to revamp APNA PROJECT’s existing website and CRM for our real estate plot-selling business in Patna, Bihar, India, using Zoho technology. This requires actual coding, custom business logic, and automation, not only drag-and-drop website design.\n\nThe new Zoho Sites website should be mobile-optimized and SEO-friendly, with property listings where visitors can browse plots with photos, prices, and location details. Plot availability must clearly show available, reserved, and sold plots. Visitors should also be able to submit an enquiry or callback request, book a site visit, and reserve a plot online.\n\nThe CRM and custom Zoho Creator application should improve lead handling and sales follow-up, plot inventory, booking management, and website-to-CRM data flow. I also need Deluge scripting, lead automation, WhatsApp Business API integration, and any required custom API integrations.\n\nPlease share relevant Zoho Sites live projects, real estate website or CRM work, Zoho Creator application demos, and details of your coding capabilities.",
+    "budgetType": "fixed",
+    "budgetMinUsd": 16.05,
+    "budgetMaxUsd": 133.78,
+    "bidCount": 12,
+    "location": null,
+    "employmentType": null,
+    "postedAt": 1798479594,
+    "tags": [
+     "PHP",
+     "Website Design",
+     "CRM",
+     "HTML",
+     "Zoho",
+     "Web Development",
+     "Zoho Creator",
+     "API Integration"
+    ],
+    "source": "freelancer",
+    "id": "40887324",
+    "avgBid": 5858.833333333333,
+    "avgBidUsd": 62.7,
+    "escrow": false,
+    "upgrades": {
+     "pfOnly": false,
+     "qualified": false,
+     "nda": false,
+     "sealed": false,
+     "nonpublic": false,
+     "featured": false,
+     "recruiter": false,
+     "hireme": false
+    },
+    "currency": {
+     "code": "INR",
+     "sign": "₹",
+     "usdRate": 0.010702,
+     "min": 1500,
+     "max": 12500
+    },
+    "client": {
+     "paymentVerified": true,
+     "depositMade": true,
+     "identityVerified": false,
+     "registeredAt": 1608120000,
+     "reviews": 1,
+     "rating": 5,
+     "completed": 1,
+     "country": "India"
+    },
+    "key": "freelancer:40887324"
+   },
+   "queuedAt": 1798479635
   }
  ]
 }
