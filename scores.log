@@ -1,8 +1,3 @@
-2026-12-03T03:00Z drop freelancer:40847792 no stack keyword | Native Greek Audio Transcription
-2026-12-03T03:17Z score 1 - freelancer:40847802 | German Browsergame Promotion Task | https://www.freelancer.com/projects/seo/German-Browsergame-Promotion-Task
-2026-12-03T03:17Z run poll fresh=9 kept=1 night=0 held=0 boards=0 scored=1 unscored=0 alerts=0 sent=0 dropped: block keyword=3, client=2, too many bids=2, no stack keyword=1 by source: freelancer[block keyword=3, client=2, too many bids=2, no stack keyword=1]
-2026-12-03T03:17Z drop freelancer:40847816 client: payment not verified | Jarvis-Style Mac Home Assistant
-2026-12-03T03:17Z drop freelancer:40847812 no stack keyword | Real Estate Visual Promo Posts
 2026-12-03T03:17Z drop freelancer:40845687 too many bids | Automate Rent Collection Workflow
 2026-12-03T03:17Z drop freelancer:40847803 block keyword: solidworks | Shade Frame Detailing in SolidWorks
 2026-12-03T03:17Z drop freelancer:40847794 client: no deposit, new account | Penjelasan Fungsi Aplikasi Mudah Alih
@@ -19998,3 +19993,8 @@
 2026-12-28T15:52Z drop freelancer:40887191 block keyword: autocad | Multi-Level Residential Building Design
 2026-12-28T15:54Z agyscore 1 - freelancer:40887210 wait=2m | Chinese Korean Business Translation -- 2 | https://www.freelancer.com/projects/translation/Chinese-Korean-Business-Translation
 2026-12-28T15:54Z run scored scores=1 known=1 unknown=0 candidates=0
+2026-12-28T16:00Z run poll agy=alive queued=0 fallback=0/0 waiting=0 fresh=5 kept=0 night=0 held=0 boards=0 scored=0 unscored=0 alerts=0 sent=0 dropped: not in Freelancer stack=3, too many bids=1, location=1 by source: freelancer[not in Freelancer stack=3, too many bids=1] jobicy[location=1]
+2026-12-28T16:00Z drop freelancer:40887214 not in Freelancer stack | Voice Actors for Math Adventure Game
+2026-12-28T16:00Z drop freelancer:40887217 too many bids | Amazon flex platform must have experience
+2026-12-28T16:00Z drop freelancer:40887219 not in Freelancer stack | Build an Online Shopping Website
+2026-12-28T16:00Z drop freelancer:40887215 not in Freelancer stack | Build Job Description Creator Website
