@@ -1,6 +1,3 @@
-2026-12-02T18:00Z run poll quiet fresh=4 kept=0 night=0 held=0 boards=0 scored=0 unscored=0 alerts=0 sent=0 dropped: block keyword=2, too many bids=1, client=1 by source: freelancer[block keyword=2, too many bids=1, client=1]
-2026-12-02T18:00Z drop freelancer:40847265 too many bids | Streetwear Clothing Design for 2026 Brand
-2026-12-02T18:00Z drop freelancer:40847261 block keyword: video editing | Cortometraggio 3D Pixar Natale
 2026-12-02T18:00Z drop freelancer:40847259 block keyword: video editing | Creative YouTube & Social Content
 2026-12-02T18:00Z drop freelancer:40847260 client: no deposit, new account | Engaging Science PPT for Students
 2026-12-02T18:20Z run poll quiet fresh=11 kept=0 night=0 held=0 boards=0 scored=0 unscored=0 alerts=0 sent=0 dropped: block keyword=5, no stack keyword=3, client=1, too many bids=1, location=1 by source: freelancer[block keyword=5, no stack keyword=3, client=1, too many bids=1] remoteok[location=1]
@@ -19998,3 +19995,6 @@
 2026-12-28T09:54Z drop freelancer:40886764 not in Freelancer stack | Amazon, Meesho & Flipkart SEO Manager
 2026-12-28T09:54Z drop freelancer:40886759 not in Freelancer stack | Build 29-Page Company Portfolio
 2026-12-28T09:54Z drop freelancer:40886767 not in Freelancer stack | Source Authentic Estonian Documents
+2026-12-28T09:56Z agyscore 2 - freelancer:40886765 wait=3m | Document Sourcing- Ndebele (AI Training Project)_3 | https://www.freelancer.com/projects/sourcing/Document-Sourcing-Ndebele-Training
+2026-12-28T09:56Z agyscore 2 - freelancer:40886758 wait=3m | Document Sourcing- Kashmiri (AI Training Project)_3 | https://www.freelancer.com/projects/translation/Document-Sourcing-Kashmiri-Training
+2026-12-28T09:56Z run scored scores=2 known=2 unknown=0 candidates=0
