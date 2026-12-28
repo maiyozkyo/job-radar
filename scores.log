@@ -1,19 +1,3 @@
-2026-12-02T12:15Z score 1 - himalayas:https://himalayas.app/companies/micro1/jobs/m-a-attorney-8632425638 | micro1: M&A Attorney | https://himalayas.app/companies/micro1/jobs/m-a-attorney-8632425638?utm_source=api
-2026-12-02T12:15Z score 1 - himalayas:https://himalayas.app/companies/micro1/jobs/funds-attorney-4705733106 | micro1: Funds Attorney | https://himalayas.app/companies/micro1/jobs/funds-attorney-4705733106?utm_source=api
-2026-12-02T12:15Z score 1 - himalayas:https://himalayas.app/companies/micro1/jobs/junior-transactional-attorney-4398269174 | micro1: Junior Transactional Attorney | https://himalayas.app/companies/micro1/jobs/junior-transactional-attorney-4398269174?utm_source=api
-2026-12-02T12:15Z score 1 - himalayas:https://himalayas.app/companies/micro1/jobs/oncologist | micro1: Oncologist | https://himalayas.app/companies/micro1/jobs/oncologist?utm_source=api
-2026-12-02T12:15Z run digest pending=8 alerts=0 sent=0
-2026-12-02T12:20Z score 2 - freelancer:40846745 | Recruit 200 UAE Faculty Respondents | https://www.freelancer.com/projects/recruitment/Recruit-UAE-Faculty-Respondents
-2026-12-02T12:20Z score 1 - freelancer:40846742 | Afrikaans Kids Book Proofreading | https://www.freelancer.com/projects/afrikaans-translator/Afrikaans-Kids-Book-Proofreading
-2026-12-02T12:20Z run poll fresh=9 kept=2 night=0 held=0 boards=0 scored=2 unscored=0 alerts=0 sent=0 dropped: client=3, no stack keyword=2, block keyword=2 by source: freelancer[client=3, no stack keyword=2, block keyword=2]
-2026-12-02T12:20Z drop freelancer:40846760 client: no deposit, new account | Beginner How-To Blog Writer
-2026-12-02T12:20Z drop freelancer:40846749 client: no deposit, new account | Konten Media Sosial Kreatif Harian
-2026-12-02T12:20Z drop freelancer:40846748 no stack keyword | Xero Account Reconciliation Specialist
-2026-12-02T12:20Z drop freelancer:40846765 no stack keyword | Transcribe Betty Carter Jazz Chord Charts
-2026-12-02T12:20Z drop freelancer:40846756 block keyword: sales | Sales & Non-IT Recruiter Needed
-2026-12-02T12:20Z drop freelancer:40846751 block keyword: sales | Sales-Driven Social Content Creator
-2026-12-02T12:20Z drop freelancer:40846736 client: no deposit, new account | Verbatim Tamil Audio Transcription
-2026-12-02T12:29Z run poll fresh=7 kept=0 night=0 held=0 boards=0 scored=0 unscored=0 alerts=0 sent=0 dropped: too many bids=3, no stack keyword=3, client=1 by source: freelancer[too many bids=3, no stack keyword=3, client=1]
 2026-12-02T12:29Z drop freelancer:40846776 too many bids | Service Showcase Web App Build
 2026-12-02T12:29Z drop freelancer:40846777 client: payment not verified | Tech Sociology Documentary Scriptwriter Needed
 2026-12-02T12:29Z drop freelancer:40846770 too many bids | Contact-Focused Landing Page Coding
@@ -19998,3 +19982,19 @@
 2026-12-28T05:20Z drop freelancer:40886355 too many bids | Website Profil Perusahaan Profesional
 2026-12-28T05:26Z run scored scores=0 known=0 unknown=0 candidates=0
 2026-12-28T05:36Z run scored scores=0 known=0 unknown=0 candidates=0
+2026-12-28T05:40Z run poll agy=alive queued=0 fallback=0/0 waiting=0 fresh=15 kept=0 night=0 held=0 boards=0 scored=0 unscored=0 alerts=0 sent=0 dropped: not in Freelancer stack=10, block keyword=5 by source: freelancer[not in Freelancer stack=10, block keyword=5]
+2026-12-28T05:40Z drop freelancer:40886403 not in Freelancer stack | Recruit Spanish Voice Recording Participants
+2026-12-28T05:40Z drop freelancer:40886402 not in Freelancer stack | Recruit Dutch Speakers for AI Recording
+2026-12-28T05:40Z drop freelancer:40886399 not in Freelancer stack | Recruit Portuguese Speakers for AI Voices
+2026-12-28T05:40Z drop freelancer:40886393 not in Freelancer stack | Recruit French Speakers for Voice Project
+2026-12-28T05:40Z drop freelancer:40886392 block keyword: video editing | Premium Med Spa Content Creator
+2026-12-28T05:40Z drop freelancer:40886404 block keyword: squarespace | Squarespace Site Revamp
+2026-12-28T05:40Z drop freelancer:40886390 block keyword: lead generation | Ventas B2B de software contable por comisión en Colombia (remoto)
+2026-12-28T05:40Z drop freelancer:40886395 not in Freelancer stack | Elegant Bag and Wallet Descriptions
+2026-12-28T05:40Z drop freelancer:40886374 not in Freelancer stack | Faith and Consciousness Blog Articles
+2026-12-28T05:40Z drop freelancer:40886386 not in Freelancer stack | Forensic Accounting for Embezzlement Case
+2026-12-28T05:40Z drop freelancer:40886382 not in Freelancer stack | Complete Whole-Home Interior Design
+2026-12-28T05:40Z drop freelancer:40886398 not in Freelancer stack | Build Trusted Local SEO Backlinks
+2026-12-28T05:40Z drop freelancer:40886385 not in Freelancer stack | Build Rental Companion Booking Platform
+2026-12-28T05:40Z drop freelancer:40886384 block keyword: virtual assistant | Skilled Social Media Virtual Assistant
+2026-12-28T05:40Z drop freelancer:40886389 block keyword: data annotation | Annotate Industrial Parts Images
