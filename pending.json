@@ -1,5 +1,102 @@
 {
  "note": "Freelancer jobs waiting for the agy first-pass score. Job data only.",
  "agyAliveAt": 1798441562,
- "jobs": []
+ "jobs": [
+  {
+   "job": {
+    "url": "https://www.freelancer.com/projects/data-entry/Document-Sourcing-Asturian-Training",
+    "title": "Document Sourcing- Asturian (AI Training Project)_3",
+    "description": "Summary\n\nWe are looking for native Asturian speakers or experienced document sourcing specialists to collect authentic, publicly available documents written in Asturian for an AI training project.\n\nThe project focuses on sourcing real-world documents with meaningful content, natural language usage, and varied layouts to improve AI systems' multilingual document understanding and processing capabilities.\n\nNative-language knowledge is strongly preferred to ensure authenticity, linguistic accuracy, and correct identification of the target language.\n\nDocument Requirements\nDocuments must be written in Asturian.\nEach submitted document must contain at least 300 words.\nDocuments must have a natural, meaningful, and readable structure.\nEach document must contain at least two structural elements, such as tables, key-value fields, signatures, figures or images, clickable fields, text sections or headings, lists, columns, or form fields.\nDocuments must be authentic and publicly available online.\nA valid original source URL must be provided for every document.\nThe actual document must be downloadable in PDF, JPG, PNG, or another approved file format.\nWebpage screenshots, screen captures, browser snapshots, and text snippets are not acceptable as final submissions.\nDocuments must be clearly identifiable as being written in Asturian.\nDocuments must be complete, legible, and of good quality, without missing or truncated content.\nPreferred Document Types\nLoans and mortgage documents\nNewspapers and news articles\nLegal documents and official notices\nContracts and agreements\nFinancial reports\nEnvironmental reports\nTax documents\nHandwritten doctor's notes\nHandwritten applications\nReceipts and invoices\nCertificates of analysis\nInsurance documents\nHospital claims and patient forms\nChecks and deposit slips\nEducational documents and academic reports\nGovernment forms and public administration records\nBusiness letters and correspondence\nManuals, guides, and informational brochures\nDomain-Based Sourcing\n\nWe will provide a list of required document categories and specific approved websites or source domains from which documents must be sourced.\n\nFreelancers must search within the assigned sources and identify documents that meet all project requirements. Additional sources may be used only with prior approval.\n\nFreelancers are responsible for verifying the language, word count, structure, authenticity, downloadability, and quality of each document before submission.\n\nThe original dow",
+    "budgetType": "fixed",
+    "budgetMinUsd": 10,
+    "budgetMaxUsd": 30,
+    "bidCount": 4,
+    "location": null,
+    "employmentType": null,
+    "postedAt": 1798441607,
+    "tags": [
+     "Translation",
+     "Data Entry",
+     "Web Search",
+     "Sourcing"
+    ],
+    "source": "freelancer",
+    "id": "40886503",
+    "avgBid": 25,
+    "avgBidUsd": 25,
+    "escrow": false,
+    "upgrades": {
+     "pfOnly": false,
+     "qualified": false,
+     "nda": false,
+     "sealed": false,
+     "nonpublic": false,
+     "featured": false,
+     "recruiter": false,
+     "hireme": false
+    },
+    "currency": null,
+    "client": {
+     "paymentVerified": true,
+     "depositMade": true,
+     "identityVerified": false,
+     "registeredAt": 1741089600,
+     "reviews": 0,
+     "rating": 0,
+     "completed": 0,
+     "country": "United States"
+    },
+    "key": "freelancer:40886503"
+   },
+   "queuedAt": 1798441744
+  },
+  {
+   "job": {
+    "url": "https://www.freelancer.com/projects/data-entry/Document-Sourcing-Waray-Training-Project",
+    "title": "Document Sourcing- Waray (AI Training Project)_3",
+    "description": "Summary\n\nWe are looking for native Waray speakers or experienced document sourcing specialists to collect authentic, publicly available documents written in Waray for an AI training project.\n\nThe project focuses on sourcing real-world documents with meaningful content, natural language usage, and varied layouts to improve AI systems' multilingual document understanding and processing capabilities.\n\nNative-language knowledge is strongly preferred to ensure authenticity, linguistic accuracy, and correct identification of the target language.\n\nDocument Requirements\nDocuments must be written in Waray.\nEach submitted document must contain at least 300 words.\nDocuments must have a natural, meaningful, and readable structure.\nEach document must contain at least two structural elements, such as tables, key-value fields, signatures, figures or images, clickable fields, text sections or headings, lists, columns, or form fields.\nDocuments must be authentic and publicly available online.\nA valid original source URL must be provided for every document.\nThe actual document must be downloadable in PDF, JPG, PNG, or another approved file format.\nWebpage screenshots, screen captures, browser snapshots, and text snippets are not acceptable as final submissions.\nDocuments must be clearly identifiable as being written in Waray.\nDocuments must be complete, legible, and of good quality, without missing or truncated content.\nPreferred Document Types\nLoans and mortgage documents\nNewspapers and news articles\nLegal documents and official notices\nContracts and agreements\nFinancial reports\nEnvironmental reports\nTax documents\nHandwritten doctor's notes\nHandwritten applications\nReceipts and invoices\nCertificates of analysis\nInsurance documents\nHospital claims and patient forms\nChecks and deposit slips\nEducational documents and academic reports\nGovernment forms and public administration records\nBusiness letters and correspondence\nManuals, guides, and informational brochures\nDomain-Based Sourcing\n\nWe will provide a list of required document categories and specific approved websites or source domains from which documents must be sourced.\n\nFreelancers must search within the assigned sources and identify documents that meet all project requirements. Additional sources may be used only with prior approval.\n\nFreelancers are responsible for verifying the language, word count, structure, authenticity, downloadability, and quality of each document before submission.\n\nThe original downloadable fi",
+    "budgetType": "fixed",
+    "budgetMinUsd": 10,
+    "budgetMaxUsd": 30,
+    "bidCount": 4,
+    "location": null,
+    "employmentType": null,
+    "postedAt": 1798441586,
+    "tags": [
+     "Translation",
+     "Data Entry",
+     "Web Search",
+     "Sourcing"
+    ],
+    "source": "freelancer",
+    "id": "40886502",
+    "avgBid": 25,
+    "avgBidUsd": 25,
+    "escrow": false,
+    "upgrades": {
+     "pfOnly": false,
+     "qualified": false,
+     "nda": false,
+     "sealed": false,
+     "nonpublic": false,
+     "featured": false,
+     "recruiter": false,
+     "hireme": false
+    },
+    "currency": null,
+    "client": {
+     "paymentVerified": true,
+     "depositMade": true,
+     "identityVerified": false,
+     "registeredAt": 1741089600,
+     "reviews": 0,
+     "rating": 0,
+     "completed": 0,
+     "country": "United States"
+    },
+    "key": "freelancer:40886502"
+   },
+   "queuedAt": 1798441744
+  }
+ ]
 }
