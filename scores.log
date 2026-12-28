@@ -1,14 +1,3 @@
-2026-12-03T03:36Z drop freelancer:40847831 too many bids | Mobile QA Tester Needed – iOS & Android (Malaysia Only)
-2026-12-03T03:36Z drop freelancer:40847838 client: no deposit, new account | Handwritten Notes to Word
-2026-12-03T03:36Z drop freelancer:40847837 too many bids | Rockwell Studio 5000 PLC Ladder Programs
-2026-12-03T03:40Z run poll fresh=2 kept=0 night=0 held=0 boards=0 scored=0 unscored=0 alerts=0 sent=0 dropped: block keyword=2 by source: freelancer[block keyword=2]
-2026-12-03T03:40Z drop freelancer:40847844 block keyword: sales | School ERP & Future-Skills Courses Sales Partner
-2026-12-03T03:40Z drop freelancer:40847843 block keyword: lead generation | Maintenance and Remodeling Meta Ads Leads
-2026-12-03T04:00Z run poll fresh=7 kept=0 night=0 held=0 boards=0 scored=0 unscored=0 alerts=0 sent=0 dropped: hourly below floor=2, block keyword=2, too many bids=1, no stack keyword=1, location=1 by source: freelancer[hourly below floor=2, block keyword=2, too many bids=1, no stack keyword=1] remoteok[location=1]
-2026-12-03T04:00Z drop freelancer:40847849 hourly below floor | Professional Freelancer Bio Creation
-2026-12-03T04:00Z drop freelancer:40847865 block keyword: thesis | Rewrite Thesis Proposal Humanly
-2026-12-03T04:00Z drop freelancer:40847861 hourly below floor | Retail Store Expansion Strategy
-2026-12-03T04:00Z drop freelancer:40847848 block keyword: sales | Real Estate Lead Follow-Up Caller
 2026-12-03T04:00Z drop freelancer:40847860 too many bids | Lead Generating Service Landing Page for SureBath
 2026-12-03T04:00Z drop freelancer:40847854 no stack keyword | 300-Page PDF Word Retype
 2026-12-03T04:20Z run poll fresh=10 kept=0 night=0 held=0 boards=0 scored=0 unscored=0 alerts=0 sent=0 dropped: block keyword=6, no stack keyword=3, too many bids=1 by source: freelancer[block keyword=6, no stack keyword=3, too many bids=1]
@@ -19998,3 +19987,14 @@
 2026-12-28T16:20Z drop freelancer:40887212 block keyword: video editing | Edit Engaging Social Media Videos - 28/12/2026 10:52 EST
 2026-12-28T16:26Z run scored scores=0 known=0 unknown=0 candidates=0
 2026-12-28T16:38Z run scored scores=0 known=0 unknown=0 candidates=0
+2026-12-28T16:40Z run poll quiet agy=alive queued=0 fallback=0/0 waiting=0 fresh=10 kept=0 night=0 held=0 boards=0 scored=0 unscored=0 alerts=0 sent=0 dropped: block keyword=3, too many bids=3, not in Freelancer stack=3, client=1 by source: freelancer[block keyword=3, too many bids=3, not in Freelancer stack=3, client=1]
+2026-12-28T16:40Z drop freelancer:40887250 block keyword: sales | Full-Cycle B2B Sales & Business Development Manager – IT & Software Services
+2026-12-28T16:40Z drop freelancer:40887246 too many bids | Premium SaaS Frontend Redesign
+2026-12-28T16:40Z drop freelancer:40887256 block keyword: logo design | Vintage Horror Logo Design
+2026-12-28T16:40Z drop freelancer:40887239 block keyword: lead generation | Ventas B2B de software contable por comisión en Colombia (remoto) -- 2
+2026-12-28T16:40Z drop freelancer:40887247 too many bids | [US only] Software Testing Assistant
+2026-12-28T16:40Z drop freelancer:40887249 too many bids | Algo Strategy Enhancement with Chartink Webhook
+2026-12-28T16:40Z drop freelancer:40887241 client: no deposit, new account | US tester needed: one real PayPal purchase on my Shopify store
+2026-12-28T16:40Z drop freelancer:40887252 not in Freelancer stack | Classic Traditional Apartment Design
+2026-12-28T16:40Z drop freelancer:40887245 not in Freelancer stack | Children’s Magical Kindness Storybook
+2026-12-28T16:40Z drop freelancer:40887242 not in Freelancer stack | Canva Company Brochure Design
