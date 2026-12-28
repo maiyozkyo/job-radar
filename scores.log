@@ -1,5 +1,3 @@
-2026-12-03T01:00Z drop freelancer:40847662 block keyword: youtube | Head of Growth – Paid Ads & Affiliates (Full-Time, $5,000/mo + Bonuses)
-2026-12-03T01:00Z drop freelancer:40847663 block keyword: commission | Head of Content Growth (Organic) (Full-Time, $3,000/mo + Commissions)
 2026-12-03T01:00Z drop freelancer:40847674 block keyword: solidworks | Diamond Jewellery CAD & Renders
 2026-12-03T01:00Z drop freelancer:40847672 no stack keyword | Finalize DSC Alarm Setup
 2026-12-03T01:00Z drop freelancer:40847665 no stack keyword | One-on-One IB Trading Coach
@@ -19998,3 +19996,5 @@
 2026-12-28T14:40Z drop freelancer:40887114 not in Freelancer stack | Modern Minimalist Bat Mitzvah Logo
 2026-12-28T14:41Z run collect agy=alive queued=0 fallback=0/0 waiting=1 fresh=1 kept=0 night=0 held=0 boards=0 scored=0 unscored=0 alerts=0 sent=0 dropped: block keyword=1 by source: freelancer[block keyword=1]
 2026-12-28T14:41Z drop freelancer:40887117 block keyword: video editing | Fast-Paced TikTok Video Editing
+2026-12-28T14:42Z agyscore 1 - freelancer:40887102 wait=2m | Looking for Previously Banned and Reinstated Claude Accounts | https://www.freelancer.com/projects/account-management/Looking-for-Previously-Banned-Reinstated
+2026-12-28T14:42Z run scored scores=1 known=1 unknown=0 candidates=0
