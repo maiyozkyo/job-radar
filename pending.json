@@ -1,5 +1,64 @@
 {
  "note": "Freelancer jobs waiting for the agy first-pass score. Job data only.",
  "agyAliveAt": 1798471681,
- "jobs": []
+ "jobs": [
+  {
+   "job": {
+    "url": "https://www.freelancer.com/projects/pc-repair/Home-Printer-Smart-Setup",
+    "title": "Home PC, Printer & Smart TV Setup",
+    "description": "I need help setting up and connecting PCs or laptops, a printer or scanner, and a Smart TV with streaming apps in my home in the Worsley area of Manchester.\n\nThe main issue is that the devices cannot currently connect to the internet or communicate with each other. I need the PCs and printer working reliably on the home network, with the Smart TV set up to access YouTube and other available features.\n\nThis should be completed within one day. Please provide a quote for a full day’s work.",
+    "budgetType": "fixed",
+    "budgetMinUsd": 25.55,
+    "budgetMaxUsd": 319.37,
+    "bidCount": 1,
+    "location": null,
+    "employmentType": null,
+    "postedAt": 1798471458,
+    "tags": [
+     "Wireless",
+     "Troubleshooting",
+     "Technical Support",
+     "Network Administration",
+     "Home Automation",
+     "WiFi",
+     "Computer Repair",
+     "Technical Documentation"
+    ],
+    "source": "freelancer",
+    "id": "40887170",
+    "avgBid": 250,
+    "avgBidUsd": 319.37,
+    "escrow": false,
+    "upgrades": {
+     "pfOnly": false,
+     "qualified": false,
+     "nda": false,
+     "sealed": false,
+     "nonpublic": false,
+     "featured": false,
+     "recruiter": false,
+     "hireme": false
+    },
+    "currency": {
+     "code": "GBP",
+     "sign": "£",
+     "usdRate": 1.27749,
+     "min": 20,
+     "max": 250
+    },
+    "client": {
+     "paymentVerified": true,
+     "depositMade": true,
+     "identityVerified": false,
+     "registeredAt": 1798459200,
+     "reviews": 0,
+     "rating": 0,
+     "completed": 0,
+     "country": "United Kingdom"
+    },
+    "key": "freelancer:40887170"
+   },
+   "queuedAt": 1798472040
+  }
+ ]
 }
