@@ -1,5 +1,112 @@
 {
  "note": "Freelancer jobs waiting for the agy first-pass score. Job data only.",
  "agyAliveAt": 1798479121,
- "jobs": []
+ "jobs": [
+  {
+   "job": {
+    "url": "https://www.freelancer.com/projects/proofreading/Native-German-listener-review-short",
+    "title": "Native German listener to review short audio narration (trial $10, full set $30 total) — native claim + reviews required",
+    "description": "Hello, I'm Richard with Voices of Hope. We make short Bible videos of hope in many languages, and I need a listener who is a native German speaker to check a set of short German films about Jesus and God's love (nothing against any other faith). We compare two independent listeners before publishing; this posting fills the first seat, and a second listener may be hired from the same pool.\n\nPlease read the requirements before bidding — bids that skip them are not read. Our last posting received bids with a native claim but no reviews, and bids with reviews but no native claim. This job needs both, on the same person:\n1. Native claim, in your own words, in the first lines of your proposal: write \"Deutsch ist meine Muttersprache\" / \"German is my mother tongue\" (or your own true words to the same effect) and where you grew up speaking German. Living in Germany or speaking fluent German is not a native claim and will not be treated as one.\n2. Reviews required: your Freelancer profile must show completed reviews from past clients. Profiles with no reviews are not considered for this job — this applies even with a native claim.\n3. Sample with your bid: include a short sample of timestamped listening notes (listen to any short German audio, compare it with its text, and show 3–4 notes in the form mm:ss — what was heard vs. what the text says). We may also ask you to record one short sample line (30–60 seconds) before any award.\n\nThe work: listen carefully to the narration and compare it line by line with the script sheet we provide. Send timestamped notes on anything you hear that differs from the sheet — wrong or missing words, wrong word order, or mispronunciation — plus your honest answers to two feel questions: which line sounds most natural, the way an ordinary German speaker at home would say it, and which line sounds least natural. The Scripture wording is locked — we need pronunciation and naturalness notes only, not changes to the verse text. Familiarity with Bible terminology in German is important, and you should be comfortable reviewing Christian religious content. No religious background is required — this is a listening-skills job.\n\nPay: $30 fixed total, maximum. We start with a $10 paid trial (one short excerpt, about a minute, with its script sheet). If the trial goes well, the remaining $20 covers the full set of short films. The trial contains deliberate test errors — catching them is how the trial is scored. Bids above $30 are not considered.\n\nI",
+    "budgetType": "fixed",
+    "budgetMinUsd": 10,
+    "budgetMaxUsd": 30,
+    "bidCount": 0,
+    "location": null,
+    "employmentType": null,
+    "postedAt": 1798479173,
+    "tags": [
+     "Translation",
+     "Audio Services",
+     "Proofreading",
+     "Transcription",
+     "Voice Talent",
+     "Audio Editing",
+     "Language Tutoring",
+     "Voice Acting",
+     "Natural Language Processing"
+    ],
+    "source": "freelancer",
+    "id": "40887312",
+    "avgBid": null,
+    "avgBidUsd": null,
+    "escrow": false,
+    "upgrades": {
+     "pfOnly": false,
+     "qualified": false,
+     "nda": false,
+     "sealed": false,
+     "nonpublic": false,
+     "featured": false,
+     "recruiter": false,
+     "hireme": false
+    },
+    "currency": null,
+    "client": {
+     "paymentVerified": true,
+     "depositMade": true,
+     "identityVerified": false,
+     "registeredAt": 1797508800,
+     "reviews": 10,
+     "rating": 5,
+     "completed": 10,
+     "country": "United States"
+    },
+    "key": "freelancer:40887312"
+   },
+   "queuedAt": 1798479182
+  },
+  {
+   "job": {
+    "url": "https://www.freelancer.com/projects/proofreading/Native-Brazilian-Portuguese-listener",
+    "title": "Native Brazilian Portuguese listener — pronunciation check for short Bible films",
+    "description": "Hello, I'm Richard with Voices of Hope. We make short Bible videos of hope in many languages, and I need a listener who is a native Brazilian Portuguese speaker to check a set of short Portuguese films about Jesus and God's love (nothing against any other faith). We compare two independent listeners before publishing; this posting fills the first seat, and a second listener may be hired from the same pool.\n\nPlease read the requirements before bidding — bids that skip them are not read:\n1. Native claim, in your own words, in the first lines of your proposal: write \"Portuguese is my mother tongue\" / \"O português é a minha língua materna\" (or your own true words to the same effect) and where you grew up speaking Portuguese. Fluency, schooling, translation work, or living in a Portuguese-speaking country are not a native claim and will not be treated as one.\n2. Reviews required: your Freelancer profile must show completed reviews from past clients. Profiles with no reviews are not considered for this job.\n3. Sample with your bid: include a short sample of timestamped listening notes (listen to any short Portuguese audio, compare it with its text, and show 3–4 notes in the form mm:ss — what was heard vs. what the text says). We may also ask you to record one short sample line (30–60 seconds) before any award.\n\nThe work: listen carefully to the narration and compare it line by line with the script sheet we provide. Send timestamped notes on anything you hear that differs from the sheet — wrong or missing words, wrong word order, or mispronunciation — plus your honest answers to two feel questions: which line sounds most natural, the way an ordinary Brazilian Portuguese speaker at home would say it, and which line sounds least natural. The Scripture wording is locked — we need pronunciation and naturalness notes only, not changes to the verse text. Familiarity with Bible terminology in Portuguese is important, and you should be comfortable reviewing Christian religious content. No religious background is required — this is a listening-skills job.\n\nPay: $30 fixed total, maximum. We start with a $10 paid trial (one short excerpt, about a minute, with its script sheet). If the trial goes well, the remaining $20 covers the full set of short films. The trial contains deliberate test errors — catching them is how the trial is scored. Bids above $30 are not considered.\n\nImportant: listen with your own ears only. Please do not use AI transcription tools or speech-to-text",
+    "budgetType": "fixed",
+    "budgetMinUsd": 10,
+    "budgetMaxUsd": 30,
+    "bidCount": 0,
+    "location": null,
+    "employmentType": null,
+    "postedAt": 1798479056,
+    "tags": [
+     "Translation",
+     "Audio Services",
+     "Proofreading",
+     "Transcription",
+     "Voice Talent",
+     "Audio Editing",
+     "Language Tutoring",
+     "Voice Acting",
+     "Natural Language Processing"
+    ],
+    "source": "freelancer",
+    "id": "40887310",
+    "avgBid": null,
+    "avgBidUsd": null,
+    "escrow": false,
+    "upgrades": {
+     "pfOnly": false,
+     "qualified": false,
+     "nda": false,
+     "sealed": false,
+     "nonpublic": false,
+     "featured": false,
+     "recruiter": false,
+     "hireme": false
+    },
+    "currency": null,
+    "client": {
+     "paymentVerified": true,
+     "depositMade": true,
+     "identityVerified": false,
+     "registeredAt": 1797508800,
+     "reviews": 10,
+     "rating": 5,
+     "completed": 10,
+     "country": "United States"
+    },
+    "key": "freelancer:40887310"
+   },
+   "queuedAt": 1798479182
+  }
+ ]
 }
