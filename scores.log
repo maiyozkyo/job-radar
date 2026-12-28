@@ -1,5 +1,3 @@
-2026-12-02T14:00Z drop freelancer:40846876 block keyword: video editing | Kochi Brand Video Strategist
-2026-12-02T14:00Z drop freelancer:40846867 block keyword: autocad | Leak-Proof Industrial Coolant Cap Design
 2026-12-02T14:07Z score 3 22h freelancer:40846909 | Find official photos and videos for 125 POS products (Excel list provided) | https://www.freelancer.com/projects/data-entry/Find-official-photos-videos-for
 2026-12-02T14:07Z run poll fresh=4 kept=1 night=0 held=0 boards=0 scored=1 unscored=0 alerts=0 sent=0 dropped: block keyword=2, client=1 by source: freelancer[block keyword=2, client=1]
 2026-12-02T14:07Z drop freelancer:40846907 client: payment not verified | Measured Hybrid RAG Pipeline Build -- 2
@@ -19998,3 +19996,5 @@
 2026-12-28T07:21Z drop freelancer:40886529 not in Freelancer stack | Premium React Coffee Shop Website -- 2
 2026-12-28T07:22Z agyscore 1 - freelancer:40886526 wait=2m | Document Sourcing- Tigrinya (AI Training Project)_3 | https://www.freelancer.com/projects/sourcing/Document-Sourcing-Tigrinya-Training
 2026-12-28T07:22Z run scored scores=1 known=1 unknown=0 candidates=0
+2026-12-28T07:27Z run collect agy=alive queued=3 fallback=0/0 waiting=3 fresh=4 kept=3 night=0 held=0 boards=0 scored=0 unscored=0 alerts=0 sent=0 dropped: not in Freelancer stack=1 by source: freelancer[not in Freelancer stack=1]
+2026-12-28T07:27Z drop freelancer:40886534 not in Freelancer stack | Document Sourcing- Kikuyu (AI Training Project)_3
