@@ -1,18 +1,3 @@
-2026-12-02T23:40Z run poll quiet fresh=15 kept=1 night=0 held=0 boards=0 scored=0 unscored=0 alerts=0 sent=0 dropped: block keyword=5, no stack keyword=4, too many bids=3, client=2 by source: freelancer[no stack keyword=4, block keyword=4, too many bids=3, client=2] remoteok[block keyword=1]
-2026-12-02T23:40Z drop freelancer:40847577 no stack keyword | Holiday Card Photo Retouching
-2026-12-02T23:40Z drop freelancer:40847599 too many bids | OpenAI-Powered Support Chatbot -- 2
-2026-12-02T23:40Z drop freelancer:40847591 client: no deposit, new account | Eco Bottle Label Copy
-2026-12-02T23:40Z drop freelancer:40847588 too many bids | High-Impact Luxury Graphics Design
-2026-12-02T23:40Z drop freelancer:40847595 no stack keyword | Charlotte Artist for Modern Painting Trio
-2026-12-02T23:40Z drop freelancer:40847580 block keyword: sales | Healthcare recruiter: find radiology techs in Dallas-Fort Worth, paid per verifi
-2026-12-02T23:40Z drop freelancer:40847601 no stack keyword | Realistic Shirt Color Change
-2026-12-02T23:40Z drop freelancer:40847596 block keyword: video editing | Marathi Video & Shorts Editing
-2026-12-02T23:40Z drop freelancer:40847587 no stack keyword | Professional Wall Painting for Laundromat
-2026-12-02T23:40Z drop freelancer:40847583 too many bids | Safety & Quality Training PowerPoints
-2026-12-02T23:40Z drop freelancer:40847582 block keyword: solidworks | Accurate SolidWorks Kettle Model
-2026-12-02T23:40Z drop freelancer:40847579 client: no deposit, new account | Post Authentic Weedmaps Review
-2026-12-02T23:40Z drop freelancer:40847598 block keyword: video editing | Dual Office PowerPoint Welcome Screens
-2026-12-03T00:00Z score 3 - himalayas:https://himalayas.app/companies/transperfect/jobs/freelance-patent-linguist-english-into-vietnamese | TransPerfect: Freelance Patent Linguist | English into Vietnamese | https://himalayas.app/companies/transperfect/jobs/freelance-patent-linguist-english-into-vietnamese?utm_source=api
 2026-12-03T00:00Z score 1 - himalayas:https://himalayas.app/companies/solventum/jobs/global-talent-acquisition-director-700561154 | Solventum: Global Talent Acquisition Director | https://himalayas.app/companies/solventum/jobs/global-talent-acquisition-director-700561154?utm_source=api
 2026-12-03T00:00Z score 1 - remoteok:1138429 | Spirit Omega Inc.: Cyber Support Analyst | https://remoteOK.com/remote-jobs/remote-cyber-support-analyst-spirit-omega-inc-1138429
 2026-12-03T00:00Z score 1 - remoteok:1138428 | Coefficient Giving: Senior Associate People Team | https://remoteOK.com/remote-jobs/remote-senior-associate-people-team-coefficient-giving-1138428
@@ -19998,3 +19983,18 @@
 2026-12-28T13:20Z drop freelancer:40887000 not in Freelancer stack | Whimsical Vintage Jewelry Logo
 2026-12-28T13:26Z run scored scores=0 known=0 unknown=0 candidates=0
 2026-12-28T13:36Z run scored scores=0 known=0 unknown=0 candidates=0
+2026-12-28T13:40Z run poll agy=alive queued=0 fallback=0/0 waiting=0 fresh=14 kept=0 night=0 held=0 boards=0 scored=0 unscored=0 alerts=0 sent=0 dropped: block keyword=7, not in Freelancer stack=5, too many bids=1, hourly below floor=1 by source: freelancer[block keyword=7, not in Freelancer stack=5, too many bids=1, hourly below floor=1]
+2026-12-28T13:40Z drop freelancer:40887027 block keyword: sales | Boost Attar Sales With SEO
+2026-12-28T13:40Z drop freelancer:40887034 block keyword: video editing | Fast-Paced Crime Story Video Sample 5min Not paid.
+2026-12-28T13:40Z drop freelancer:40887010 block keyword: unpaid | Edit Cinematic Crime Story 5Min Unpaid Sample
+2026-12-28T13:40Z drop freelancer:40887035 not in Freelancer stack | Engaging Insurance Deck for Women
+2026-12-28T13:40Z drop freelancer:40887033 block keyword: lead generation | Forex Lead Generation Campaign Setup
+2026-12-28T13:40Z drop freelancer:40887030 too many bids | Orthodontic Consultation Management System
+2026-12-28T13:40Z drop freelancer:40887022 not in Freelancer stack | Cinematic Travel Vlog Editor
+2026-12-28T13:40Z drop freelancer:40887023 not in Freelancer stack | Cinematic Travel Vlog Editor -- 2
+2026-12-28T13:40Z drop freelancer:40887020 not in Freelancer stack | Update Facade Model & Night Render
+2026-12-28T13:40Z drop freelancer:40887019 block keyword: cold calling | Spanish-Speaking Cold Caller & Virtual Assistant in Venezuela (10–15 Days)
+2026-12-28T13:40Z drop freelancer:40887013 not in Freelancer stack | Office Canvas Painting Design
+2026-12-28T13:40Z drop freelancer:40887014 block keyword: lead generation | Insurance Referral Network Partners
+2026-12-28T13:40Z drop freelancer:40887015 hourly below floor | Build ShopMitra Ecommerce Website
+2026-12-28T13:40Z drop freelancer:40887037 block keyword: lead generation | Business Development Specialist - Arabic (Saudi E-commerce)
