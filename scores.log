@@ -1,12 +1,3 @@
-2026-12-02T10:20Z drop freelancer:40846566 too many bids | Real-Time Co-working Desk Booking -- 2
-2026-12-02T10:20Z drop freelancer:40846573 block keyword: youtube | YouTube Publishing Automation Integration
-2026-12-02T10:20Z drop freelancer:40846571 block keyword: lead generation | Recherche E-commerce Shopify/WooCommerce France
-2026-12-02T10:20Z drop freelancer:40846574 block keyword: essay | Grammar Proofreading for High School Essay
-2026-12-02T10:20Z drop freelancer:40846560 block keyword: virtual assistant | Virtual Assistant for Online Market Research & Vendor Sourcing
-2026-12-02T10:20Z drop freelancer:40843961 no stack keyword | Warm Morning Coffee Verse
-2026-12-02T10:20Z drop freelancer:40846570 block keyword: motion graphics | 3D Animator / Motion Graphics Specialist
-2026-12-02T10:20Z drop freelancer:40846561 client: payment not verified | Social Media Video Editor
-2026-12-02T10:40Z run poll fresh=14 kept=0 night=0 held=0 boards=0 scored=0 unscored=0 alerts=0 sent=0 dropped: block keyword=4, too many bids=4, no stack keyword=4, client=2 by source: freelancer[block keyword=4, too many bids=4, no stack keyword=4, client=2]
 2026-12-02T10:40Z drop freelancer:40846587 block keyword: sales | Fine Art Fundraising Partner
 2026-12-02T10:40Z drop freelancer:40846597 block keyword: data entry | Daily Customer Data Entry
 2026-12-02T10:40Z drop freelancer:40846592 too many bids | Interactive Telegram Quiz Bot
@@ -19998,3 +19989,12 @@
 2026-12-28T02:40Z drop freelancer:40886231 block keyword: video editing | Videos de Electricidad para el Hogar
 2026-12-28T02:44Z run scored scores=0 known=0 unknown=0 candidates=0
 2026-12-28T02:54Z run scored scores=0 known=0 unknown=0 candidates=0
+2026-12-28T03:01Z score 7 5h vlance:95188 | Thiết kế web tĩnh | https://www.vlance.vn/viec-freelance/thiet-ke-web-tinh
+2026-12-28T03:01Z score 2 - vlance:95185 | giới thiệu những sản phẩm tốt nhất cho khách hàng tiêu dùng dễ tiếp cận đến | https://www.vlance.vn/viec-freelance/gioi-thieu-nhung-san-pham-tot-nhat-cho-khach-hang-tieu-dung-de-tiep-can-den
+2026-12-28T03:01Z run poll agy=alive queued=0 fallback=0/0 waiting=0 fresh=8 kept=2 night=0 held=0 boards=0 scored=2 unscored=0 alerts=1 sent=1 dropped: not in Freelancer stack=3, too many bids=1, client=1, block keyword=1 by source: freelancer[not in Freelancer stack=3, too many bids=1, client=1, block keyword=1]
+2026-12-28T03:01Z drop freelancer:40886243 too many bids | Tiranga pay
+2026-12-28T03:01Z drop freelancer:40885954 client: no deposit, new account | AI Documentation Search Platform
+2026-12-28T03:01Z drop freelancer:40886249 not in Freelancer stack | Sistema de Gestión de Edificios
+2026-12-28T03:01Z drop freelancer:40886246 block keyword: video editing | Cinematic Modest Fashion Brand Reel
+2026-12-28T03:01Z drop freelancer:40886247 not in Freelancer stack | Oxide-Style Mobile Survival Game
+2026-12-28T03:01Z drop freelancer:40886245 not in Freelancer stack | Konten dan Iklan Promosi Menarik
