@@ -1,10 +1,3 @@
-2026-12-02T10:00Z drop freelancer:40846537 client: no deposit, new account | Articles Promoting Indian Beauty Products
-2026-12-02T10:00Z drop freelancer:40846540 client: no deposit, new account | Poster Role Player
-2026-12-02T10:00Z drop freelancer:40846548 too many bids | Fix Inconsistent Website Views Across IPs
-2026-12-02T10:00Z drop freelancer:40846542 block keyword: video editing | Loan Against Property Motion Graphics
-2026-12-02T10:00Z drop freelancer:40846550 too many bids | Quick $7 Image-to-Vector Conversion
-2026-12-02T10:00Z drop freelancer:40846545 no stack keyword | Microsoft 365 Email Setup Expert
-2026-12-02T10:00Z drop freelancer:40846544 too many bids | Minimalist Educational Workbook & Guide Design
 2026-12-02T10:20Z score 2 - freelancer:40846580 | Saudi Day Surgery Feasibility Study | https://www.freelancer.com/projects/financial-modeling/Saudi-Day-Surgery-Feasibility-Study
 2026-12-02T10:20Z run poll fresh=9 kept=1 night=0 held=0 boards=0 scored=1 unscored=0 alerts=0 sent=0 dropped: block keyword=5, too many bids=1, no stack keyword=1, client=1 by source: freelancer[block keyword=5, too many bids=1, no stack keyword=1, client=1]
 2026-12-02T10:20Z drop freelancer:40846566 too many bids | Real-Time Co-working Desk Booking -- 2
@@ -19998,3 +19991,10 @@
 2026-12-28T02:22Z run poll agy=alive queued=0 fallback=0/0 waiting=0 fresh=0 kept=0 night=0 held=0 boards=0 scored=0 unscored=0 alerts=0 sent=0
 2026-12-28T02:23Z run scored scores=0 known=0 unknown=0 candidates=0
 2026-12-28T02:34Z run scored scores=0 known=0 unknown=0 candidates=0
+2026-12-28T02:40Z run poll agy=alive queued=0 fallback=0/0 waiting=0 fresh=16 kept=0 night=0 held=0 boards=0 scored=0 unscored=0 alerts=0 sent=0 dropped: location=7, block keyword=4, no stack keyword=3, not in Freelancer stack=2 by source: freelancer[block keyword=4, not in Freelancer stack=2] jobicy[location=7, no stack keyword=3]
+2026-12-28T02:40Z drop freelancer:40886238 block keyword: unreal | Complete Unreal Multiplayer Battle Game
+2026-12-28T02:40Z drop freelancer:40886226 not in Freelancer stack | Broker Statements and Connection Link
+2026-12-28T02:40Z drop freelancer:40886232 block keyword: lead generation | Commission Sales Rep for Video Clients
+2026-12-28T02:40Z drop freelancer:40886240 block keyword: data annotation | PDF Data Entry to Excel
+2026-12-28T02:40Z drop freelancer:40886233 not in Freelancer stack | Business Website Design
+2026-12-28T02:40Z drop freelancer:40886231 block keyword: video editing | Videos de Electricidad para el Hogar
