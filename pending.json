@@ -1,53 +1,5 @@
 {
  "note": "Freelancer jobs waiting for the agy first-pass score. Job data only.",
- "agyAliveAt": 1798479961,
- "jobs": [
-  {
-   "job": {
-    "url": "https://www.freelancer.com/projects/sports/Build-Basketball-Plays-Drill-Library",
-    "title": "Build Basketball Plays Drill Library",
-    "description": "I need a ready-to-use library of basketball plays and drills created directly in my in-house software. The content should be designed primarily for teen or school-level players and provide a balanced mix of offensive plays, defensive plays, team defense drills, and individual skill drills.\n\nThe library should support both full-court 5-on-5 basketball and half-court 3-on-3 basketball formats. Each play and drill must be accurately set up in the software, clearly structured, and practical for coaches to use in training sessions or game preparation.",
-    "budgetType": "fixed",
-    "budgetMinUsd": 30,
-    "budgetMaxUsd": 250,
-    "bidCount": 8,
-    "location": null,
-    "employmentType": null,
-    "postedAt": 1798480176,
-    "tags": [
-     "Training",
-     "Software Testing",
-     "Sports"
-    ],
-    "source": "freelancer",
-    "id": "40887341",
-    "avgBid": 100.375,
-    "avgBidUsd": 100.38,
-    "escrow": false,
-    "upgrades": {
-     "pfOnly": false,
-     "qualified": false,
-     "nda": false,
-     "sealed": false,
-     "nonpublic": false,
-     "featured": false,
-     "recruiter": false,
-     "hireme": false
-    },
-    "currency": null,
-    "client": {
-     "paymentVerified": true,
-     "depositMade": true,
-     "identityVerified": false,
-     "registeredAt": 1479902400,
-     "reviews": 0,
-     "rating": 0,
-     "completed": 0,
-     "country": "Turkey"
-    },
-    "key": "freelancer:40887341"
-   },
-   "queuedAt": 1798480322
-  }
- ]
+ "agyAliveAt": 1798480441,
+ "jobs": []
 }
