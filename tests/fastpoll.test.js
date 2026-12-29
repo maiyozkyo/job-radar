@@ -16,7 +16,7 @@ test('new, recent, matching projects are fresh and remembered', () => {
 });
 
 test('already triggered, old or filtered-out projects are not fresh', () => {
-  const jobs = [job(1, 60), job(2, 3600), job(3, 60, { title: 'Logo design', tags: [] }), job(4, 60, { budgetMaxUsd: 5 })];
+  const jobs = [job(1, 60), job(2, 3600), job(3, 60, { title: 'Logo design', tags: [] }), job(4, 60, { budgetMaxUsd: 4 })];
   const { fresh } = pickFresh(jobs, { 1: NOW - 30 }, NOW, config);
   assert.deepEqual(fresh, []);
 });
