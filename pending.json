@@ -1,5 +1,64 @@
 {
  "note": "Freelancer jobs waiting for the agy first-pass score. Job data only.",
  "agyAliveAt": 1798527602,
- "jobs": []
+ "jobs": [
+  {
+   "job": {
+    "url": "https://www.freelancer.com/projects/training/Beginner-Tally-Training-for-Staff",
+    "title": "Beginner Tally Training for Staff",
+    "description": "I need beginner-level Tally training for my staff, focused on helping them confidently handle day-to-day data entry and basic reporting.\n\nThe training should cover:\n- Creating companies, ledgers, and voucher entries\n- Sales, purchase, payment, and receipt entries\n- Viewing reports such as profit and loss, balance sheet, and outstanding amounts\n\nPlease provide clear, practical guidance using examples so the team can apply the process accurately in Tally.",
+    "budgetType": "fixed",
+    "budgetMinUsd": 16.02,
+    "budgetMaxUsd": 133.51,
+    "bidCount": 6,
+    "location": null,
+    "employmentType": null,
+    "postedAt": 1798527887,
+    "tags": [
+     "Data Processing",
+     "Data Entry",
+     "Training",
+     "Accounting",
+     "Excel",
+     "Business Writing",
+     "Business Consulting",
+     "Accounting Tutoring"
+    ],
+    "source": "freelancer",
+    "id": "40888071",
+    "avgBid": 2619.5,
+    "avgBidUsd": 27.98,
+    "escrow": false,
+    "upgrades": {
+     "pfOnly": false,
+     "qualified": false,
+     "nda": false,
+     "sealed": false,
+     "nonpublic": false,
+     "featured": false,
+     "recruiter": false,
+     "hireme": false
+    },
+    "currency": {
+     "code": "INR",
+     "sign": "₹",
+     "usdRate": 0.010681,
+     "min": 1500,
+     "max": 12500
+    },
+    "client": {
+     "paymentVerified": true,
+     "depositMade": false,
+     "identityVerified": false,
+     "registeredAt": 1499083200,
+     "reviews": 0,
+     "rating": 0,
+     "completed": 0,
+     "country": "India"
+    },
+    "key": "freelancer:40888071"
+   },
+   "queuedAt": 1798527960
+  }
+ ]
 }
