@@ -1,5 +1,64 @@
 {
  "note": "Freelancer jobs waiting for the agy first-pass score. Job data only.",
  "agyAliveAt": 1798526881,
- "jobs": []
+ "jobs": [
+  {
+   "job": {
+    "url": "https://www.freelancer.com/projects/data-management/One-Time-Tally-Data-Entry",
+    "title": "One-Time Tally Data Entry",
+    "description": "I need a one-time data entry task completed in Tally using source data provided in Excel or CSV files. The work includes entering sales and purchase bills, bank and cash transactions, and opening balances with stock details.\n\nPlease create or update customer, supplier, and item names accurately in Tally. The final records should match the supplied Excel/CSV data and be ready for use in the relevant company file.",
+    "budgetType": "fixed",
+    "budgetMinUsd": 6.41,
+    "budgetMaxUsd": 16.03,
+    "bidCount": 3,
+    "location": null,
+    "employmentType": null,
+    "postedAt": 1798527437,
+    "tags": [
+     "Data Processing",
+     "Data Entry",
+     "Accounting",
+     "Excel",
+     "Financial Analysis",
+     "Data Analysis",
+     "Database Management",
+     "Data Management"
+    ],
+    "source": "freelancer",
+    "id": "40888066",
+    "avgBid": 990,
+    "avgBidUsd": 10.58,
+    "escrow": false,
+    "upgrades": {
+     "pfOnly": false,
+     "qualified": false,
+     "nda": false,
+     "sealed": false,
+     "nonpublic": false,
+     "featured": false,
+     "recruiter": false,
+     "hireme": false
+    },
+    "currency": {
+     "code": "INR",
+     "sign": "₹",
+     "usdRate": 0.010688,
+     "min": 600,
+     "max": 1500
+    },
+    "client": {
+     "paymentVerified": true,
+     "depositMade": false,
+     "identityVerified": false,
+     "registeredAt": 1499083200,
+     "reviews": 0,
+     "rating": 0,
+     "completed": 0,
+     "country": "India"
+    },
+    "key": "freelancer:40888066"
+   },
+   "queuedAt": 1798527477
+  }
+ ]
 }
