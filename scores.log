@@ -1,5 +1,3 @@
-2026-12-03T10:40Z score 6 3h freelancer:37523602 | Website Content Writer  | https://www.freelancer.com/projects/content-writing/Website-Content-Writer-37523602
-2026-12-03T10:40Z score 1 - freelancer:40848411 | California Form 100 Filing & Abatement | https://www.freelancer.com/projects/tax-preparation/California-Form-Filing-Abatement
 2026-12-03T10:40Z run poll fresh=21 kept=3 night=0 held=0 boards=0 scored=3 unscored=0 alerts=0 sent=0 dropped: block keyword=7, no stack keyword=4, too many bids=3, hourly below floor=2, client=1, location=1 by source: freelancer[block keyword=7, no stack keyword=4, too many bids=3, hourly below floor=2, client=1] remoteok[location=1]
 2026-12-03T10:40Z drop freelancer:40848434 block keyword: commission | Commission-Based SMB Deal Closer
 2026-12-03T10:40Z drop freelancer:40848380 block keyword: data annotation | Scanned Data Entry & Cleanup
@@ -19998,3 +19996,5 @@
 2026-12-29T01:40Z drop freelancer:40887706 client: no deposit, new account | IT Language Expert for Private Project
 2026-12-29T01:40Z drop freelancer:40887711 block keyword: video editing | Create an Upbeat Event Recap
 2026-12-29T01:44Z run scored scores=0 known=0 unknown=0 candidates=0
+2026-12-29T01:46Z run collect agy=alive queued=0 fallback=0/0 waiting=0 fresh=1 kept=0 night=0 held=0 boards=0 scored=0 unscored=0 alerts=0 sent=0 dropped: too many bids=1 by source: freelancer[too many bids=1]
+2026-12-29T01:46Z drop freelancer:40887715 too many bids | Fix Yahoo Finance Python Scraper
