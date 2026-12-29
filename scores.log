@@ -1,16 +1,3 @@
-2026-12-04T00:20Z score 1 - himalayas:https://himalayas.app/companies/entrepreneur-cooperative/jobs/accounts-payable-accountant-junior-level | Entrepreneur Cooperative: Accounts Payable Accountant – Junior Level | https://himalayas.app/companies/entrepreneur-cooperative/jobs/accounts-payable-accountant-junior-level?utm_source=api
-2026-12-04T00:20Z score 1 - himalayas:https://himalayas.app/companies/centurylink/jobs/senior-director-security-ai-transformation-remote-us | CenturyLink: Senior Director, Security & AI Transformation (Remote, US) | https://himalayas.app/companies/centurylink/jobs/senior-director-security-ai-transformation-remote-us?utm_source=api
-2026-12-04T00:20Z score 1 - remoteok:1138477 | Wordbank: Freelance AV QC Technician | https://remoteOK.com/remote-jobs/remote-freelance-av-qc-technician-wordbank-1138477
-2026-12-04T00:20Z score 1 - remoteok:1138470 | ClickHouse: Engagement Manager - APJ | https://remoteOK.com/remote-jobs/remote-engagement-manager-apj-clickhouse-1138470
-2026-12-04T00:20Z run poll fresh=27 kept=2 night=0 held=0 boards=4 scored=4 unscored=0 alerts=0 sent=0 dropped: full-time only=7, no stack keyword=6, block keyword=5, location=5, hourly below floor=1, risk=1 by source: freelancer[block keyword=3, no stack keyword=2, hourly below floor=1] remoteok[no stack keyword=1] himalayas[full-time only=7, location=5, no stack keyword=3, block keyword=2, risk=1]
-2026-12-04T00:20Z drop freelancer:40847873 hourly below floor | Build SaaS Project Management Platform - 02/12/2026 23:04 EST
-2026-12-04T00:20Z drop freelancer:40849369 block keyword: sales | sales for new site
-2026-12-04T00:20Z drop freelancer:40849362 block keyword: lead generation | Virtual PA for Property Listings
-2026-12-04T00:20Z drop freelancer:40849373 block keyword: video editing | Disney-Style Holiday Greeting Video
-2026-12-04T00:20Z drop freelancer:40849372 no stack keyword | Full-Time Remote Account Support
-2026-12-04T00:20Z drop freelancer:40849361 no stack keyword | Commercial Site Grading Plans
-2026-12-04T00:40Z run poll fresh=6 kept=0 night=0 held=0 boards=0 scored=0 unscored=0 alerts=0 sent=0 dropped: block keyword=3, client=1, risk=1, no stack keyword=1 by source: freelancer[block keyword=2, client=1, risk=1, no stack keyword=1] remoteok[block keyword=1]
-2026-12-04T00:40Z drop freelancer:40849363 block keyword: sales | Strategic Partner for AI Team
 2026-12-04T00:40Z drop freelancer:40849375 client: no deposit, new account | Excel Purchase Tracker Development
 2026-12-04T00:40Z drop freelancer:40849384 risk: Đòi đóng phí hoặc mua bộ kit | Gaza Medical Student Outreach Support
 2026-12-04T00:40Z drop freelancer:40849374 no stack keyword | Repaint Solid-Wood Kitchen Cabinetry
@@ -19998,3 +19985,16 @@
 2026-12-29T16:40Z drop freelancer:40888682 not in Freelancer stack | Photo Retouching aur Background Removal
 2026-12-29T16:46Z run scored scores=0 known=0 unknown=0 candidates=0
 2026-12-29T16:56Z run scored scores=0 known=0 unknown=0 candidates=0
+2026-12-29T17:00Z run poll quiet agy=alive queued=0 fallback=0/0 waiting=0 fresh=16 kept=0 night=0 held=0 boards=0 scored=0 unscored=0 alerts=0 sent=0 dropped: not in Freelancer stack=6, block keyword=5, location=3, too many bids=2 by source: freelancer[not in Freelancer stack=6, block keyword=4, too many bids=2] jobicy[location=3, block keyword=1]
+2026-12-29T17:00Z drop freelancer:40888710 too many bids | Python CSV and Excel Merger
+2026-12-29T17:00Z drop freelancer:40888690 not in Freelancer stack | Miami iPhone Buying Agent/ Errannd runner/ Assistance Needed
+2026-12-29T17:00Z drop freelancer:40888707 block keyword: video editing | AI Health Education Video Creation
+2026-12-29T17:00Z drop freelancer:40888698 block keyword: video editing | Creative Social Media Content for Learning Hooman
+2026-12-29T17:00Z drop freelancer:40888694 not in Freelancer stack | Hand-Drawn Mukbang Animation Partner (10 units to start with)
+2026-12-29T17:00Z drop freelancer:40888704 too many bids | Build My Sepo Multi-Vendor Platform
+2026-12-29T17:00Z drop freelancer:40888695 block keyword: sales | Design Two Telehealth Sales Pages
+2026-12-29T17:00Z drop freelancer:40888716 not in Freelancer stack | Resize Flyer for Full-Bleed Print
+2026-12-29T17:00Z drop freelancer:40888713 not in Freelancer stack | Publish Two Books on Kindle KDP
+2026-12-29T17:00Z drop freelancer:40888708 not in Freelancer stack | South African Fresh Produce Export Partner
+2026-12-29T17:00Z drop freelancer:40888705 block keyword: virtual assistant | Virtual Assistant for Tech Operations
+2026-12-29T17:00Z drop freelancer:40888709 not in Freelancer stack | Weekly Deep Office Cleaning
