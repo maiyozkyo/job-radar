@@ -81,7 +81,7 @@ export function filterJob(job, config, now = Date.now() / 1000) {
     // Tiny fixed-price INR projects (budget in rupees, below the config threshold) are not worth a bid; hourly ones go by minHourlyUsd.
     if (config.minBudgetInr != null && job.budgetType !== 'hourly' && job.currency?.code === 'INR' && job.currency.max != null && job.currency.max < config.minBudgetInr) return drop('INR budget below floor');
     if (job.budgetType === 'hourly' && job.budgetMaxUsd < config.minHourlyUsd) return drop('hourly below floor');
-    if (job.budgetType !== 'hourly' && job.budgetMaxUsd < config.minFixedUsd) return drop('budget below floor');
+    if (job.budgetType !== 'hourly' && job.budgetMaxUsd < (config.minBudgetUsd ?? config.minFixedUsd)) return drop('budget below floor');
     if (job.bidCount != null && job.bidCount >= config.maxBidCount) return drop('too many bids');
     const junk = job.client ? (clientDrop(job.client, now) ?? clientQualityDrop(job.client)) : null;
     if (junk) return drop(`client: ${junk}`);

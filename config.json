@@ -572,6 +572,7 @@
     "contact list",
     "email list"
   ],
+  "minBudgetUsd": 5,
   "minFixedUsd": 30,
   "minHourlyUsd": 15,
   "maxBidCount": 15,

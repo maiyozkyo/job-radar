@@ -15,10 +15,10 @@ const board = (source, over) => makeJob({
 });
 const keep = (job) => filterJob(job, config).keep;
 
-test('Freelancer fixed budget floor is $30 (client maximum, converted at the API rate)', () => {
-  assert.equal(keep(fl({ budgetMaxUsd: 29.99 })), false);
-  assert.equal(keep(fl({ budgetMaxUsd: 30 })), true);
-  assert.equal(filterJob(fl({ budgetMaxUsd: 22, currency: { code: 'INR', sign: '₹', usdRate: 0.0112, min: 600, max: 2000 } }), config).reason, 'budget below floor', 'INR 2000 is about $22');
+test('Freelancer fixed budget floor is $5 (minBudgetUsd; client maximum, converted at the API rate)', () => {
+  assert.equal(keep(fl({ budgetMaxUsd: 4.99 })), false);
+  assert.equal(keep(fl({ budgetMaxUsd: 7.5 })), true);
+  assert.equal(filterJob(fl({ budgetMaxUsd: 29.99 }), { ...config, minBudgetUsd: undefined }).reason, 'budget below floor', 'without minBudgetUsd the bid floor applies');
 });
 
 test('hourly floor is $15/h', () => {
@@ -250,7 +250,7 @@ test('the INR floor is for fixed-price projects only; hourly INR goes by the hou
   assert.equal(low.reason, 'hourly below floor', 'dropped by the hourly rule, not the INR rule');
   assert.equal(filterJob(h(100, 1.2), config).reason, 'hourly below floor');
   assert.equal(filterJob(inr(1499, { budgetMaxUsd: 18 }), config).reason, 'INR budget below floor');
-  assert.equal(filterJob(inr(1500, { budgetMaxUsd: 18 }), config).reason, 'budget below floor', 'fixed INR 1500 passes the INR floor, not the USD floor');
+  assert.equal(filterJob(inr(1500, { budgetMaxUsd: 4 }), config).reason, 'budget below floor', 'fixed INR 1500 passes the INR floor, not the USD floor');
   assert.equal(filterJob(inr(3000, { budgetMaxUsd: 36 }), config).keep, true, 'fixed INR 3000 kept');
   assert.equal(filterJob(fl({ currency: null, budgetMaxUsd: 30 }), config).keep, true, 'USD unaffected');
 });

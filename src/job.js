@@ -38,7 +38,8 @@ import { readFileSync } from 'node:fs';
  * @property {string[]} [freelancerTitleBlockKeywords] matched in the title, Freelancer jobs only
  * @property {string[]} [freelancerTitleBlockExceptions] title words (e.g. shopify) that cancel a freelancerTitleBlockKeywords match
  * @property {string[]} [freelancerStackKeywords] Freelancer gate, matched in title and tags only; replaces stackKeywords there
- * @property {number} minFixedUsd
+ * @property {number} minFixedUsd   lowest fixed-price bid
+ * @property {number} [minBudgetUsd]   Freelancer fixed-price projects with a client maximum below this are dropped (default minFixedUsd)
  * @property {number} minHourlyUsd
  * @property {number} maxBidCount
  * @property {number} [maxAgeDaysFreelancer]
