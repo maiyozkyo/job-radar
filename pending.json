@@ -1,5 +1,59 @@
 {
  "note": "Freelancer jobs waiting for the agy first-pass score. Job data only.",
  "agyAliveAt": 1798584001,
- "jobs": []
+ "jobs": [
+  {
+   "job": {
+    "url": "https://www.freelancer.com/projects/transcription/Native-German-listener-pronunciation",
+    "title": "Native German listener — pronunciation check for short Bible films (trial $10, full set $30 total)",
+    "description": "Voices of Hope produces short Bible-based films of hope in many languages. We need a native German speaker to check the German narration of a set of short films.\n\nThe work: listen to the German audio and compare it, word by word, against the printed script we provide. Report every place where what is spoken differs from what is printed — a changed word, a dropped word, a wrong word order — with the timestamp of each difference. The script text itself is fixed and is not edited; we only need accurate reports of mismatches.\n\nPay: a paid trial first — about one minute of audio — for $10. If the trial goes well, the full set (nine short films) pays $20 more, $30 in total, paid in milestones inside Freelancer.\n\nRequirements — please read before bidding:\n1. German is your native language: you grew up speaking it. In your bid, tell us in your own words where you grew up and how German is part of your daily life.\n2. You have completed work on Freelancer with reviews we can read.\n3. The listening must be done with your own ears only. No AI tools, no transcription software, no speech-to-text — the whole point is an independent human native check, and trial results are verified independently.\n4. You report only what you hear; you do not need to fix or record anything.\n\nIf that fits you, we would be glad to hear from you.",
+    "budgetType": "fixed",
+    "budgetMinUsd": 10,
+    "budgetMaxUsd": 30,
+    "bidCount": 1,
+    "location": null,
+    "employmentType": null,
+    "postedAt": 1798584067,
+    "tags": [
+     "Translation",
+     "Audio Services",
+     "Proofreading",
+     "Transcription",
+     "Voice Talent",
+     "Audio Editing",
+     "Language Tutoring",
+     "Voice Acting",
+     "Natural Language Processing"
+    ],
+    "source": "freelancer",
+    "id": "40889047",
+    "avgBid": 10,
+    "avgBidUsd": 10,
+    "escrow": false,
+    "upgrades": {
+     "pfOnly": false,
+     "qualified": false,
+     "nda": false,
+     "sealed": false,
+     "nonpublic": false,
+     "featured": false,
+     "recruiter": false,
+     "hireme": false
+    },
+    "currency": null,
+    "client": {
+     "paymentVerified": true,
+     "depositMade": true,
+     "identityVerified": false,
+     "registeredAt": 1797508800,
+     "reviews": 10,
+     "rating": 5,
+     "completed": 10,
+     "country": "United States"
+    },
+    "key": "freelancer:40889047"
+   },
+   "queuedAt": 1798584121
+  }
+ ]
 }
