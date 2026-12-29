@@ -1,13 +1,3 @@
-2026-12-04T02:20Z score 1 - himalayas:https://himalayas.app/companies/kyra/jobs/campaign-manager-sports-entertainment-us-est | Kyra: Campaign Manager, Sports & Entertainment (US EST) | https://himalayas.app/companies/kyra/jobs/campaign-manager-sports-entertainment-us-est?utm_source=api
-2026-12-04T02:20Z score 1 - himalayas:https://himalayas.app/companies/propelus/jobs/data-partnerships-manager-remote-us-3397373603 | Propelus: Data Partnerships Manager (Remote - US) | https://himalayas.app/companies/propelus/jobs/data-partnerships-manager-remote-us-3397373603?utm_source=api
-2026-12-04T02:20Z run poll agy=alive queued=0 fallback=0/0 waiting=1 fresh=22 kept=2 night=0 held=0 boards=2 scored=2 unscored=0 alerts=0 sent=0 dropped: location=10, block keyword=5, risk=2, no stack keyword=2, full-time only=1 by source: remoteok[location=1] himalayas[location=9, block keyword=4, risk=2, no stack keyword=2, full-time only=1] vlance[block keyword=1]
-2026-12-04T02:22Z agyscore 2 15h freelancer:40849476 wait=3m | SEO, Google Search & GEO Content Writing Expert | https://www.freelancer.com/projects/content-writing/SEO-Google-Search-GEO-Content
-2026-12-04T02:22Z run scored scores=1 known=1 unknown=0 candidates=0
-2026-12-04T02:32Z run scored scores=0 known=0 unknown=0 candidates=0
-2026-12-04T02:40Z run poll agy=alive queued=0 fallback=0/0 waiting=0 fresh=8 kept=0 night=0 held=0 boards=0 scored=0 unscored=0 alerts=0 sent=0 dropped: hourly below floor=2, block keyword=2, no stack keyword=1, too many bids=1, client=1, location=1 by source: freelancer[hourly below floor=2, block keyword=2, no stack keyword=1, too many bids=1, client=1] remoteok[location=1]
-2026-12-04T02:40Z drop freelancer:40849489 hourly below floor | Quick Offline Webpage Saving Task
-2026-12-04T02:40Z drop freelancer:40849492 no stack keyword | Part-Time Video Call Interviewer ($2-$5 Per Interview, Remote)
-2026-12-04T02:40Z drop freelancer:40849485 too many bids | Freelance Web Designer for UK Businesses
 2026-12-04T02:40Z drop freelancer:40849483 hourly below floor | admin freelance balas chat
 2026-12-04T02:40Z drop freelancer:40849494 client: payment not verified | Konfigurasi Jaringan & IP Kantor
 2026-12-04T02:40Z drop freelancer:40849486 block keyword: roblox | Roblox Developer Needed – Industrial Simulator Gameplay & UI
@@ -19998,3 +19988,13 @@
 2026-12-29T18:20Z drop freelancer:40888803 block keyword: video editing | Cinematic Reel and Video Creation
 2026-12-29T18:24Z run scored scores=0 known=0 unknown=0 candidates=0
 2026-12-29T18:36Z run scored scores=0 known=0 unknown=0 candidates=0
+2026-12-29T18:40Z run poll quiet agy=alive queued=0 fallback=0/0 waiting=0 fresh=15 kept=0 night=0 held=0 boards=0 scored=0 unscored=0 alerts=0 sent=0 dropped: block keyword=7, too old=5, not in Freelancer stack=2, too many bids=1 by source: freelancer[block keyword=6, not in Freelancer stack=2, too many bids=1] wwr[too old=5, block keyword=1]
+2026-12-29T18:40Z drop freelancer:40888818 block keyword: nsfw | Looking for an expert to build an NSFW AI video workflow (short dramas)
+2026-12-29T18:40Z drop freelancer:40888830 block keyword: essay | Fact-Check and Polish Academic Essay
+2026-12-29T18:40Z drop freelancer:40888823 block keyword: autocad | Process Piping Spool Drawing Detailer
+2026-12-29T18:40Z drop freelancer:40888819 block keyword: data annotation | Enter Contact Details in Google Sheets
+2026-12-29T18:40Z drop freelancer:40888820 block keyword: logo design | Professional Brand Logo Design
+2026-12-29T18:40Z drop freelancer:40888828 too many bids | Stats for a paper about patient care, so a journal will see value in it
+2026-12-29T18:40Z drop freelancer:40888826 not in Freelancer stack | Dental Clinic Information Website
+2026-12-29T18:40Z drop freelancer:40888815 not in Freelancer stack | China Coffee Buyer Connection Specialist
+2026-12-29T18:40Z drop freelancer:40888814 block keyword: video editing | Cinematic Reel Video Edit
