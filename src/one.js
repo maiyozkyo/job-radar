@@ -3,10 +3,13 @@
 // Input: a Freelancer project URL or id, or `paste:<key>` for a message the
 // user sent the bot (text read from the Worker). A pasted job post (any
 // platform) is scored; any other message gets a plain chat reply from Claude.
+// The owner can set the bid: `<link> price=100 note=<sentence>` puts that USD
+// amount on the ✅ button and adds the sentence at the end of the proposal.
 // Usage: node src/one.js <input>   (Actions: mode=job, job=<input>)
 import { pathToFileURL } from 'node:url';
 import { loadConfig } from './job.js';
 import { parseFreelancer } from './sources/freelancer.js';
+import { netUsd, splitMilestones } from './fees.js';
 import { getJson } from './sources/http.js';
 import { scoreJobs } from './claude.js';
 import { scoringOpts } from './gemini.js';
@@ -28,6 +31,25 @@ export function projectApiUrl(input) {
   return m ? `${API}?seo_urls[]=${encodeURIComponent(m[1])}&${DETAILS}` : null;
 }
 
+/** Splits `<link> price=100 note=text to the end` into its parts. */
+export function parseOverrides(input) {
+  const m = String(input ?? '').trim().match(/^(\S+)(?:\s+price=(\d+(?:\.\d+)?))?(?:\s+note=(.+))?$/s);
+  return m ? { target: m[1], price: m[2] ? Number(m[2]) : null, note: m[3]?.trim() || null } : { target: input, price: null, note: null };
+}
+
+/** The owner's price (USD, fixed-price Freelancer jobs only) and closing sentence on a scored job. */
+export function applyOverrides(job, scored, { price, note }) {
+  if (price == null && !note) return scored;
+  if (!scored?.proposalEn) throw new Error('no proposal to change');
+  const out = note ? { ...scored, proposalEn: `${scored.proposalEn.trimEnd()}\n\n${note}` } : { ...scored };
+  if (price == null) return out;
+  if (job.source !== 'freelancer' || job.budgetType !== 'fixed' || !scored.bid) throw new Error('price= needs a fixed-price Freelancer job with a bid');
+  if (price < (job.budgetMinUsd ?? 0)) throw new Error('price is under the budget minimum');
+  const net = netUsd({ ...job, budgetMinUsd: price, budgetMaxUsd: price });
+  const bid = { ...scored.bid, amountUsd: price, netUsd: net, capped: false, discounted: false, underpaid: false };
+  return { ...out, bid, milestones: splitMilestones(bid, (scored.milestones ?? []).map((m) => m.name)) };
+}
+
 const PASTE = /^paste:([0-9a-f-]{36})$/;
 
 /** The job to score, or `{ reply }` when a pasted message is chat, not a job. */
@@ -46,7 +68,8 @@ async function loadJob(input, env, fetchFn, chat) {
 }
 
 export async function alertOne(input, { config, env = {}, scoreJobs: score, sendMessage: send, fetchFn = fetch, chat = chatOrJob }) {
-  const job = await loadJob(input, env, fetchFn, chat);
+  const own = parseOverrides(input);
+  const job = await loadJob(own.target, env, fetchFn, chat);
   if (job.reply) {
     await send(job.reply);
     return { chat: true };
@@ -55,6 +78,7 @@ export async function alertOne(input, { config, env = {}, scoreJobs: score, send
   let [scored] = await score([job], { draftMin: 1, ...opts, discount: config.firstJobDiscount ?? 1, floorUsd: config.minFixedUsd ?? 0, lowballHourlyUsd: config.lowballHourlyUsd ?? 0, lowballFactorOfAvg: config.lowballFactorOfAvg ?? 0.9, redraftMin: config.opusRedraftScore ?? null, ...scoringOpts(config) });
   // A pasted job has no known budget: price it from Claude's hours at the full rate.
   if (scored && !scored.bid && job.source === 'paste') scored = { ...scored, bid: bidFromHours(scored.hours, opts) };
+  scored = applyOverrides(job, scored, own);
   await send(formatAlertHtml(job, scored, scored ? null : 'Claude bỏ sót, chưa chấm điểm'));
   return { job, scored };
 }

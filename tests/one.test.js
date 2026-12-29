@@ -1,7 +1,7 @@
 import { test } from 'node:test';
 import assert from 'node:assert/strict';
 import { fileURLToPath } from 'node:url';
-import { alertOne, projectApiUrl } from '../src/one.js';
+import { alertOne, parseOverrides, projectApiUrl } from '../src/one.js';
 import { chatOrJob, chatPrompt } from '../src/chat.js';
 
 process.env.PROFILE_FILE = fileURLToPath(new URL('../profile.example.md', import.meta.url));
@@ -87,4 +87,26 @@ test('chatPrompt keeps the message as typed, $ patterns included', () => {
   const p = chatPrompt('giá $& và $1 nhé');
   assert.match(p, /<message>\r?\ngiá \$& và \$1 nhé\r?\n<\/message>/);
   assert.doesNotMatch(p, /\{\{(PROFILE|MESSAGE)\}\}/);
+});
+
+test("the owner's price and closing sentence go on the button and in the proposal", async () => {
+  const sent = [];
+  const bid = { amountUsd: 150, netUsd: 135, unit: '', hours: 4, days: 2, wantUsd: 150, capped: true, discounted: true, underpaid: true };
+  const run = (input, extra = {}) => alertOne(input, {
+    config: {},
+    fetchFn: async () => ({ ok: true, json: async () => reply }),
+    scoreJobs: async (jobs) => [{ key: jobs[0].key, score: 7, reasonVi: 'ok', proposalEn: 'Hi', hours: 4, bid, milestones: [{ name: 'All', amountUsd: 150 }], ...extra }],
+    sendMessage: async (m) => { sent.push(m); },
+  });
+  await run('7 price=120 note=Covers up to 50 products.');
+  assert.equal(sent[0].buttons[0][0].callback_data, 'b:7:120:2:100');
+  assert.match(sent[0].text, /<pre>Hi\n\nCovers up to 50 products\.<\/pre>/);
+  assert.match(sent[0].text, /Gợi ý bid: \$120 .*nhận \$108/);
+  assert.match(sent[0].text, /1\. All — \$120/);
+  await run('7');
+  assert.equal(sent[1].buttons[0][0].callback_data, 'b:7:150:2:100');
+  await assert.rejects(run('7 price=50'), /under the budget minimum/);
+  await assert.rejects(run('7 price=120', { bid: null }), /fixed-price/);
+  assert.equal(sent.length, 2, 'a refused price sends nothing');
+  assert.deepEqual(parseOverrides('paste:abc'), { target: 'paste:abc', price: null, note: null });
 });
