@@ -1,56 +1,5 @@
 {
  "note": "Freelancer jobs waiting for the agy first-pass score. Job data only.",
- "agyAliveAt": 1798581721,
- "jobs": [
-  {
-   "job": {
-    "url": "https://www.freelancer.com/projects/api-integration/Java-Website-Text-Capture-Tool",
-    "title": "Java Website Text Capture Tool",
-    "description": "I need a Java program to log into a website using my username and password and capture text from the site's pages. The collected text should be saved to a text file.\n\nRequirements:\n- Use only username and password for login\n- Capture text from every page available after login\n- Save captured text to a text file\n\nIdeal Skills and Experience:\n- Proficient in Java programming\n- Experience with web automation and login handling\n- Familiarity with file I/O in Java\n- Ability to navigate and extract data from websites after authentication",
-    "budgetType": "fixed",
-    "budgetMinUsd": 250,
-    "budgetMaxUsd": 750,
-    "bidCount": 2,
-    "location": null,
-    "employmentType": null,
-    "postedAt": 1798581780,
-    "tags": [
-     "Java",
-     "JavaScript",
-     "Web Scraping",
-     "Software Architecture",
-     "Data Extraction",
-     "API Integration"
-    ],
-    "source": "freelancer",
-    "id": "40889010",
-    "avgBid": 625,
-    "avgBidUsd": 625,
-    "escrow": false,
-    "upgrades": {
-     "pfOnly": false,
-     "qualified": false,
-     "nda": false,
-     "sealed": false,
-     "nonpublic": false,
-     "featured": false,
-     "recruiter": true,
-     "hireme": false
-    },
-    "currency": null,
-    "client": {
-     "paymentVerified": true,
-     "depositMade": true,
-     "identityVerified": false,
-     "registeredAt": 1798545600,
-     "reviews": 0,
-     "rating": 0,
-     "completed": 0,
-     "country": "United States"
-    },
-    "key": "freelancer:40889010"
-   },
-   "queuedAt": 1798582022
-  }
- ]
+ "agyAliveAt": 1798582081,
+ "jobs": []
 }
