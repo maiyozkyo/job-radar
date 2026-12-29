@@ -1,11 +1,3 @@
-2026-12-04T05:48Z run scored scores=0 known=0 unknown=0 candidates=0
-2026-12-04T05:49Z run collect agy=alive queued=1 fallback=0/0 waiting=1 fresh=5 kept=1 night=0 held=0 boards=0 scored=0 unscored=0 alerts=0 sent=0 dropped: too many bids=2, no stack keyword=1, client=1 by source: freelancer[too many bids=2, no stack keyword=1, client=1]
-2026-12-04T05:49Z drop freelancer:40849737 too many bids | White-Label Full Stack Developers
-2026-12-04T05:49Z drop freelancer:40849742 too many bids | AI-Driven Retail Store Automation
-2026-12-04T05:49Z drop freelancer:40849732 no stack keyword | Luxury Reiki Chakra Workbook Design
-2026-12-04T05:49Z drop freelancer:40849745 client: payment not verified | LLM Character Fidelity Optimization Engineer
-2026-12-04T05:50Z agyscore 3 4h freelancer:40849740 wait=1m | Migrate data from Tally 4.7 to Zoho books | https://www.freelancer.com/projects/zoho/Migrate-data-from-Tally-Zoho
-2026-12-04T05:50Z run scored scores=1 known=1 unknown=0 candidates=0
 2026-12-04T06:00Z run scored scores=0 known=0 unknown=0 candidates=0
 2026-12-04T06:00Z run poll agy=alive queued=2 fallback=0/0 waiting=2 fresh=14 kept=2 night=0 held=0 boards=0 scored=0 unscored=0 alerts=0 sent=0 dropped: block keyword=5, no stack keyword=3, too many bids=1, client=1, hourly below floor=1, location=1 by source: freelancer[block keyword=5, no stack keyword=3, too many bids=1, client=1, hourly below floor=1] remoteok[location=1]
 2026-12-04T06:00Z drop freelancer:40849759 block keyword: video editing | Romantic Cinematic Wedding Reel
@@ -19998,3 +19990,11 @@
 2026-12-29T22:20Z drop freelancer:40889029 not in Freelancer stack | Iowa Contractor Dispute Amendment Review
 2026-12-29T22:30Z run scored scores=0 known=0 unknown=0 candidates=0
 2026-12-29T22:40Z run scored scores=0 known=0 unknown=0 candidates=0
+2026-12-29T22:40Z run poll quiet agy=alive queued=0 fallback=0/0 waiting=0 fresh=7 kept=0 night=0 held=0 boards=0 scored=0 unscored=0 alerts=0 sent=0 dropped: not in Freelancer stack=5, too many bids=1, block keyword=1 by source: freelancer[not in Freelancer stack=5, too many bids=1, block keyword=1]
+2026-12-29T22:40Z drop freelancer:40889042 too many bids | Move small school uniform shop from BigCommerce to Shopify + simple website page
+2026-12-29T22:40Z drop freelancer:40889046 not in Freelancer stack | Illustrate 26 Noir Card Artworks
+2026-12-29T22:40Z drop freelancer:40889037 not in Freelancer stack | Site vitrine professionnel sur mesure
+2026-12-29T22:40Z drop freelancer:40889033 not in Freelancer stack | Tactical Apparel & Gear Product Designer
+2026-12-29T22:40Z drop freelancer:40889045 not in Freelancer stack | Disney Character Pin Design
+2026-12-29T22:40Z drop freelancer:40889036 not in Freelancer stack | Structural Confirmation for Garage Permit
+2026-12-29T22:40Z drop freelancer:40889035 block keyword: video editing | Facebook & Instagram Growth Campaign
