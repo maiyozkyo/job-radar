@@ -1,5 +1,60 @@
 {
  "note": "Freelancer jobs waiting for the agy first-pass score. Job data only.",
  "agyAliveAt": 1798570561,
- "jobs": []
+ "jobs": [
+  {
+   "job": {
+    "url": "https://www.freelancer.com/projects/virtualization/Urgent-VirtualBox-Linux-Independent",
+    "title": "Urgent VirtualBox / Linux Independent QA Observer — $25 Fixed Price",
+    "description": "We need an experienced systems administrator or virtualization QA specialist available today for a one-hour live session observing an isolated Ubuntu VM running in Oracle VirtualBox on Windows.\n\n• View-only screen sharing and live voice communication in clear spoken English.\n• Independently observe the agreed safety checks, including VM isolation, process containment and shutdown evidence.\n• Provide a brief timestamped written record of what you observed, including any failures or uncertainties.\n• No remote control, credentials, source code, installations or system changes.\n\nPlease state your relevant VirtualBox and Linux experience, earliest availability today, and whether you accept $25 for the first hour. We will select the first candidate who meets the qualifications. Potential repeat sessions.\n\nBudget: $25 fixed price for one hour. Any additional session or platform fee needs separate approval.",
+    "budgetType": "fixed",
+    "budgetMinUsd": 10,
+    "budgetMaxUsd": 25,
+    "bidCount": 14,
+    "location": null,
+    "employmentType": null,
+    "postedAt": 1798570582,
+    "tags": [
+     "System Admin",
+     "Linux",
+     "Cloud Computing",
+     "Troubleshooting",
+     "Technical Support",
+     "Ubuntu",
+     "VMware",
+     "Virtualization",
+     "Documentation",
+     "Security Auditing"
+    ],
+    "source": "freelancer",
+    "id": "40888838",
+    "avgBid": 28.785714285714285,
+    "avgBidUsd": 28.79,
+    "escrow": false,
+    "upgrades": {
+     "pfOnly": false,
+     "qualified": false,
+     "nda": false,
+     "sealed": false,
+     "nonpublic": false,
+     "featured": false,
+     "recruiter": false,
+     "hireme": false
+    },
+    "currency": null,
+    "client": {
+     "paymentVerified": true,
+     "depositMade": true,
+     "identityVerified": false,
+     "registeredAt": 1407153600,
+     "reviews": 21,
+     "rating": 4.781818181818181,
+     "completed": 23,
+     "country": "United States"
+    },
+    "key": "freelancer:40888838"
+   },
+   "queuedAt": 1798570802
+  }
+ ]
 }
