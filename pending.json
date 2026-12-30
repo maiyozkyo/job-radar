@@ -1,57 +1,5 @@
 {
  "note": "Freelancer jobs waiting for the agy first-pass score. Job data only.",
- "agyAliveAt": 1798589762,
- "jobs": [
-  {
-   "job": {
-    "url": "https://www.freelancer.com/projects/manufacturing/Lavender-Herbal-Rolling-Paper-Prototype",
-    "title": "Lavender Herbal Rolling Paper Prototype",
-    "description": "I need a prototype rolling paper developed with tiny, visible lavender pieces incorporated into the paper. The goal is to create a premium product that releases a pleasant lavender scent into the air while smoking and supports a calming experience.\n\nThe prototype should be practical for rolling and burning, with the lavender distributed in a way that is visually appealing without compromising the paper’s usability. Please advise on suitable paper materials, lavender preparation, production methods, and any testing needed to achieve a consistent, safe, aromatic result.",
-    "budgetType": "fixed",
-    "budgetMinUsd": 250,
-    "budgetMaxUsd": 750,
-    "bidCount": 6,
-    "location": null,
-    "employmentType": null,
-    "postedAt": 1798589689,
-    "tags": [
-     "Testing / QA",
-     "Manufacturing",
-     "Materials Engineering",
-     "Product Design",
-     "Research and Development",
-     "Prototyping",
-     "Quality Engineering"
-    ],
-    "source": "freelancer",
-    "id": "40889100",
-    "avgBid": 433.3333333333333,
-    "avgBidUsd": 433.33,
-    "escrow": false,
-    "upgrades": {
-     "pfOnly": false,
-     "qualified": false,
-     "nda": true,
-     "sealed": false,
-     "nonpublic": false,
-     "featured": false,
-     "recruiter": true,
-     "hireme": false
-    },
-    "currency": null,
-    "client": {
-     "paymentVerified": true,
-     "depositMade": true,
-     "identityVerified": false,
-     "registeredAt": 1798632000,
-     "reviews": 0,
-     "rating": 0,
-     "completed": 0,
-     "country": "United States"
-    },
-    "key": "freelancer:40889100"
-   },
-   "queuedAt": 1798589769
-  }
- ]
+ "agyAliveAt": 1798589896,
+ "jobs": []
 }
