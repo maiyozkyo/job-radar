@@ -1,14 +1,14 @@
 import { pathToFileURL } from 'node:url';
 import { loadConfig } from './job.js';
 import { fetchAll } from './sources/index.js';
-import { filterJob, isUrgent } from './filter.js';
+import { clientReason, filterJob, isUrgent } from './filter.js';
 import { appendLog, loadState, saveState, takeNew, prune } from './state.js';
 import { isVnBoard, scoreJobs } from './claude.js';
 import { scoringOpts } from './gemini.js';
 import { formatAlertHtml, formatDigest, formatUnscored, sendMessage } from './telegram.js';
 import { fetchFreelancerStatus } from './sources/freelancer.js';
 import { dayGmt7, isQuiet } from './night.js';
-import { clientAdjustedScore, clientDropReport, clientQualityDrop } from './client.js';
+import { clientAdjustedScore, clientDropReport } from './client.js';
 import { agyAlive, agyOpts, applyScores, loadQueue, parsePayload, queueJobs, saveQueue, takeFallback } from './agy.js';
 
 const MAX_DIGEST = 10;
@@ -172,7 +172,7 @@ async function morningBatch(state, deps, log) {
   const open = new Map(checked.jobs.map((j) => [j.key, j]));
   const nightScore = new Map(held.map((h) => [h.job.key, h.score]));
   const heldOpen = held.filter((h) => open.has(h.job.key)).map((h) => open.get(h.job.key))
-    .filter((j) => j.source !== 'freelancer' || !clientQualityDrop(j.client))
+    .filter((j) => j.source !== 'freelancer' || !clientReason(j, now))
     .sort((a, b) => nightScore.get(b.key) - nightScore.get(a.key) || newestFirst(a, b));
   const picks = heldOpen.slice(0, MAX_MORNING);
   const rawOpen = raw.filter((j) => open.has(j.key)).map((j) => open.get(j.key))

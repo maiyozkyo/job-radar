@@ -575,6 +575,7 @@
   "minBudgetUsd": 5,
   "minFixedUsd": 30,
   "minHourlyUsd": 15,
+  "minHourlyVietnameseUsd": 8,
   "maxBidCount": 15,
   "maxAgeDaysFreelancer": 7,
   "maxAgeDaysBoard": 21,

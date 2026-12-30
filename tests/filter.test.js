@@ -463,3 +463,18 @@ test('allowedLocations keeps global/international/southeast asia/utc+7 and does 
     assert.equal(keep(board('remoteok', { location: loc })), false, loc);
   }
 });
+
+test('Freelancer jobs in Vietnamese: new or unverified clients stay, hourly floor 8; bad ratings still drop', () => {
+  const NOW = 1_800_000_000;
+  const risky = { paymentVerified: false, depositMade: false, registeredAt: NOW - 2 * 86400, reviews: 0, rating: null };
+  const vi = (over) => fl({ title: 'English to Vietnamese Contract Translation', postedAt: NOW, ...over });
+  const why = (j) => filterJob(j, config, NOW).reason;
+  assert.equal(filterJob(vi({ client: risky }), config, NOW).keep, true);
+  assert.equal(filterJob(fl({ title: 'Contract translation', tags: ['Vietnamese Translator'], client: risky }), config, NOW).keep, true, 'tag is enough');
+  assert.equal(why(vi({ client: { ...risky, reviews: 3, rating: 3.2 } })), 'client: rated below 4');
+  assert.equal(why(fl({ client: risky })), 'client: no deposit, new account', 'other jobs unchanged');
+  const h = (budgetMaxUsd, over) => ({ budgetType: 'hourly', budgetMinUsd: 2, budgetMaxUsd, ...over });
+  assert.equal(filterJob(vi(h(8)), config, NOW).keep, true);
+  assert.equal(why(vi(h(7.9))), 'hourly below floor');
+  assert.equal(why(fl(h(14))), 'hourly below floor');
+});

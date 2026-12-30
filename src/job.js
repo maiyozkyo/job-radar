@@ -41,6 +41,7 @@ import { readFileSync } from 'node:fs';
  * @property {number} minFixedUsd   lowest fixed-price bid
  * @property {number} [minBudgetUsd]   Freelancer fixed-price projects with a client maximum below this are dropped (default minFixedUsd)
  * @property {number} minHourlyUsd
+ * @property {number} [minHourlyVietnameseUsd]  lower hourly floor for Freelancer jobs in Vietnamese
  * @property {number} maxBidCount
  * @property {number} [maxAgeDaysFreelancer]
  * @property {number} [maxAgeDaysBoard]
