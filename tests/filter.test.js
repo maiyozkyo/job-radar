@@ -478,3 +478,12 @@ test('Freelancer jobs in Vietnamese: new or unverified clients stay, hourly floo
   assert.equal(why(vi(h(7.9))), 'hourly below floor');
   assert.equal(why(fl(h(14))), 'hourly below floor');
 });
+
+test('Freelancer: plain HTML, CSS, JavaScript and Zendesk jobs pass the stack gate; React, Node.js and Laravel alone do not', () => {
+  for (const [title, tag] of [['Fix page layout', 'HTML'], ['Style tweaks', 'CSS'], ['Bug in form', 'JavaScript'], ['Zendesk integration setup', 'Zendesk']]) {
+    assert.equal(filterJob(fl({ title, tags: [tag] }), config).keep, true, title);
+  }
+  for (const tag of ['React.js', 'Node.js', 'Laravel']) {
+    assert.equal(filterJob(fl({ title: 'Backend work', tags: [tag] }), config).reason, 'not in Freelancer stack', tag);
+  }
+});

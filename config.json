@@ -85,7 +85,10 @@
     "cpanel",
     "software testing",
     "website testing",
-    "qa testing"
+    "qa testing",
+    "html",
+    "css",
+    "zendesk"
   ],
   "stackKeywords": [
     "angular",
@@ -531,7 +534,12 @@
     "wordpress",
     "woocommerce",
     "python",
-    "python script"
+    "python script",
+    "html",
+    "html5",
+    "css",
+    "javascript",
+    "zendesk"
   ],
   "freelancerTitleBlockExceptions": [
     "shopify",
