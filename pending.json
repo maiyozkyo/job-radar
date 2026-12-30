@@ -1,5 +1,66 @@
 {
  "note": "Freelancer jobs waiting for the agy first-pass score. Job data only.",
  "agyAliveAt": 1798619162,
- "jobs": []
+ "jobs": [
+  {
+   "job": {
+    "url": "https://www.freelancer.com/projects/react-native/Build-Multi-Tenant-Estate-Management",
+    "title": "Build Multi-Tenant Estate Management SaaS",
+    "description": "# Project Overview\n\nI am looking for an experienced full-stack team or senior developer to build a production-grade multi-tenant **Estate Campus & Facility Management Platform** supporting both Cloud SaaS and Self-Hosted Docker deployment.\n\nThe platform will digitize end-to-end campus operations including facility hierarchy management, complaints and SLA tracking, vendor and contract management with AI analysis, SOP distribution, security guard patrolling and duty tracking, biometric attendance integration, executive dashboards and a field-staff mobile application.\n\n## System Architecture (4 Core Components)\n\n1. Super Admin and Organization Web Portal (Responsive React Web App)\n2. Backend REST API and Database (Scalable Modular Backend with PostgreSQL)\n3. Field Staff and Guard Mobile App (Android and iOS via React Native / Expo)\n4. On-Premise Sync Connector (Optional Phase 2) — Lightweight Docker agent to sync local biometric and attendance hardware with the platform.\n\n## Key Modules & Features\n\n### A. Multi-Tenancy Auth & Access Control\n\n- Root/Super Admin portal to create and manage organizations and organization admins with global roles and templates. Includes impersonation and system settings.\n- Granular Role-Based Access Control (RBAC) across modules and dashboards with sub-action permissions.\n- Physical hierarchy management covering Campus → Building → Block → Floor → Room with an optional 3D view and location-based physical access control.\n- Complete audit logs of user and admin actions.\n- Mobile app login using Phone + SMS OTP auto-read with Biometric login support for Face ID and Fingerprint.\n\n### B. Executive & Operational Dashboards\n\n- Executive/Chairman Exceptions Dashboard with drilldowns and live complaint alerts.\n- Campus Operations Dashboard.\n- Staff on Duty and Manpower Productivity Dashboard.\n- Safety and Risk Dashboard.\n- Cost Leakage and Deductions Dashboard.\n- Complaint and SLA Dashboard with ageing analysis and pending reasons and overdue alerts.\n- Night Patrolling Dashboard and Attendance Dashboard.\n- Live RAG (Red / Amber / Green) status indicators with automated daily and weekly report exports.\n\n### C. Complaint Thread & Inspection Management\n\n- Complaint lifecycle: Raise → Head Queue → Assign → In Progress → Resolved → Closed with SLA tracking.\n- AI-powered complaint analysis using text and image/vision analysis.\n- Internal discussion threads.\n- Scheduled Inspection Audits with measurable checklists and photo proof validation. Inc",
+    "budgetType": "fixed",
+    "budgetMinUsd": 6.4,
+    "budgetMaxUsd": 16,
+    "bidCount": 3,
+    "location": null,
+    "employmentType": null,
+    "postedAt": 1798619536,
+    "tags": [
+     "Project Management",
+     "Mobile App Development",
+     "Software Architecture",
+     "Mobile App Testing",
+     "Typescript",
+     "Full Stack Development",
+     "React Native",
+     "Database Design",
+     "API Development",
+     "Tailwind CSS"
+    ],
+    "source": "freelancer",
+    "id": "40889636",
+    "avgBid": 1215,
+    "avgBidUsd": 12.96,
+    "escrow": false,
+    "upgrades": {
+     "pfOnly": false,
+     "qualified": false,
+     "nda": false,
+     "sealed": false,
+     "nonpublic": false,
+     "featured": false,
+     "recruiter": false,
+     "hireme": false
+    },
+    "currency": {
+     "code": "INR",
+     "sign": "₹",
+     "usdRate": 0.010665,
+     "min": 600,
+     "max": 1500
+    },
+    "client": {
+     "paymentVerified": true,
+     "depositMade": false,
+     "identityVerified": false,
+     "registeredAt": 1747828800,
+     "reviews": 0,
+     "rating": 0,
+     "completed": 0,
+     "country": "India"
+    },
+    "key": "freelancer:40889636"
+   },
+   "queuedAt": 1798619582
+  }
+ ]
 }
