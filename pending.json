@@ -1,5 +1,61 @@
 {
  "note": "Freelancer jobs waiting for the agy first-pass score. Job data only.",
  "agyAliveAt": 1798603562,
- "jobs": []
+ "jobs": [
+  {
+   "job": {
+    "url": "https://www.freelancer.com/projects/amazon/Amazon-India-Listing-Image-Expert",
+    "title": "Amazon India Listing & Image Expert",
+    "description": "# Amazon India Expert – Product Listing & Bulk Listing Excel\n\n**Share quotation for listing 10 products initially.**\n\nI am looking for an experienced Amazon India marketplace specialist for product listing and bulk listing Excel template preparation. My business deals in gifting solutions, fancy stationery, birthday items and accessories.\n\n## 1. Product Listing Requirements\n\n- Creation and uploading of product listings on Amazon India.\n- Filling Amazon category-specific bulk listing Excel templates.\n- Creation of SEO-friendly product titles, descriptions, bullet points, item highlights and generic keywords.\n- Identification of appropriate product categories, HSN codes and applicable GST rates.\n- Filling mandatory and recommended product attributes.\n- Creation of product variations for different colours, sizes and designs.\n- Resolution of listing errors and suppressed listings.\n\n## 2. Product Information and Image Preparation\n\nInitial product information will be provided through:\n\n- Mobile-clicked photographs of actual products.\n- Reference URLs of the same or similar products from Alibaba.com or Amazon.in.\n\nThe freelancer will be responsible for:\n\n- Extracting relevant product information from reference URLs.\n- Gathering product specifications, dimensions, material details and features, and verifying them against the actual product.\n- Converting mobile-clicked photographs into professional Amazon-ready images using AI and image-editing tools.\n- Creating white-background images, lifestyle images and product feature images wherever applicable.\n- Ensuring compliance with Amazon's listing and image guidelines.\n\n**Note:** No AI tool or image-editing software subscription will be provided. The freelancer must use their own tools and subscriptions.\n\n## 3. Required Experience\n\n- Amazon Seller Central India.\n- Amazon product listing and bulk listing Excel templates.\n- Product research and keyword optimisation.\n- AI-based product image enhancement.\n- Knowledge of Amazon listing policies.\n\n## 4. Quotation Requirements\n\n- Total charges for 10 product listings, including Excel filling, image preparation and uploading.\n- Per-product listing charges for future assignments.\n- Charges for product variations, if applicable.\n- Samples of previous Amazon listings and AI-enhanced product images.\n- Expected completion time.\n\nLooking for a reliable professional for a long-term association involving regular product listings and Excel template preparation.",
+    "budgetType": "fixed",
+    "budgetMinUsd": 6.4,
+    "budgetMaxUsd": 16.01,
+    "bidCount": 2,
+    "location": null,
+    "employmentType": null,
+    "postedAt": 1798603639,
+    "tags": [
+     "Data Entry",
+     "Excel",
+     "Web Search",
+     "Amazon",
+     "Product Research"
+    ],
+    "source": "freelancer",
+    "id": "40889252",
+    "avgBid": 1200,
+    "avgBidUsd": 12.81,
+    "escrow": false,
+    "upgrades": {
+     "pfOnly": false,
+     "qualified": false,
+     "nda": false,
+     "sealed": false,
+     "nonpublic": false,
+     "featured": false,
+     "recruiter": false,
+     "hireme": false
+    },
+    "currency": {
+     "code": "INR",
+     "sign": "₹",
+     "usdRate": 0.010672,
+     "min": 600,
+     "max": 1500
+    },
+    "client": {
+     "paymentVerified": true,
+     "depositMade": false,
+     "identityVerified": false,
+     "registeredAt": 1795694400,
+     "reviews": 0,
+     "rating": 0,
+     "completed": 0,
+     "country": "India"
+    },
+    "key": "freelancer:40889252"
+   },
+   "queuedAt": 1798603694
+  }
+ ]
 }
