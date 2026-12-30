@@ -1,5 +1,56 @@
 {
  "note": "Freelancer jobs waiting for the agy first-pass score. Job data only.",
  "agyAliveAt": 1798617121,
- "jobs": []
+ "jobs": [
+  {
+   "job": {
+    "url": "https://www.freelancer.com/projects/document-checking/Verify-Employment-Documents",
+    "title": "Verify Employment Documents",
+    "description": "Project Details:\nI need a reliable freelancer for a employment verification task.\n\nRequirements:\n- Verify the accuracy and authenticity of documents\n- Attention to detail\n\nIdeal skills and experience:\n- Experience with document verification (No issues if you have no prior experience)",
+    "budgetType": "fixed",
+    "budgetMinUsd": 20,
+    "budgetMaxUsd": 40,
+    "bidCount": 0,
+    "location": null,
+    "employmentType": null,
+    "postedAt": 1798617553,
+    "tags": [
+     "Photography",
+     "Data Entry",
+     "Research",
+     "Compliance",
+     "Legal Assistance",
+     "Document Checking"
+    ],
+    "source": "freelancer",
+    "id": "40889569",
+    "avgBid": null,
+    "avgBidUsd": null,
+    "escrow": false,
+    "upgrades": {
+     "pfOnly": false,
+     "qualified": false,
+     "nda": false,
+     "sealed": false,
+     "nonpublic": false,
+     "featured": false,
+     "recruiter": false,
+     "hireme": false
+    },
+    "currency": null,
+    "client": {
+     "paymentVerified": true,
+     "depositMade": true,
+     "identityVerified": false,
+     "registeredAt": 1778068800,
+     "reviews": 6,
+     "rating": 4.7,
+     "completed": 8,
+     "country": "Pakistan"
+    },
+    "key": "freelancer:40889569"
+   },
+   "queuedAt": 1798617646
+  }
+ ]
 }
