@@ -1,18 +1,3 @@
-2026-12-04T08:29Z drop freelancer:40849977 no stack keyword | Precise PDF to Word Replica
-2026-12-04T08:30Z agyscore 1 - freelancer:40849982 wait=1m | Hiring: Full-Stack Developer: Python, Node, React-AI SaaS Monthly Basis Local pr | https://www.freelancer.com/projects/full-stack-development/Hiring-Full-Stack-Developer-Python
-2026-12-04T08:30Z run scored scores=1 known=1 unknown=0 candidates=0
-2026-12-04T08:40Z run scored scores=0 known=0 unknown=0 candidates=0
-2026-12-04T08:40Z run poll agy=alive queued=0 fallback=0/0 waiting=0 fresh=29 kept=0 night=0 held=0 boards=0 scored=0 unscored=0 alerts=0 sent=0 dropped: location=16, block keyword=7, too many bids=3, no stack keyword=1, full-time only=1, risk=1 by source: freelancer[block keyword=4, too many bids=3, no stack keyword=1] remoteok[block keyword=1] himalayas[location=16, block keyword=2, full-time only=1, risk=1]
-2026-12-04T08:40Z drop freelancer:40849991 too many bids | Updating ASP.NET Web Forms, VB.NET, SQL Server to latest version of web forms - 
-2026-12-04T08:40Z drop freelancer:40849988 block keyword: mobile app | Service Booking Mobile App
-2026-12-04T08:40Z drop freelancer:40849985 block keyword: lead generation | 5K Aliyun Powered Manufacturer Business Emails
-2026-12-04T08:40Z drop freelancer:40849995 block keyword: video editing | AI Content Creator for Pulseboard
-2026-12-04T08:40Z drop freelancer:40849994 too many bids | E-Commerce SEO & Checkout Optimization
-2026-12-04T08:40Z drop freelancer:40849993 block keyword: flutter | Flutter app but fix and improve design
-2026-12-04T08:40Z drop freelancer:40849992 no stack keyword | Transcribe Handwritten Notes Accurately
-2026-12-04T08:40Z drop freelancer:40849987 too many bids | Design Two Multilingual Pages
-2026-12-04T08:43Z run collect agy=alive queued=1 fallback=0/0 waiting=1 fresh=5 kept=1 night=0 held=0 boards=0 scored=0 unscored=0 alerts=0 sent=0 dropped: block keyword=3, no stack keyword=1 by source: freelancer[block keyword=3, no stack keyword=1]
-2026-12-04T08:43Z drop freelancer:40850000 block keyword: lead generation | Gym Software Outreach & Lead Generation
 2026-12-04T08:43Z drop freelancer:40849984 block keyword: social media manager | High-Volume Social Media Manager
 2026-12-04T08:43Z drop freelancer:40849999 block keyword: sales | Software Development Business Development Partner
 2026-12-04T08:43Z drop freelancer:40850001 no stack keyword | Visualization Images & Memory Methods
@@ -19998,3 +19983,18 @@
 2026-12-30T05:00Z drop freelancer:40889276 not in Freelancer stack | Research Presentation on India’s Red-Light Areas
 2026-12-30T05:06Z run scored scores=0 known=0 unknown=0 candidates=0
 2026-12-30T05:16Z run scored scores=0 known=0 unknown=0 candidates=0
+2026-12-30T05:20Z score 1 - vlance:95207 | Chạy marketing tuyển sinh | https://www.vlance.vn/viec-freelance/chay-marketing-tuyen-sinh
+2026-12-30T05:20Z run poll agy=alive queued=0 fallback=0/0 waiting=0 fresh=14 kept=1 night=0 held=0 boards=0 scored=1 unscored=0 alerts=0 sent=0 dropped: not in Freelancer stack=9, block keyword=2, not biddable=1, too many bids=1 by source: freelancer[not in Freelancer stack=9, block keyword=2, not biddable=1, too many bids=1]
+2026-12-30T05:20Z drop freelancer:40889326 not biddable: preferred only | Senior Software Engineer for Ongoing Projects -- 2
+2026-12-30T05:20Z drop freelancer:40889341 not in Freelancer stack | Indonesian Socials-Marketing
+2026-12-30T05:20Z drop freelancer:40889325 not in Freelancer stack | Digital marketing And Social Media Marketing Assistants
+2026-12-30T05:20Z drop freelancer:40889309 not in Freelancer stack | Digital Marketing AND Social Marketing Assistant
+2026-12-30T05:20Z drop freelancer:40889297 not in Freelancer stack | Video watching ad service - automatically watch 1000 ads per day for money 
+2026-12-30T05:20Z drop freelancer:40889321 block keyword: solidworks | Fix 3D Printer Z-Axis Issue
+2026-12-30T05:20Z drop freelancer:40889343 not in Freelancer stack | Vet-Formulated Natural Pet Treats
+2026-12-30T05:20Z drop freelancer:40889338 not in Freelancer stack | Elegant Traditional Sweets Box Design
+2026-12-30T05:20Z drop freelancer:40889339 not in Freelancer stack | Elegant Traditional Sweets Box Design -- 2
+2026-12-30T05:20Z drop freelancer:40889337 not in Freelancer stack | Design International Teaching Portfolio
+2026-12-30T05:20Z drop freelancer:40889320 block keyword: video editing | High-Energy Hyrox Reel Edit
+2026-12-30T05:20Z drop freelancer:40889296 too many bids | MapVu Android Usability Testing
+2026-12-30T05:20Z drop freelancer:40889305 not in Freelancer stack | Ongoing T-Shirt Designer Needed for Creative Concepts, Print-Ready Files, and Br
