@@ -1,5 +1,3 @@
-2026-12-04T10:00Z drop freelancer:40850091 too many bids | Zerodha API Stabilization & Uptime
-2026-12-04T10:00Z drop freelancer:40850089 client: no deposit, new account | Youth-Focused Health Article Writing
 2026-12-04T10:00Z drop freelancer:40850106 client: payment not verified | Dubai CFO SEO and Marketing Support
 2026-12-04T10:00Z drop freelancer:40850097 block keyword: ios app | Publish Android & iOS Apps
 2026-12-04T10:00Z drop freelancer:40850096 no stack keyword | CorelDRAW Machine Header Design
@@ -19998,3 +19996,5 @@
 2026-12-30T06:56Z run collect agy=alive queued=1 fallback=0/0 waiting=1 fresh=3 kept=1 night=0 held=0 boards=0 scored=0 unscored=0 alerts=0 sent=0 dropped: too many bids=1, block keyword=1 by source: freelancer[too many bids=1, block keyword=1]
 2026-12-30T06:56Z drop freelancer:40889468 too many bids | Shopify E-commerce Marketing Specialist
 2026-12-30T06:56Z drop freelancer:40889470 block keyword: verification | Winnipeg Employment Verification Checks
+2026-12-30T06:58Z agyscore 2 - freelancer:40889474 wait=3m | Document Sourcing- Slovenian (AI Training Project)_3 | https://www.freelancer.com/projects/data-entry/Document-Sourcing-Slovenian-Training
+2026-12-30T06:58Z run scored scores=1 known=1 unknown=0 candidates=0
