@@ -1,13 +1,3 @@
-2026-12-04T22:02Z run scored scores=0 known=0 unknown=0 candidates=0
-2026-12-04T22:14Z run scored scores=0 known=0 unknown=0 candidates=0
-2026-12-04T22:20Z run poll quiet agy=alive queued=0 fallback=0/0 waiting=0 fresh=10 kept=0 night=0 held=0 boards=0 scored=0 unscored=0 alerts=0 sent=0 dropped: block keyword=5, no stack keyword=4, hourly below floor=1 by source: freelancer[block keyword=5, no stack keyword=4, hourly below floor=1]
-2026-12-04T22:20Z drop freelancer:40850927 block keyword: video editing | Realistic AI Spokesperson Shorts
-2026-12-04T22:20Z drop freelancer:40850919 block keyword: video editing | Realistic Comedy Face-Voice Swap
-2026-12-04T22:20Z drop freelancer:40850913 block keyword: webflow | Creación Web Informativa Empresarial
-2026-12-04T22:20Z drop freelancer:40850924 no stack keyword | Tarot Deck Prepress Production Setup
-2026-12-04T22:20Z drop freelancer:40850929 block keyword: sales | US Cold Caller Appointment Setter
-2026-12-04T22:20Z drop freelancer:40850928 hourly below floor | Landing Page Chat WhatsApp
-2026-12-04T22:20Z drop freelancer:40850921 no stack keyword | Metal Shed Foundation
 2026-12-04T22:20Z drop freelancer:40850923 block keyword: solidworks | Long-Term SolidWorks Furniture Modeling
 2026-12-04T22:20Z drop freelancer:40850922 no stack keyword | Cookbook PDF Letter-Size Conversion
 2026-12-04T22:20Z drop freelancer:40850920 no stack keyword | Vintage Garage Mechanic T-Shirt Design
@@ -19998,3 +19988,13 @@
 2026-12-30T20:20Z drop freelancer:40890429 too many bids | Custom Telegram USDT Management Bot
 2026-12-30T20:26Z run scored scores=0 known=0 unknown=0 candidates=0
 2026-12-30T20:38Z run scored scores=0 known=0 unknown=0 candidates=0
+2026-12-30T20:40Z run poll quiet agy=alive queued=0 fallback=0/0 waiting=0 fresh=31 kept=0 night=0 held=0 boards=0 scored=0 unscored=0 alerts=0 sent=0 dropped: location=18, block keyword=5, not in Freelancer stack=3, too many bids=3, no stack keyword=2 by source: freelancer[not in Freelancer stack=3, too many bids=3, block keyword=3] jobicy[location=18, block keyword=2, no stack keyword=2]
+2026-12-30T20:40Z drop freelancer:40890454 not in Freelancer stack | Glassware development lead (Egypt, part-time, hourly)
+2026-12-30T20:40Z drop freelancer:40890449 not in Freelancer stack | Metal home storage development lead (steel and coated steel, Egypt)
+2026-12-30T20:40Z drop freelancer:40890446 too many bids | AI Brain for Recruitment Automation
+2026-12-30T20:40Z drop freelancer:40890443 too many bids | Automated Manufacturing Excel Dashboard
+2026-12-30T20:40Z drop freelancer:40890453 block keyword: blender | Senior 3D Character Artist – Realistic & Fully Customizable Human Characters – L
+2026-12-30T20:40Z drop freelancer:40890455 block keyword: mobile app | Develop a Mobile App
+2026-12-30T20:40Z drop freelancer:40890456 block keyword: lead generation | B2B Sales Closer for UGC Agency
+2026-12-30T20:40Z drop freelancer:40890441 not in Freelancer stack | Soft Feminine Lash Brand Design
+2026-12-30T20:40Z drop freelancer:40890439 too many bids | Business Website for Services Showcase
