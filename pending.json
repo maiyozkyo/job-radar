@@ -1,5 +1,60 @@
 {
  "note": "Freelancer jobs waiting for the agy first-pass score. Job data only.",
  "agyAliveAt": 1798669321,
- "jobs": []
+ "jobs": [
+  {
+   "job": {
+    "url": "https://www.freelancer.com/projects/api/Bot-API-gry-przegl-darkowej",
+    "title": "Bot API do gry przeglądarkowej",
+    "description": "Potrzebuję bota do konkretnej gry przeglądarkowej, który będzie automatyzował codzienne czynności. Gra udostępnia zarówno oficjalne API, jak i panel w przeglądarce po zalogowaniu.\n\nZależy mi na prostym, stabilnym rozwiązaniu wykorzystującym API tam, gdzie jest to możliwe, oraz automatyzacji działań w panelu przeglądarkowym w razie potrzeby. Oczekuję działającego narzędzia wraz z krótką instrukcją konfiguracji i uruchomienia oraz informacji jak dodac rzeczy pod przyszle aktualizacje.",
+    "budgetType": "fixed",
+    "budgetMinUsd": 30,
+    "budgetMaxUsd": 60,
+    "bidCount": 10,
+    "location": null,
+    "employmentType": null,
+    "postedAt": 1798669721,
+    "tags": [
+     "PHP",
+     "JavaScript",
+     "Python",
+     "Software Architecture",
+     "HTML",
+     "Node.js",
+     "Web Development",
+     "API",
+     "Automation",
+     "Bot Development"
+    ],
+    "source": "freelancer",
+    "id": "40890523",
+    "avgBid": 39.2,
+    "avgBidUsd": 39.2,
+    "escrow": false,
+    "upgrades": {
+     "pfOnly": false,
+     "qualified": false,
+     "nda": false,
+     "sealed": false,
+     "nonpublic": false,
+     "featured": false,
+     "recruiter": false,
+     "hireme": false
+    },
+    "currency": null,
+    "client": {
+     "paymentVerified": true,
+     "depositMade": true,
+     "identityVerified": false,
+     "registeredAt": 1797595200,
+     "reviews": 0,
+     "rating": 0,
+     "completed": 0,
+     "country": "Poland"
+    },
+    "key": "freelancer:40890523"
+   },
+   "queuedAt": 1798669798
+  }
+ ]
 }
