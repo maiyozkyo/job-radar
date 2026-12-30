@@ -1,5 +1,63 @@
 {
  "note": "Freelancer jobs waiting for the agy first-pass score. Job data only.",
  "agyAliveAt": 1798620842,
- "jobs": []
+ "jobs": [
+  {
+   "job": {
+    "url": "https://www.freelancer.com/projects/product-management/Add-Square-Store-Products",
+    "title": "Add 500 Square Store Products",
+    "description": "I need 500 products added to my existing Square e-commerce store. I will provide the necessary product details, and all supplier information and images must be authorized for use.\n\nEach listing must include an uploaded product name and image, an accurate original search-friendly description, page title, and meta description. AI may be used where helpful, but every product listing must be reviewed for accuracy and quality before completion.\n\nPlease also configure categories, product variations, inventory, pricing, and shipping details based on the information I provide. The completed store should have all 500 products properly organized, complete, and ready to sell.\n\nMy total budget for the entire project is thirty Canadian dollars. Please apply only if you can complete all 500 products within this budget.",
+    "budgetType": "fixed",
+    "budgetMinUsd": 6.93,
+    "budgetMaxUsd": 20.8,
+    "bidCount": 8,
+    "location": null,
+    "employmentType": null,
+    "postedAt": 1798620824,
+    "tags": [
+     "Data Processing",
+     "Data Entry",
+     "Excel",
+     "Web Search",
+     "Product Management",
+     "Content Writing",
+     "AI Content Creation"
+    ],
+    "source": "freelancer",
+    "id": "40889661",
+    "avgBid": 20.916249999999998,
+    "avgBidUsd": 14.5,
+    "escrow": false,
+    "upgrades": {
+     "pfOnly": false,
+     "qualified": false,
+     "nda": false,
+     "sealed": false,
+     "nonpublic": false,
+     "featured": false,
+     "recruiter": false,
+     "hireme": false
+    },
+    "currency": {
+     "code": "CAD",
+     "sign": "$",
+     "usdRate": 0.693364,
+     "min": 10,
+     "max": 30
+    },
+    "client": {
+     "paymentVerified": true,
+     "depositMade": true,
+     "identityVerified": true,
+     "registeredAt": 1553601600,
+     "reviews": 25,
+     "rating": 4.966904971302321,
+     "completed": 26,
+     "country": "Canada"
+    },
+    "key": "freelancer:40889661"
+   },
+   "queuedAt": 1798620902
+  }
+ ]
 }
