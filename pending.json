@@ -1,5 +1,104 @@
 {
  "note": "Freelancer jobs waiting for the agy first-pass score. Job data only.",
  "agyAliveAt": 1798620962,
- "jobs": []
+ "jobs": [
+  {
+   "job": {
+    "url": "https://www.freelancer.com/projects/excel/Data-Entry-36836983",
+    "title": "Data Entry -- 2",
+    "description": "I am looking for a freelancer who can assist me with data entry work specifically involving Excel spreadsheets. I have a small amount of data, approximately 1-2 pages, that needs to be entered accurately and efficiently.\n\nSkills and Experience:\n- Proficiency in Excel and data entry\n- Attention to detail\n- Ability to follow specific formatting or templates provided by me\n- Efficient typing skills to ensure timely completion of the project",
+    "budgetType": "hourly",
+    "budgetMinUsd": 15,
+    "budgetMaxUsd": 25,
+    "bidCount": 2,
+    "location": null,
+    "employmentType": null,
+    "postedAt": 1798621134,
+    "tags": [
+     "Data Processing",
+     "Data Entry",
+     "Excel",
+     "Word",
+     "Web Search"
+    ],
+    "source": "freelancer",
+    "id": "36836983",
+    "avgBid": 21.5,
+    "avgBidUsd": 21.5,
+    "escrow": false,
+    "upgrades": {
+     "pfOnly": false,
+     "qualified": false,
+     "nda": false,
+     "sealed": false,
+     "nonpublic": false,
+     "featured": false,
+     "recruiter": false,
+     "hireme": false
+    },
+    "currency": null,
+    "client": {
+     "paymentVerified": true,
+     "depositMade": false,
+     "identityVerified": false,
+     "registeredAt": 1688558400,
+     "reviews": 0,
+     "rating": 0,
+     "completed": 0,
+     "country": "Bangladesh"
+    },
+    "key": "freelancer:36836983"
+   },
+   "queuedAt": 1798621202
+  },
+  {
+   "job": {
+    "url": "https://www.freelancer.com/projects/data-entry/Data-Entry-Email-Collecting",
+    "title": "Data Entry & Email Collecting",
+    "description": "I am looking for a freelancer who can assist me with data entry and email collecting for my project. \n\nData Entry:\n- I need someone who is proficient in typing and formatting, as well as data cleaning and organizing.\n- Experience in data mining and research would also be beneficial for this project.\n\nFormat/Template:\n- I do not have a specific format or template for the data entry work, but I have a preference that can be discussed with the freelancer.\n\nEmail Collection:\n- I need a freelancer who can collect a specific number of email addresses for me.\n- The number of email addresses needed falls within the range of 100-500.\n\nIdeal Skills and Experience:\n- Proficiency in typing and formatting, as well as data cleaning and organizing.\n- Experience in data mining and research.\n- Ability to collect a specific number of email addresses, ranging from 100-500.\n\nIf you meet these requirements and are interested in working on this project, please submit your proposal along with any relevant experience or past projects.",
+    "budgetType": "hourly",
+    "budgetMinUsd": 15,
+    "budgetMaxUsd": 25,
+    "bidCount": 5,
+    "location": null,
+    "employmentType": null,
+    "postedAt": 1798621137,
+    "tags": [
+     "Data Entry",
+     "Excel",
+     "Web Scraping",
+     "Web Search",
+     "Data Mining"
+    ],
+    "source": "freelancer",
+    "id": "36837003",
+    "avgBid": 17.6,
+    "avgBidUsd": 17.6,
+    "escrow": false,
+    "upgrades": {
+     "pfOnly": false,
+     "qualified": false,
+     "nda": false,
+     "sealed": false,
+     "nonpublic": false,
+     "featured": false,
+     "recruiter": false,
+     "hireme": false
+    },
+    "currency": null,
+    "client": {
+     "paymentVerified": true,
+     "depositMade": false,
+     "identityVerified": false,
+     "registeredAt": 1688558400,
+     "reviews": 0,
+     "rating": 0,
+     "completed": 0,
+     "country": "Bangladesh"
+    },
+    "key": "freelancer:36837003"
+   },
+   "queuedAt": 1798621202
+  }
+ ]
 }
