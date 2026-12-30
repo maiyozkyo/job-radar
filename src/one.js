@@ -46,7 +46,7 @@ export function applyOverrides(job, scored, { price, note }) {
   if (job.source !== 'freelancer' || job.budgetType !== 'fixed' || !scored.bid) throw new Error('price= needs a fixed-price Freelancer job with a bid');
   if (price < (job.budgetMinUsd ?? 0)) throw new Error('price is under the budget minimum');
   const net = netUsd({ ...job, budgetMinUsd: price, budgetMaxUsd: price });
-  const bid = { ...scored.bid, amountUsd: price, netUsd: net, capped: false, discounted: false, underpaid: false };
+  const bid = { ...scored.bid, amountUsd: price, netUsd: net, capped: false, discounted: false, underpaid: false, provisional: false };
   return { ...out, bid, milestones: splitMilestones(bid, (scored.milestones ?? []).map((m) => m.name)) };
 }
 

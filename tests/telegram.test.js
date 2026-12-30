@@ -165,10 +165,19 @@ test('one-tap bid: one milestone asks 100% upfront; no button without a proposal
   assert.ok(noTap(formatAlertHtml({ ...job, source: 'hn' }, { ...scored, bid, milestones: [] })));
 });
 
-test('an Escrow.com project says so and has no one-tap bid, only 🔄', () => {
+test('no price: ❌ Bỏ stays; a provisional price is labelled and keeps ✅', () => {
+  const ids = (m) => m.buttons.flat().map((b) => b.callback_data);
+  assert.deepEqual(ids(formatAlertHtml(job, { ...scored, bid: null, milestones: [] })), ['x:1', 'c:1']);
+  const bid = { amountUsd: 81, unit: '', hours: null, days: 2, netUsd: 72.9, wantUsd: 81, underpaid: false, provisional: true };
+  const m = formatAlertHtml(job, { ...scored, bid, milestones: [] });
+  assert.deepEqual(ids(m), ['b:1:81:2:100', 'x:1', 'c:1']);
+  assert.match(m.text, /⚠️ Giá tạm/);
+});
+
+test('an Escrow.com project says so and has no one-tap bid, only ❌ and 🔄', () => {
   const bid = { amountUsd: 45, unit: '', hours: 2, days: 1, netUsd: 40, wantUsd: 45, underpaid: false };
   const m = formatAlertHtml({ ...job, escrow: true }, { ...scored, bid, milestones: [] });
-  assert.deepEqual(m.buttons.flat().map((b) => b.callback_data), ['c:1']);
+  assert.deepEqual(m.buttons.flat().map((b) => b.callback_data), ['x:1', 'c:1']);
   assert.match(m.text, /Escrow\.com/);
   assert.match(formatAlert({ ...job, escrow: true }, scored), /Escrow\.com/);
   assert.doesNotMatch(formatAlertHtml(job, { ...scored, bid, milestones: [] }).text, /Escrow/);

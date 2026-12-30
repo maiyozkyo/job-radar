@@ -61,6 +61,7 @@ function bidLines(job, bid) {
   const days = bid.days > 0 ? ` · giao ${bid.days} ngày` : '';
   return [
     `💵 Gợi ý bid: ${price}${hours}${days} (≈ nhận ${money(bid.netUsd)}${bid.unit})`,
+    bid.provisional ? '⚠️ Giá tạm (bài không đủ thông tin để tính giờ): xem lại trước khi bấm ✅' : null,
     bid.capped ? '📉 Giá thấp để lấy review đầu (theo giờ làm và bid trung bình)' : null,
     bid.discounted ? `🎯 Giá lấy review đầu (đủ giá: ${money(bid.wantUsd)}${bid.unit})` : null,
     bid.underpaid ? `⚠️ Việc${hours ? ` ~${bid.hours} giờ` : ''} đáng ~${money(bid.wantUsd)}${bid.unit}, ngân sách khách thấp hơn` : null,
@@ -135,7 +136,7 @@ const plainAmount = (n) => (Number.isInteger(n) ? String(n) : n.toFixed(2));
 /**
  * One job alert in Telegram HTML: the job is a "🔗 Mở job" link (a long URL
  * wraps over lines and is easy to tap by mistake), the proposal sits in a code block, which
- * Telegram copies in one tap. Freelancer jobs get ✅ Bid / ❌ Bỏ and 🔄, which
+ * Telegram copies in one tap. Freelancer jobs get ✅ Bid (when there is a price and a proposal), ❌ Bỏ and 🔄, which
  * asks the Worker whether the job is still open and how many bids it has. `plain` is the fallback when the HTML would be too long.
  * @returns {{ text: string, html: true, plain: string, buttons: object[][] }}
  */
@@ -177,8 +178,8 @@ export function formatAlertHtml(job, scored, warning, now) {
   const tapBid = job.source === 'freelancer' && !job.escrow && bid && scored?.proposalEn;
   const firstPct = milestones.length >= 2 ? Math.round((msAmount(milestones[0], 0) / bidAmount) * 100) : 100;
   const buttons = [
-    ...(tapBid ? [[
-      { text: `✅ Bid ${fmt(bidAmount)}${bid.unit} · ${bid.days} ngày`, callback_data: bidCallback(job.id, { amount: plainAmount(bidAmount), days: bid.days, milestonePct: firstPct }) },
+    ...(job.source === 'freelancer' ? [[
+      ...(tapBid ? [{ text: `✅ Bid ${fmt(bidAmount)}${bid.unit} · ${bid.days} ngày`, callback_data: bidCallback(job.id, { amount: plainAmount(bidAmount), days: bid.days, milestonePct: firstPct }) }] : []),
       { text: '❌ Bỏ', callback_data: skipCallback(job.id) },
     ]] : []),
     ...(job.source === 'freelancer' ? [[{ text: '🔄 Kiểm tra lại job', callback_data: checkCallback(job.id) }]] : []),

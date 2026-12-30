@@ -56,6 +56,21 @@ export function suggestBid(job, hours, { rate, hoursPerDay, discount = 1, floorU
 }
 
 /**
+ * A provisional bid when Claude gave no hours (the post names no volume): a bit
+ * under the average bid, or mid-budget when nobody has bid yet; hourly jobs use
+ * the rate. The alert labels it, and nothing is sent until the owner taps.
+ */
+export function provisionalBid(job, { rate, hoursPerDay, floorUsd = 0, lowballFactorOfAvg = 0.9 }) {
+  if (job.source !== 'freelancer' || job.budgetMaxUsd == null) return null;
+  const hourly = job.budgetType === 'hourly';
+  const min = job.budgetMinUsd ?? 0;
+  const guess = hourly ? rate : Math.round(job.avgBidUsd > 0 ? job.avgBidUsd * lowballFactorOfAvg : (min + job.budgetMaxUsd) / 2);
+  const amountUsd = Math.min(Math.max(guess, min, hourly ? 0 : floorUsd), job.budgetMaxUsd);
+  const days = hourly ? 7 : Math.ceil(amountUsd / rate / hoursPerDay) + 1;
+  return { amountUsd, unit: hourly ? '/h' : '', hours: null, days, netUsd: afterFees(amountUsd, job.budgetType), wantUsd: amountUsd, underpaid: false, discounted: false, capped: false, provisional: true };
+}
+
+/**
  * Splits a fixed-price bid over Claude's milestone names: one milestone takes
  * the whole amount; two take about 40% / 60% in whole dollars, always adding
  * up to the bid. Hourly bids and missing names give [].

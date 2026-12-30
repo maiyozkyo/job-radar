@@ -251,3 +251,12 @@ test('draftProposals: false asks for no proposal or milestones and skips the Opu
   assert.doesNotMatch(prompts[1], /\{\{/);
   assert.deepEqual(calls, ['sonnet', 'sonnet'], 'no Opus redraft when draftProposals is false');
 });
+
+test('no hours from Claude: a fixed Freelancer job still gets a provisional bid', async () => {
+  const j = { ...jobs[0], budgetType: 'fixed', budgetMinUsd: 30, budgetMaxUsd: 250, avgBidUsd: 90 };
+  const [s] = await scoreJobs([j], { draftMin: 6, rate: 25, hoursPerDay: 5 }, async () => JSON.stringify([{ key: j.key, score: 6, reasonVi: 'x', hours: null, proposalEn: 'Hi', milestonesEn: ['Reviewed copy'] }]));
+  assert.equal(s.hours, null);
+  assert.equal(s.bid.amountUsd, 81);
+  assert.equal(s.bid.provisional, true);
+  assert.deepEqual(s.milestones, [{ name: 'Reviewed copy', amountUsd: 81 }]);
+});

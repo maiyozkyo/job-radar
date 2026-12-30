@@ -1,6 +1,6 @@
 import { spawn } from 'node:child_process';
 import { readFileSync } from 'node:fs';
-import { netUsd, splitMilestones, suggestBid } from './fees.js';
+import { netUsd, provisionalBid, splitMilestones, suggestBid } from './fees.js';
 import { readProfile } from './profile.js';
 import { runGemini } from './gemini.js';
 
@@ -139,7 +139,7 @@ function parseScores(output, jobs, bidOpts) {
     if (!Number.isInteger(score) || score < 1 || score > 10) throw new ClaudeOutputError(`bad score for ${job.key}`);
     const h = Number(s.hours);
     const hours = Number.isFinite(h) && h > 0 && h <= 500 ? h : null;
-    const bid = suggestBid(job, hours, bidOpts);
+    const bid = suggestBid(job, hours, bidOpts) ?? (hours == null ? provisionalBid(job, bidOpts) : null);
     return {
       priceVnd: priceVnd(job, hours, bidOpts?.vnHourlyVnd, s.budgetVnd),
       key: job.key, score, reasonVi: String(s.reasonVi ?? ''), summaryVi: summaryLines(s.summaryVi), todoVi: summaryLines(s.todoVi),

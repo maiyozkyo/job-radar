@@ -30,7 +30,22 @@ test('config holds the spec floors and thresholds', () => {
   assert.equal(c.digestDraftScore, 8);
 });
 
-import { suggestBid } from '../src/fees.js';
+import { provisionalBid, suggestBid } from '../src/fees.js';
+
+test('provisionalBid: average, mid-budget, limits, hourly, other sources', () => {
+  const o = { rate: 25, hoursPerDay: 5, floorUsd: 15 };
+  const j = (min, max, avgBidUsd = null, budgetType = 'fixed') => ({ source: 'freelancer', budgetType, budgetMinUsd: min, budgetMaxUsd: max, avgBidUsd });
+  const b = provisionalBid(j(30, 250, 90), o);
+  assert.deepEqual([b.amountUsd, b.days, b.hours, b.provisional], [81, 2, null, true]);
+  assert.equal(provisionalBid(j(30, 250), o).amountUsd, 140, 'no bids yet: mid-budget');
+  assert.equal(provisionalBid(j(30, 250, 20), o).amountUsd, 30, 'client minimum');
+  assert.equal(provisionalBid(j(5, 250, 6), o).amountUsd, 15, 'our floor');
+  assert.equal(provisionalBid(j(30, 60, 400), o).amountUsd, 60, 'client maximum');
+  const h = provisionalBid(j(10, 20, 15, 'hourly'), o);
+  assert.deepEqual([h.amountUsd, h.unit, h.days], [20, '/h', 7]);
+  assert.equal(provisionalBid({ ...j(30, 250), source: 'remoteok' }, o), null);
+  assert.equal(provisionalBid(j(null, null), o), null);
+});
 
 const opts = { rate: 20, hoursPerDay: 2 };
 const job = (budgetType, budgetMinUsd, budgetMaxUsd, source = 'freelancer') => ({ source, budgetType, budgetMinUsd, budgetMaxUsd });
