@@ -1,55 +1,5 @@
 {
  "note": "Freelancer jobs waiting for the agy first-pass score. Job data only.",
- "agyAliveAt": 1798669921,
- "jobs": [
-  {
-   "job": {
-    "url": "https://www.freelancer.com/projects/clickfunnels/Assisted-Fill-for-Clickfunnel-Templates",
-    "title": "AI-Assisted Fill-up for Clickfunnel Templates",
-    "description": "can I run one more idea by you\n\n\ncan you do it without chat gpt where youtake my template and their answers and create a letter\n\n\nand then. I have a disclaimer at the bottom that says we don't recommend you send the letter as is please use a software like chat gpt to make your letter unique\n\n\nthen I don't have to worry about that integration just a simple letter generator that takes my template and their answers and creates a letter\n\n\nand they can download it\n\n\nand we don't have to worry about connecting it to the online mail thing either\n\n\nI would like to have a basic working product and then maybe after I launch you can upgrade it and add the other features\n\n\nbut I would need the ability to add templates and make changes to existing templates and it has to integrate with clickfunnels and generate a letter with my template and their input\n\n\nand they can download and print it\nand you have no problem creating something like cfprotools where I can go in and add templates and get a code that I can then put onto my clickfunnels footer section etc and it would add that to my funnel page so that I can design my page add video etc and some copy and then below it would appear the generator that has a questionary and a button that says generate letter and they press it and it would take their inputs and my template and create a letter that can then be downloaded and printed\nand I could go into my dashboard and create unlimited templated letters name them etc and make changes to existing letters",
-    "budgetType": "fixed",
-    "budgetMinUsd": 250,
-    "budgetMaxUsd": 750,
-    "bidCount": 5,
-    "location": null,
-    "employmentType": null,
-    "postedAt": 1798670445,
-    "tags": [
-     "JavaScript",
-     "Machine Learning (ML)",
-     "Full Stack Development",
-     "ClickFunnels",
-     "ChatGPT"
-    ],
-    "source": "freelancer",
-    "id": "37758989",
-    "avgBid": 315,
-    "avgBidUsd": 315,
-    "escrow": false,
-    "upgrades": {
-     "pfOnly": false,
-     "qualified": false,
-     "nda": false,
-     "sealed": false,
-     "nonpublic": false,
-     "featured": false,
-     "recruiter": false,
-     "hireme": false
-    },
-    "currency": null,
-    "client": {
-     "paymentVerified": true,
-     "depositMade": true,
-     "identityVerified": true,
-     "registeredAt": 1481976000,
-     "reviews": 10,
-     "rating": 4.959595959595959,
-     "completed": 39,
-     "country": "Pakistan"
-    },
-    "key": "freelancer:37758989"
-   },
-   "queuedAt": 1798670448
-  }
- ]
+ "agyAliveAt": 1798670521,
+ "jobs": []
 }
