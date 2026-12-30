@@ -1,5 +1,55 @@
 {
  "note": "Freelancer jobs waiting for the agy first-pass score. Job data only.",
  "agyAliveAt": 1798599241,
- "jobs": []
+ "jobs": [
+  {
+   "job": {
+    "url": "https://www.freelancer.com/projects/mobile-app-testing/Android-testers-who-know-some",
+    "title": "12 Android testers who know some Quran, 14 days (Google Play closed test)",
+    "description": "I need one person who can bring 12 to 15 real testers for a closed test on Google Play. The app: Wirduk, a free daily planner for revising the Quran you have memorized. Arabic and English. Each tester: (1) is a real person with their own Android phone and their own Gmail address, (2) has memorized at least a few surahs, so that the app makes sense to them, (3) sends the Gmail address used in Google Play, so that I can invite them, (4) joins on the same day, installs the app from Google Play and keeps it for 14 days in a row, (5) opens it on most days and tries every screen, (6) sends one short remark on day 1, 7 and 14, in Arabic or English. Not wanted: emulators, shared or made-up accounts, public ratings or reviews. Budget: 22 USD in total for the group, paid through this site after day 14 if at least 12 testers stayed for the whole time. In your offer, please say how you will find the testers and what similar tests you have done.",
+    "budgetType": "fixed",
+    "budgetMinUsd": 15,
+    "budgetMaxUsd": 22,
+    "bidCount": 9,
+    "location": null,
+    "employmentType": null,
+    "postedAt": 1798599572,
+    "tags": [
+     "Android",
+     "Usability Testing",
+     "Mobile App Testing",
+     "App Development",
+     "User Experience Research"
+    ],
+    "source": "freelancer",
+    "id": "40889202",
+    "avgBid": 19.77777777777778,
+    "avgBidUsd": 19.78,
+    "escrow": false,
+    "upgrades": {
+     "pfOnly": false,
+     "qualified": false,
+     "nda": false,
+     "sealed": false,
+     "nonpublic": false,
+     "featured": false,
+     "recruiter": false,
+     "hireme": false
+    },
+    "currency": null,
+    "client": {
+     "paymentVerified": true,
+     "depositMade": false,
+     "identityVerified": false,
+     "registeredAt": 1391083200,
+     "reviews": 0,
+     "rating": 0,
+     "completed": 0,
+     "country": "United States"
+    },
+    "key": "freelancer:40889202"
+   },
+   "queuedAt": 1798599647
+  }
+ ]
 }
