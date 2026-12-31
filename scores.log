@@ -1,6 +1,3 @@
-2026-12-05T06:40Z drop freelancer:40851321 block keyword: virtual assistant | Virtual assistant
-2026-12-05T06:40Z drop freelancer:40851341 client: no deposit, new account | Online document translators
-2026-12-05T06:50Z run scored scores=0 known=0 unknown=0 candidates=0
 2026-12-05T07:00Z run scored scores=0 known=0 unknown=0 candidates=0
 2026-12-05T07:00Z score 1 - jobicy:158982 | Welo Global: English to Maltese Review Lead for UI, Marketing & Product Content | https://jobicy.com/jobs/158982-english-to-maltese-review-lead-for-ui-marketing-product-content
 2026-12-05T07:00Z score 1 - jobicy:158980 | Welo Global: English to Lao Review Lead for UI, Marketing & Product Content | https://jobicy.com/jobs/158980-english-to-lao-review-lead-for-ui-marketing-product-content
@@ -19998,3 +19995,6 @@
 2026-12-31T06:20Z drop freelancer:40890885 not in Freelancer stack | Social Media Graphics for Brand Awareness
 2026-12-31T06:20Z drop freelancer:40890875 block keyword: solidworks | Comprehensive CAD Jewelry Design
 2026-12-31T06:21Z run collect agy=alive queued=1 fallback=0/0 waiting=2 fresh=1 kept=1 night=0 held=0 boards=0 scored=0 unscored=0 alerts=0 sent=0
+2026-12-31T06:22Z agyscore 1 2h freelancer:40890907 wait=1m | Native French listener — check short recordings against a script | https://www.freelancer.com/projects/proofreading/Native-French-listener-check-short
+2026-12-31T06:22Z agyscore 1 2h freelancer:40890903 wait=2m | Native Brazilian Portuguese listener — check short recordings against a script | https://www.freelancer.com/projects/translation/Native-Brazilian-Portuguese-listener
+2026-12-31T06:22Z run scored scores=2 known=2 unknown=0 candidates=0
