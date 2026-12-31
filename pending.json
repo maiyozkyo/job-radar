@@ -1,5 +1,151 @@
 {
  "note": "Freelancer jobs waiting for the agy first-pass score. Job data only.",
  "agyAliveAt": 1798688521,
- "jobs": []
+ "jobs": [
+  {
+   "job": {
+    "url": "https://www.freelancer.com/projects/czech-translator/Native-Czech-listener-check-short",
+    "title": "Native Czech listener — check short recordings against a script",
+    "description": "We produce short spoken-word films in many languages and we check every recording with native listeners before anything is published.\n\nWe are looking for a native speaker of Czech to listen to short Czech recordings and compare them, word by word, with the printed script we provide.\n\nHow the work is paid:\n- Stage 1 — Trial ($10): one recording of about one minute, with its script. You report every difference you hear. You are paid $10 for a complete report whether or not you pass.\n- Stage 2 — Main check ($20): if the trial goes well, you check the full set of short recordings for one film (about 15 minutes of listening) and report any problems with times.\n\nWhat a good report looks like: for each problem, the time in the recording (or the exact words) and what is wrong, in your own everyday words — for example a missing or changed word, or a word pronounced so that it means something else. If a part is correct, you write \"No differences.\" Please do not guess: wrong reports count against you.\n\nRules: the listening must be your own ears — no transcription or speech-to-text software, no AI assistants, no other person's help. Headphones, replay, and slower playback are all fine. You may answer in English or Czech, in writing or as a voice message.\n\nRequirements:\n- Czech is your mother tongue (please say where you grew up).\n- You can listen carefully and write down times accurately.\n- You can return the trial report within 24 hours.\n\nIf you pass the trial, the final step before the main check is a short five-minute call where you hear one new clip and tell us what you notice.\n\nPlease begin your proposal with the words \"Native Czech\" and tell us where you grew up speaking it.",
+    "budgetType": "fixed",
+    "budgetMinUsd": 10,
+    "budgetMaxUsd": 30,
+    "bidCount": 0,
+    "location": null,
+    "employmentType": null,
+    "postedAt": 1798688671,
+    "tags": [
+     "Translation",
+     "Proofreading",
+     "Transcription",
+     "Czech Translator"
+    ],
+    "source": "freelancer",
+    "id": "40890733",
+    "avgBid": null,
+    "avgBidUsd": null,
+    "escrow": false,
+    "upgrades": {
+     "pfOnly": false,
+     "qualified": false,
+     "nda": false,
+     "sealed": false,
+     "nonpublic": false,
+     "featured": false,
+     "recruiter": false,
+     "hireme": false
+    },
+    "currency": null,
+    "client": {
+     "paymentVerified": true,
+     "depositMade": true,
+     "identityVerified": false,
+     "registeredAt": 1797508800,
+     "reviews": 10,
+     "rating": 5,
+     "completed": 10,
+     "country": "United States"
+    },
+    "key": "freelancer:40890733"
+   },
+   "queuedAt": 1798688884
+  },
+  {
+   "job": {
+    "url": "https://www.freelancer.com/projects/hungarian-translator/Native-Hungarian-listener-check-short",
+    "title": "Native Hungarian listener — check short recordings against a script",
+    "description": "We produce short spoken-word films in many languages and we check every recording with native listeners before anything is published.\n\nWe are looking for a native speaker of Hungarian to listen to short Hungarian recordings and compare them, word by word, with the printed script we provide.\n\nHow the work is paid:\n- Stage 1 — Trial ($10): one recording of about one minute, with its script. You report every difference you hear. You are paid $10 for a complete report whether or not you pass.\n- Stage 2 — Main check ($20): if the trial goes well, you check the full set of short recordings for one film (about 15 minutes of listening) and report any problems with times.\n\nWhat a good report looks like: for each problem, the time in the recording (or the exact words) and what is wrong, in your own everyday words — for example a missing or changed word, or a word pronounced so that it means something else. If a part is correct, you write \"No differences.\" Please do not guess: wrong reports count against you.\n\nRules: the listening must be your own ears — no transcription or speech-to-text software, no AI assistants, no other person's help. Headphones, replay, and slower playback are all fine. You may answer in English or Hungarian, in writing or as a voice message.\n\nRequirements:\n- Hungarian is your mother tongue (please say where you grew up).\n- You can listen carefully and write down times accurately.\n- You can return the trial report within 24 hours.\n\nIf you pass the trial, the final step before the main check is a short five-minute call where you hear one new clip and tell us what you notice.\n\nPlease begin your proposal with the words \"Native Hungarian\" and tell us where you grew up speaking it.",
+    "budgetType": "fixed",
+    "budgetMinUsd": 10,
+    "budgetMaxUsd": 30,
+    "bidCount": 0,
+    "location": null,
+    "employmentType": null,
+    "postedAt": 1798688557,
+    "tags": [
+     "Translation",
+     "Proofreading",
+     "Transcription",
+     "Hungarian Translator"
+    ],
+    "source": "freelancer",
+    "id": "40890729",
+    "avgBid": null,
+    "avgBidUsd": null,
+    "escrow": false,
+    "upgrades": {
+     "pfOnly": false,
+     "qualified": false,
+     "nda": false,
+     "sealed": false,
+     "nonpublic": false,
+     "featured": false,
+     "recruiter": false,
+     "hireme": false
+    },
+    "currency": null,
+    "client": {
+     "paymentVerified": true,
+     "depositMade": true,
+     "identityVerified": false,
+     "registeredAt": 1797508800,
+     "reviews": 10,
+     "rating": 5,
+     "completed": 10,
+     "country": "United States"
+    },
+    "key": "freelancer:40890729"
+   },
+   "queuedAt": 1798688884
+  },
+  {
+   "job": {
+    "url": "https://www.freelancer.com/projects/proofreading/Native-Khmer-listener-check-short",
+    "title": "Native Khmer listener — check short recordings against a script",
+    "description": "We produce short spoken-word films in many languages and we check every recording with native listeners before anything is published.\n\nWe are looking for a native speaker of Khmer to listen to short Khmer recordings and compare them, word by word, with the printed script we provide.\n\nHow the work is paid:\n- Stage 1 — Trial ($10): one recording of about one minute, with its script. You report every difference you hear. You are paid $10 for a complete report whether or not you pass.\n- Stage 2 — Main check ($20): if the trial goes well, you check the full set of short recordings for one film (about 15 minutes of listening) and report any problems with times.\n\nWhat a good report looks like: for each problem, the time in the recording (or the exact words) and what is wrong, in your own everyday words — for example a missing or changed word, or a word pronounced so that it means something else. If a part is correct, you write \"No differences.\" Please do not guess: wrong reports count against you.\n\nRules: the listening must be your own ears — no transcription or speech-to-text software, no AI assistants, no other person's help. Headphones, replay, and slower playback are all fine. You may answer in English or Khmer, in writing or as a voice message.\n\nRequirements:\n- Khmer is your mother tongue (please say where you grew up).\n- You can listen carefully and write down times accurately.\n- You can return the trial report within 24 hours.\n\nIf you pass the trial, the final step before the main check is a short five-minute call where you hear one new clip and tell us what you notice.\n\nPlease begin your proposal with the words \"Native Khmer\" and tell us where you grew up speaking it.",
+    "budgetType": "fixed",
+    "budgetMinUsd": 10,
+    "budgetMaxUsd": 30,
+    "bidCount": 0,
+    "location": null,
+    "employmentType": null,
+    "postedAt": 1798688884,
+    "tags": [
+     "Translation",
+     "Proofreading",
+     "Transcription",
+     "Quality and Reliability Testing",
+     "Content Verification"
+    ],
+    "source": "freelancer",
+    "id": "40890735",
+    "avgBid": null,
+    "avgBidUsd": null,
+    "escrow": false,
+    "upgrades": {
+     "pfOnly": false,
+     "qualified": false,
+     "nda": false,
+     "sealed": false,
+     "nonpublic": false,
+     "featured": false,
+     "recruiter": false,
+     "hireme": false
+    },
+    "currency": null,
+    "client": {
+     "paymentVerified": true,
+     "depositMade": true,
+     "identityVerified": false,
+     "registeredAt": 1797508800,
+     "reviews": 10,
+     "rating": 5,
+     "completed": 10,
+     "country": "United States"
+    },
+    "key": "freelancer:40890735"
+   },
+   "queuedAt": 1798688884
+  }
+ ]
 }
