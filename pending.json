@@ -1,5 +1,56 @@
 {
  "note": "Freelancer jobs waiting for the agy first-pass score. Job data only.",
  "agyAliveAt": 1798707002,
- "jobs": []
+ "jobs": [
+  {
+   "job": {
+    "url": "https://www.freelancer.com/projects/rest-api/One-Off-SQL-REST-Migration",
+    "title": "One-Off SQL to REST Migration",
+    "description": "I need an integration module to transfer data from SQL Server to a new destination as a one-off migration task. The module should retrieve the required data through stored procedures, format it as JSON, and send it to the destination through REST API calls.\n\nIf an API request cannot be completed, the process should save the error details for review so the affected records can be identified and handled separately.\n\nPlease provide a reliable, reusable implementation with clear configuration for the database connection, stored procedures, API endpoint, and authentication details.",
+    "budgetType": "fixed",
+    "budgetMinUsd": 250,
+    "budgetMaxUsd": 750,
+    "bidCount": 13,
+    "location": null,
+    "employmentType": null,
+    "postedAt": 1798707150,
+    "tags": [
+     "SQL",
+     "Microsoft SQL Server",
+     "JSON",
+     "Database Management",
+     "API Integration",
+     "REST API"
+    ],
+    "source": "freelancer",
+    "id": "40891084",
+    "avgBid": 332.3076923076923,
+    "avgBidUsd": 332.31,
+    "escrow": false,
+    "upgrades": {
+     "pfOnly": false,
+     "qualified": false,
+     "nda": false,
+     "sealed": false,
+     "nonpublic": false,
+     "featured": false,
+     "recruiter": false,
+     "hireme": false
+    },
+    "currency": null,
+    "client": {
+     "paymentVerified": true,
+     "depositMade": false,
+     "identityVerified": false,
+     "registeredAt": 1667822400,
+     "reviews": 0,
+     "rating": 0,
+     "completed": 0,
+     "country": "Pakistan"
+    },
+    "key": "freelancer:40891084"
+   },
+   "queuedAt": 1798707179
+  }
+ ]
 }
