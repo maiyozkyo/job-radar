@@ -1,7 +1,3 @@
-2026-12-05T04:40Z drop freelancer:40851184 no stack keyword | Chessgaon
-2026-12-05T04:44Z run scored scores=0 known=0 unknown=0 candidates=0
-2026-12-05T04:54Z run collect agy=alive queued=1 fallback=0/0 waiting=1 fresh=8 kept=1 night=0 held=0 boards=0 scored=0 unscored=0 alerts=0 sent=0 dropped: block keyword=5, hourly below floor=1, no stack keyword=1 by source: freelancer[block keyword=5, hourly below floor=1, no stack keyword=1]
-2026-12-05T04:54Z drop freelancer:40849820 block keyword: sales | Nationwide Rental Software Sales Outreach
 2026-12-05T04:54Z drop freelancer:40851206 hourly below floor | Consult on MDRAKIBHASAN Project
 2026-12-05T04:54Z drop freelancer:40851204 no stack keyword | Naikkan Trafik Produk Digital -- 2
 2026-12-05T04:54Z drop freelancer:40851208 block keyword: data entry | Website Copy & Data Entry
@@ -19998,3 +19994,7 @@
 2026-12-31T03:48Z run collect agy=alive queued=3 fallback=0/0 waiting=3 fresh=5 kept=3 night=0 held=0 boards=0 scored=0 unscored=0 alerts=0 sent=0 dropped: too many bids=1, block keyword=1 by source: freelancer[too many bids=1, block keyword=1]
 2026-12-31T03:48Z drop freelancer:40890730 too many bids | Business Workflow Audit for RoscaApp
 2026-12-31T03:48Z drop freelancer:40890734 block keyword: video editing | Bold Video Editing and Design
+2026-12-31T03:50Z agyscore 1 1h freelancer:40890735 wait=3m | Native Khmer listener — check short recordings against a script | https://www.freelancer.com/projects/proofreading/Native-Khmer-listener-check-short
+2026-12-31T03:50Z agyscore 1 1h freelancer:40890733 wait=3m | Native Czech listener — check short recordings against a script | https://www.freelancer.com/projects/czech-translator/Native-Czech-listener-check-short
+2026-12-31T03:50Z agyscore 1 1h freelancer:40890729 wait=3m | Native Hungarian listener — check short recordings against a script | https://www.freelancer.com/projects/hungarian-translator/Native-Hungarian-listener-check-short
+2026-12-31T03:50Z run scored scores=3 known=3 unknown=0 candidates=0
