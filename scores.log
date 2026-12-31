@@ -1,7 +1,3 @@
-2026-12-05T04:40Z drop freelancer:40851200 too many bids | Android Restaurant Delivery Suite
-2026-12-05T04:40Z drop freelancer:40851192 block keyword: virtual assistant | Long-Term Remote Virtual Assistant (7 Hours/Day, Full-Time)
-2026-12-05T04:40Z drop freelancer:40851195 no stack keyword | Clean Window Decal Design
-2026-12-05T04:40Z drop freelancer:40851194 client: payment not verified | Coding Puzzle Game Creation
 2026-12-05T04:40Z drop freelancer:40851190 block keyword: autocad | AutoCAD Civil 3D Expert Required – Integrated Residential Subdivision Developmen
 2026-12-05T04:40Z drop freelancer:40851186 block keyword: autocad | Complete Facility Drawings (change of use DA stage)
 2026-12-05T04:40Z drop freelancer:40849986 hourly below floor | Watercolor Portrait Painting from Idea
@@ -19998,3 +19994,7 @@
 2026-12-31T03:37Z run collect agy=alive queued=3 fallback=0/0 waiting=3 fresh=5 kept=3 night=0 held=0 boards=0 scored=0 unscored=0 alerts=0 sent=0 dropped: not in Freelancer stack=1, block keyword=1 by source: freelancer[not in Freelancer stack=1, block keyword=1]
 2026-12-31T03:37Z drop freelancer:40890724 not in Freelancer stack | Animate Key Scenes for Web Pilot
 2026-12-31T03:37Z drop freelancer:40890722 block keyword: on-site | Part-Time On-Camera Product Tester (Irvine, CA, On-Site)
+2026-12-31T03:38Z agyscore 1 1h freelancer:40890726 wait=2m | Native Bulgarian listener — check short recordings against a script | https://www.freelancer.com/projects/bulgarian-translator/Native-Bulgarian-listener-check-short
+2026-12-31T03:38Z agyscore 1 1h freelancer:40890725 wait=2m | Native Malayalam listener — check short recordings against a script | https://www.freelancer.com/projects/malayalam-translator/Native-Malayalam-listener-check-short
+2026-12-31T03:38Z agyscore 1 1h freelancer:40890723 wait=2m | Native Hebrew listener — check short recordings against a script | https://www.freelancer.com/projects/hebrew-translator/Native-Hebrew-listener-check-short
+2026-12-31T03:38Z run scored scores=3 known=3 unknown=0 candidates=0
