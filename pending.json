@@ -49,6 +49,54 @@
     "key": "freelancer:40890903"
    },
    "queuedAt": 1798698035
+  },
+  {
+   "job": {
+    "url": "https://www.freelancer.com/projects/proofreading/Native-French-listener-check-short",
+    "title": "Native French listener — check short recordings against a script",
+    "description": "We produce short Bible message-of-hope films in French with AI narration. We need a native French listener to check the recordings against the written script and report every place the voice says something different from the script — wrong word, missing word, extra word, changed word order — with the time in the recording and what was heard versus what the script says. Total pay for the full job is $30: a $10 paid trial on a short excerpt first, then $20 for checking the full set if the trial goes well. Native French speakers only, please — tell us where you grew up speaking it.",
+    "budgetType": "fixed",
+    "budgetMinUsd": 10,
+    "budgetMaxUsd": 30,
+    "bidCount": 0,
+    "location": null,
+    "employmentType": null,
+    "postedAt": 1798698045,
+    "tags": [
+     "Translation",
+     "Proofreading",
+     "Transcription",
+     "French Translator"
+    ],
+    "source": "freelancer",
+    "id": "40890907",
+    "avgBid": null,
+    "avgBidUsd": null,
+    "escrow": false,
+    "upgrades": {
+     "pfOnly": false,
+     "qualified": false,
+     "nda": false,
+     "sealed": false,
+     "nonpublic": false,
+     "featured": false,
+     "recruiter": false,
+     "hireme": false
+    },
+    "currency": null,
+    "client": {
+     "paymentVerified": true,
+     "depositMade": true,
+     "identityVerified": false,
+     "registeredAt": 1797508800,
+     "reviews": 10,
+     "rating": 5,
+     "completed": 10,
+     "country": "United States"
+    },
+    "key": "freelancer:40890907"
+   },
+   "queuedAt": 1798698085
   }
  ]
 }
