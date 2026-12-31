@@ -1,6 +1,3 @@
-2026-12-05T04:22Z run scored scores=0 known=0 unknown=0 candidates=0
-2026-12-05T04:32Z run scored scores=0 known=0 unknown=0 candidates=0
-2026-12-05T04:40Z run poll agy=alive queued=0 fallback=0/0 waiting=0 fresh=15 kept=0 night=0 held=0 boards=0 scored=0 unscored=0 alerts=0 sent=0 dropped: no stack keyword=5, block keyword=4, client=2, hourly below floor=2, too many bids=1, location=1 by source: freelancer[no stack keyword=5, block keyword=4, client=2, hourly below floor=2, too many bids=1] remoteok[location=1]
 2026-12-05T04:40Z drop freelancer:40851200 too many bids | Android Restaurant Delivery Suite
 2026-12-05T04:40Z drop freelancer:40851192 block keyword: virtual assistant | Long-Term Remote Virtual Assistant (7 Hours/Day, Full-Time)
 2026-12-05T04:40Z drop freelancer:40851195 no stack keyword | Clean Window Decal Design
@@ -19998,3 +19995,6 @@
 2026-12-31T03:32Z drop freelancer:40890710 not in Freelancer stack | Panduan Cuan untuk Mahasiswa -- 2
 2026-12-31T03:34Z agyscore 1 1h freelancer:40890721 wait=3m | Native Greek listener — check short recordings against a script | https://www.freelancer.com/projects/greek-translator/Native-Greek-listener-check-short
 2026-12-31T03:34Z run scored scores=1 known=1 unknown=0 candidates=0
+2026-12-31T03:37Z run collect agy=alive queued=3 fallback=0/0 waiting=3 fresh=5 kept=3 night=0 held=0 boards=0 scored=0 unscored=0 alerts=0 sent=0 dropped: not in Freelancer stack=1, block keyword=1 by source: freelancer[not in Freelancer stack=1, block keyword=1]
+2026-12-31T03:37Z drop freelancer:40890724 not in Freelancer stack | Animate Key Scenes for Web Pilot
+2026-12-31T03:37Z drop freelancer:40890722 block keyword: on-site | Part-Time On-Camera Product Tester (Irvine, CA, On-Site)
