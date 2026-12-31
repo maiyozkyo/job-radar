@@ -1,6 +1,3 @@
-2026-12-05T07:00Z run scored scores=0 known=0 unknown=0 candidates=0
-2026-12-05T07:00Z score 1 - jobicy:158982 | Welo Global: English to Maltese Review Lead for UI, Marketing & Product Content | https://jobicy.com/jobs/158982-english-to-maltese-review-lead-for-ui-marketing-product-content
-2026-12-05T07:00Z score 1 - jobicy:158980 | Welo Global: English to Lao Review Lead for UI, Marketing & Product Content | https://jobicy.com/jobs/158980-english-to-lao-review-lead-for-ui-marketing-product-content
 2026-12-05T07:00Z run poll agy=alive queued=0 fallback=0/0 waiting=0 fresh=67 kept=2 night=0 held=0 boards=2 scored=2 unscored=0 alerts=0 sent=0 dropped: location=33, block keyword=13, no stack keyword=10, too many bids=4, hourly below floor=2, unknown budget=2, client=1 by source: freelancer[no stack keyword=6, too many bids=4, block keyword=3, hourly below floor=2, unknown budget=2, client=1] remoteok[block keyword=1] jobicy[location=33, block keyword=9, no stack keyword=4]
 2026-12-05T07:00Z drop freelancer:40851367 hourly below floor | Indian Beauty Brand Copywriting
 2026-12-05T07:00Z drop freelancer:40851347 too many bids | Lead-Generating Business Website Build
@@ -19998,3 +19995,6 @@
 2026-12-31T06:22Z agyscore 1 2h freelancer:40890907 wait=1m | Native French listener — check short recordings against a script | https://www.freelancer.com/projects/proofreading/Native-French-listener-check-short
 2026-12-31T06:22Z agyscore 1 2h freelancer:40890903 wait=2m | Native Brazilian Portuguese listener — check short recordings against a script | https://www.freelancer.com/projects/translation/Native-Brazilian-Portuguese-listener
 2026-12-31T06:22Z run scored scores=2 known=2 unknown=0 candidates=0
+2026-12-31T06:26Z run collect agy=alive queued=2 fallback=0/0 waiting=2 fresh=4 kept=2 night=0 held=0 boards=0 scored=0 unscored=0 alerts=0 sent=0 dropped: block keyword=1, not in Freelancer stack=1 by source: freelancer[block keyword=1, not in Freelancer stack=1]
+2026-12-31T06:26Z drop freelancer:40890909 block keyword: on-site | On-Site Shopify UI/UX Developer Mumbai
+2026-12-31T06:26Z drop freelancer:40890911 not in Freelancer stack | Social Media Marketing Campaign
