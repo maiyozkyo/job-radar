@@ -1,5 +1,59 @@
 {
  "note": "Freelancer jobs waiting for the agy first-pass score. Job data only.",
  "agyAliveAt": 1798717562,
- "jobs": []
+ "jobs": [
+  {
+   "job": {
+    "url": "https://www.freelancer.com/projects/background-research/Glasgow-Employment-Vetting-40891270",
+    "title": "Glasgow Employment Vetting",
+    "description": "I need pre-employment vetting completed for a candidate based in Glasgow, United Kingdom. The scope is limited to employment reference checks.\n\nPlease obtain full references from the relevant previous employers and provider(s), confirming employment or study dates, job or course title, completion details, performance, conduct, and attendance. I need the findings presented clearly, with supporting contact outcomes and any discrepancies identified.",
+    "budgetType": "fixed",
+    "budgetMinUsd": 10,
+    "budgetMaxUsd": 70,
+    "bidCount": 1,
+    "location": null,
+    "employmentType": null,
+    "postedAt": 1798718228,
+    "tags": [
+     "Data Entry",
+     "Research",
+     "Report Writing",
+     "Documentation",
+     "Data Analysis",
+     "Data Collection",
+     "Data Management",
+     "Background Research",
+     "Reference Checking"
+    ],
+    "source": "freelancer",
+    "id": "40891270",
+    "avgBid": 28,
+    "avgBidUsd": 28,
+    "escrow": false,
+    "upgrades": {
+     "pfOnly": false,
+     "qualified": false,
+     "nda": false,
+     "sealed": false,
+     "nonpublic": false,
+     "featured": false,
+     "recruiter": false,
+     "hireme": false
+    },
+    "currency": null,
+    "client": {
+     "paymentVerified": true,
+     "depositMade": true,
+     "identityVerified": false,
+     "registeredAt": 1743163200,
+     "reviews": 21,
+     "rating": 4.839427662957075,
+     "completed": 24,
+     "country": "Pakistan"
+    },
+    "key": "freelancer:40891270"
+   },
+   "queuedAt": 1798718279
+  }
+ ]
 }
