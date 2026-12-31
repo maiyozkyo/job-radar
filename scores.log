@@ -1,6 +1,3 @@
-2026-12-05T03:59Z run collect agy=alive queued=1 fallback=0/0 waiting=1 fresh=6 kept=1 night=0 held=0 boards=0 scored=0 unscored=0 alerts=0 sent=0 dropped: no stack keyword=3, block keyword=2 by source: freelancer[no stack keyword=3, block keyword=2]
-2026-12-05T03:59Z drop freelancer:40851170 block keyword: video editing | Brand Trust Video Editing
-2026-12-05T03:59Z drop freelancer:40851169 no stack keyword | Bilingual Card Text Update
 2026-12-05T03:59Z drop freelancer:40851167 block keyword: video editing | Architectural Transformation Video Editor Needed
 2026-12-05T03:59Z drop freelancer:40851164 no stack keyword | Vintage Photo Restoration
 2026-12-05T03:59Z drop freelancer:40851165 no stack keyword | Vintage Photo Restoration -- 2
@@ -19998,3 +19995,6 @@
 2026-12-31T03:14Z agyscore 1 1h freelancer:40890698 wait=2m | Native Burmese (Myanmar) listener — check short recordings against a script | https://www.freelancer.com/projects/transcription/Native-Burmese-Myanmar-listener-check
 2026-12-31T03:14Z run scored scores=2 known=2 unknown=0 candidates=1 open=0 alerts=0 unscored=0 sent=0
 2026-12-31T03:16Z run collect agy=alive queued=2 fallback=0/0 waiting=2 fresh=2 kept=2 night=0 held=0 boards=0 scored=0 unscored=0 alerts=0 sent=0
+2026-12-31T03:18Z agyscore 1 1h freelancer:40890703 wait=2m | Native Sinhala listener — check short recordings against a script | https://www.freelancer.com/projects/proofreading/Native-Sinhala-listener-check-short
+2026-12-31T03:18Z agyscore 1 1h freelancer:40890701 wait=2m | Native Malagasy listener — check short recordings against a script | https://www.freelancer.com/projects/transcription/Native-Malagasy-listener-check-short
+2026-12-31T03:18Z run scored scores=2 known=2 unknown=0 candidates=0
