@@ -1,5 +1,58 @@
 {
  "note": "Freelancer jobs waiting for the agy first-pass score. Job data only.",
  "agyAliveAt": 1798727281,
- "jobs": []
+ "jobs": [
+  {
+   "job": {
+    "url": "https://www.freelancer.com/projects/voice-over/Native-Slovenian-Speakers-for-recording",
+    "title": "Native Slovenian Speakers for recording project ( Top Urgent)",
+    "description": "I need 601 Slovenian sentences recorded in Standard Slovenian with no regional dialect. Recordings must be made in a professional studio or treated recording room to ensure clean, consistent audio quality.\n\nEach sentence must be delivered as one separate audio file. Clear articulation and a serious reading style are essential. I cannot accept recordings with stuttering, lisping, hoarseness, pathological speech, or noticeable dialect.\n\nPlease review the recording method, environment requirements, reading rules, and acceptance criteria before starting. You will also need to sign a consent/authorization agreement.\n\nEach speaker may record only one copy of the script. Duplicate recordings from the same person will not be accepted or paid. Unique recording ID ranges must be assigned to every speaker to prevent duplicate ID ranges.",
+    "budgetType": "fixed",
+    "budgetMinUsd": 10,
+    "budgetMaxUsd": 30,
+    "bidCount": 0,
+    "location": null,
+    "employmentType": null,
+    "postedAt": 1798727536,
+    "tags": [
+     "Translation",
+     "Audio Services",
+     "Data Entry",
+     "Voice Talent",
+     "Slovenian Translator",
+     "English (US) Translator",
+     "Voice Over",
+     "Voice Acting"
+    ],
+    "source": "freelancer",
+    "id": "40891376",
+    "avgBid": null,
+    "avgBidUsd": null,
+    "escrow": false,
+    "upgrades": {
+     "pfOnly": false,
+     "qualified": false,
+     "nda": false,
+     "sealed": false,
+     "nonpublic": false,
+     "featured": false,
+     "recruiter": false,
+     "hireme": false
+    },
+    "currency": null,
+    "client": {
+     "paymentVerified": true,
+     "depositMade": true,
+     "identityVerified": true,
+     "registeredAt": 1676894400,
+     "reviews": 0,
+     "rating": 0,
+     "completed": 0,
+     "country": "Bangladesh"
+    },
+    "key": "freelancer:40891376"
+   },
+   "queuedAt": 1798727637
+  }
+ ]
 }
