@@ -1,5 +1,64 @@
 {
  "note": "Freelancer jobs waiting for the agy first-pass score. Job data only.",
  "agyAliveAt": 1798718402,
- "jobs": []
+ "jobs": [
+  {
+   "job": {
+    "url": "https://www.freelancer.com/projects/trading-bot-development/Automated-Rules-Based-Trading-Bot",
+    "title": "Automated Rules-Based Trading Bot",
+    "description": "I need a trading bot that can place trades automatically using predefined rules. The target market and detailed trading strategy will be provided during the project, so the solution should be adaptable to the selected platform or exchange.\n\nThe completed bot should reliably execute trade entries and exits according to the configured rules, with clear setup instructions and source code included.",
+    "budgetType": "fixed",
+    "budgetMinUsd": 6.41,
+    "budgetMaxUsd": 16.02,
+    "bidCount": 5,
+    "location": null,
+    "employmentType": null,
+    "postedAt": 1798718837,
+    "tags": [
+     "PHP",
+     "C Programming",
+     "Algorithm",
+     "Software Architecture",
+     "C++ Programming",
+     "Automation",
+     "Financial Software Development",
+     "Trading Bot Development"
+    ],
+    "source": "freelancer",
+    "id": "40891278",
+    "avgBid": 1840,
+    "avgBidUsd": 19.65,
+    "escrow": false,
+    "upgrades": {
+     "pfOnly": false,
+     "qualified": false,
+     "nda": false,
+     "sealed": false,
+     "nonpublic": false,
+     "featured": false,
+     "recruiter": false,
+     "hireme": false
+    },
+    "currency": {
+     "code": "INR",
+     "sign": "₹",
+     "usdRate": 0.01068,
+     "min": 600,
+     "max": 1500
+    },
+    "client": {
+     "paymentVerified": true,
+     "depositMade": true,
+     "identityVerified": false,
+     "registeredAt": 1721822400,
+     "reviews": 2,
+     "rating": 5,
+     "completed": 2,
+     "country": "India"
+    },
+    "key": "freelancer:40891278"
+   },
+   "queuedAt": 1798718879
+  }
+ ]
 }
