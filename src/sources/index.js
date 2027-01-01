@@ -21,8 +21,9 @@ import { fetchReddit, hasRedditKeys } from './reddit.js';
  * StoreJobs.dev: shopify.txt only, at most once every 3 hours.
  * Working Nomads / QAAnywhere: polite 3-hour poll interval. Freelancermap: 10-minute floor,
  * so it is read on every 15-min radar run (one list page per run; đại ca 28/12 "15 phút").
+ * Himalayas: search without an API key shares a global rate limit, so poll once an hour.
  */
-export const RATE_LIMITS = { remotive: 6 * 3600, jobicy: 62 * 60, storejobs: 3 * 3600, workingnomads: 3 * 3600, qaanywhere: 3 * 3600, freelancermap: 10 * 60 };
+export const RATE_LIMITS = { remotive: 6 * 3600, jobicy: 62 * 60, himalayas: 60 * 60, storejobs: 3 * 3600, workingnomads: 3 * 3600, qaanywhere: 3 * 3600, freelancermap: 10 * 60 };
 
 /**
  * Runs every source that is due; a failing source is reported in `errors`,
@@ -39,7 +40,7 @@ export async function fetchAll(config, fetchFn = fetch, now = Math.floor(Date.no
     hn: () => fetchHn(fetchFn, now),
     wwr: () => fetchWwr(fetchFn),
     remoteok: () => fetchRemoteOk(fetchFn),
-    himalayas: () => fetchHimalayas(fetchFn),
+    himalayas: () => fetchHimalayas(config, fetchFn),
     remotive: () => fetchRemotive(fetchFn),
     jobicy: () => fetchJobicy(fetchFn),
     storejobs: () => fetchStorejobs(fetchFn),

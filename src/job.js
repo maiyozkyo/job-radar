@@ -28,6 +28,7 @@ import { readFileSync } from 'node:fs';
 /**
  * @typedef {object} Config
  * @property {string[]} freelancerQueries
+ * @property {string[]} [himalayasQueries]
  * @property {string[]} stackKeywords
  * @property {number} [vnHourlyVnd]     price per hour on the Vietnamese boards, in VND
  * @property {number} [vnAlertScore]    alert threshold on the Vietnamese boards (default alertScore)
