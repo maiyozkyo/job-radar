@@ -48,6 +48,8 @@ export function biddableDrop(job) {
   return null;
 }
 
+const VIDEO_EDIT_WORDS = new Set(['video editing', 'edit video', 'dựng video']);
+
 /**
  * @param {import('./job.js').Job} job
  * @param {import('./job.js').Config} config
@@ -62,7 +64,10 @@ export function filterJob(job, config, now = Date.now() / 1000) {
   // the title (`titleBlockKeywords`): Freelancer tags Excel cleanup jobs "Data
   // Entry", and coded web redesigns "Graphic Design", "Illustrator" or "Logo Design".
   const title = job.title.normalize('NFC').toLowerCase();
-  const blocked = firstMatch(`${title}\n${job.tags.join(' ').toLowerCase()}`, config.blockKeywords)
+  // Product clips (đại ca 1/1): a title like "SaaS product demo video" cancels only the video-editing block words.
+  const isClip = Boolean(firstMatch(title, config.clipTitleKeywords ?? []));
+  const blockWords = isClip ? config.blockKeywords.filter((w) => !VIDEO_EDIT_WORDS.has(w)) : config.blockKeywords;
+  const blocked = firstMatch(`${title}\n${job.tags.join(' ').toLowerCase()}`, blockWords)
     ?? (firstMatch(title, config.titleBlockExceptions ?? []) ? null : firstMatch(title, config.titleBlockKeywords ?? []));
   if (blocked) return drop(`block keyword: ${blocked}`);
   const scam = riskFlags(job).find((f) => f.level === 'block');

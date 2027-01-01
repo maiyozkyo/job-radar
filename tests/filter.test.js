@@ -487,3 +487,14 @@ test('Freelancer: plain HTML, CSS, JavaScript and Zendesk jobs pass the stack ga
     assert.equal(filterJob(fl({ title: 'Backend work', tags: [tag] }), config).reason, 'not in Freelancer stack', tag);
   }
 });
+
+test('product clips: the title cancels only the video-editing block words', () => {
+  const live = config;
+  const mk = (title, tags = ['Video Editing', 'Motion Graphics'], description = 'Short clip.') =>
+    ({ source: 'upwork', title, description, tags, budgetType: 'fixed', budgetMaxUsd: 300 });
+  for (const t of ['Video Editor / Motion Designer for SaaS Product Demo', 'Short promo video for our Shopify store', 'App demo videos needed']) {
+    assert.equal(filterJob(mk(t), live).keep, true, t);
+  }
+  assert.match(filterJob(mk('Photo & Video Editor for film footage'), live).reason, /video editing/);
+  assert.equal(filterJob(mk('Product demo video', ['3D Modeling']), live).keep, false);
+});

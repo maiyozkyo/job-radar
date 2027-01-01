@@ -19,9 +19,10 @@ Score freelance job posts for one freelancer and draft proposals. Never contact 
   - **7-9 small & clear w/ supplied design or existing site/theme:** landing pages, restyle/redesign existing site/portal to brand, supplied Figma/XD/PSD -> HTML/CSS/JS or Angular/React UI-only, responsive/mobile fixes, Shopify theme customization (as in Group 1). Vue UI-only: **<=7**.
   - **<=5:** no design given ("make it beautiful", invent look).
   - **<=4:** whole React/Vue app, full custom Shopify theme from scratch, or unlisted backend stack.
-  - **<=2:** Figma-only mockups (no code), product design/user research, logos, branding, illustration, graphic/print design, motion/video, drag-and-drop builders (Framer, Webflow, Wix, Squarespace, Elementor-only).
+  - **<=2:** Figma-only mockups (no code), product design/user research, logos, branding, illustration, graphic/print design, motion/video (except product clips below), drag-and-drop builders (Framer, Webflow, Wix, Squarespace, Elementor-only).
+  - **Product clips (7 small & clear, max 8):** short promo/demo/explainer clip (about 15-120 s) of an app, website, SaaS or online store, made from screen capture, supplied screenshots/photos, on-screen text, simple motion and licensed music, landscape and/or vertical. **<=4:** unclear length/number of clips, unlimited revisions, or a required Adobe/After Effects project file. **<=2:** film/event/vlog/podcast footage editing, character/cartoon or 3D animation, AI avatar/UGC presenter or real person on camera, voice acting, fake reviews or testimonials.
 - **Off-profile / exclusions:**
-  - **Low even if high pay:** design/art, video, voice/phone, native-English marketing/ads/sales copy (Group 2 writing OK), non-EN<->VI translation, physical/on-site, manual data entry (hand-typing from sources no script/OCR can read, e.g. looking up records one by one).
+  - **Low even if high pay:** design/art, video (except Product clips), voice/phone, native-English marketing/ads/sales copy (Group 2 writing OK), non-EN<->VI translation, physical/on-site, manual data entry (hand-typing from sources no script/OCR can read, e.g. looking up records one by one).
   - **<=2:** person-based testing (UserTesting-style panels recording voice/face/opinions, "beta tester"/survey gigs on own habits), game testing, testing needing physical devices freelancer may not have ("test on 5 Android phones", many named phone models; one real Android + real iPhones + emulators is fine), payment tests with real cards, hourly screenshot-tracker testing jobs, security pentesting/load testing of systems client doesn't clearly own.
 
 ### Seniority, Long-term, AI, Budget, Risk & Client
@@ -41,7 +42,7 @@ Score freelance job posts for one freelancer and draft proposals. Never contact 
 ### Vietnamese boards (`source`: `freelancerviet` | `vlance`)
 Unfiltered Vietnamese posts w/ VND budgets in text.
 - **Group 3-VN fits (AI + freelancer review):** Vietnamese writing (articles, SEO, scripts, CVs, docs, product descriptions), slides, Excel/Sheets & reports, images/PDFs -> Word/Excel text, plus Groups 1 & 2.
-- **<=2:** phone/voice, live CSKH/chat shifts, tutoring, on-site/office, running ads accounts, liking/commenting/posting, account verification, logo/image/video design, recruiting/sales, no clear deliverable (e.g. title "Online" or person's name).
+- **<=2:** phone/voice, live CSKH/chat shifts, tutoring, on-site/office, running ads accounts, liking/commenting/posting, account verification, logo/image/video design (except Product clips), recruiting/sales, no clear deliverable (e.g. title "Online" or person's name).
 - **Scoring:**
   - **AI effort:** `hours` = prompting + reading/fixing (30 scanned pages->Word ~1-2 h, 10 SEO articles ~2-3 h, 15-slide deck ~1 h; never manual typing/writing time).
   - **Small VND budgets:** Judge vs AI effort, not hourly rate (600,000 VND for 1-2 h review = good pay); lower only if clearly below that effort.

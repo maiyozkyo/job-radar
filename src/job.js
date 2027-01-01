@@ -33,6 +33,7 @@ import { readFileSync } from 'node:fs';
  * @property {number} [vnAlertScore]    alert threshold on the Vietnamese boards (default alertScore)
  * @property {number} [freelancerAlertScore] alert threshold on Freelancer.com (default alertScore)
  * @property {string[]} blockKeywords      matched in title and tags
+ * @property {string[]} [clipTitleKeywords] title phrases for short product clips: cancel only the video-editing block words
  * @property {string[]} [titleBlockExceptions] title words (e.g. testing) that cancel a titleBlockKeywords match
  * @property {string[]} [titleBlockKeywords] matched in the title only
  * @property {string[]} [freelancerTitleBlockKeywords] matched in the title, Freelancer jobs only
