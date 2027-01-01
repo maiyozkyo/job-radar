@@ -1,5 +1,64 @@
 {
  "note": "Freelancer jobs waiting for the agy first-pass score. Job data only.",
  "agyAliveAt": 1798783802,
- "jobs": []
+ "jobs": [
+  {
+   "job": {
+    "url": "https://www.freelancer.com/projects/ai-audio-to-audio/Kannada-Vedic-Chant-Recital-Engine",
+    "title": "Kannada Vedic Chant Recital Engine",
+    "description": "I need an audio recital engine for Kannada that can accurately recite both Vedic mantras and shlokas while following swara notation, including udata, anudata, and swarita. The recitation should preserve the intended chant pronunciation and tonal pattern, similar in purpose to Vagdenu but with reliable support for swara-marked Vedic chanting.\n\nUsers will provide Kannada text with swara marks already included. The engine should interpret those markings and generate appropriate chant-style audio rather than adding or guessing swara notation itself.\n\nFor each mantra or shloka, the finished system should provide:\n- Audio playback directly in a website or app\n- A downloadable audio file\n\nI need a practical, usable solution, including the training approach, text-to-speech or audio-generation pipeline, and a working interface or API for generating recitations from the provided Kannada text.",
+    "budgetType": "fixed",
+    "budgetMinUsd": 31.64,
+    "budgetMaxUsd": 263.63,
+    "bidCount": 5,
+    "location": null,
+    "employmentType": null,
+    "postedAt": 1798784069,
+    "tags": [
+     "Java",
+     "Software Architecture",
+     "C++ Programming",
+     "Hindi Translator",
+     "Audio Engineering",
+     "AI Audio-to-audio",
+     "AI Chatbot",
+     "AI Voice Agents"
+    ],
+    "source": "freelancer",
+    "id": "40891958",
+    "avgBid": 103.2,
+    "avgBidUsd": 108.83,
+    "escrow": false,
+    "upgrades": {
+     "pfOnly": false,
+     "qualified": false,
+     "nda": false,
+     "sealed": false,
+     "nonpublic": false,
+     "featured": false,
+     "recruiter": false,
+     "hireme": false
+    },
+    "currency": {
+     "code": "EUR",
+     "sign": "€",
+     "usdRate": 1.054509,
+     "min": 30,
+     "max": 250
+    },
+    "client": {
+     "paymentVerified": true,
+     "depositMade": true,
+     "identityVerified": false,
+     "registeredAt": 1484568000,
+     "reviews": 2,
+     "rating": 5,
+     "completed": 2,
+     "country": "India"
+    },
+    "key": "freelancer:40891958"
+   },
+   "queuedAt": 1798784099
+  }
+ ]
 }
