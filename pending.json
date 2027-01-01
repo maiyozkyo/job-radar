@@ -1,5 +1,58 @@
 {
  "note": "Freelancer jobs waiting for the agy first-pass score. Job data only.",
  "agyAliveAt": 1798826642,
- "jobs": []
+ "jobs": [
+  {
+   "job": {
+    "url": "https://www.freelancer.com/projects/financial-analysis/Plan-financiero-para-importaciones",
+    "title": "Plan financiero para importaciones",
+    "description": "Necesito desarrollar un presupuesto y plan financiero para un proyecto de importaciones durante el primer año de operación.\n\nYa cuento con precios de compra, costos de envío, costos de aduana e impuestos. Quiero que esta información se organice en un modelo financiero claro que me permita estimar la inversión inicial, el costo total de importación, los márgenes y la viabilidad económica del proyecto.\n\nEl entregable debe incluir un presupuesto estructurado y proyecciones financieras para el primer año, preferiblemente en Excel o Google Sheets, con fórmulas editables y supuestos claramente identificados.",
+    "budgetType": "fixed",
+    "budgetMinUsd": 250,
+    "budgetMaxUsd": 750,
+    "bidCount": 6,
+    "location": null,
+    "employmentType": null,
+    "postedAt": 1798826665,
+    "tags": [
+     "Data Processing",
+     "Data Entry",
+     "Accounting",
+     "Excel",
+     "Financial Analysis",
+     "Microsoft Office",
+     "Google Sheets",
+     "Budgeting and Forecasting"
+    ],
+    "source": "freelancer",
+    "id": "40892541",
+    "avgBid": 372,
+    "avgBidUsd": 372,
+    "escrow": false,
+    "upgrades": {
+     "pfOnly": false,
+     "qualified": false,
+     "nda": false,
+     "sealed": false,
+     "nonpublic": false,
+     "featured": false,
+     "recruiter": false,
+     "hireme": false
+    },
+    "currency": null,
+    "client": {
+     "paymentVerified": true,
+     "depositMade": true,
+     "identityVerified": false,
+     "registeredAt": 1795089600,
+     "reviews": 0,
+     "rating": 0,
+     "completed": 0,
+     "country": "Bolivia"
+    },
+    "key": "freelancer:40892541"
+   },
+   "queuedAt": 1798826695
+  }
+ ]
 }
