@@ -1,5 +1,54 @@
 {
  "note": "Freelancer jobs waiting for the agy first-pass score. Job data only.",
  "agyAliveAt": 1798844522,
- "jobs": []
+ "jobs": [
+  {
+   "job": {
+    "url": "https://www.freelancer.com/projects/android/adult-Android-phone-testers-for",
+    "title": "14 adult Android phone testers for a 14-day Google Play closed test",
+    "description": "Movidita helps adults find parties, concerts and other events in Latin America. We're looking for one coordinator who can bring 14 different adults, each aged 18 or over, to test the app and tell us where they get stuck.\n\nWhat we need\n\n• The closed test targets Latin America. Please specify the Google Play account countries in your group so we can confirm eligibility before award. The start date depends on the test build being available in Google Play.\n• Each person uses their own physical Android smartphone and Google Play account. Phones only. No tablets, TVs, emulators, virtual devices, shared accounts or automated sessions.\n• Everyone joins the closed test through Google Play and stays enrolled for 14 full consecutive days. Keep the app installed and remain enrolled during Google's production access review until we confirm the group can leave.\n• Each tester completes a short hands-on task every day. Tasks include finding an event, changing cities, checking an event page and trying the filters. No travel or purchases are required. Each tester can pick a city manually.\n• This is paid quality assurance. We want candid private feedback, including what works. We do not ask for public ratings, store reviews or promotional activity.\n\nWhat you'll deliver\n\n1. After award, confirm the group using anonymous tester codes, phone models, Android versions and Google Play account countries. We'll arrange closed-test enrollment privately through Google Play. You won't need access to our Play Console.\n2. Send a daily group update on Freelancer with the number still enrolled, the number who completed the task and any issues. Flag anyone who leaves immediately. Use anonymous tester codes to track participation.\n3. Send a mid-test summary and a final report in English with device coverage, tasks actually completed, reproducible issues, retest results and suggestions. Text is enough. No identity documents, personal account screenshots, private messages or precise locations.\n\nTerms\n\nQuote one fixed USD price for coordinating all 14 testers and the full assignment. We'll agree on the price in writing before award. We'll fund one Freelancer milestone once the group is verified and all 14 have opted in. We'll release it after the agreed testing and reporting are complete and Google grants production access for Movidita. Google controls that decision and timing. If Google requests further testing, we'll discuss any additional work in writing before it starts.\n\nIn your bid, pleas",
+    "budgetType": "fixed",
+    "budgetMinUsd": 25,
+    "budgetMaxUsd": 50,
+    "bidCount": 6,
+    "location": null,
+    "employmentType": null,
+    "postedAt": 1798844990,
+    "tags": [
+     "Android",
+     "Testing / QA",
+     "Mobile App Testing",
+     "User Experience Research"
+    ],
+    "source": "freelancer",
+    "id": "40892773",
+    "avgBid": 39.5,
+    "avgBidUsd": 39.5,
+    "escrow": false,
+    "upgrades": {
+     "pfOnly": false,
+     "qualified": false,
+     "nda": false,
+     "sealed": false,
+     "nonpublic": false,
+     "featured": false,
+     "recruiter": false,
+     "hireme": false
+    },
+    "currency": null,
+    "client": {
+     "paymentVerified": true,
+     "depositMade": true,
+     "identityVerified": true,
+     "registeredAt": 1559908800,
+     "reviews": 28,
+     "rating": 5,
+     "completed": 31,
+     "country": "Uruguay"
+    },
+    "key": "freelancer:40892773"
+   },
+   "queuedAt": 1798845059
+  }
+ ]
 }
