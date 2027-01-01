@@ -1,5 +1,64 @@
 {
  "note": "Freelancer jobs waiting for the agy first-pass score. Job data only.",
  "agyAliveAt": 1798814762,
- "jobs": []
+ "jobs": [
+  {
+   "job": {
+    "url": "https://www.freelancer.com/projects/web-development/WhatsApp-Group-Management-Dashboard",
+    "title": "WhatsApp Group Management Dashboard",
+    "description": "# Project: S2L WhatsApp Multi-Number Group Management & Automation Software\n\n**Project Type:** Custom Web Application  \n**Business:** S2L Logistics  \n**Platform:** Web Dashboard\n\n## 1. Project Objective\n\nWe need a customised WhatsApp Group Management System for our transport business.\n\nOur main objective is to manage multiple WhatsApp groups and large truck-owner contact databases from one central dashboard.\n\nWe want to manage 3–4 WhatsApp numbers and process approximately 1,000 contacts per group.\n\n## 2. WhatsApp Number Management\n\n- Connect and manage 3–4 WhatsApp accounts.\n- Connect or replace numbers from the dashboard.\n- View individual account connection status.\n- Maintain separate activity logs for each account.\n- Allow the Owner to disconnect and reconnect accounts.\n\n## 3. Contact Upload\n\n- Upload contacts through Excel or CSV.\n- Support approximately 1,000 contacts per group.\n- Automatically detect duplicate numbers.\n- Validate mobile number formats.\n- Identify existing group members where technically supported.\n- Maintain separate contact databases for each group.\n\n## 4. Group Management\n\n- Create and manage multiple group records.\n- Add group details and group names.\n- Store group invitation information where applicable.\n- Assign authorised WhatsApp accounts to groups.\n- Maintain group-wise contact lists.\n- Track contact membership status.\n- Identify contacts who cannot be added because of their WhatsApp privacy settings.\n\nWe specifically want to investigate whether direct group-member addition is technically possible through an authorised and supported integration. Do not implement methods that bypass WhatsApp restrictions or automate unsolicited additions.\n\n## 5. Batch Management\n\nWe require configurable batch processing:\n\n- Default batch size: 20 contacts.\n- Ability to change batch size.\n- Configurable waiting intervals.\n- Start, pause and resume campaign controls.\n- Preserve pending contacts after interruptions.\n- Prevent duplicate processing.\n- Display progress in real time.\n\n## 6. Multiple Account Dashboard\n\nDisplay:\n\n- Connected WhatsApp numbers.\n- Account-wise activity.\n- Group assigned to each account.\n- Successful operations.\n- Failed operations.\n- Pending contacts.\n- Account restrictions and connection errors.\n\n## 7. Reports and Excel Downloads\n\nEvery contact must have an individual status.\n\nRequired reports:\n\n- Successfully added.\n- Already existing members.\n- Invitation required.\n- Failed.\n- Pending.\n- Account-wise report.\n- Group-w",
+    "budgetType": "fixed",
+    "budgetMinUsd": 6.41,
+    "budgetMaxUsd": 16.02,
+    "bidCount": 8,
+    "location": null,
+    "employmentType": null,
+    "postedAt": 1798815121,
+    "tags": [
+     "PHP",
+     ".NET",
+     "Excel",
+     "Software Architecture",
+     "Microsoft Access",
+     "Web Development",
+     "Database Management",
+     "API Development"
+    ],
+    "source": "freelancer",
+    "id": "40892358",
+    "avgBid": 832.125,
+    "avgBidUsd": 8.89,
+    "escrow": false,
+    "upgrades": {
+     "pfOnly": false,
+     "qualified": false,
+     "nda": false,
+     "sealed": false,
+     "nonpublic": false,
+     "featured": false,
+     "recruiter": false,
+     "hireme": false
+    },
+    "currency": {
+     "code": "INR",
+     "sign": "₹",
+     "usdRate": 0.010683,
+     "min": 600,
+     "max": 1500
+    },
+    "client": {
+     "paymentVerified": true,
+     "depositMade": true,
+     "identityVerified": false,
+     "registeredAt": 1797076800,
+     "reviews": 2,
+     "rating": 5,
+     "completed": 2,
+     "country": "India"
+    },
+    "key": "freelancer:40892358"
+   },
+   "queuedAt": 1798815173
+  }
+ ]
 }
