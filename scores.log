@@ -1,12 +1,3 @@
-2026-12-06T10:21Z drop freelancer:40852828 too many bids | Business Idea Presentation Design
-2026-12-06T10:27Z run collect agy=alive queued=1 fallback=0/0 waiting=1 fresh=3 kept=1 night=0 held=0 boards=0 scored=0 unscored=0 alerts=0 sent=0 dropped: no stack keyword=2 by source: freelancer[no stack keyword=2]
-2026-12-06T10:27Z drop freelancer:40852842 no stack keyword | Two-week LinkedIn outreach campaign for 800 additional likes
-2026-12-06T10:27Z drop freelancer:40852851 no stack keyword | App marketing specialist for an AI cooking video editor
-2026-12-06T10:28Z run scored scores=0 known=0 unknown=0 candidates=0
-2026-12-06T10:30Z agyscore 2 30h freelancer:40852849 wait=3m | CRM Development -- 2 | https://www.freelancer.com/projects/api-integration/CRM-Development
-2026-12-06T10:30Z run scored scores=1 known=1 unknown=0 candidates=0
-2026-12-06T10:40Z run scored scores=0 known=0 unknown=0 candidates=0
-2026-12-06T10:40Z run poll agy=alive queued=0 fallback=0/0 waiting=0 fresh=36 kept=0 night=0 held=0 boards=0 scored=0 unscored=0 alerts=0 sent=0 dropped: location=25, block keyword=6, no stack keyword=4, client=1 by source: freelancer[block keyword=3, no stack keyword=2, client=1] himalayas[location=18, no stack keyword=1, block keyword=1] jobicy[location=7, block keyword=2, no stack keyword=1]
 2026-12-06T10:40Z drop freelancer:40852859 client: no deposit, new account | Promotional Articles for Indian Products
 2026-12-06T10:40Z drop freelancer:40852863 block keyword: youtube | Grow YouTube Subscribers via Influencers
 2026-12-06T10:40Z drop freelancer:40852860 block keyword: video editing | Romantic Mini Drama Video Series
@@ -19998,3 +19989,12 @@
 2027-01-01T19:40Z drop freelancer:40892642 too many bids | Carel PCO5 Chiller Control Upgrade
 2027-01-01T19:40Z drop freelancer:40892637 not in Freelancer stack | Launch a Winning Kickstarter Campaign
 2027-01-01T19:50Z run scored scores=0 known=0 unknown=0 candidates=0
+2027-01-01T19:52Z score 2 - himalayas:https://himalayas.app/companies/call-a-human/jobs/ai-engineer | Call a Human: AI Engineer | https://himalayas.app/companies/call-a-human/jobs/ai-engineer?utm_source=api
+2027-01-01T19:52Z score 5 - himalayas:https://himalayas.app/companies/utility-profit/jobs/full-stack-software-engineer-ai-automation | Utility Profit: Full Stack Software Engineer — AI & Automation | https://himalayas.app/companies/utility-profit/jobs/full-stack-software-engineer-ai-automation?utm_source=api
+2027-01-01T19:52Z score 2 - himalayas:https://himalayas.app/companies/g2i-inc/jobs/software-engineer-medical-devices-ai-task-creation | G2i Inc.: Software Engineer, Medical Devices (AI Task Creation) | https://himalayas.app/companies/g2i-inc/jobs/software-engineer-medical-devices-ai-task-creation?utm_source=api
+2027-01-01T19:52Z score 3 - himalayas:https://himalayas.app/companies/g2i-inc/jobs/software-engineer-data-databases-and-storage-ai-task-creation | G2i Inc.: Software Engineer, Data, Databases and Storage (AI Task Creation) | https://himalayas.app/companies/g2i-inc/jobs/software-engineer-data-databases-and-storage-ai-task-creation?utm_source=api
+2027-01-01T19:52Z score 3 - himalayas:https://himalayas.app/companies/scopic/jobs/remote-machine-learning-engineer | Scopic: Remote Machine Learning Engineer | https://himalayas.app/companies/scopic/jobs/remote-machine-learning-engineer?utm_source=api
+2027-01-01T19:52Z score 5 - himalayas:https://himalayas.app/companies/flexq/jobs/contract-full-stack-engineer-electron-typescript | FlexQ: Contract Full-Stack Engineer (Electron, TypeScript) | https://himalayas.app/companies/flexq/jobs/contract-full-stack-engineer-electron-typescript?utm_source=api
+2027-01-01T19:52Z score 3 - himalayas:https://himalayas.app/companies/hivex/jobs/php-laravel-developer-9548583357 | Hivex: PHP (Laravel) developer | https://himalayas.app/companies/hivex/jobs/php-laravel-developer-9548583357?utm_source=api
+2027-01-01T19:52Z score 3 - himalayas:https://himalayas.app/companies/hivex/jobs/wordpress-developer-8192708368 | Hivex: WordPress developer | https://himalayas.app/companies/hivex/jobs/wordpress-developer-8192708368?utm_source=api
+2027-01-01T19:52Z run digest pending=8 alerts=0 sent=0
