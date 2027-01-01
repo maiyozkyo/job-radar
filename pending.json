@@ -1,5 +1,66 @@
 {
  "note": "Freelancer jobs waiting for the agy first-pass score. Job data only.",
  "agyAliveAt": 1798813922,
- "jobs": []
+ "jobs": [
+  {
+   "job": {
+    "url": "https://www.freelancer.com/projects/deep-learning/Personal-Engineering-Trainer-Required",
+    "title": "Personal AI Engineering Trainer Required – 30 Days",
+    "description": "I am looking for an experienced AI Engineer to train me from scratch within one month.\n\nTopics should include Python, Mathematics for AI, Machine Learning, Deep Learning, NLP, Generative AI, LLMs, RAG, Agentic AI, MCP, MLOps and other essential AI technologies.\n\nRequirements:\n- Beginner-friendly explanations in simple English.\n- Mathematics from the basics.\n- Practical coding and real-world projects.\n- One-on-one live sessions or recorded video lessons.\n- Study materials, source code and doubt clarification.\n\nDuration: 30 days.\n\nPayment Terms:\nI can fund the milestone on 30 January 2027 and release it upon successful completion of the project. No upfront milestone funding is possible.\n\nPlease bid only if you are comfortable with these payment terms. Include your experience, training plan, daily availability and total fixed price in your proposal.",
+    "budgetType": "fixed",
+    "budgetMinUsd": 400.61,
+    "budgetMaxUsd": 801.23,
+    "bidCount": 8,
+    "location": null,
+    "employmentType": null,
+    "postedAt": 1798813962,
+    "tags": [
+     "Python",
+     "Electrical Engineering",
+     "Machine Learning (ML)",
+     "Mathematics",
+     "Deep Learning",
+     "Natural Language Processing",
+     "Generative AI",
+     "Large Language Model",
+     "MLOps",
+     "AI Development"
+    ],
+    "source": "freelancer",
+    "id": "40892347",
+    "avgBid": 50578.75,
+    "avgBidUsd": 540.33,
+    "escrow": false,
+    "upgrades": {
+     "pfOnly": false,
+     "qualified": false,
+     "nda": false,
+     "sealed": false,
+     "nonpublic": false,
+     "featured": false,
+     "recruiter": false,
+     "hireme": false
+    },
+    "currency": {
+     "code": "INR",
+     "sign": "₹",
+     "usdRate": 0.010683,
+     "min": 37500,
+     "max": 75000
+    },
+    "client": {
+     "paymentVerified": true,
+     "depositMade": true,
+     "identityVerified": false,
+     "registeredAt": 1790769600,
+     "reviews": 2,
+     "rating": 5,
+     "completed": 2,
+     "country": "India"
+    },
+    "key": "freelancer:40892347"
+   },
+   "queuedAt": 1798814037
+  }
+ ]
 }
