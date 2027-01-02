@@ -1,5 +1,54 @@
 {
  "note": "Freelancer jobs waiting for the agy first-pass score. Job data only.",
  "agyAliveAt": 1798848962,
- "jobs": []
+ "jobs": [
+  {
+   "job": {
+    "url": "https://www.freelancer.com/projects/proofreading/Native-Dutch-listener-check-short",
+    "title": "Native Dutch listener — check short Bible-film narration against its script (sample attached, $30)",
+    "description": "We publish short Bible-hope films in many languages (see our channel: https://www.youtube.com/@voicesofhopeglobal). Before a film is published, a native Dutch speaker checks the recorded narration against the locked script — every word, exactly as written — and notes anything that sounds unnatural.\n\n**See the actual work before you bid:** attached is a short sample of the narration and its script sheet. That sample is the trial: it contains a small number of deliberate test discrepancies. If you would like this job, listen with your own ears only (no AI transcription tools — we are paying for a native ear), and send your timestamped notes with your bid: for each place where what you hear differs from the sheet, give the timestamp, the words you heard, and the words on the sheet. Also note anything that sounds unnatural, even where the words match.\n\n**Pay, plainly:** the sample is a short application step (about ten minutes). If you are selected, we award the project inside this platform and pay $10 for the trial check plus $20 for the full set (about 3 minutes of narration) — $30 total, paid promptly on completion of each part. The full-set packet is ready and goes to the selected listener the same day as the award; you will not be left waiting.\n\n**Who this is for:** native Dutch speakers only, listening personally. We compare two independent listeners per language, so a second listener is also being engaged for the same check. Please begin your proposal with the words \"Native Dutch\" and tell us where you grew up speaking it.\n\nBible text on the sheet: Statenvertaling, 1637 — public domain. The script is locked; we need mismatches and naturalness notes only, not rewording.",
+    "budgetType": "fixed",
+    "budgetMinUsd": 10,
+    "budgetMaxUsd": 30,
+    "bidCount": 0,
+    "location": null,
+    "employmentType": null,
+    "postedAt": 1798849523,
+    "tags": [
+     "Translation",
+     "Proofreading",
+     "Transcription",
+     "Dutch Translator"
+    ],
+    "source": "freelancer",
+    "id": "40892813",
+    "avgBid": null,
+    "avgBidUsd": null,
+    "escrow": false,
+    "upgrades": {
+     "pfOnly": false,
+     "qualified": false,
+     "nda": false,
+     "sealed": false,
+     "nonpublic": false,
+     "featured": false,
+     "recruiter": false,
+     "hireme": false
+    },
+    "currency": null,
+    "client": {
+     "paymentVerified": true,
+     "depositMade": true,
+     "identityVerified": false,
+     "registeredAt": 1797508800,
+     "reviews": 14,
+     "rating": 5,
+     "completed": 14,
+     "country": "United States"
+    },
+    "key": "freelancer:40892813"
+   },
+   "queuedAt": 1798849555
+  }
+ ]
 }
