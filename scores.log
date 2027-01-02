@@ -1,13 +1,3 @@
-2026-12-06T21:20Z drop freelancer:40853502 block keyword: sales | Improve Car Marketplace Listings
-2026-12-06T21:20Z drop freelancer:40853496 not in Freelancer stack | 2D Cartoon Animation for Comedy Stories
-2026-12-06T21:22Z run scored scores=0 known=0 unknown=0 candidates=0
-2026-12-06T21:32Z run scored scores=0 known=0 unknown=0 candidates=0
-2026-12-06T21:33Z run collect quiet agy=alive queued=0 fallback=0/0 waiting=0 fresh=4 kept=0 night=0 held=0 boards=0 scored=0 unscored=0 alerts=0 sent=0 dropped: too many bids=2, block keyword=1, client=1 by source: freelancer[too many bids=2, block keyword=1, client=1]
-2026-12-06T21:33Z drop freelancer:40853512 too many bids | Teams, Copilot Studio & MCP Expert
-2026-12-06T21:33Z drop freelancer:40853510 block keyword: chat support | Indonesian Live Chat Support
-2026-12-06T21:33Z drop freelancer:40853511 too many bids | Update Inventory Records Accurately
-2026-12-06T21:33Z drop freelancer:40853513 client: no deposit, new account | Real Estate AI Lead Automation
-2026-12-06T21:40Z run poll quiet agy=alive queued=0 fallback=0/0 waiting=0 fresh=21 kept=0 night=0 held=0 boards=0 scored=0 unscored=0 alerts=0 sent=0 dropped: location=11, block keyword=6, no stack keyword=4 by source: freelancer[block keyword=1] himalayas[location=11, block keyword=5, no stack keyword=4]
 2026-12-06T21:40Z drop freelancer:40853515 block keyword: revit | Three large IFC4 BIM models with tracked design revisions (industrial, high-rise
 2026-12-06T21:42Z run scored scores=0 known=0 unknown=0 candidates=0
 2026-12-06T21:52Z run scored scores=0 known=0 unknown=0 candidates=0
@@ -19998,3 +19988,13 @@
 2027-01-02T09:40Z drop freelancer:40893256 not in Freelancer stack | Professional Project Support Needed
 2027-01-02T09:44Z run scored scores=0 known=0 unknown=0 candidates=0
 2027-01-02T09:54Z run scored scores=0 known=0 unknown=0 candidates=0
+2027-01-02T10:01Z score 2 - jobicy:174526 | Welo Global: Ads Quality Rater - Vietnamese (Vietnam) | https://jobicy.com/jobs/174526-ads-quality-rater-vietnamese-vietnam-2
+2027-01-02T10:01Z run poll agy=alive queued=0 fallback=0/0 waiting=0 fresh=30 kept=1 night=0 held=0 boards=1 scored=1 unscored=0 alerts=0 sent=0 dropped: location=13, block keyword=6, no stack keyword=6, hourly below floor=2, client=1, not biddable=1 by source: freelancer[block keyword=4, hourly below floor=2, client=1, not biddable=1] jobicy[location=13, no stack keyword=6, block keyword=2]
+2027-01-02T10:01Z drop freelancer:40893295 hourly below floor | Walking Videos Needed in Port Harcourt, Nigeria: iPhone 11+ or Samsung S21+ -- 4
+2027-01-02T10:01Z drop freelancer:40893283 hourly below floor | Walking Videos Needed in Eldoret, Kenya: iPhone 11+ or Samsung S21+
+2027-01-02T10:01Z drop freelancer:40893277 block keyword: lead generation | Google Ads Lead Generation Website
+2027-01-02T10:01Z drop freelancer:40893286 client: payment not verified | Transcribe English Audio to Word
+2027-01-02T10:01Z drop freelancer:40892214 block keyword: typing | Document Typing into Word - 01/01/2027 06:58 EST
+2027-01-02T10:01Z drop freelancer:40892116 block keyword: typing | Document Typing into Word
+2027-01-02T10:01Z drop freelancer:40893280 not biddable: preferred only | Document Typing into Word - 02/01/2027 04:41 EST
+2027-01-02T10:01Z drop freelancer:40893278 block keyword: autocad | AutoCAD Apartment Floor Plan for 3 floors
