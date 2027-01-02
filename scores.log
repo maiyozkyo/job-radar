@@ -1,5 +1,3 @@
-2026-12-06T20:36Z score 1 - himalayas:https://himalayas.app/companies/mercor/jobs/imaging-specialist-fully-remote-upto-130-hr-4827374020 | Mercor: Imaging Specialist - Fully Remote | Upto $130/hr | https://himalayas.app/companies/mercor/jobs/imaging-specialist-fully-remote-upto-130-hr-4827374020?utm_source=api
-2026-12-06T20:36Z score 3 - wwr:https://weworkremotely.com/remote-jobs/elvoro-ai-creative-engineer-social-media | Elvoro: AI Creative Engineer (Social Media) | https://weworkremotely.com/remote-jobs/elvoro-ai-creative-engineer-social-media?utm_source=rss&utm_medium=feed&utm_campaign=remote-back-end-programming-jobs
 2026-12-06T20:36Z run digest pending=2 alerts=0 sent=0
 2026-12-06T20:40Z run poll quiet agy=alive queued=0 fallback=0/0 waiting=0 fresh=9 kept=0 night=0 held=0 boards=0 scored=0 unscored=0 alerts=0 sent=0 dropped: not in Freelancer stack=5, block keyword=3, hourly below floor=1 by source: freelancer[not in Freelancer stack=5, block keyword=3, hourly below floor=1]
 2026-12-06T20:40Z drop freelancer:40852426 not in Freelancer stack | High-Impact Clothing Sale Ad
@@ -19998,3 +19996,5 @@
 2027-01-02T08:56Z drop freelancer:40893233 hourly below floor | Data Entry and Website Copywriting
 2027-01-02T08:56Z drop freelancer:40893232 not in Freelancer stack | Looking to Buy a Proven Profitable XAUUSD Trading Strategy, Bot or Indicator – V
 2027-01-02T08:56Z drop freelancer:40893231 not in Freelancer stack | Stable Instagram Followers Growth
+2027-01-02T08:58Z agyscore 2 - freelancer:40893234 wait=2m | Recover and Reactivate Razorpay NGO Account | https://www.freelancer.com/projects/payment-gateway-integration/Recover-Reactivate-Razorpay-NGO-Account
+2027-01-02T08:58Z run scored scores=1 known=1 unknown=0 candidates=0
