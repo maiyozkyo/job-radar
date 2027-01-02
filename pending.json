@@ -1,5 +1,60 @@
 {
  "note": "Freelancer jobs waiting for the agy first-pass score. Job data only.",
  "agyAliveAt": 1798871161,
- "jobs": []
+ "jobs": [
+  {
+   "job": {
+    "url": "https://www.freelancer.com/projects/usability-testing/Android-app-testers-needed-family",
+    "title": "Android app testers needed: family safety app (GPS, SOS, alarms), 2 real phones",
+    "description": "Family Safety is an Android app that helps a family stay in touch: live location, arrival alerts, SOS, shared calendar and chat, and a simple mode for grandparents. Everyone in the family knows the app is installed and what it shares.\n\nWe need 2-3 independent testers to use it on real phones for 7 days and report what fails. No programming and no access to source code.\n\nWHAT YOU WILL TEST\n1. Setup: account on our website, password reset, creating a family, joining with an invitation code, moving to a new phone, leaving.\n2. Location: accuracy, screen locked, app closed, after a restart, weak or no internet, history, battery use.\n3. SOS: normal and silent alert, the alarm on the other phones, calls and SMS to your test contact, live audio/video, behaviour without internet.\n4. Notifications: app closed, phone locked, silent mode, delayed or missing alerts, night hours.\n5. Care for Grandparents: simple screen with large buttons, the daily \"I'm OK\" question, the alert sent to the family when nobody answers.\n6. Child phone: app time and limits, \"ask for more time\", uninstall protection, route home from school.\n7. Places and trips: arrival and departure alerts, \"On my way home\", late arrival warnings.\n8. Stolen phone, app PIN and fingerprint, calendar alarms, shopping list, family chat.\n9. Usability: confusing screens, text errors, crashes, slow loading.\n\nYou will receive a checklist with steps and expected results.\n\nREQUIREMENTS\n- At least 2 real Android phones, Android 8 or newer, used at the same time. Emulators do not count.\n- We prefer Samsung, Xiaomi/Redmi, Motorola, Oppo or Pixel.\n- Mobile data on at least one phone. You will need to walk or travel with it.\n- Experience testing Android apps and clear written English.\n- The app is installed as an APK from our website, not from Google Play.\n\nWHAT YOU DELIVER\n- The completed checklist: passed, failed or not tested, for each phone.\n- For every bug: steps, expected result, actual result, time it happened, phone model, Android version, app version, severity (Critical, High, Medium, Low), and a screenshot or recording.\n- Battery use over at least 8 hours on each phone.\n- A short summary: the 5 most important problems and your suggestions.\n- One retest of the fixed bugs, included in the price.\n\nRULES\n- Never call 112, 911 or any emergency number during testing. Use your own second phone as the SOS contact.\n- Use only your own phones, or those of adults who agreed. No children are needed: your second phone plays th",
+    "budgetType": "fixed",
+    "budgetMinUsd": 10,
+    "budgetMaxUsd": 30,
+    "bidCount": 10,
+    "location": null,
+    "employmentType": null,
+    "postedAt": 1798871621,
+    "tags": [
+     "Java",
+     "Mobile App Development",
+     "Android",
+     "Testing / QA",
+     "Test Automation",
+     "Usability Testing",
+     "GPS",
+     "Mobile App Testing",
+     "Android App Development",
+     "Android SDK"
+    ],
+    "source": "freelancer",
+    "id": "40893092",
+    "avgBid": 16.8,
+    "avgBidUsd": 16.8,
+    "escrow": false,
+    "upgrades": {
+     "pfOnly": false,
+     "qualified": false,
+     "nda": false,
+     "sealed": false,
+     "nonpublic": false,
+     "featured": false,
+     "recruiter": false,
+     "hireme": false
+    },
+    "currency": null,
+    "client": {
+     "paymentVerified": true,
+     "depositMade": true,
+     "identityVerified": false,
+     "registeredAt": 1742212800,
+     "reviews": 0,
+     "rating": 0,
+     "completed": 0,
+     "country": "Romania"
+    },
+    "key": "freelancer:40893092"
+   },
+   "queuedAt": 1798871695
+  }
+ ]
 }
