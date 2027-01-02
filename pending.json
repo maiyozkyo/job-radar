@@ -1,5 +1,63 @@
 {
  "note": "Freelancer jobs waiting for the agy first-pass score. Job data only.",
  "agyAliveAt": 1798854481,
- "jobs": []
+ "jobs": [
+  {
+   "job": {
+    "url": "https://www.freelancer.com/projects/project-management/Project-Manager-Kanban-Board-Test",
+    "title": "Project Manager Kanban Board Test",
+    "description": "For project managers only. Test a project management web app and send short feedback. About 1-2 hours max.\n\nWhat to test:\n1.\tCreate an account and set up a project (Agile or Waterfall).\n2.\tAdd at least 10 cards, then try the Gantt, RAID log, sprints or phases, and a status report.\n3.\tUse it on a phone as well as a computer (web shortcut, no app).\n4.\tFill in a short checklist (Excel) and answer seven questions: where you got stuck, what you never used, and anything broken (with screenshots).\n\nThe link and an invite code are sent once hired. Please don't use real client data.\n\nStart your bid with the word \"MILESTONE\".\n\nSkills: Project Management, PMO, Software Testing, Usability Testing.\n\nMany thanks.",
+    "budgetType": "fixed",
+    "budgetMinUsd": 12.7,
+    "budgetMaxUsd": 25.39,
+    "bidCount": 8,
+    "location": null,
+    "employmentType": null,
+    "postedAt": 1798854782,
+    "tags": [
+     "Project Management",
+     "Testing / QA",
+     "Software Testing",
+     "Website Testing",
+     "Usability Testing",
+     "Project Management Office",
+     "Agile Project Management"
+    ],
+    "source": "freelancer",
+    "id": "40892865",
+    "avgBid": 26.75,
+    "avgBidUsd": 33.96,
+    "escrow": false,
+    "upgrades": {
+     "pfOnly": false,
+     "qualified": false,
+     "nda": false,
+     "sealed": false,
+     "nonpublic": false,
+     "featured": false,
+     "recruiter": false,
+     "hireme": false
+    },
+    "currency": {
+     "code": "GBP",
+     "sign": "£",
+     "usdRate": 1.2695,
+     "min": 10,
+     "max": 20
+    },
+    "client": {
+     "paymentVerified": true,
+     "depositMade": true,
+     "identityVerified": false,
+     "registeredAt": 1466942400,
+     "reviews": 12,
+     "rating": 4.991001124859393,
+     "completed": 13,
+     "country": "United Kingdom"
+    },
+    "key": "freelancer:40892865"
+   },
+   "queuedAt": 1798854834
+  }
+ ]
 }
