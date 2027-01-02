@@ -1,57 +1,5 @@
 {
  "note": "Freelancer jobs waiting for the agy first-pass score. Job data only.",
- "agyAliveAt": 1798850401,
- "jobs": [
-  {
-   "job": {
-    "url": "https://www.freelancer.com/projects/music-production/Turn-Finished-Lyrics-Into-Song",
-    "title": "Turn Finished Lyrics Into Song",
-    "description": "I have finished lyrics and need them set to music as a catchy, sing-along song. The arrangement should use straight 4/4 time with a steady, driving beat at 120 BPM.\n\nPlease create the musical composition around the existing lyrics and provide a rendered recording of the completed song. The final recording should have a clear, polished structure that supports easy sing-along vocals.",
-    "budgetType": "fixed",
-    "budgetMinUsd": 30,
-    "budgetMaxUsd": 250,
-    "bidCount": 2,
-    "location": null,
-    "employmentType": null,
-    "postedAt": 1798850460,
-    "tags": [
-     "Audio Services",
-     "Music",
-     "Sound Design",
-     "Audio Production",
-     "Audio Engineering",
-     "Music Production",
-     "Music Transcription"
-    ],
-    "source": "freelancer",
-    "id": "40892824",
-    "avgBid": 120,
-    "avgBidUsd": 120,
-    "escrow": false,
-    "upgrades": {
-     "pfOnly": false,
-     "qualified": false,
-     "nda": false,
-     "sealed": false,
-     "nonpublic": false,
-     "featured": false,
-     "recruiter": false,
-     "hireme": false
-    },
-    "currency": null,
-    "client": {
-     "paymentVerified": true,
-     "depositMade": true,
-     "identityVerified": false,
-     "registeredAt": 1675166400,
-     "reviews": 7,
-     "rating": 5,
-     "completed": 8,
-     "country": "United States"
-    },
-    "key": "freelancer:40892824"
-   },
-   "queuedAt": 1798850538
-  }
- ]
+ "agyAliveAt": 1798850641,
+ "jobs": []
 }
